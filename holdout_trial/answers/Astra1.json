@@ -1,0 +1,26 @@
+{
+  "output": "{\"name\":\"双轨技术征费与转岗消费保障制\",\"why\":\"对无人替代采购分类征费，对人机协作给予抵免，按工资调节留岗支持。以股息和劳动收入累进净征收筹资，为失岗者提供分层保障及递减式再就业补助。风险是过度保护低效岗位、保障削弱求职激励及抵免挤占财政空间。\",\"params\":{\"a\":\"无人软件采购征费强度\",\"b\":\"无人机器人采购征费强度\",\"c\":\"低薪岗位留用支持强度\",\"d\":\"软件辅助用工抵免强度\",\"e\":\"机器人辅助用工抵免强度\",\"f\":\"高薪岗位留用支持强度\",\"g\":\"低原薪失岗者消费保障强度\",\"h\":\"高原薪失岗者消费保障强度\",\"i\":\"再就业补助起始额度\",\"j\":\"再就业补助随工资退出的速度\"},\"code\":\"def purchase(old, software, staff):\\n    rate = a if software == 1 else b\\n    return 0 if staff == 1 else 0.5 * rate\\n\\ndef employer(pay, invoice, software, hire):\\n    weight = min(1, max(0, pay / C - 0.5))\\n    support = c * (1 - weight) + f * weight\\n    base = 0.15 * (support * min(pay, C) - (1 - support) * pay)\\n    credit = 0.8 * min(pay, invoice) * (d if software == 1 else e)\\n    return -0.15 * pay if hire == 1 else base + credit\\n\\ndef person(old, pay, lost):\\n    weight = min(1, max(0, old / C - 0.5))\\n    guarantee = 0.65 * C * (g * (1 - weight) + h * weight)\\n    work = min(0.8 * C, max(-0.35 * pay, 1.6 * i * C - 0.9 * j * pay))\\n    return guarantee if pay == 0 else (work if lost == 1 else -0.35 * pay)\\n\\ndef owner(div):\\n    return 0.35 * div\"}",
+  "usage": {
+    "totalTokens": 6760,
+    "inputTokens": 5504,
+    "cachedInputTokens": 3456,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 1256,
+    "reasoningOutputTokens": 740
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "model": "gpt-6.3-astra",
+  "start": 1797488585.096727,
+  "elapsed": 60.59
+}

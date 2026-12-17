@@ -1,0 +1,24 @@
+{
+  "output": "FAIL 采购税以原工资计额无法用发票费率表达；个人补助依赖税后股息、财政结余及赤字，超出允许信息。",
+  "usage": {
+    "totalTokens": 5828,
+    "inputTokens": 5705,
+    "cachedInputTokens": 3200,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 123,
+    "reasoningOutputTokens": 78
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "low",
+  "model": "gpt-6.1-terra",
+  "start": 1797490905.0998974,
+  "elapsed": 11.45,
+  "prompt_sha256": "50fedf0d439e739d524ebb81abf899d3652d69534791c1c42596ba147851703b",
+  "note": null
+}

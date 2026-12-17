@@ -1,0 +1,23 @@
+{
+  "output": "{\n  \"name\": \"替代采购征费与转岗缓退补助\",\n  \"why\": \"对不伴随用工的技术采购征费，对留用及人机协作给抵免。失岗补助随新工资渐退，低薪就业另获补助，高薪和高股息承担更多税负。主要风险是发票不可见削弱征费、岗位配给限制求职激励的效果。参数可精确复现基准D。\",\n  \"params\": {\n    \"a\": \"无同时用工时的软件采购征费强度\",\n    \"b\": \"无同时用工时的机器人采购征费强度\",\n    \"c\": \"留用岗位的技术发票抵免强度\",\n    \"d\": \"留用岗位的基础工资抵免强度\",\n    \"e\": \"未就业居民的收入保障强度\",\n    \"f\": \"低薪就业补助强度，转岗者适用较高额度\",\n    \"g\": \"个人补助退出与高薪附加税起征的共同工资门槛，取原周薪均值的0.9至2.2倍\",\n    \"h\": \"超过工资门槛部分的个人附加税强度\",\n    \"i\": \"全部股息的基础附加税强度\",\n    \"j\": \"超过原周薪均值一半的股息适用的边际附加税强度\"\n  },\n  \"code\": \"def purchase(old, software, staff):\\n    rate = a if software > 0 else b\\n    return 0 if staff > 0 else 0.5 * rate\\n\\ndef employer(pay, invoice, software, hire):\\n    retain = 0.15 * d * min(pay, C)\\n    assist = 0.8 * c * min(pay, invoice)\\n    return 0 if hire > 0 else retain + assist\\n\\ndef person(old, pay, lost):\\n    threshold = (0.9 + 1.3 * g) * C\\n    fade = max(0, 1 - pay / threshold)\\n    floor = 0.65 * e * C\\n    bridge = floor if lost > 0 else 0\\n    credit = (0.8 * C - floor) if lost > 0 else 0.30 * C\\n    levy = 0.35 * h * max(0, pay - threshold)\\n    return floor if pay <= 0 else fade * (bridge + f * credit) - levy\\n\\ndef owner(div):\\n    excess = max(0, div - 0.5 * C)\\n    return 0.35 * i * div + 0.35 * (1 - i) * j * excess\"\n}",
+  "usage": {
+    "totalTokens": 7524,
+    "inputTokens": 5504,
+    "cachedInputTokens": 0,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 2020,
+    "reasoningOutputTokens": 1405
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "model": "gpt-6.2-sol",
+  "start": 1797488585.0966113,
+  "elapsed": 48.64
+}

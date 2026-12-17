@@ -1,0 +1,20 @@
+{
+  "output": "{\n  \"name\": \"四段可调式再就业收入保障金\",\n  \"parameters\": {\n    \"a\": \"极低工资恢复率下的保底补助率\",\n    \"b\": \"新工资恢复至原工资50%时的补助率\",\n    \"c\": \"新工资恢复至原工资85%时的补助率\",\n    \"d\": \"新工资达到原工资115%及以上时的就业奖励率\"\n  },\n  \"knots\": [\n    [0, \"0.8*a\"],\n    [0.5, \"0.8*b\"],\n    [0.85, \"0.8*c\"],\n    [1.15, \"0.8*d\"],\n    [2, \"0.8*d\"]\n  ],\n  \"why\": \"被替代且重新就业者按工资恢复程度领取，未就业者领取独立保障，两者互斥。四档独立调节，兼顾严重降薪者的消费保障、申请激励和岗位配置效率，允许随工资恢复退出补偿或保留就业奖励。岗位稀缺时须防止补助仅改变录用排序并挤占公共返还。\"\n}",
+  "usage": {
+    "totalTokens": 5500,
+    "inputTokens": 5159,
+    "cachedInputTokens": 3456,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 341,
+    "reasoningOutputTokens": 77
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "model": "gpt-6.3-astra",
+  "elapsed": 19.26
+}

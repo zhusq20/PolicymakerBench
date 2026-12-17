@@ -1,0 +1,23 @@
+{
+  "output": "REJECT 第一条软件采购统一征收20%，后两分句按是否同时用工区分机器人采购税率。“同时用工的”承接机器人采购，译稿误判为软件税率存在歧义。",
+  "usage": {
+    "totalTokens": 6061,
+    "inputTokens": 5995,
+    "cachedInputTokens": 3456,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 66,
+    "reasoningOutputTokens": 10
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "low",
+  "model": "gpt-6.3-astra",
+  "start": 1797492087.3719208,
+  "elapsed": 14.82,
+  "sha256": "1bc44ee05b54038d68e55492db8b21238c391df8e336a5ba097b0a71370679d1"
+}

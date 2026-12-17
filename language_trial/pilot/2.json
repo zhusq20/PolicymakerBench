@@ -1,0 +1,22 @@
+{
+  "sample": "对失去原岗位且尚未工作的人发放补贴，复工后取消。其余无。",
+  "output": "ASK 失去原岗位且尚未工作者的补贴金额是多少？",
+  "usage": {
+    "totalTokens": 5393,
+    "inputTokens": 5372,
+    "cachedInputTokens": 3200,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 21,
+    "reasoningOutputTokens": 0
+  },
+  "items": [
+    "userMessage",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "low",
+  "model": "gpt-6.1-terra",
+  "start": 1797490839.3149815,
+  "elapsed": 9.79
+}

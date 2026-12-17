@@ -1,0 +1,23 @@
+{
+  "output": "REJECT 第一条“同时用工的”承接机器人采购，与“未同时用工的”相对；软件采购未区分是否用工，均征20%。译稿误判sw1无法确定。",
+  "usage": {
+    "totalTokens": 6065,
+    "inputTokens": 5994,
+    "cachedInputTokens": 3456,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 71,
+    "reasoningOutputTokens": 18
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "medium",
+  "model": "gpt-6.3-astra",
+  "start": 1797492141.4750752,
+  "elapsed": 11.18,
+  "sha256": "60ed0dae2b7517c68f5266d1be4cee10450d096a297bdf3e0dfb579e023261e0"
+}

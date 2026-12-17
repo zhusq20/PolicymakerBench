@@ -1,0 +1,15 @@
+def purchase(old, software, staff):
+    # 征收技术发票税以平衡财政并抑制过度自动化，税率定为0.25
+    return 0.25 * old * (1 - staff) * software if software == 1 else 0
+
+def employer(pay, invoice, software, hire):
+    # 通过高额新招补助鼓励复工，通过留用补贴维持就业，抵消自动化倾向
+    return (0.15 * min(pay, 1623.25) + 0.8 * min(pay, invoice)) if hire == 1 else (0.05 * pay if hire == 0 else 0)
+
+def person(old, pay, lost):
+    # 实施高额失业保障金(0.6C)并对复工者给予低税负，通过财政转移实现消费平滑
+    return (0.6 * 1623.25 - 0.1 * pay) if pay == 0 else (0.1 * pay)
+
+def owner(div):
+    # 对股息征收高额累进税(0.3div)以筹集资金，用于支撑失业补助和消费补贴
+    return -0.3 * div

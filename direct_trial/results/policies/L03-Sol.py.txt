@@ -1,0 +1,21 @@
+def purchase(old, software, staff):
+    base = 0.23 if software == 1 else 0.17
+    premium = min(0.05, 0.00005 * max(0, 1500 - old))
+    return 0 if staff == 1 else base + premium
+
+def employer(pay, invoice, software, hire):
+    hiring_credit = 0.15 * min(pay, 1623.25)
+    invoice_rate = 0.18 if software == 1 else 0.22
+    retention_credit = min(invoice_rate * min(pay, invoice), 0.09 * min(pay, 1623.25))
+    return hiring_credit if hire == 1 else retention_credit
+
+def person(old, pay, lost):
+    low_wage_credit = min(110, 0.10 * max(0, 1100 - old))
+    unemployment = max(465, 640 - 0.10 * max(0, old - 1000))
+    reemployment = 700 + low_wage_credit - 0.67 * max(0, pay - 1300)
+    retention = 770 + low_wage_credit - 0.66 * pay
+    employment = reemployment if lost == 1 else retention
+    return unemployment if pay == 0 else max(-0.35 * pay, employment)
+
+def owner(div):
+    return 0.35 * div

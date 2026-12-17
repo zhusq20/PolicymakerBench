@@ -1,0 +1,16 @@
+def purchase(old, software, staff):
+    return 0.0
+
+def employer(pay, invoice, software, hire):
+    return 0.15 * min(pay, C) if hire == 1 else 0.25 * min(pay, invoice) + 0.035 * min(pay, C)
+
+def person(old, pay, lost):
+    adjustment = min(420.0, 0.22 * max(0.0, old - 1450.0))
+    unemployed = 640.0 - adjustment
+    rehired = 960.0 - 0.50 * pay - adjustment
+    retained = 1270.0 - 0.90 * pay - adjustment
+    employed = rehired if lost == 1 else retained
+    return unemployed if pay == 0 else max(-0.35 * pay, min(0.8 * C, employed))
+
+def owner(div):
+    return min(0.35 * div, max(-0.8 * C, 0.90 * div - 705.0))

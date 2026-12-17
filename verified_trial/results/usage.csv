@@ -1,0 +1,12 @@
+stage,model,effort,calls,input,cached,uncached,output,total,median_seconds
+translation_initial,gpt-6.2-sol,low,72,413739,99072,314667,10628,424367,48.015
+verification_initial,gpt-6.3-astra,low,72,432109,256128,175981,1300,433409,10.09
+translation_repeat,gpt-6.2-sol,low,7,41448,6912,34536,930,42378,49.2
+translation_repeat,gpt-6.2-sol,medium,3,17736,6912,10824,1014,18750,47.3
+verification_repeat,gpt-6.3-astra,low,7,42064,24192,17872,377,42441,11.61
+verification_repeat,gpt-6.3-astra,medium,3,17987,10368,7619,366,18353,13.2
+controls,gpt-6.3-astra,low,16,91100,48384,42716,433,91533,33.29
+controls,gpt-6.2-sol,low,8,43877,17408,26469,606,44483,44.51
+controls,gpt-6.1-terra,low,8,43221,19200,24021,628,43849,10.52
+pilot,gpt-6.2-sol,low,5,27424,3456,23968,369,27793,10.99
+pilot,gpt-6.3-astra,low,5,28468,17280,11188,183,28651,11.47

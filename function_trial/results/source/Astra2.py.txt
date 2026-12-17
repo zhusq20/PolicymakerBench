@@ -1,0 +1,21 @@
+def purchase(old, software, staff):
+    w = min(1, max(0, old / C - 0.5))
+    rate = 0.5 * (a * (1 - w) + b * w)
+    return 0 if staff == 1 else rate
+
+def employer(pay, invoice, software, hire):
+    w = min(1, max(0, pay / C - 0.5))
+    credit = 0.15 * min(pay, C) * (c * (1 - w) + d * w)
+    joint = 0.8 * e * min(pay, invoice)
+    return -0.149 * pay if hire == 1 else credit + joint
+
+def person(old, pay, lost):
+    floor = 0.8 * f * C
+    retained = max(-0.35 * pay, floor - 0.9 * pay)
+    reward = 0.8 * h * C + 0.65 * j * min(old, 2 * C) - 1.25 * i * pay
+    rehired = min(0.8 * C, max(-0.35 * pay, reward))
+    jobless = 0.65 * g * C
+    return jobless if pay == 0 else (rehired if lost == 1 else retained)
+
+def owner(div):
+    return 0.35 * div

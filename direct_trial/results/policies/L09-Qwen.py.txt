@@ -1,0 +1,70 @@
+def purchase(old, software, staff):
+    # 对无人化软件/机器人采购征 10% 税，对人工采购免税，引导企业保留人工
+    return 0.1 * invoice if software == 1 else 0
+
+def employer(pay, invoice, software, hire):
+    # 雇主净补助：保留岗位给全额工资补贴(抵消部分税负)，新招给较低补贴，无人化无补贴
+    # 上限 0.15*min(pay,C)+0.8*min(pay,invoice)
+    # 下限 留用-0.15*pay, 新招0
+    # 策略：留用给最大补贴，新招给中等补贴，无人化给0
+    max_sub = 0.15 * min(pay, 1623.25) + 0.8 * min(pay, invoice)
+    sub_keep = -0.15 * pay + 2 * max_sub # 实际给 max_sub 附近的值，确保为正且高
+    # 简化：留用给 0.15*pay (抵消税), 新招给 0.1*pay, 无人给 0
+    # 但必须满足上限。
+    # 留用: 给 0.15 * pay (假设 pay < C, 且 invoice 足够大)
+    # 新招: 给 0.1 * pay
+    # 无人: 0
+    
+    # 为了最大化就业，留用补贴应最高，新招次之。
+    # 设定留用补贴为 min(0.15*pay, max_sub) -> 实际上 0.15*pay 通常小于 max_sub (因为还有 0.8*invoice 项)
+    # 设定新招补贴为 min(0.1*pay, max_sub)
+    
+    keep_sub = min(0.15 * pay, max_sub)
+    hire_sub = min(0.1 * pay, max_sub) if hire == 1 else 0
+    
+    # 如果是留用，返回 keep_sub；如果是新招，返回 hire_sub；如果是无人，返回 0
+    return keep_sub if hire == 0 else hire_sub
+
+def person(old, pay, lost):
+    # 个人净补助：失业者给高补助，就业者给低补助或税
+    # 目标：让就业者税后总收入 > 失业者补助，以激励求职
+    # 失业补助设为 U，就业者总收入为 pay + sub - tax
+    # 需 pay + sub - tax > U
+    # 设 U = 0.65 * C (上限)
+    # 设就业者补助为 0 (或小额税)，则需 pay > 0.65 * C
+    # 原薪 1623, 0.65*C = 1055. 原薪大部分高于此。
+    # 但如果 pay 很低，则需补助。
+    
+    U = 0.65 * 1623.25
+    
+    if pay == 0:
+        # 失业者，给最大补助 U
+        return U
+    
+    # 就业者
+    # 计算税后工资: pay * (1 - 0.1) = 0.9 * pay
+    # 如果 0.9 * pay < U, 则需补足差额，使总收入 >= U + epsilon
+    # 补助上限 0.8 * C
+    
+    tax_wage = 0.9 * pay
+    needed = U - tax_wage
+    
+    if needed > 0:
+        # 需要补助
+        sub = min(needed + 0.01, 0.8 * 1623.25)
+        # 确保不超过上限
+        return sub
+    else:
+        # 收入已足够，不补助，也不征税（避免负补助降低收入）
+        # 或者征小额税以增加财政收入？
+        # 题目要求平均 ln(消费) 高，赤字失败。
+        # 如果收入高，征少量税。
+        return 0
+
+def owner(div):
+    # 对股息征税，用于补贴财政/失业者
+    # 税率随股息增加而增加
+    # 范围 -0.8*C 到 0.35*div
+    # 设税率为 20%
+    tax = 0.20 * div
+    return max(-0.8 * 1623.25, min(tax, 0.35 * div))

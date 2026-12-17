@@ -1,0 +1,24 @@
+{
+  "output": "{\"sw0\":\"0.25\",\"robot0\":\"0.25\",\"sw1\":\"0.125\",\"robot1\":\"0.125\",\"keep\":\"0.15*pay\",\"hire\":\"0.15*min(pay,C)\",\"stay\":\"0.4*C-0.2*pay+max(0,0.6*C-(0.7*pay+0.4*C))\",\"out\":\"0.6*C\",\"back\":\"0.4*C-0.2*pay\",\"owner\":\"0.3*div-max(0,0.5*C-0.7*div)\"}",
+  "usage": {
+    "totalTokens": 5997,
+    "inputTokens": 5702,
+    "cachedInputTokens": 3200,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 295,
+    "reasoningOutputTokens": 164
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "low",
+  "model": "gpt-6.1-terra",
+  "start": 1797491211.9123082,
+  "elapsed": 14.42,
+  "prompt_sha256": "4cf0323521776f0ac8d0ccd19e634f6db6e4894684858d640be2aaa3ec21f88b",
+  "note": "第三条就业者补足须同时包含留任人员，自动补足只覆盖复工者。税后水平含基准税。"
+}

@@ -1,0 +1,22 @@
+{
+  "output": "FAIL 协作用工的软件采购税率取决于发票金额是否低于原岗位工资的50%，但 sw1 只能读取原工资；股息补助取决于个人当期是否有工资收入，但 owner 只能读取税前股息。留用补助的原工资门槛可用现工资等价表达，不能按原答复删除。",
+  "usage": {
+    "totalTokens": 6364,
+    "inputTokens": 6278,
+    "cachedInputTokens": 0,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 86,
+    "reasoningOutputTokens": 0
+  },
+  "items": [
+    "userMessage",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "low",
+  "model": "gpt-6.2-sol",
+  "start": 1797492054.2070632,
+  "elapsed": 9.86,
+  "sha256": "a0b9f867789f855397fbb6caa9fc8a109b81245e88e0e07393cb546ffc196160"
+}

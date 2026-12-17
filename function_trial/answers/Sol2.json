@@ -1,0 +1,24 @@
+{
+  "output": "{\n  \"name\": \"替代征费与转岗桥接\",\n  \"why\": \"分别对纯替代和人机协作采购征费，抵免留用工资和协作发票。失岗补助随新工资渐退，低薪就业另有抵免；高薪和超免征额股息承担额外税负。退坡过快会削弱求职，抵免过高会挤压财政；各题仅采用财政非赤字且各正人口组消费为正的参数。\",\n  \"params\": {\n    \"a\": \"无同时用工的技术采购征费强度\",\n    \"b\": \"有同时用工的技术采购征费强度\",\n    \"c\": \"原岗留用工资抵免强度\",\n    \"d\": \"人机协作发票抵免强度\",\n    \"e\": \"失岗桥接补助的最高水平\",\n    \"f\": \"失岗补助退坡缓冲强度，越高则越晚起退、退出越慢\",\n    \"g\": \"低薪就业抵免强度，失岗再就业者获得更高抵免\",\n    \"h\": \"超过原平均周薪部分的个人边际税率强度\",\n    \"i\": \"超免征额股息的边际税率强度\",\n    \"j\": \"股息免征额占原平均周薪的比例\"\n  },\n  \"code\": \"def purchase(old, software, staff):\\n    return 0.5 * a if staff == 0 else 0.5 * b\\n\\ndef employer(pay, invoice, software, hire):\\n    retention = 0.15 * c * min(pay, C, max(0, 2.5 * C - pay))\\n    collaboration = 0.8 * d * min(pay, invoice, C)\\n    return 0 if hire == 1 else retention + collaboration\\n\\ndef person(old, pay, lost):\\n    start = 0.4 * f * C\\n    width = (0.8 + 0.8 * f) * C\\n    bridge = 0.6 * e * C * max(0, 1 - max(0, pay - start) / width) if lost == 1 else 0\\n    credit = g * min(0.42 * pay, 0.28 * max(0, 1.65 * C - pay))\\n    earned = credit if lost == 1 else 0.65 * credit\\n    levy = 0.35 * h * max(0, pay - C)\\n    return bridge + earned - levy\\n\\ndef owner(div):\\n    return 0.35 * i * max(0, div - j * C)\\n\"\n}",
+  "usage": {
+    "totalTokens": 8635,
+    "inputTokens": 5459,
+    "cachedInputTokens": 3456,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 3176,
+    "reasoningOutputTokens": 2559
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "model": "gpt-6.2-sol",
+  "elapsed": 75.35
+}

@@ -1,0 +1,23 @@
+{
+  "output": "FAIL 第一条的30%采购税以未留用原岗位员工为条件；协作用工的采购费率只能依据原工资，无法区分留用原员工与仅新招员工。",
+  "usage": {
+    "totalTokens": 6120,
+    "inputTokens": 5953,
+    "cachedInputTokens": 0,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 167,
+    "reasoningOutputTokens": 118
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "low",
+  "model": "gpt-6.2-sol",
+  "start": 1797492269.506051,
+  "elapsed": 49.2,
+  "sha256": "09fb92185f403a219048c886516a8707279cf412543afe02ab6c54ca6b0bd9a3"
+}

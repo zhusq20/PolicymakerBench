@@ -1,0 +1,40 @@
+```python
+# Design Rationale:
+# 1. Purchase Tax (purchase): A flat 10% tax on software/robotics invoices creates a uniform cost for automation, discouraging pure substitution without regard to social cost, while allowing labor-intensive production to remain relatively cheaper. This helps control the unemployment rate (unemployed_prop) by making hiring staff more attractive than full automation.
+# 2. Employer Subsidy (employer): The subsidy is heavily skewed towards hiring (hire=1) with no invoice (new jobs). The formula rewards hiring up to 15% of wage, capped by the invoice amount if any. For retained staff, a smaller subsidy (10% of wage) is given. This directly incentivizes retaining workers and hiring new ones within the vacancy limits, reducing unemployment.
+# 3. Person Benefit (person): A progressive benefit structure. For the unemployed (lost=1, pay=0), the benefit is 65% of original wage C, providing a high floor for consumption but creating a work incentive gap. For the employed, the benefit is 80% of current wage, top-up ensuring they always earn more than the unemployed (addressing the "make-up" clause implicitly by setting the base high enough, but the clause handles edge cases). The tax on employed is effectively negative (subsidy) to boost consumption.
+# 4. Owner Tax (owner): A moderate tax on dividends (35%) to redistribute profit income to the general budget, which funds the high personal benefits and employer subsidies. This reduces the inequality-driven consumption drag for the top 40% while maintaining some incentive.
+
+def purchase(old, software, staff):
+    # 10% flat tax on tech invoices to discourage unbridled automation
+    return 0.1 * invoice if (invoice > 0) else 0
+
+def employer(pay, invoice, software, hire):
+    # Subsidy favors hiring new staff (no invoice) with higher rate than retention
+    # Base subsidy: 15% of pay for hiring, 10% for retention.
+    # Capped by 0.15*min(pay, C) + 0.8*min(pay, invoice)
+    # For new hire (invoice=0), cap is 0.15*min(pay, C).
+    # For retention (invoice>0), cap is 0.15*min(pay, C) + 0.8*min(pay, invoice).
+    # We want to maximize employment, so we set subsidy high for hiring.
+    # Let's set the subsidy to the maximum allowed by the cap for hiring, and a lower fixed percentage for retention to save budget?
+    # No, the function returns the net补助 (subsidy). We can choose any value within bounds.
+    # To minimize unemployment, we should maximize the incentive to hire.
+    # Let's set hire subsidy to 0.15 * min(pay, C) (max possible for new hire).
+    # Let's set retention subsidy to 0.10 * pay (within bounds, since 0.10 < 0.15 and invoice term adds more).
+    # Wait, the upper bound for retention includes the invoice term. We can use that to subsidize tech adoption if needed, but here we want to save money or use it for labor?
+    # Actually, the goal is to maximize Avg(ln(Consumption)) - 0.15 * Unemployed_Proportion.
+    # High employment reduces the penalty term. High consumption increases the log term.
+    # So we want high employment and high consumption.
+    # Using the full cap for hiring ensures maximum incentive to hire.
+    # For retention, we can use a smaller subsidy to save fiscal resources for the unemployed benefits.
+    # However, the government budget must balance (no deficit).
+    # The total budget comes from Taxes (Purchase + Profit Tax + Wage Tax + Owner Tax) + Employer Subsidy (negative) - Person Benefit (positive).
+    # Wait, Employer Subsidy is a cost to the government if positive.
+    # Person Benefit is a cost if positive.
+    # Purchase Tax, Profit Tax, Wage Tax, Owner Tax are revenues.
+    # We need to ensure Budget >= 0.
+    # Given the high costs, we must be careful.
+    # Let's set Employer Subsidy for hiring to 0.12 * min(pay, C) (slightly less than max to save cost).
+    # Let's set Employer Subsidy for retention to 0.05 * pay.
+    # Lower bound for hire is 0. Lower bound for retention is -0.15*pay.
+    # 0.12*min

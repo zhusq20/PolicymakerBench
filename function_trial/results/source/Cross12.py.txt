@@ -1,0 +1,10 @@
+def purchase(old, software, staff):
+    return 0.5 * (b if staff == 1 else a)
+def employer(pay, invoice, software, hire):
+    retained = (0.30*c - 0.15)*pay + 0.8*d*min(pay,invoice)
+    return (0.30*e - 0.15)*pay if hire == 1 else retained
+def owner(div):
+    return 0.35*f*div
+def person(old, pay, lost):
+    grant = 0.8*C*(h if lost == 1 else g)
+    return 0.65*i*C if pay == 0 else grant-j*pay

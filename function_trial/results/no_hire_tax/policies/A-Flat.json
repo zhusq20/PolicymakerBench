@@ -1,0 +1,15 @@
+{
+  "family": "Flat",
+  "mode": "no_hire_tax",
+  "params": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 0.98146754704087,
+    "d": 0.4412290630845353,
+    "e": 0.0,
+    "f": 0.006347580312163628,
+    "g": 1.0,
+    "h": 1.0
+  },
+  "code": "def purchase(old, software, staff):\n    empty = a if software == 1 else b\n    staffed = c if software == 1 else d\n    return 0.5 * (staffed if staff == 1 else empty)\ndef employer(pay, invoice, software, hire):\n    return 0.15 * e * min(pay,C) + 0.8 * f * min(pay,invoice)\ndef owner(div):\n    return 0.35 * g * div\ndef person(old, pay, lost):\n    return -0.35*h*pay\n"
+}

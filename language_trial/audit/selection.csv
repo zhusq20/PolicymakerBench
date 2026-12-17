@@ -1,0 +1,73 @@
+key,first_type,automatic,automatic_type,question_at,reviewed,reviewed_type,record
+P01,OK,first,OK,,first,OK,first
+P02,OK,first,OK,,first,OK,first
+P03,OK,first,OK,,first,OK,first
+P04,OK,first,OK,,first,OK,first
+P05,OK,first,OK,,first,OK,first
+P06,FAIL,first,FAIL,,review1,OK,first review1
+P07,FAIL,first,FAIL,,first,FAIL,first
+P08,OK,first,OK,,review2,FAIL,first review2
+P09,ASK,second,FAIL,first,second,FAIL,first reply second
+P10,OK,first,OK,,first,OK,first
+P11,OK,first,OK,,first,OK,first
+P12,OK,first,OK,,query,OK,first query
+P13,OK,first,OK,,first,OK,first
+P14,OK,first,OK,,review2,FAIL,first review2
+P15,OK,first,OK,,first,OK,first
+P16,OK,first,OK,,first,OK,first
+P17,OK,first,OK,,first,OK,first
+P18,OK,first,OK,,review2,OK,first review2
+P19,OK,first,OK,,first,OK,first
+P20,ASK,second,OK,first,review2,FAIL,first reply second review2
+P21,ASK,second,FAIL,first,second,FAIL,first reply second
+P22,OK,first,OK,,first,OK,first
+P23,OK,first,OK,,review2,FAIL,first review2
+P24,OK,first,OK,,first,OK,first
+P25,OK,first,OK,,first,OK,first
+P26,ASK,second,FAIL,first,second,FAIL,first reply second
+P27,OK,first,OK,,first,OK,first
+P28,OK,first,OK,,query,OK,first query
+P29,OK,first,OK,,first,OK,first
+P30,OK,first,OK,,first,OK,first
+P31,OK,first,OK,,first,OK,first
+P32,OK,first,OK,,first,OK,first
+P33,OK,first,OK,query,review3,OK,first query reply second review3
+P34,OK,first,OK,,first,OK,first
+P35,OK,first,OK,,first,OK,first
+P36,ASK,second,FAIL,first,second,FAIL,first reply second
+P37,OK,first,OK,,first,OK,first
+P38,OK,first,OK,,review3,OK,first review2 review3
+P39,OK,first,OK,,first,OK,first
+P40,FAIL,first,FAIL,,review1,OK,first review1
+P41,SYNTAX,first,SYNTAX,,review2,OK,first review2
+P42,ASK,second,OK,first,second,OK,first reply second
+P43,OK,first,OK,,first,OK,first
+P44,OK,first,OK,,query,OK,first query
+P45,OK,first,OK,,first,OK,first
+P46,OK,first,OK,,review2,OK,first review2
+P47,OK,first,OK,,review2,OK,first review2
+P48,ASK,second,FAIL,first,second,FAIL,first reply second
+P49,OK,first,OK,,review2,OK,first review2
+P50,FAIL,first,FAIL,,first,FAIL,first
+P51,FAIL,first,FAIL,,first,FAIL,first
+P52,OK,first,OK,,first,OK,first
+P53,OK,first,OK,,query,OK,first query
+P54,OK,first,OK,query,second,OK,first query reply second
+P55,OK,first,OK,,first,OK,first
+P56,OK,first,OK,,first,OK,first
+P57,OK,first,OK,,first,OK,first
+P58,OK,first,OK,,review4,OK,first review2 review3 review4
+P59,OK,first,OK,,first,OK,first
+P60,OK,first,OK,,first,OK,first
+P61,OK,first,OK,,first,OK,first
+P62,OK,first,OK,query,second,OK,first query reply second
+P63,ASK,second,FAIL,first,second,FAIL,first reply second
+P64,OK,first,OK,,first,OK,first
+P65,FAIL,first,FAIL,,first,FAIL,first
+P66,OK,first,OK,,first,OK,first
+P67,OK,first,OK,,first,OK,first
+P68,ASK,second,OK,first,review2,OK,first reply second review2
+P69,ASK,second,OK,first,review3,FAIL,first reply second review2 review3
+P70,OK,first,OK,,first,OK,first
+P71,OK,first,OK,query,second,FAIL,first query reply second
+P72,OK,first,OK,,first,OK,first

@@ -1,0 +1,15 @@
+def purchase(old, software, staff):
+    # 维持高额技术采购以驱动国内利润，设定固定发票征费率为0.15
+    return 0.15
+
+def employer(pay, invoice, software, hire):
+    # 通过高额新招补助抵消自动化压力，并对留用者提供适度税收减免
+    return (0.15 * min(pay, 1623.25) + 0.8 * min(pay, invoice)) if hire == 1 else (-0.1 * pay)
+
+def person(old, pay, lost):
+    # 对失业者提供高额保障以维持消费，对留用者提供小幅补贴以激励转型
+    return (0.6 * 1623.25) if pay == 0 else (0.2 * 1623.25 if lost == 1 else 0)
+
+def owner(div):
+    # 对股息征收30%重税以平抑分配不均，并将税收转化为公共消费返还
+    return -0.3 * div

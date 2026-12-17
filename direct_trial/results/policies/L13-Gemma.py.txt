@@ -1,0 +1,15 @@
+def purchase(old, software, staff):
+    # 降低技术采购税率以促进自动化转型，维持财政基本盘
+    return 0.12 * software + 0.05 * staff if software + staff > 0 else 0.0
+
+def employer(pay, invoice, software, hire):
+    # 高额补贴新招员工以对冲自动化失业，同时通过技术发票返还降低资本支出成本
+    return (0.12 * pay + 0.4 * invoice) if hire == 1 else (0.05 * pay if software == 1 else 0.0)
+
+def person(old, pay, lost):
+    # 实施强力的失业保障金与就业激励，确保未就业者的消费能力
+    return (0.55 * 1623.25) if pay == 0 else (0.15 * 1623.25)
+
+def owner(div):
+    # 对高额利润进行高比例再分配，将股权红利转化为全民公共消费
+    return -0.25 * div

@@ -1,0 +1,24 @@
+{
+  "output": "{\"sw0\":\"0.4\",\"robot0\":\"0.4\",\"sw1\":\"0.15\",\"robot1\":\"0.15\",\"keep\":\"0.15*pay\",\"hire\":\"0.15*pay if pay<C else 0\",\"stay\":\"-0.15*pay+max(0,0.6*C-0.75*pay)\",\"out\":\"0.6*C\",\"back\":\"-0.15*pay\",\"owner\":\"0.25*div-max(0,0.5*C-0.65*div)\"}",
+  "usage": {
+    "totalTokens": 6007,
+    "inputTokens": 5703,
+    "cachedInputTokens": 3200,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 304,
+    "reasoningOutputTokens": 183
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "low",
+  "model": "gpt-6.1-terra",
+  "start": 1797491222.7677007,
+  "elapsed": 15.08,
+  "prompt_sha256": "7570deb676694207e05cab57787fbada0b4dc2cd27a1ff36c23b0014799db430",
+  "note": "股息补足前税后水平同时扣除内置的利润税和新增税。第三条就业居民包括留任者，注意法定补足仅自动覆盖复工。"
+}

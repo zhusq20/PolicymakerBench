@@ -1,0 +1,24 @@
+{
+  "output": "{\n  \"name\": \"差别技术征费与就业衔接抵免\",\n  \"why\": \"分别对无人和带岗采购定费，用留岗抵免缩小替代与辅助的税后收益差。股息税和高薪附加税为失岗兜底、低薪抵免及再就业补贴筹资；在职补贴随工资递减。风险是过度保岗压低产出、失业给付削弱求职，且补贴不能突破岗位容量；调参须满足财政与消费约束。\",\n  \"params\": {\n    \"a\": \"股息附加税率的调节系数\",\n    \"b\": \"无人技术采购征费率的调节系数\",\n    \"c\": \"带岗技术采购征费率的调节系数\",\n    \"d\": \"留岗工资抵免强度\",\n    \"e\": \"带岗技术发票抵免强度\",\n    \"f\": \"失岗未就业给付强度\",\n    \"g\": \"在职低薪抵免强度\",\n    \"h\": \"失岗后再就业补贴强度\",\n    \"i\": \"高薪附加税边际税率的调节系数\",\n    \"j\": \"高薪附加税起征点的调节系数，同时调节在职低薪抵免退出点\"\n  },\n  \"code\": \"def purchase(old, software, staff):\\n    return 0.5 * c if staff == 1 else 0.5 * b\\n\\ndef employer(pay, invoice, software, hire):\\n    wage_credit = 0.15 * d * min(pay, C)\\n    invoice_credit = 0.8 * e * min(pay, invoice)\\n    return wage_credit + invoice_credit if hire == 0 else 0\\n\\ndef person(old, pay, lost):\\n    threshold = (0.25 + 1.5 * j) * C\\n    credit = 0.65 * C * g * max(0, 1 - pay / (threshold + 1.75 * C))\\n    bridge = 0.8 * C * h * max(0, 1 - pay / (3.6 * C)) if lost == 1 else 0\\n    surcharge = 0.35 * i * max(0, pay - threshold)\\n    floor = 0.65 * C * f if lost == 1 else 0\\n    return floor if pay == 0 else min(0.8 * C, credit + bridge) - surcharge\\n\\ndef owner(div):\\n    return 0.35 * a * div\"\n}",
+  "usage": {
+    "totalTokens": 8435,
+    "inputTokens": 5459,
+    "cachedInputTokens": 0,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 2976,
+    "reasoningOutputTokens": 2385
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "model": "gpt-6.2-sol",
+  "elapsed": 68.63
+}

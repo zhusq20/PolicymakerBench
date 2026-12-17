@@ -1,0 +1,24 @@
+{
+  "output": "{\"sw0\":\"0.4\",\"robot0\":\"0.4\",\"sw1\":\"0.1\",\"robot1\":\"0.1\",\"keep\":\"0.15*pay\",\"hire\":\"0.15*min(pay,C)\",\"stay\":\"-0.2*pay\",\"out\":\"0.65*C\",\"back\":\"0.8*C-0.2*pay\",\"owner\":\"0.3*div-max(0,0.8*C-0.6*div)\"}",
+  "usage": {
+    "totalTokens": 5924,
+    "inputTokens": 5731,
+    "cachedInputTokens": 0,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 193,
+    "reasoningOutputTokens": 87
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "low",
+  "model": "gpt-6.1-terra",
+  "start": 1797491225.6299336,
+  "elapsed": 12.3,
+  "prompt_sha256": "6f9a9c6993d41249c2f356d13465f480b4be4afec3cbfb53ada6d7ebb0f031e5",
+  "note": "股息补足前税后水平须同时扣除内置的利润税和新增税。"
+}

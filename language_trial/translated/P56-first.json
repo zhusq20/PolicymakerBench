@@ -1,0 +1,23 @@
+{
+  "output": "{\"sw0\":\"0.5\",\"robot0\":\"0.5\",\"sw1\":\"0\",\"robot1\":\"0\",\"keep\":\"0.1*min(pay,1623.25) if software == 1 else 0\",\"hire\":\"0.15*min(pay,1623.25)\",\"stay\":\"-0.25*max(0,pay-1200)-0.1*max(0,pay-2200)\",\"out\":\"max(350,950-0.4*max(0,old-1200))\",\"back\":\"min(0.15*pay,180)-0.25*max(0,pay-1200)-0.1*max(0,pay-2200)\",\"owner\":\"0.35*div\"}",
+  "usage": {
+    "totalTokens": 5724,
+    "inputTokens": 5558,
+    "cachedInputTokens": 3200,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 166,
+    "reasoningOutputTokens": 0
+  },
+  "items": [
+    "userMessage",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "low",
+  "model": "gpt-6.1-terra",
+  "start": 1797490906.3195891,
+  "elapsed": 11.02,
+  "prompt_sha256": "ea22440421f55148d2fa89aff46ceef8e0f7ae21f8d38caa56484f9cb78fea9f",
+  "note": null
+}

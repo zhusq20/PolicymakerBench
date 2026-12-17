@@ -1,0 +1,17 @@
+{
+  "family": "Floor",
+  "mode": "no_hire_tax",
+  "params": {
+    "a": 0.3708493644968641,
+    "b": 0.6252310132421067,
+    "c": 0.8957977961192514,
+    "d": 0.8115813206462951,
+    "e": 1.0,
+    "f": 0.9418181006046553,
+    "g": 0.9216091346447618,
+    "h": 1.0,
+    "i": 1.0,
+    "j": 0.25128529374467756
+  },
+  "code": "def purchase(old, software, staff):\n    empty = a if software == 1 else b\n    staffed = c if software == 1 else d\n    return 0.5 * (staffed if staff == 1 else empty)\ndef employer(pay, invoice, software, hire):\n    return 0.15 * e * min(pay,C) + 0.8 * f * min(pay,invoice)\ndef owner(div):\n    return 0.35 * g * div\ndef person(old, pay, lost):\n    return -0.35*h*pay + max(0,0.65*i*C-j*pay)\n"
+}

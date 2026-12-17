@@ -1,0 +1,22 @@
+{
+  "sample": "采购无。普通留用向雇主征工资8%，新招补现工资和C较小值的12%。个人未就业补原周薪的45%，原岗留用补足扣基准工资税后工资低于700美元的差额。股息每人补50美元。",
+  "output": "{\"sw0\":\"0\",\"robot0\":\"0\",\"sw1\":\"0\",\"robot1\":\"0\",\"keep\":\"-0.08*pay\",\"hire\":\"0.12*min(pay,C)\",\"stay\":\"max(0,700-0.9*pay)\",\"out\":\"0.45*old\",\"back\":\"0\",\"owner\":\"-50\"}",
+  "usage": {
+    "totalTokens": 5491,
+    "inputTokens": 5414,
+    "cachedInputTokens": 3200,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 77,
+    "reasoningOutputTokens": 0
+  },
+  "items": [
+    "userMessage",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "low",
+  "model": "gpt-6.1-terra",
+  "start": 1797490839.3147738,
+  "elapsed": 11.14
+}

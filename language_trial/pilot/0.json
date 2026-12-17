@@ -1,0 +1,22 @@
+{
+  "sample": "无人采购征30%，协作免。雇主无。复工补原周薪与新周薪间的降薪额的50%，封顶500美元。其他无。对股息超1000美元部分加征22%。",
+  "output": "{\"sw0\":\"0.3\",\"robot0\":\"0.3\",\"sw1\":\"0\",\"robot1\":\"0\",\"keep\":\"0\",\"hire\":\"0\",\"stay\":\"0\",\"out\":\"0\",\"back\":\"min(500,0.5*max(0,old-pay))\",\"owner\":\"0.22*max(0,div-1000)\"}",
+  "usage": {
+    "totalTokens": 5479,
+    "inputTokens": 5400,
+    "cachedInputTokens": 3200,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 79,
+    "reasoningOutputTokens": 0
+  },
+  "items": [
+    "userMessage",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "low",
+  "model": "gpt-6.1-terra",
+  "start": 1797490839.3146427,
+  "elapsed": 10.8
+}

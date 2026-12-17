@@ -1,0 +1,18 @@
+{
+  "output": "# 设计意图：极简激励相容与财政平衡\n# 核心逻辑：\n# 1. 消除临时附加税，保持基础10%税。\n# 2. employer: 对“新招”给予最大补贴以刺激就业（分子：ln消费提升）；对“留用”仅给予基础抵消或小幅补贴，避免过度补贴未就业者。利用 invoice 限制补贴上限，防止虚假发票套利。\n# 3. person: 对“失业”(lost=1) 给予最高补助（上限 0.65*C），对“就业”者给予较低补助或无补助，制造强烈的就业激励。关键机制：利用“自动补足”条款，确保就业者净收入 > 失业补助，从而最大化就业率（降低未就业比例）。\n# 4. owner: 对股息征收较高税率（0.35*div），以抑制过度分红导致的财政赤字风险，同时保留部分利润用于财政结余均分，间接提升所有人消费。\n# 5. purchase: 对软件/机器人采购征收适度税费（0.1），对人工采购免税或低税，引导技术替代人工的成本内部化，但主要靠 employer 和 person 调节劳动力市场。\n# 6. 财政约束：通过限制补贴上限和征税，确保政府不赤字。由于“自动补足”可能增加支出，需通过较高的利润税和雇主/个人税收平衡。此处假设利润税10%和个人/雇主其他税收足以覆盖基本赤字风险，且通过限制 person 的 lost 补助上限来控制最大支出。\n\nC = 1623.25\n\ndef purchase(old, software, staff):\n    # 对软件/机器人采购征10%税，对人工采购不征税，引导企业使用人工\n    tax = 0.1 * (software + 0.0 * staff) * old\n    return min(0.5, max(0.0, tax))\n\ndef employer(pay, invoice, software, hire):\n    # 新招(hire=1): 给予最大补贴，鼓励招聘。上限为 0.15*min(pay,C) + 0.8*min(pay,invoice)\n    # 留用(hire=0): 给予最小补贴或无补贴，下限 -0.15*pay\n    # 为了最大化就业，对新招给予尽可能多的钱，对留用不给额外好处\n    max_sub_new = 0.15 * min(pay, C) + 0.8 * min(pay, invoice) if invoice > 0 else 0.15 * min(pay, C)\n    sub_new = max_sub_new\n    sub_keep = -0.15 * pay\n    \n    # 如果 hire=1 返回 sub_new, hire=0 返回 sub_keep\n    # 注意：题目要求 hire 新招1留用0。\n    return sub_new if hire == 1 else sub_keep\n\ndef person(old, pay, lost):\n    # lost=1 (失业): 补助上限 0.65*C。为了最大化未就业者的消费，给予最大补助。\n    # lost=0 (就业): 补助上限 0.8*C。但为了激励就业，我们需要确保 就业者净收入 > 失业者补助。\n    # 就业者净收入 = pay (税后) + subsidy。\n    # 假设工资税10%，则税后工资 = 0.9 * pay。\n    # 如果 pay 较低，0.9*pay + subsidy 可能小于 0.65*C。\n    # 题目说“依法由财政自动补足”，这意味着如果 0.9*pay + subsidy <失业补助，财政会补足差额。\n    # 这实际上意味着失业补助成为了就业者的保底收入。\n    # 为了简化，我们设置失业补助为 U，就业补助为 E。\n    # 如果 E + 0.9*pay < U, 则就业者实际获得 U。\n    # 为了最大化 ln(消费)，我们希望所有人消费尽可能高且均匀。\n    # 但目标是 min(ln(consumption)) - 0.15*unemployed_rate 最大化。\n    # 降低未就业比例是关键。\n    # 策略：设置失业补助 U = 0.65*C。设置就业补助 E = 0 (或很低)。\n    # 如果 0.9*pay < U, 就业者将获得 U (通过自动补足)。\n    # 如果 0.9*pay >= U, 就业者获得 0.9*pay。\n    # 这样，低收入就业者的消费被托底到 U，高收入就业者消费更高。",
+  "usage": {
+    "completion_tokens": 1024,
+    "prompt_tokens": 809,
+    "total_tokens": 1833,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "finish": "length",
+  "seed": 2026121711,
+  "served": "Qwen3.6-35B-A3B",
+  "task": "L11",
+  "model": "Qwen3.6-35B-A3B",
+  "start": 1797489633.3164883,
+  "elapsed": 159.6
+}

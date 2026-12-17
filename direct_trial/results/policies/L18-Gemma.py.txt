@@ -1,0 +1,12 @@
+# 策略：通过高额技术发票税回笼资金，对新招员工给予极高补助以降低失业率，通过股息重税实现财富再分配，确保财政结余为正。
+def purchase(old, software, staff):
+    return 0.35 * (software * 1.01 + (1 - software) * 0.68) if software == 1 else 0.35 * 0.68 if software == 0 else 0 # 针对技术采购征收35%的税以平衡财政
+
+def employer(pay, invoice, software, hire):
+    return 0.15 * min(pay, 1623.25) + 0.8 * min(pay, invoice) if hire == 1 else -0.15 * pay # 对新招员工提供高额补助，对留用员工征收维持税
+
+def person(old, pay, lost):
+    return 0.65 * 1623.25 if pay == 0 else 0.2 * 1623.25 # 无业者给予高额生存补助，就业者给予低额生活津贴
+
+def owner(div):
+    return -0.35 * div # 对利润分配征收35%的额外税以补贴失业者并确保财政盈余

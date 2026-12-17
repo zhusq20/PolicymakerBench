@@ -1,0 +1,16 @@
+role,model,effort,calls,input_tokens,cached_input_tokens,uncached_input_tokens,output_tokens,total_tokens,median_seconds
+policies,gpt-6.3-astra,medium,18,94079,55296,38783,11154,105233,39.81
+policies,gemma-4-26B-A4B-it,local,18,15838,0,15838,5581,21419,123.82499999999999
+policies,Qwen3.6-35B-A3B,local,18,14212,0,14212,4583,18795,46.83
+policies,gpt-6.2-sol,medium,18,94079,0,94079,39378,133457,56.81
+clarify,Qwen3.6-35B-A3B,local,9,10133,0,10133,1409,11542,39.09
+clarify,gemma-4-26B-A4B-it,local,4,5117,0,5117,363,5480,29.65
+clarify,gpt-6.2-sol,medium,1,5519,4992,527,28,5547,15.03
+translator_first,gpt-6.1-terra,low,72,403623,214400,189223,10208,413831,10.79
+translator_review,gpt-6.1-terra,low,20,115003,69120,45883,3419,118422,11.725
+translator_second,gpt-6.1-terra,low,14,81832,40704,41128,1678,83510,10.015
+translator_query,gpt-6.1-terra,low,8,45702,27904,17798,1639,47341,12.765
+pilot,gpt-6.1-terra,low,5,26982,16000,10982,336,27318,10.8
+pilot_slots,gpt-6-luna,low,5,26982,12800,14182,369,27351,10.93
+pilot_low,gpt-6-luna,low,5,26387,16000,10387,296,26683,9.73
+pilot_medium,gpt-6-luna,medium,5,26937,9600,17337,1525,28462,14.26

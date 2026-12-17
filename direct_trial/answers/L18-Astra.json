@@ -1,0 +1,35 @@
+{
+  "output": "def purchase(old, software, staff):\n    return 0 if staff == 1 else 0.5\n\ndef employer(pay, invoice, software, hire):\n    assist = min(0.38 * invoice, 0.24 * pay)\n    return 0.15 * min(pay, C) if hire == 1 else assist - 0.15 * pay\n\ndef person(old, pay, lost):\n    relief = max(0, min(180, 0.18 * (1800 - old)))\n    unemployed = 300 + relief\n    rehired = 510 + relief - 0.22 * pay\n    retained = 1030 + relief - 0.9 * pay\n    employed = rehired if lost == 1 else retained\n    return unemployed if pay == 0 else max(-0.35 * pay, employed)\n\ndef owner(div):\n    return 0.35 * div",
+  "usage": {
+    "totalTokens": 6960,
+    "inputTokens": 5231,
+    "cachedInputTokens": 3456,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 1729,
+    "reasoningOutputTokens": 1531
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "task": "L18",
+  "model": "gpt-6.3-astra",
+  "start": 1797489797.6671638,
+  "elapsed": 88.48
+}

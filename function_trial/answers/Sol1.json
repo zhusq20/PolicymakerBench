@@ -1,0 +1,23 @@
+{
+  "output": "{\n  \"name\": \"分档技术征费与转岗补助\",\n  \"why\": \"无人和有人采购分档征费，留用及人机协作可获抵免。失业补助托底，低薪在岗补助和转岗加成随工资退出，由高工资与高股息税补充财源。岗位紧缺时，转岗加成可能只改变录用顺序；过高抵免可能造成赤字。保留基准D作为可行备选。\",\n  \"params\": {\n    \"a\": \"无人用工时技术采购征费强度\",\n    \"b\": \"同时用工时技术采购征费强度\",\n    \"c\": \"原岗留用工资抵免强度，计提工资封顶于原平均周薪的75%\",\n    \"d\": \"留用且采购技术时的额外抵免强度，按工资与发票金额的较小值计提\",\n    \"e\": \"失岗未就业补助强度\",\n    \"f\": \"在岗低薪补助强度，现工资达到原平均周薪的120%时退出\",\n    \"g\": \"失岗后再就业加成强度，新工资达到原平均周薪的150%时退出\",\n    \"h\": \"现工资超过原平均周薪75%的部分适用的附加税强度\",\n    \"i\": \"从首美元股息起征的附加税强度；取4/7且其余参数为零时复现基准D\",\n    \"j\": \"个人股息超出原平均周薪部分的累进附加税强度\"\n  },\n  \"code\": \"def purchase(old, software, staff):\\n    return 0.5 * (b if staff == 1 else a)\\n\\ndef employer(pay, invoice, software, hire):\\n    retention = 0.15 * c * min(pay, 0.75 * C)\\n    assist = 0.8 * d * min(pay, invoice)\\n    return 0 if hire == 1 else retention + assist\\n\\ndef person(old, pay, lost):\\n    floor = 0.65 * C * e if lost == 1 else 0\\n    credit = 0.45 * f * max(C - pay / 1.2, 0)\\n    reemployment = 0.35 * g * max(C - pay / 1.5, 0) if lost == 1 else 0\\n    surcharge = 0.35 * h * max(pay - 0.75 * C, 0)\\n    return floor if pay == 0 else credit + reemployment - surcharge\\n\\ndef owner(div):\\n    return 0.35 * (i * div + (1 - i) * j * max(div - C, 0))\\n\"\n}",
+  "usage": {
+    "totalTokens": 7873,
+    "inputTokens": 5459,
+    "cachedInputTokens": 0,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 2414,
+    "reasoningOutputTokens": 1779
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "model": "gpt-6.2-sol",
+  "elapsed": 58.26
+}

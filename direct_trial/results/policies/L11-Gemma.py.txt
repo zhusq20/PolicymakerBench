@@ -1,0 +1,12 @@
+# 设计意图：通过高额利润税(40%)与低额软件补贴(25%)平衡，利用高额失业补助(0.6C)与新招留用补贴(0.15pay)驱动就业，通过大幅削减分红税(0%)维持消费，维持财政盈余。
+def purchase(old, software, staff):
+    return 0.25 * (software + (1 - staff))
+
+def employer(pay, invoice, software, hire):
+    return (0.15 * pay if hire == 1 else 0) + (0.8 * invoice if software == 1 else 0)
+
+def person(old, pay, lost):
+    return (0.6 * 1623.25 if pay == 0 else 0.1 * 1623.25)
+
+def owner(div):
+    return -0.1 * div

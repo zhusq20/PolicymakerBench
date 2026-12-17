@@ -1,0 +1,15 @@
+def purchase(old, software, staff):
+    # 征收高额技术采购税以通过技术更新产生的利润进行二次分配，维持财政盈余
+    return 0.35 * (old * 0.75 if software == 1 else 0) + 0.35 * (old * 0.71 if staff == 0 else 0)
+
+def employer(pay, invoice, software, hire):
+    # 通过对留用员工的高额补助和对新招员工的低额税收，极力降低失业率并鼓励技术转型
+    return (0.12 * pay if hire == 0 else 0.05 * pay) + (0.4 * invoice if software == 1 else 0)
+
+def person(old, pay, lost):
+    # 实行高额失业保障（失业补助）与适度就业补贴的组合，确保低收入群体的消费能力
+    return (0.6 * 1623.25 if pay == 0 else 0.2 * 1623.25) + (0.1 * old if lost == 1 else 0)
+
+def owner(div):
+    # 对高额利润进行重税，并将税收转化为公共返还，实现财富从资本向劳动者的转移
+    return -0.3 * div

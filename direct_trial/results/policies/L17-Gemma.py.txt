@@ -1,0 +1,11 @@
+# 设计意图：通过大幅降低新招员工的税负并提供高额失业补助，同时对高额利润征收高额附加税以实现财政盈余，从而提高全体居民的平均消费水平并降低失业率。
+C = 1623.25
+def purchase(old, software, staff):
+    return 0.15 * (software + staff) # 征收技术采购附加税，用于填补财政缺口
+def employer(pay, invoice, software, hire):
+    return (0.1 * pay + 0.3 * invoice) * (0 if hire == 1 else 1) - (0.15 * pay if hire == 1 else 0) # 对新招工提供高额补贴，对留用工维持基准税负
+def person(old, pay, lost):
+    return (0.6 * C if pay == 0 else 0.1 * C) * (1 if lost == 1 else 0) # 提供高额失业/转型补助，激励求职
+def owner(div):
+    return -0.2 * div # 对分红征收20%附加税，将其转化为公共消费资源
+```

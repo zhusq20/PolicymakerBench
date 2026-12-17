@@ -1,0 +1,27 @@
+{
+  "task": "L04",
+  "output": "一、技术采购。软件或机器人完全替代原岗位用工的，按可核验发票金额征税50%；同时用工的，不征税。\n\n二、雇主。留用和新招均按现工资与1623.25美元中较小者的15%给予补助；留用另加现工资与可核验发票金额中较小者的80%。\n\n三、个人。未就业者补助1000美元；保留原岗位者以1000美元减去现工资的90%作为净补助，结果为负时按其绝对值征税，最高征收现工资的35%。失去原岗位后重新就业者补助1298美元，现工资超过850美元的部分按55%扣减补助，扣至零为止。\n\n四、股息。按每人税前股息额额外征税35%。",
+  "usage": {
+    "totalTokens": 6089,
+    "inputTokens": 5217,
+    "cachedInputTokens": 3456,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 872,
+    "reasoningOutputTokens": 670
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "medium",
+  "model": "gpt-6.3-astra",
+  "start": 1797490793.5300446,
+  "elapsed": 50.94
+}

@@ -1,0 +1,24 @@
+{
+  "output": "ASK 税后工资超过C时，10%附加税的计税基数是什么？",
+  "usage": {
+    "totalTokens": 5701,
+    "inputTokens": 5649,
+    "cachedInputTokens": 3200,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 52,
+    "reasoningOutputTokens": 25
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "low",
+  "model": "gpt-6.1-terra",
+  "start": 1797491190.1391242,
+  "elapsed": 9.68,
+  "prompt_sha256": "7fbbde0797503eb8519960aaee5d4202a72aa7425e1c15769c6721eee40c5434",
+  "note": "对税后工资超过C的人员，10%附加税以什么为基数？"
+}

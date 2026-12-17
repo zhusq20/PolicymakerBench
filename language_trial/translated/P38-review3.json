@@ -1,0 +1,24 @@
+{
+  "output": "{\"sw0\":\"0.25\",\"robot0\":\"0.25\",\"sw1\":\"0.125\",\"robot1\":\"0.125\",\"keep\":\"0.15*pay\",\"hire\":\"0.15*min(pay,C)\",\"stay\":\"0.4*C-0.2*pay+max(0,0.6*C-(0.9*pay+0.4*C-0.2*pay))\",\"out\":\"0.6*C\",\"back\":\"0.4*C-0.2*pay+max(0,0.6*C-(0.9*pay+0.4*C-0.2*pay))\",\"owner\":\"0.3*div-max(0,0.5*C-0.6*div)\"}",
+  "usage": {
+    "totalTokens": 6005,
+    "inputTokens": 5736,
+    "cachedInputTokens": 3200,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 269,
+    "reasoningOutputTokens": 105
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "low",
+  "model": "gpt-6.1-terra",
+  "start": 1797491270.0013385,
+  "elapsed": 13.49,
+  "prompt_sha256": "c192e8af4456df10c4a05ccaea9ec3e25582f3748e05b0ac69da32915911e68e",
+  "note": "前译在补足股息时漏掉了法定的10%基准利润税。计算税后股息时需从税前股息扣除10%及本案30%。就业保障覆盖所有就业者，法定自动补足仅覆盖复工。其余不改。"
+}

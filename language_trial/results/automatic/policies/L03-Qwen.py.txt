@@ -1,0 +1,13 @@
+def purchase(old, software, staff):
+    auto = (0.3) if software == 1 else (0.3)
+    assist = (0.3) if software == 1 else (0.3)
+    return assist if staff == 1 else auto
+
+def employer(pay, invoice, software, hire):
+    return (0) if hire == 1 else (-0.1 * pay + 0.1 * min(pay, C) + 0.5 * min(pay, invoice))
+
+def person(old, pay, lost):
+    return (0) if lost == 0 else ((0.55 * C if old > 0.5 * C else 0.5 * C) if pay == 0 else (0))
+
+def owner(div):
+    return (0.25 * div - max(0, 0.2 * C - 0.65 * div))

@@ -1,0 +1,23 @@
+{
+  "output": "{\n  \"plans\": [\n    [0.09, 0.13, 0.04, 0.3, 0.32, 0.8],\n    [0, 0, 0.04, 0.52, 0.24, 0.8],\n    [0, 0, 0, 0, 0.35, 0.8],\n    [0.18, 0.23, 0.05, 0.2, 0.28, 0.8]\n  ],\n  \"note\": \"首选在首轮最优方案上加入温和采购征费，以协作抵免缓和对辅助采购的抑制，并保留高再就业补偿。若公共返还下降，未获补助的低薪在岗者可能受损。\"\n}",
+  "usage": {
+    "totalTokens": 6831,
+    "inputTokens": 5495,
+    "cachedInputTokens": 3456,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 1336,
+    "reasoningOutputTokens": 1145
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "model": "gpt-6.2-sol",
+  "start": 1797486321.6642947,
+  "elapsed": 33.29
+}

@@ -1,0 +1,18 @@
+def purchase(old, software, staff):
+    return 0.5 * c if staff == 1 else 0.5 * b
+
+def employer(pay, invoice, software, hire):
+    wage_credit = 0.15 * d * min(pay, C)
+    invoice_credit = 0.8 * e * min(pay, invoice)
+    return wage_credit + invoice_credit if hire == 0 else 0
+
+def person(old, pay, lost):
+    threshold = (0.25 + 1.5 * j) * C
+    credit = 0.65 * C * g * max(0, 1 - pay / (threshold + 1.75 * C))
+    bridge = 0.8 * C * h * max(0, 1 - pay / (3.6 * C)) if lost == 1 else 0
+    surcharge = 0.35 * i * max(0, pay - threshold)
+    floor = 0.65 * C * f if lost == 1 else 0
+    return floor if pay == 0 else min(0.8 * C, credit + bridge) - surcharge
+
+def owner(div):
+    return 0.35 * a * div

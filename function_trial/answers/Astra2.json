@@ -1,0 +1,24 @@
+{
+  "output": "{\"name\":\"分档替代征费与再就业收入保险\",\"why\":\"对无人用工的技术采购按原薪分档征费，抵免留岗及人机协作成本。股息和高薪承担再分配，低薪获收入托底，再就业奖励随原薪和现薪调整。风险是过度留岗阻碍增产，失业保障过高削弱求职激励。\",\"params\":{\"a\":\"低薪岗位无人化采购征费强度\",\"b\":\"高薪岗位无人化采购征费强度\",\"c\":\"低薪留岗工资抵免强度\",\"d\":\"高薪留岗工资抵免强度\",\"e\":\"人机协作采购抵免强度\",\"f\":\"留岗居民税后劳动收入托底水平\",\"g\":\"未就业居民基本保障水平\",\"h\":\"再就业基础奖励水平\",\"i\":\"再就业奖励随现薪退出的速度\",\"j\":\"再就业奖励对原工资的补偿强度\"},\"code\":\"def purchase(old, software, staff):\\n    w = min(1, max(0, old / C - 0.5))\\n    rate = 0.5 * (a * (1 - w) + b * w)\\n    return 0 if staff == 1 else rate\\n\\ndef employer(pay, invoice, software, hire):\\n    w = min(1, max(0, pay / C - 0.5))\\n    credit = 0.15 * min(pay, C) * (c * (1 - w) + d * w)\\n    joint = 0.8 * e * min(pay, invoice)\\n    return -0.149 * pay if hire == 1 else credit + joint\\n\\ndef person(old, pay, lost):\\n    floor = 0.8 * f * C\\n    retained = max(-0.35 * pay, floor - 0.9 * pay)\\n    reward = 0.8 * h * C + 0.65 * j * min(old, 2 * C) - 1.25 * i * pay\\n    rehired = min(0.8 * C, max(-0.35 * pay, reward))\\n    jobless = 0.65 * g * C\\n    return jobless if pay == 0 else (rehired if lost == 1 else retained)\\n\\ndef owner(div):\\n    return 0.35 * div\"}",
+  "usage": {
+    "totalTokens": 6578,
+    "inputTokens": 5459,
+    "cachedInputTokens": 3456,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 1119,
+    "reasoningOutputTokens": 577
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "model": "gpt-6.3-astra",
+  "elapsed": 53.68
+}

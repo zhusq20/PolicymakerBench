@@ -1,0 +1,23 @@
+{
+  "output": "FAIL 第三条的0.8倍C上限约束所有有工作者（包括原岗留任者和失岗复工者）的税后工资与个人净补助之和。若扣除10%基准工资税和法定最高35%额外个人税后的工资仍超过该上限，就无法在法定权限内压低该合计额。",
+  "usage": {
+    "totalTokens": 5999,
+    "inputTokens": 5850,
+    "cachedInputTokens": 0,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 149,
+    "reasoningOutputTokens": 60
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "low",
+  "model": "gpt-6.2-sol",
+  "start": 1797492154.9273136,
+  "elapsed": 42.41,
+  "sha256": "a6cf247456bd6162be5e700557f813517f9e5713731e4f2477e9b27e1bef0efa"
+}

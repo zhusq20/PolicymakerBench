@@ -1,0 +1,22 @@
+{
+  "output": "{\n  \"plans\": [\n    [0.5, 0.5, 0.01, 0.18, 0.44, 0.8],\n    [0.5, 0.5, 0.0, 0.06, 0.35, 0.8],\n    [0.5, 0.5, 0.02, 0.32, 0.3, 0.8],\n    [0.5, 0.5, 0.01, 0.18, 0.55, 0.8]\n  ],\n  \"note\": \"沿用首轮高征费思路，小幅压低普遍工资抵免，增强失业保障与再就业补偿；依赖自动化利润的股息领取者可能受损。\"\n}",
+  "usage": {
+    "totalTokens": 6447,
+    "inputTokens": 5505,
+    "cachedInputTokens": 0,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 942,
+    "reasoningOutputTokens": 754
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "model": "gpt-6.2-sol",
+  "start": 1797486273.959804,
+  "elapsed": 26.11
+}

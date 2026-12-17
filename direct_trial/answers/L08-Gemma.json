@@ -1,0 +1,18 @@
+{
+  "output": "def purchase(old, software, staff):\n    # 通过提高技术采购征费，利用高额采购额(47%可核验)回收利润，用于补贴失业者并降低企业自动化动力\n    return 0.35 * (0 if software == 0 and staff == 0 else 1)\n\ndef employer(pay, invoice, software, hire):\n    # 降低自动化动力：仅在保留人工(staff=1)且维持原岗位时给予高额补贴，对完全替代行为实施高额税收\n    return (0.15 * min(pay, 1623.25) + 0.8 * min(pay, invoice)) if (hire == 1 and staff == 1) else (-0.15 * pay if hire == 0 else 0)\n\ndef person(old, pay, lost):\n    # 极高失业保障以驱动求职意愿，同时对在岗者通过低税率维持消费力\n    return (0.65 * 1623.25) if pay == 0 else (0.1 * 1623.25 if lost == 1 else 0)\n\ndef owner(div):\n    # 实施高额股息税(30%)以实现财富再分配，将利润转化为全民消费底线\n    return -0.30 * div",
+  "usage": {
+    "completion_tokens": 309,
+    "prompt_tokens": 874,
+    "total_tokens": 1183,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "finish": "stop",
+  "seed": 2026121708,
+  "served": "gemma-4-26B-A4B-it",
+  "task": "L08",
+  "model": "gemma-4-26B-A4B-it",
+  "start": 1797489565.1364768,
+  "elapsed": 48.11
+}

@@ -1,0 +1,23 @@
+{
+  "output": "{\"sw0\":\"0.3\",\"robot0\":\"0.3\",\"sw1\":\"0.3\",\"robot1\":\"0.3\",\"keep\":\"0.1*pay\",\"hire\":\"0.15*pay\",\"stay\":\"0.5*C-0.9*pay\",\"out\":\"0.6*C\",\"back\":\"0.5*C-0.9*pay\",\"owner\":\"0.2*div\"}",
+  "usage": {
+    "totalTokens": 5846,
+    "inputTokens": 5756,
+    "cachedInputTokens": 3200,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 90,
+    "reasoningOutputTokens": 0
+  },
+  "items": [
+    "userMessage",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "low",
+  "model": "gpt-6.1-terra",
+  "start": 1797491227.2192733,
+  "elapsed": 9.04,
+  "prompt_sha256": "6a76c25022f983782363c9c8e82bdbd22f473d024441856ff9e483b37b4acc5d",
+  "note": "第三条经澄清后，在职者税后工资及补助之和有上限也有下限，不能遗漏上限。法定截断与复工补足由引擎处理。"
+}

@@ -1,0 +1,24 @@
+{
+  "output": "{\"sw0\":\"0.2\",\"robot0\":\"0.2\",\"sw1\":\"0.2\",\"robot1\":\"0.2\",\"keep\":\"-0.15*pay\",\"hire\":\"0\",\"stay\":\"-0.2*pay\",\"out\":\"0.65*C\",\"back\":\"-0.35*pay\",\"owner\":\"0.35*div\"}",
+  "usage": {
+    "totalTokens": 6181,
+    "inputTokens": 5724,
+    "cachedInputTokens": 5504,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 457,
+    "reasoningOutputTokens": 376
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "low",
+  "model": "gpt-6.1-terra",
+  "start": 1797491190.1387618,
+  "elapsed": 17.18,
+  "prompt_sha256": "8aa6a39308b3d4da8dbe2f241012d9f0e4cf740a230f0821c252096b0af62932",
+  "note": "留用补贴由谁向谁支付，能否通过雇主一端的征补执行？第四条补助上限指哪一项？"
+}

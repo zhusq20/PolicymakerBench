@@ -1,0 +1,21 @@
+{
+  "output": "{\n  \"name\": \"四档再就业补助\",\n  \"parameters\": {\n    \"a\": \"新周薪不超过原周薪一半时的补助强度\",\n    \"b\": \"新周薪为原周薪四分之三时的补助强度\",\n    \"c\": \"新旧周薪相同时的补助强度\",\n    \"d\": \"新周薪为原周薪1.3倍时的补助强度\"\n  },\n  \"knots\": [\n    [0, \"0.8 * a\"],\n    [0.5, \"0.8 * a\"],\n    [0.75, \"0.8 * b\"],\n    [1, \"0.8 * c\"],\n    [1.3, \"0.8 * d\"],\n    [2, 0]\n  ],\n  \"why\": \"仅向被替代且获录用者按基数给付，工资比达到2即退出。补助与未就业给付的差额影响申请意愿。各档可独立归零：有空缺时可提高录用机会，降薪时可缓冲消费损失；岗位已满时，加码不能增加岗位，还会挤压全民返还。\"\n}",
+  "usage": {
+    "totalTokens": 6012,
+    "inputTokens": 5159,
+    "cachedInputTokens": 0,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 853,
+    "reasoningOutputTokens": 575
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "model": "gpt-6.2-sol",
+  "elapsed": 26.93
+}

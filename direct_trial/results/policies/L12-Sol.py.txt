@@ -1,0 +1,20 @@
+def purchase(old, software, staff):
+    replacement_rate = 0.24 if software == 1 else 0.16
+    return 0.0 if staff == 1 else replacement_rate
+
+def employer(pay, invoice, software, hire):
+    hiring_credit = 0.15 * min(pay, 1400.0)
+    assistance_rate = 0.20 if software == 1 else 0.12
+    assistance_credit = min(0.075 * pay, 90.0, assistance_rate * invoice)
+    return hiring_credit if hire == 1 else assistance_credit
+
+def person(old, pay, lost):
+    jobless_credit = 565.0 - min(200.0, 0.13 * max(0.0, old - 1050.0))
+    reemployment_credit = jobless_credit + 140.0 - 0.16 * max(0.0, pay - 1450.0)
+    low_wage_credit = min(150.0, 0.20 * max(0.0, 1150.0 - pay))
+    wage_surtax = 0.17 * max(0.0, pay - 1550.0) + 0.06 * max(0.0, pay - 2900.0)
+    employed_credit = reemployment_credit if lost == 1 else low_wage_credit - wage_surtax
+    return jobless_credit if pay == 0 else employed_credit
+
+def owner(div):
+    return 0.35 * max(0.0, div - 275.0)

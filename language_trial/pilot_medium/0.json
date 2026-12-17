@@ -1,0 +1,23 @@
+{
+  "sample": "无人采购征30%，协作免。雇主无。复工补原周薪与新周薪间的降薪额的50%，封顶500美元。其他无。对股息超1000美元部分加征22%。",
+  "output": "def purchase(old, software, staff):\n    return 0.3 if staff == 0 else 0.0\n\ndef employer(pay, invoice, software, hire):\n    return 0\n\ndef person(old, pay, lost):\n    return min(500, max(old - pay, 0) * 0.5) if lost == 1 else 0 if pay == 0 else 0\n\ndef owner(div):\n    return max(div - 1000, 0) * 0.22",
+  "usage": {
+    "totalTokens": 5850,
+    "inputTokens": 5391,
+    "cachedInputTokens": 0,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 459,
+    "reasoningOutputTokens": 347
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "medium",
+  "model": "gpt-6-luna",
+  "start": 1797490768.2597146,
+  "elapsed": 17.37
+}

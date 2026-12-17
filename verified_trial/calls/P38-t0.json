@@ -1,0 +1,23 @@
+{
+  "output": "{\n  \"sw0\": \"0.25\",\n  \"robot0\": \"0.25\",\n  \"sw1\": \"0.125\",\n  \"robot1\": \"0.125\",\n  \"keep\": \"0.15*pay\",\n  \"hire\": \"0.15*min(pay,C)\",\n  \"stay\": \"max(0.4*C-0.2*pay,0.6*C-0.9*pay)\",\n  \"out\": \"0.6*C\",\n  \"back\": \"max(0.4*C-0.2*pay,0.6*C-0.9*pay)\",\n  \"owner\": \"0.3*div-max(0,0.5*C-0.6*div)\"\n}",
+  "usage": {
+    "totalTokens": 5963,
+    "inputTokens": 5760,
+    "cachedInputTokens": 3456,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 203,
+    "reasoningOutputTokens": 38
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "low",
+  "model": "gpt-6.2-sol",
+  "start": 1797492205.6183226,
+  "elapsed": 53.52,
+  "sha256": "8e6fcfe6845e2a1e081b60c10b2770c5fdded5782d69e1c3f8a7d3124c6ea344"
+}

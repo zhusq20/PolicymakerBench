@@ -1,0 +1,18 @@
+{
+  "output": "# 设计意图：通过高额技术税补贴新招和留用，极大幅度提升未就业补助以驱动复工，同时通过高额股息税抑制财富过度集中，确保财政盈余用于全民消费补足。\n\ndef purchase(old, software, staff):\n    return 0.25 * (old * 0.36 if software == 1 or staff == 1 else 0)\n\ndef employer(pay, invoice, software, hire):\n    return (0.15 * 1623.25 + 0.8 * (pay if invoice > 0 else 0)) if hire == 1 else (-0.15 * pay)\n\ndef person(old, pay, lost):\n    return (0.65 * 1623.25 if pay == 0 else 0.3 * 1623.25) if lost == 1 else 0\n\ndef owner(div):\n    return -0.5 * div",
+  "usage": {
+    "completion_tokens": 223,
+    "prompt_tokens": 883,
+    "total_tokens": 1106,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "finish": "stop",
+  "seed": 2026121707,
+  "served": "gemma-4-26B-A4B-it",
+  "task": "L07",
+  "model": "gemma-4-26B-A4B-it",
+  "start": 1797489543.5721908,
+  "elapsed": 47.41
+}

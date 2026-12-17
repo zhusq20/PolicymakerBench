@@ -1,0 +1,22 @@
+{
+  "sample": "技术：有雇员时软件征8%、机器人免；完全替代征44%。企业留用时补工资和发票较小值的40%。个人向所有有工作者超1500美元的工资部分征20%，另外复工者再补新工资的5%。股息征35%。",
+  "output": "{\"sw0\":\"0.44\",\"robot0\":\"0.44\",\"sw1\":\"0.08\",\"robot1\":\"0\",\"keep\":\"0.4*min(pay,invoice)\",\"hire\":\"0\",\"stay\":\"-0.2*max(0,pay-1500)\",\"out\":\"0\",\"back\":\"-0.2*max(0,pay-1500)+0.05*pay\",\"owner\":\"0.35*div\"}",
+  "usage": {
+    "totalTokens": 5513,
+    "inputTokens": 5415,
+    "cachedInputTokens": 0,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 98,
+    "reasoningOutputTokens": 0
+  },
+  "items": [
+    "userMessage",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "low",
+  "model": "gpt-6-luna",
+  "start": 1797490821.2203248,
+  "elapsed": 10.93
+}

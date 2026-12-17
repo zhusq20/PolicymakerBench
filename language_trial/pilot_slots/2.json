@@ -1,0 +1,22 @@
+{
+  "sample": "对失去原岗位且尚未工作的人发放补贴，复工后取消。其余无。",
+  "output": "ASK 请明确失岗未就业补贴的金额或计算方式，以及复工后是否仍有任何补贴。",
+  "usage": {
+    "totalTokens": 5401,
+    "inputTokens": 5372,
+    "cachedInputTokens": 3200,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 29,
+    "reasoningOutputTokens": 0
+  },
+  "items": [
+    "userMessage",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "low",
+  "model": "gpt-6-luna",
+  "start": 1797490821.2202387,
+  "elapsed": 13.17
+}

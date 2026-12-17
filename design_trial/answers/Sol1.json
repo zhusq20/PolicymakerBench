@@ -1,0 +1,21 @@
+{
+  "output": "{\n  \"name\": \"工资恢复分档给付\",\n  \"parameters\": {\n    \"a\": \"深度降薪档的补助强度，工资比不超过0.5时适用。\",\n    \"b\": \"新薪恢复至原薪时的补助强度，可高于或低于深度降薪档。\",\n    \"c\": \"高工资比档的录用奖励强度，设为0时在收敛点退出给付。\",\n    \"d\": \"控制从原薪档向高工资比档过渡的宽度；越大，收敛越晚。\"\n  },\n  \"knots\": [\n    [0, \"0.8 * a\"],\n    [0.5, \"0.8 * a\"],\n    [1, \"0.8 * b\"],\n    [\"1.10 + 0.80 * d\", \"0.8 * c\"],\n    [2, \"0.8 * c\"]\n  ],\n  \"why\": \"仅原岗被替代且获配新岗者按基数领取，与未就业补助互斥；未再就业不领。深度降薪档可托底，近原薪档可促入池，高薪档可降为零。入池激励看两类补助之差；岗位饱和时，加码可能只挤薄全民返还。\"\n}",
+  "usage": {
+    "totalTokens": 6493,
+    "inputTokens": 5159,
+    "cachedInputTokens": 0,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 1334,
+    "reasoningOutputTokens": 1027
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "model": "gpt-6.2-sol",
+  "elapsed": 35.49
+}

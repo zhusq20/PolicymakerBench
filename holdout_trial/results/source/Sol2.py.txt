@@ -1,0 +1,21 @@
+def purchase(old, software, staff):
+    rate = a if software > 0 else b
+    return 0 if staff > 0 else 0.5 * rate
+
+def employer(pay, invoice, software, hire):
+    retain = 0.15 * d * min(pay, C)
+    assist = 0.8 * c * min(pay, invoice)
+    return 0 if hire > 0 else retain + assist
+
+def person(old, pay, lost):
+    threshold = (0.9 + 1.3 * g) * C
+    fade = max(0, 1 - pay / threshold)
+    floor = 0.65 * e * C
+    bridge = floor if lost > 0 else 0
+    credit = (0.8 * C - floor) if lost > 0 else 0.30 * C
+    levy = 0.35 * h * max(0, pay - threshold)
+    return floor if pay <= 0 else fade * (bridge + f * credit) - levy
+
+def owner(div):
+    excess = max(0, div - 0.5 * C)
+    return 0.35 * i * div + 0.35 * (1 - i) * j * excess

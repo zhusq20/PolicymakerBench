@@ -1,0 +1,15 @@
+def purchase(old, software, staff):
+    # 通过提高技术采购征费，利用高额采购额(47%可核验)回收利润，用于补贴失业者并降低企业自动化动力
+    return 0.35 * (0 if software == 0 and staff == 0 else 1)
+
+def employer(pay, invoice, software, hire):
+    # 降低自动化动力：仅在保留人工(staff=1)且维持原岗位时给予高额补贴，对完全替代行为实施高额税收
+    return (0.15 * min(pay, 1623.25) + 0.8 * min(pay, invoice)) if (hire == 1 and staff == 1) else (-0.15 * pay if hire == 0 else 0)
+
+def person(old, pay, lost):
+    # 极高失业保障以驱动求职意愿，同时对在岗者通过低税率维持消费力
+    return (0.65 * 1623.25) if pay == 0 else (0.1 * 1623.25 if lost == 1 else 0)
+
+def owner(div):
+    # 实施高额股息税(30%)以实现财富再分配，将利润转化为全民消费底线
+    return -0.30 * div

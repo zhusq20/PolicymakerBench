@@ -1,0 +1,14 @@
+def purchase(old, software, staff):
+    return 0 if staff == 1 else 0.42
+
+def employer(pay, invoice, software, hire):
+    base = 0.15 if hire == 1 else 0.115
+    return base * min(pay, C) + 0.78 * min(pay, invoice)
+
+def person(old, pay, lost):
+    target = 2240 + 0.12 * (pay - 1100) if lost == 1 else 1450
+    benefit = min(0.8 * C, max(-0.35 * pay, target - 0.9 * pay))
+    return 900 if pay == 0 else benefit
+
+def owner(div):
+    return 0.35 * div

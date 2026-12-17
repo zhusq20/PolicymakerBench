@@ -1,0 +1,19 @@
+def purchase(old, software, staff):
+    staffed_rate = 0.035 if software == 1 else 0.045
+    unstaffed_rate = 0.24 if software == 1 else 0.19
+    return staffed_rate if staff == 1 else unstaffed_rate
+
+def employer(pay, invoice, software, hire):
+    rate = 0.12 if software == 1 else 0.09
+    augmentation = min(95, rate * min(pay, invoice))
+    hiring = 0.15 * min(pay, 1400)
+    return hiring if hire == 1 else augmentation
+
+def person(old, pay, lost):
+    reemployed = 1290 - 0.44 * pay
+    retained = 1110 - 0.74 * pay
+    employed = reemployed if lost == 1 else retained
+    return 970 if pay == 0 else max(-0.35 * pay, employed)
+
+def owner(div):
+    return 0.35 * div

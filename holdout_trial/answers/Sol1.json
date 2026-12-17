@@ -1,0 +1,24 @@
+{
+  "output": "{\n  \"name\": \"分型替代征费与转岗阶梯补助\",\n  \"why\": \"按技术类型对无人采购征费，对留用和可见辅助投入给抵免；用累进股息税和高薪附加税筹资，为无业者托底，并给低薪就业和转岗者补助。不补贴新招雇主，因为录用后结算不增加岗位容量。发票漏见会削弱政策效果，托底过高可能抑制求职。可退回基准D；赤字或非正消费方案淘汰。\",\n  \"params\": {\n    \"a\": \"无人用工的软件采购征费强度\",\n    \"b\": \"无人用工的机器人采购征费强度\",\n    \"c\": \"留用岗位的可见辅助技术抵免强度\",\n    \"d\": \"偏向低薪岗位的留用工资抵免强度\",\n    \"e\": \"无业居民的周补助强度\",\n    \"f\": \"失岗后再就业的补助强度，补助随现工资递减\",\n    \"g\": \"超过原平均周薪部分的个人工资附加税强度\",\n    \"h\": \"所有股息适用的额外基础税率强度\",\n    \"i\": \"超过原平均周薪四分之一的股息累进加征强度\",\n    \"j\": \"低薪就业补助强度，补助随现工资上升而退出\"\n  },\n  \"code\": \"def purchase(old, software, staff):\\n    rate = 0.5 * (a if software == 1 else b)\\n    return 0 if staff == 1 else rate\\n\\ndef employer(pay, invoice, software, hire):\\n    retention = 0.15 * d * min(pay, C) * C / max(C, pay)\\n    assistance = 0.8 * c * min(pay, invoice)\\n    return 0 if hire == 1 else retention + assistance\\n\\ndef person(old, pay, lost):\\n    floor = 0.65 * e * C\\n    low_pay = 0.18 * j * max(0, C - pay)\\n    transition = f * (floor + 0.15 * C) * C / (C + max(0, pay)) if lost == 1 else 0\\n    tax = 0.35 * g * max(0, pay - C)\\n    return floor if pay == 0 else min(0.8 * C, low_pay + transition) - tax\\n\\ndef owner(div):\\n    rate = 0.35 * h\\n    excess = max(0, div - 0.25 * C)\\n    return rate * div + (0.35 - rate) * i * excess\"\n}",
+  "usage": {
+    "totalTokens": 7803,
+    "inputTokens": 5504,
+    "cachedInputTokens": 0,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 2299,
+    "reasoningOutputTokens": 1671
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "model": "gpt-6.2-sol",
+  "start": 1797488585.0964844,
+  "elapsed": 54.63
+}

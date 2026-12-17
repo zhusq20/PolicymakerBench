@@ -1,0 +1,26 @@
+{
+  "task": "L06",
+  "output": "一、技术采购：完全替代用工的软件、机器人采购，分别按可核验发票金额征税30%、45%；同时用工的采购免征本项税。\n\n二、雇主：留用补助为现工资与可核验发票金额中较小者的35%；新招补助为现工资与1623.25美元中较小者的15%，两项不叠加。不另征雇主税。\n\n三、个人：未就业者补助900美元；未失去原岗位的就业者按现工资加征35%。失去原岗位后就业者的净补助为950美元减去现工资的60%，负值按其绝对值征税，最高为现工资的35%；复工税后工资与净补助之和不足900美元的，由财政补足。\n\n四、股息：按个人税前股息加征35%，不发放股息补助。",
+  "usage": {
+    "totalTokens": 7019,
+    "inputTokens": 5216,
+    "cachedInputTokens": 0,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 1803,
+    "reasoningOutputTokens": 1588
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "medium",
+  "model": "gpt-6.2-sol",
+  "start": 1797490846.8755186,
+  "elapsed": 45.07
+}

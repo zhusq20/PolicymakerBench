@@ -1,0 +1,15 @@
+def purchase(old, software, staff):
+    # 征收固定费率以平衡财政，通过技术采购补贴国内产业
+    return 0.18 * (software * 0.87 + (1 - software) * 0.77) if software == 1 else 0.12 * (1 - staff)
+
+def employer(pay, invoice, software, hire):
+    # 维持高留用补贴并对新招提供低税率，通过技术采购返还利润
+    return (0.12 * pay + 0.3 * invoice) if hire == 1 else (0.05 * pay + 0.2 * invoice)
+
+def person(old, pay, lost):
+    # 为未就业者提供高额基本保障，为复工者提供过渡津贴，降低失业成本
+    return (0.55 * 1623.25) if pay == 0 else (0.3 * 1623.25)
+
+def owner(div):
+    # 削减利润分配以通过财政转移支付提高居民消费，实现 ln(消费) 最大化
+    return -0.25 * div

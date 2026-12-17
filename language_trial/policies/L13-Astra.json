@@ -1,0 +1,24 @@
+{
+  "task": "L13",
+  "output": "一、技术采购。完全替代人工的，软件按可核验发票金额征税15%，机器人征税10%；同时用工的，均不征税。\n\n二、雇主。新招员工按现工资与1623.25美元中较小值补助15%；留用员工按现工资与可核验发票金额中较小值补助25%。两项不叠加，均不另征税。\n\n三、个人。未就业者补助450美元；失去原岗位后重新就业者补助850美元，再减去现工资的20%；未失去原岗位的就业者按现工资额外征税35%。各项互斥，减后为负的按差额征税。\n\n四、股息。按个人全部税前股息额外征税35%，与基准税叠加，不另补助。",
+  "usage": {
+    "totalTokens": 5736,
+    "inputTokens": 5236,
+    "cachedInputTokens": 3456,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 500,
+    "reasoningOutputTokens": 300
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "medium",
+  "model": "gpt-6.3-astra",
+  "start": 1797490926.8181405,
+  "elapsed": 54.79
+}

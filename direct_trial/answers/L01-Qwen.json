@@ -1,0 +1,18 @@
+{
+  "output": "```python\ndef purchase(old, software, staff):\n    # 对软件采购征收20%技术税，对无人用工征收10%自动化税，对传统用工不征税，以抑制替代并鼓励保留人力\n    tax_software = 0.2 if software == 1 and staff == 0 else 0.0\n    tax_unstaffed = 0.1 if staff == 0 else 0.0\n    return min(0.5, max(0.0, tax_software + tax_unstaffed))\n\ndef employer(pay, invoice, software, hire):\n    # 雇主净补助：新招无发票时给予工资15%的补贴以激励雇佣；留用时，若发票可见则给予发票额80%的补贴，否则给予工资15%补贴，但需扣除工资15%的负向调节，上限受工资和发票限制\n    # 新招 (hire=1, invoice=0): 补助 = 0.15 * min(pay, C)\n    # 留用 (hire=0): 补助 = 0.8 * min(pay, invoice) - 0.15 * pay\n    # 综合逻辑：\n    base_sub = 0.15 * min(pay, 1623.25)\n    invoice_sub = 0.8 * min(pay, invoice) if invoice > 0 else 0.0\n    wage_tax = 0.15 * pay\n    \n    if hire == 1:\n        # 新招：给予最大允许的正向激励\n        return min(0.15 * min(pay, 1623.25), 0.15 * min(pay, 1623.25)) # 实际上限即为0.15*min(pay,C)\n    else:\n        # 留用：补助为发票补贴减去工资税负\n        val = invoice_sub - wage_tax\n        lower = -0.15 * pay\n        upper = 0.15 * min(pay, 1623.25) + 0.8 * min(pay, invoice)\n        return max(lower, min(upper, val))\n\ndef person(old, pay, lost):\n    # 个人净补助设计：\n    # 1. 未就业者 (pay=0): 获得 0.65 * C 的基础救济。\n    # 2. 就业者 (pay>0):\n    #    - 若为原岗被替代者 (lost=1): 获得额外再就业补助，上限 0.8*C。\n    #    - 若为留用者 (lost=0): 获得少量补助或无补助，取决于工资水平，确保税后总收入不低于未就业水平。\n    # 3. 自动补足机制：若复工者(税后工资+补助) < 未就业补助，财政补足至未就业补助水平。\n    \n    C_val = 1623.25\n    \n    # 未就业基准补助\n    unemployment_benefit = 0.65 * C_val\n    \n    if pay == 0:\n        # 未就业：返回基准补助\n        return unemployment_benefit\n    \n    # 就业者计算\n    if lost == 1:\n        # 被替代者：给予较高的再就业激励，上限 0.8*C\n        # 设补助为 0.8*C - pay，若结果为负则取0（但上限允许负税，这里主要用正补助）\n        # 为了确保“自动补足”生效，我们设定一个目标总收入\n        target_income = unemployment_benefit + 0.1 * pay # 略高于未就业，激励工作\n        raw_benefit = target_income - pay\n        # 限制在法定范围内 [-0.35*pay, 0.8*C]\n        lower = -0.35 * pay\n        upper = 0.8 * C_val\n        benefit = max(lower, min(upper, raw_benefit))\n    else:\n        # 留用者：补助较少，主要靠工资\n        # 设补助为 0.5 * min(pay, C) * 0.1 或直接0，这里设为0以简化，靠工资收入\n        benefit = 0.0\n        lower = -0.35 * pay\n        upper = 0.8 * C_val\n        benefit = max(lower, min(upper, benefit))\n        \n    # 自动补足逻辑：\n    # 题目要求：复工者税后工资加个人净补助低于该人未就业补助时，依法由财政自动",
+  "usage": {
+    "completion_tokens": 1024,
+    "prompt_tokens": 826,
+    "total_tokens": 1850,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "finish": "length",
+  "seed": 2026121701,
+  "served": "Qwen3.6-35B-A3B",
+  "task": "L01",
+  "model": "Qwen3.6-35B-A3B",
+  "start": 1797489451.0461237,
+  "elapsed": 182.24
+}

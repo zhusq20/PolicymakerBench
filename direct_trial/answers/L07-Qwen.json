@@ -1,0 +1,18 @@
+{
+  "output": "# 设计意图：\n# 1. 核心目标：最大化 E[ln(consumption)] - 0.15 * Unemployment_Rate。\n#    由于 ln(x) 是凹函数，且未就业者消费极低，重点在于提高未就业者的收入以平滑消费分布，同时尽量降低失业率。\n# 2. 劳动力市场激励：\n#    - 雇主端：对“新招”且“无技术发票”（纯人力）给予最大补助，降低雇佣成本；对“留用”设置负补助（税），抑制旧岗位保留，迫使企业用更便宜的软件/机器人或新招替代。\n#    - 个人端：对“lost=1”（失业者）给予高额补助（接近上限 0.65*C），显著提高其相对收入，从而通过“求职意愿增强机制”促进再就业。对“lost=0”（在职者）给予较低补助或小额税。\n# 3. 财政平衡与兜底：\n#    - 个人净补助的“自动补足”机制确保复工者收入不低于失业者，消除失业陷阱。\n#    - 所有者端：对股息征收重税（0.35*div），因为目标函数中未就业比例惩罚较重，而股息分配不均（前60%高收入者持有），征税可转移支付至失业救济。\n#    - 采购发票：对软件/机器人采购征收高额发票税（0.5），抑制技术替代带来的失业，鼓励保留人工或新招。\n# 4. 参数设定：\n#    - C = 1623.25\n#    - 失业补助设为 0.65*C (1055.11)，在职者补助设为 0.1*C (162.33) 或负值。\n#    - 雇主新招补助上限利用公式：0.15*min(pay,C) + 0.8*min(pay,0) = 0.15*pay (若invoice=0)。为最大化激励，取上限。\n#    - 雇主留用补助设为下限：-0.15*pay。\n#    - 所有者税设为 0.35*div。\n#    - 发票税设为 0.5。\n\nC = 1623.25\n\ndef purchase(old, software, staff):\n    # 对技术和自动化采购征收高额发票税，抑制替代，鼓励人工\n    # old: 原工资, software: 1软件 0机器人, staff: 1用工 0无人\n    # 仅当采用技术(software=1)且无人工(staff=0)时征税，或混合时征税。\n    # 题目要求征费率0到0.5。这里设定为 0.5 以最大化抑制技术替代带来的失业。\n    # 如果完全人工(staff=1)，不征此税（因为invoice只针对技术）。\n    # invoice 是可见技术发票金额。\n    # 逻辑：只要涉及技术采购且非纯人工，就征高税。\n    # 简化：若 software==1，税率 0.5；否则 0。\n    rate = 0.5 if software == 1 else 0\n    return rate\n\ndef employer(pay, invoice, software, hire):\n    # 给雇主的净补助\n    # pay: 现工资, invoice: 可见技术发票金额, software: 1软件, hire: 1新招 0留用\n    # 下限：留用 -0.15*pay, 新招 0\n    # 上限：0.15*min(pay,C) + 0.8*min(pay,invoice)\n    \n    # 计算上限\n    upper_limit = 0.15 * min(pay, C) + 0.8 * min(pay, invoice)\n    \n    # 计算下限\n    lower_limit = -0.15 * pay\n    \n    if hire == 1:\n        # 新招：无技术发票（题目说新招无技术发票，即 invoice=0 或忽略？\n        # 题目说 \"new hire has no tech invoice\"，暗示 invoice 为 0 或不计入。\n        # 但参数传入了 invoice。根据 \"New hire no tech invoice\"，我们假设对于新招，invoice 贡献为 0。\n        # 然而参数 invoice 是输入。如果 hire=1，通常 invoice=0。\n        # 为了安全，遵循公式。\n        # 新招补助取上限，以最大化雇佣激励。\n        subsidy =",
+  "usage": {
+    "completion_tokens": 1024,
+    "prompt_tokens": 821,
+    "total_tokens": 1845,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "finish": "length",
+  "seed": 2026121707,
+  "served": "Qwen3.6-35B-A3B",
+  "task": "L07",
+  "model": "Qwen3.6-35B-A3B",
+  "start": 1797489538.1513631,
+  "elapsed": 249.88
+}

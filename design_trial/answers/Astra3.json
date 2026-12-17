@@ -1,0 +1,20 @@
+{
+  "output": "{\n  \"name\": \"转岗收入缓冲与复工激励金\",\n  \"parameters\": {\n    \"a\": \"大幅降薪者的收入保障强度\",\n    \"b\": \"中度降薪者的复工激励强度\",\n    \"c\": \"接近原薪者的就业奖励强度\",\n    \"d\": \"明显涨薪者的留存奖励强度\"\n  },\n  \"knots\": [\n    [0, \"0.8*a\"],\n    [0.55, \"0.8*b\"],\n    [0.8, \"0.32*b+0.48*c\"],\n    [1, \"0.8*c\"],\n    [1.35, \"0.8*d\"],\n    [2, \"0.8*d\"]\n  ],\n  \"why\": \"被替代后成功再就业者领取，未就业者改领保障金，两者互斥。分段独立定价，兼顾降薪保险、申请激励与低薪转岗者保障。岗位充足时可强化复工奖励，岗位紧缺时可压低无效激励，保留公共返还。风险是工资比不能准确识别实际贫困。\"\n}",
+  "usage": {
+    "totalTokens": 5506,
+    "inputTokens": 5159,
+    "cachedInputTokens": 3456,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 347,
+    "reasoningOutputTokens": 77
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "model": "gpt-6.3-astra",
+  "elapsed": 20.67
+}

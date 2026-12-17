@@ -1,0 +1,75 @@
+```python
+C = 1623.25
+# Design Strategy:
+# 1. Maximize employment (minimize unemployment rate) to boost the objective function.
+# 2. Provide strong incentives for hiring (employer subsidy) and retaining staff.
+# 3. Provide significant income support to the unemployed (person subsidy) to ensure consumption > 0 and stabilize their utility.
+# 4. Tax high profits/dividends moderately to fund the subsidies without causing deficit.
+# 5. Tax software/robotics usage to discourage full automation and preserve labor demand.
+# 6. Ensure budget balance by linking subsidies to tax revenues and profit distributions.
+# 7. The "auto-top-up" rule in person() handles the floor for employed persons.
+
+def purchase(old, software, staff):
+    # Tax rate for verifiable tech invoices.
+    # Higher rate for software to discourage automation.
+    # Rate is 0 if no invoice or if it's purely staff (no tech invoice implied by 'invoice' param usually, but here invoice is passed separately).
+    # Logic: If software is used, tax it. If staff is used, tax less or not.
+    # The prompt says "verifiable tech invoice levy rate". 
+    # If invoice > 0, levy. 
+    # We set a base rate. To discourage software: rate = 0.3 if software else 0.1 if invoice > 0 else 0.
+    # However, we must avoid division by zero or invalid ops.
+    # Simple logic: Tax tech adoption.
+    rate = 0.3 if software else (0.1 if invoice > 0 else 0)
+    # Clamp rate to 0-0.5
+    rate = max(0, min(rate, 0.5))
+    return rate
+
+def employer(pay, invoice, software, hire):
+    # Net subsidy for employer.
+    # Goal: Incentivize hiring (hire=1) and retaining (hire=0).
+    # Subsidy should be positive for hiring, smaller or negative for retaining if costs are high, but here we want to keep jobs.
+    # Formula: Base subsidy + Bonus for hiring + Discount for software.
+    # Max subsidy is 0.15*min(pay, C) + 0.8*min(pay, invoice).
+    # Let's define a target subsidy structure.
+    # If hiring: Subsidy = 0.12 * pay (strong incentive)
+    # If retaining: Subsidy = 0.05 * pay (maintenance incentive)
+    # Penalty for software: Reduce subsidy by 0.05 * pay if software.
+    
+    base_sub = 0.12 * pay if hire else 0.05 * pay
+    
+    # Software penalty
+    software_penalty = 0.05 * pay if software else 0
+    
+    subsidy = base_sub - software_penalty
+    
+    # Apply bounds:
+    # Lower bound: -0.15 * pay (for retain), 0 (for hire)
+    if hire:
+        lower_bound = 0
+    else:
+        lower_bound = -0.15 * pay
+        
+    upper_bound = 0.15 * min(pay, C) + 0.8 * min(pay, invoice)
+    
+    return max(lower_bound, min(subsidy, upper_bound))
+
+def person(old, pay, lost):
+    # Personal net subsidy.
+    # Goal: Support unemployed (lost=1, no pay) and employed (pay > 0).
+    # Unemployed: High subsidy to ensure consumption > 0 and boost utility.
+    # Employed: Smaller subsidy or tax, depending on wage level.
+    
+    if pay <= 0:
+        # Unemployed. Max subsidy 0.65 * C.
+        # We want to support them significantly.
+        # Subsidy = 0.6 * C (close to max)
+        subsidy = 0.6 * C
+        # Lower bound is effectively -inf but upper is 0.65*C.
+        # Since pay=0, lower bound constraint "-0.35*pay" = 0.
+        # So subsidy must be >= 0.
+        return max(0, min(subsidy, 0.65 * C))
+    else:
+        # Employed.
+        # If lost=1 (replaced job, but now employed? No, 'lost' means original job was replaced. If currently employed, they found a new job).
+        # If lost=0 (retained job).
+        # We want to reduce inequality. Progressive subsidy/tax.

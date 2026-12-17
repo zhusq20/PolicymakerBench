@@ -1,0 +1,17 @@
+{
+  "family": "Cross21",
+  "mode": "no_hire_tax",
+  "params": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 0.48549847182944844,
+    "d": 1.0,
+    "e": 0.3453281666541871,
+    "f": 1.0,
+    "g": 0.9999998807907104,
+    "h": 0.9333455201144135,
+    "i": 0.4250001812092402,
+    "j": 0.4999997821505092
+  },
+  "code": "def purchase(old, software, staff):\n    return 0 if staff == 1 else 0.5*a\ndef employer(pay, invoice, software, hire):\n    rate = b if pay <= C else c\n    retained = (0.30*rate - 0.15)*min(pay,C) + 0.8*d*min(pay,invoice)\n    return (0.30*e - 0.15)*pay if hire == 1 else retained\ndef owner(div):\n    return 0.35*f*div\ndef person(old, pay, lost):\n    wage = 0.8*g*C - h*pay\n    displaced = (2*i-1)*C + (2*j-1)*min(old,C)\n    return wage + displaced if lost == 1 else wage\n"
+}

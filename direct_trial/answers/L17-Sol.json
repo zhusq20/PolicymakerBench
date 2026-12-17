@@ -1,0 +1,27 @@
+{
+  "output": "def purchase(old, software, staff):\n    return 0 if staff == 1 else (0.45 if software == 1 else 0.50)\n\ndef employer(pay, invoice, software, hire):\n    wage_base = min(pay, 1623.25)\n    retention = 0.025 * wage_base\n    augmentation = 0.07 * wage_base + 0.20 * min(pay, invoice)\n    return 0.15 * wage_base if hire == 1 else (augmentation if invoice > 0 else retention)\n\ndef person(old, pay, lost):\n    unemployment = 730 - min(220, 0.10 * max(0, old - 1450))\n    retained_floor = 900 + 0.10 * min(pay, 1200)\n    reemployment_floor = unemployment + 200 + 0.18 * min(pay, 1300)\n    reemployment_credit = 390 - 0.72 * max(0, pay - 850)\n    retained = max(-0.35 * pay, retained_floor - 0.90 * pay)\n    reemployed = max(-0.35 * pay, reemployment_floor - 0.90 * pay, reemployment_credit)\n    return unemployment if pay == 0 else (reemployed if lost == 1 else retained)\n\ndef owner(div):\n    return 0.35 * div",
+  "usage": {
+    "totalTokens": 8334,
+    "inputTokens": 5231,
+    "cachedInputTokens": 0,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 3103,
+    "reasoningOutputTokens": 2807
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "task": "L17",
+  "model": "gpt-6.2-sol",
+  "start": 1797489762.6522965,
+  "elapsed": 72.18
+}

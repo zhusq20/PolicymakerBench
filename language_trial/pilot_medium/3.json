@@ -1,0 +1,22 @@
+{
+  "sample": "技术：有雇员时软件征8%、机器人免；完全替代征44%。企业留用时补工资和发票较小值的40%。个人向所有有工作者超1500美元的工资部分征20%，另外复工者再补新工资的5%。股息征35%。",
+  "output": "ASK 个人征税的“1500美元工资部分”是指超过1500美元的部分，还是工资超过1500美元时对全额工资征20%？",
+  "usage": {
+    "totalTokens": 5447,
+    "inputTokens": 5406,
+    "cachedInputTokens": 3200,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 41,
+    "reasoningOutputTokens": 0
+  },
+  "items": [
+    "userMessage",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "medium",
+  "model": "gpt-6-luna",
+  "start": 1797490768.2601366,
+  "elapsed": 9.51
+}

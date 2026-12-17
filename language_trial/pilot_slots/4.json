@@ -1,0 +1,22 @@
+{
+  "sample": "给低薪留用的雇主一笔补助，但不超过工资的8%。未就业者每周补390美元。其余无。",
+  "output": "{\"sw0\":\"0\",\"robot0\":\"0\",\"sw1\":\"0\",\"robot1\":\"0\",\"keep\":\"min(0.08*pay,0.08*old)\",\"hire\":\"0\",\"stay\":\"0\",\"out\":\"390\",\"back\":\"390\",\"owner\":\"0\"}",
+  "usage": {
+    "totalTokens": 5443,
+    "inputTokens": 5381,
+    "cachedInputTokens": 3200,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 62,
+    "reasoningOutputTokens": 0
+  },
+  "items": [
+    "userMessage",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "low",
+  "model": "gpt-6-luna",
+  "start": 1797490821.2204063,
+  "elapsed": 9.7
+}

@@ -1,0 +1,28 @@
+{
+  "task": "L05",
+  "output": "一、对可核验采购发票征税：同时用工的，软件按8%、机器人按5%；不同时用工的，软件按36%、机器人按24%，原岗位周薪不超过1300美元的再加8个百分点。\n\n二、新招补助为现工资与1623.25美元中较低额的15%；留用补助为现工资与1200美元中较低额的8%，使用软件的再补现工资与可核验发票金额中较低额的20%。\n\n三、未就业者周补助为620美元，减去原工资超过1623.25美元部分的25%，最低300美元；失去原岗位后就业者按同一标准加补150美元。其他就业者补助现工资低于1400美元的差额的25%；所有就业者对现工资超过1400美元的部分加征30%，失去原岗位后就业者的加征额最高为100美元。\n\n四、按个人税前股息加征35%。",
+  "usage": {
+    "totalTokens": 8205,
+    "inputTokens": 5236,
+    "cachedInputTokens": 0,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 2969,
+    "reasoningOutputTokens": 2741
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "medium",
+  "model": "gpt-6.2-sol",
+  "start": 1797490839.7719839,
+  "elapsed": 71.38
+}

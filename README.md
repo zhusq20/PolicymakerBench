@@ -8,6 +8,42 @@
 
 **宏观模拟器调研**　[BeforeIT.jl、美国分支与其他候选](macro_review/README.md) · [意大利历史回测、美国长期压力测试与招聘改造实验](macro_review/LOCAL_TESTS_zh.md)
 
+## 工业机器人历史回测
+
+[290 家中国制造企业的预测与实测](robots/README.md) · [逐企业结果](robots/results/firms.csv) · [数据来源与复算](robots/METHODS_zh.md)
+
+已知企业第一次被观察到进口机器人，比较进口前一年与后一年。企业用工模块在净减员、扩产增员和其他三类中判对 171 家，按历史比例猜判对 170 家。进口规模没有稳定提高判断能力。只能观察净人数变化，无法区分解雇和主动离职。此次单独检验企业模块，未改动美国宏观模拟和政策评分。
+
+[第二轮模型和迁移检验](robots/competition/README.md) · [逐家预测与实测](robots/competition/results/firms.csv) · [配对区间图](robots/competition/figures/transfer.md)
+
+加入同业匹配和产值份额预测后，首次进口组判对 174/290，再次进口组从 140/257 提高到 154/257。两组都多识别了扩产增员企业，也漏掉了更多减员企业。2010 年的一年期检验未过关，保留原模型。
+
+[第三轮回测与用工起点核对](robots/signals/README.md) · [逐企业预测](robots/signals/results/firms.csv)
+
+第三轮加入经营、用工和外需指标，未稳定提高减员识别。在 108 家增产且年均人数下降的企业中，89 家后期年均人数也低于进口前年末。第二轮识别出其中 30 家，加入全部新指标后识别出 26 家。
+
+[第四轮年末用工回测](robots/timing/README.md) · [逐年企业路径](robots/timing/results/paths.csv) · [设备投产与订单核对](robots/timing/CASE_zh.md)
+
+2006 年进口的 241 家企业中，有 69 家在随后两个年末的同比变化方向相反。年末模型重新训练后只判对 112 家，原年均模型按同一结果评分能判对 130 家，保留原设置。
+
+[第五轮按月模拟用工](robots/adjustment/README.md) · [逐家预测与实测](robots/adjustment/results/firms.csv) · [同样增产时的减员风险排序](robots/adjustment/results/growing.csv)
+
+企业可以调整工时、暂停补招、等待订单变化持续后再增减人手。进口次年实际增产增员的 88 家中，新模型认出 26 家。对同样增产的企业，分辨哪家会减员的排序正确率由 57.1% 变为 57.4%，未见稳定提高。保留原设置。
+
+[第六轮企业季度回测](robots/quarters/README.md) · [Excel 工作簿](robots/quarters/quarters.xlsx) · [订单和人数](robots/quarters/results/panel.csv) · [投产、招聘与裁员证据](robots/quarters/data/events.csv)
+
+在两家制造商的 166 期披露中，新订单和在手订单同时同比下降后，下一季末净减员比例为 24/35，其他时候为 44/121。改用增减方向选参数后，68 次留后预测中三类判对数由 23 增至 44，与直接回归相同。仍无法验证逐季主动裁员人数。
+
+## BeforeIT 劳动市场开发版
+
+**拆开工时与时薪**　[历史预测与金额分解](labor/careers/HOURS_zh.md) · [复算方法](labor/careers/HOURS_METHODS_zh.md)。原工时已知的 1,133 人中，加入工时后对大幅降薪风险的判断更准。用同样信息直接预测风险与先分开预测再合成，误差几乎相同。报价时薪损失仍被高估，保留原有模拟工资规则。
+
+**失业后转职业与工资损失**　[九期调查和整机验证](labor/careers/README.md) · [复算方法](labor/careers/METHODS_zh.md)。职业模块独立启用。下文保留此前劳动市场基线。
+
+[改造结果和历史检验](labor/README.md) · [Julia 模块](labor/src/Labor.jl) · [复算指南](labor/REPRODUCE_zh.md) · [历史误差表](labor/results/comparison.csv)
+
+在官方 BeforeIT.jl 上接入美国初值。季度内逐月追踪就业、失业、退出、跳槽和岗位延续，并按实际工作月数结算。从 2024 年末单一起点出发，随后七个季末的失业率均方根误差由原版的 1.30 个百分点降至 0.65，保持起点调查值为 0.19。历史检验还显示，长期失业的平均水平改善，危机后的高峰仍被低估。该模块与下面的 Python 政策样题独立运行。
+
 ## 先看一个会改变结论的例子
 
 向企业购买的软件和机器人服务统一征收 30% 附加费，把净收入平分给所有初始劳动者。企业会少买一些用来替代员工的设备，也会少买一些能帮员工提高效率的工具。改变机器利润归谁，其他条件完全相同，运行结果如下。每一行都与**同一情景中不加这笔费**比较。

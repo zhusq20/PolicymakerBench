@@ -1,0 +1,24 @@
+{
+  "output": "{\"sw0\":\"0.15\",\"robot0\":\"0.15\",\"sw1\":\"0.075\",\"robot1\":\"0.075\",\"keep\":\"-0.08*pay\",\"hire\":\"0.1*min(pay,C)\",\"stay\":\"max(0,0.65*C-0.9*pay)-min(0.35*pay,0.2*max(0,0.9*pay+max(0,0.65*C-0.9*pay)-0.8*C))\",\"out\":\"0.65*C\",\"back\":\"max(0,0.65*C-0.9*pay)-min(0.35*pay,0.2*max(0,0.9*pay+max(0,0.65*C-0.9*pay)-0.8*C))\",\"owner\":\"0.15*div-max(0,0.4*C-0.75*div)\"}",
+  "usage": {
+    "totalTokens": 6074,
+    "inputTokens": 5738,
+    "cachedInputTokens": 3200,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 336,
+    "reasoningOutputTokens": 131
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "low",
+  "model": "gpt-6.1-terra",
+  "start": 1797491211.912134,
+  "elapsed": 15.28,
+  "prompt_sha256": "b0f2baf4d619062b90f615c70b6eb2918b4a4286460a86c6acde3702acf8a970",
+  "note": "股息补足前税后水平须同时扣除内置的利润税和新增税。第三条第一处就业保障对所有已就业者有效，法定自动补足仅覆盖复工者，勿遗漏留岗人员。"
+}

@@ -1,0 +1,25 @@
+{
+  "output": "{\"name\":\"双轨自动化调节税与就业收入保障\",\"why\":\"对无人替代分类征费，对人机协作按发票抵免，调节企业技术选择。股息和工资累进净征收支持失岗保障，另设再就业奖励与低薪收入底线。风险是保障过高抑制求职，协作抵免过多挤占财政并扭曲技术选择。\",\"params\":{\"a\":\"无人软件替代征费强度\",\"b\":\"无人机器人替代征费强度\",\"c\":\"原岗留用基础补贴或征税强度\",\"d\":\"软件辅助用工发票抵免强度\",\"e\":\"机器人辅助用工发票抵免强度\",\"f\":\"未就业基本保障水平\",\"g\":\"未就业保障随原工资变化的倾斜程度\",\"h\":\"再就业初始奖励水平\",\"i\":\"再就业奖励随现工资退出的速度\",\"j\":\"留岗低薪居民的收入保障底线\"},\"code\":\"def purchase(old, software, staff):\\n    rate = a if software == 1 else b\\n    return 0 if staff == 1 else 0.5 * rate\\n\\ndef employer(pay, invoice, software, hire):\\n    base = (0.3 * c - 0.15) * min(pay, C)\\n    rate = d if software == 1 else e\\n    credit = 0.8 * rate * min(pay, invoice)\\n    return -0.15 * pay if hire == 1 else base + credit\\n\\ndef person(old, pay, lost):\\n    tilt = (2 * g - 1) * (old - C) / (old + C)\\n    support = min(0.65 * C, max(0, C * (0.65 * f + 0.4 * tilt)))\\n    reentry = max(-0.35 * pay, 0.8 * C * h - 0.95 * i * pay)\\n    retained = max(-0.35 * pay, 0.8 * C * j - 0.9 * pay)\\n    working = reentry if lost == 1 else retained\\n    return support if pay == 0 else working\\n\\ndef owner(div):\\n    return 0.35 * div\"}",
+  "usage": {
+    "totalTokens": 6738,
+    "inputTokens": 5459,
+    "cachedInputTokens": 3456,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 1279,
+    "reasoningOutputTokens": 765
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "model": "gpt-6.3-astra",
+  "elapsed": 61.76
+}

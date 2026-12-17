@@ -1,0 +1,24 @@
+{
+  "output": "FAIL 无发票时按原岗位工资征收技术采购税，超出允许的征税基数。",
+  "usage": {
+    "totalTokens": 5773,
+    "inputTokens": 5654,
+    "cachedInputTokens": 3200,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 119,
+    "reasoningOutputTokens": 89
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "low",
+  "model": "gpt-6.1-terra",
+  "start": 1797490896.0949728,
+  "elapsed": 9.92,
+  "prompt_sha256": "7afc42bbdd8395ce81de7484b7ee0bb8fb3435e21ac2dcea10cb940d45837f1c",
+  "note": null
+}

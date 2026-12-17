@@ -1,0 +1,60 @@
+# 制度设计：基本收入与自动化税
+# 1. 个人净补助(person): 对失业者提供固定高额补助(0.65*C)，对留用者提供适度补助。对失业者，通过财政补足确保其最终收入不低于失业基准，体现“托底”。
+# 2. 雇主补助(employer): 对雇佣员工(hire=1)提供与工资挂钩的补助，鼓励保留岗位；对纯软件方案(invoice>0, staff=0)征收高额“自动化税”(负补助)，抑制替代。
+# 3. 技术发票税(purchase): 对软件/机器人采购征收高税率，对人工采购(无发票或低发票)低税，引导企业使用人工。
+# 4. 股息税(owner): 对股息征收高额税款以平衡财政赤字，因为自动化会导致工资税减少，需从资本端补偿。
+
+# 参数设定
+# C = 1623.25
+# 失业补助基准: 0.65 * C = 1055.1125
+# 留用补助: 0.2 * C (适度，避免过度依赖)
+# 自动化税: 对软件采购额征收 0.5 (上限)
+# 雇佣补助: 0.15 * min(pay, C) (上限)
+
+def purchase(old, software, staff):
+    # 如果采用软件(software=1)且无人(staff=0)，视为完全自动化，征收最高税 0.5
+    # 如果保留人工(staff=1)，无论是否用软件，税率较低，鼓励就业
+    # 逻辑：自动化税 = 0.5 if software and not staff else 0.05
+    return 0.5 if (software == 1 and staff == 0) else 0.05
+
+def employer(pay, invoice, software, hire):
+    # 目标：鼓励雇佣(hire=1)。
+    # 上限：0.15 * min(pay, C) + 0.8 * min(pay, invoice)
+    # 下限：hire=1时为0；hire=0时(留用)为 -0.15 * pay
+    # 设计：对新招(hire=1)给予最大可能的补助，即取上限。
+    # 对留用(hire=0)，给予一个较小的负税(或补助)，这里取中间值以确保不破产，但题目要求净补助。
+    # 留用情况：下限 -0.15*pay, 上限 0.15*min(pay,C)+0.8*min(pay,invoice)。
+    # 为了鼓励留用，我们给留用者一个正的补助，比如 0.05 * pay。
+    # 新招情况：给最大补助。
+    
+    max_new = 0.15 * min(pay, 1623.25) + 0.8 * min(pay, invoice)
+    max_keep = 0.15 * min(pay, 1623.25) + 0.8 * min(pay, invoice)
+    
+    # 新招：给最大补助
+    subsidy_new = max_new if hire == 1 else 0.0
+    
+    # 留用：给一个较小的正补助，避免负税，鼓励留用。
+    # 留用下限是 -0.15*pay。我们可以给 0.05*pay。
+    subsidy_keep = 0.05 * pay if hire == 0 else 0.0
+    
+    return subsidy_new if hire == 1 else subsidy_keep
+
+def person(old, pay, lost):
+    # 目标：最大化 ln(消费) - 0.15 * 未就业比例。
+    # 失业者(lost=1)：获得补助。为了最大化其消费，给予最大允许补助 0.65 * C。
+    # 就业者(lost=0)：获得补助。为了激励工作，补助应低于失业者，但为正。
+    # 设定：失业者补助 = 0.65 * C = 1055.1125
+    # 就业者补助 = 0.1 * C = 162.325
+    
+    base_C = 1623.25
+    
+    if lost == 1:
+        # 失业者：最大补助
+        benefit = 0.65 * base_C
+    else:
+        # 就业者：适度补助
+        benefit = 0.1 * base_C
+        
+    return benefit
+
+def owner(div

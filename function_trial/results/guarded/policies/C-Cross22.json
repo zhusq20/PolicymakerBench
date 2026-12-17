@@ -1,0 +1,17 @@
+{
+  "family": "Cross22",
+  "mode": "guarded",
+  "params": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 0.5017680825061525,
+    "d": 1.0,
+    "e": 0.3395888939947028,
+    "f": 1.0,
+    "g": 1.0,
+    "h": 0.7952532476459779,
+    "i": 1.0,
+    "j": 0.8830915147806342
+  },
+  "code": "def purchase(old, software, staff):\n    return 0 if staff == 1 else 0.5*a\ndef employer(pay, invoice, software, hire):\n    rate = b if pay <= C else c\n    retained = (0.30*rate - 0.15)*min(pay,C) + 0.8*d*min(pay,invoice)\n    return (0.30*e - 0.15)*pay if hire == 1 else retained\ndef owner(div):\n    return 0.35*f*div\ndef person(old, pay, lost):\n    grant = 0.8*C*(h if lost == 1 else g)\n    return 0.65*i*C if pay == 0 else grant-j*pay\n"
+}

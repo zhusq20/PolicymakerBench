@@ -1,0 +1,22 @@
+{
+  "output": "FAIL 第四条以居民总消费水平为补助上限，须合并税后工资、税后股息、个人净补助和人均财政结余；股息项只能使用税前股息，财政结余均分由引擎处理，无法按该消费上限执行。",
+  "usage": {
+    "totalTokens": 5969,
+    "inputTokens": 5898,
+    "cachedInputTokens": 5248,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 71,
+    "reasoningOutputTokens": 0
+  },
+  "items": [
+    "userMessage",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "low",
+  "model": "gpt-6.2-sol",
+  "start": 1797492447.4108036,
+  "elapsed": 919.34,
+  "sha256": "59b479f4320f23308ed0e46b63926875456ee7d9c0c439954e9d50ac04ef22d1"
+}

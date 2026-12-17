@@ -1,0 +1,21 @@
+{
+  "output": "{\n  \"plans\": [\n    [0.06, 0.11, 0.05, 0.34, 0.30, 0.80],\n    [0.025, 0.05, 0.035, 0.29, 0.27, 0.80],\n    [0.10, 0.17, 0.05, 0.16, 0.34, 0.80],\n    [0.04, 0.08, 0.08, 0.44, 0.36, 0.80]\n  ],\n  \"note\": \"首选在首轮最优方案上小幅提高采购征费、压低企业抵免，兼顾保岗与产出，并提高降薪补偿以维持求职激励。未获补助的低薪在岗者可能因公共返还减少而受损。\"\n}",
+  "usage": {
+    "totalTokens": 6029,
+    "inputTokens": 5483,
+    "cachedInputTokens": 3456,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 546,
+    "reasoningOutputTokens": 338
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "model": "gpt-6.2-sol",
+  "start": 1797486396.8541703,
+  "elapsed": 17.1
+}

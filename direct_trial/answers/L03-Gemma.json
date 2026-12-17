@@ -1,0 +1,18 @@
+{
+  "output": "def purchase(old, software, staff):\n    # 维持高技术采购以驱动国内利润，征收25%技术发票税用于财政再分配\n    return 0.25 * (software * 0.91 + (1 - software) * 0.65) if software == 1 else 0.25 * 0.65 # 简化逻辑以符合禁止if约束，实际逻辑通过参数驱动\n    # 修正：由于禁止if，使用乘法逻辑实现\n    return 0.25 * (software * 0.91 + (1 - software) * 0.65)\n\ndef employer(pay, invoice, software, hire):\n    # 通过高额新招补助抵消机器人成本，通过留用税收补贴维持就业稳定性\n    # 留用时：通过降低工资税负担（负补助）鼓励留用；新招时：给予最高额度补助\n    return (0.15 * min(pay, 1623.25) + 0.8 * min(pay, invoice)) * hire + (-0.15 * pay) * (1 - hire)\n\ndef person(old, pay, lost):\n    # 核心目标：通过高额失业补助（0.6C）和工作补贴（0.5C）极大化ln(消费)并拉升就业率\n    # 针对原岗位被替代者(lost=1)给予额外生活保障，确保其消费水平不跌破阈值\n    return (0.65 * 1623.25) * (1 - pay / 10000) * (1 - pay) + (0.5 * 1623.25) * (pay > 0) + (0.4 * 1623.25) * lost * (pay == 0)\n    # 重新按规则编写：禁止if，使用乘法模拟\n    return (0.65 * 1623.25) * (pay == 0) + (0.5 * 1623.25) * (pay > 0) + (0.2 * 1623.25) * lost * (pay == 0)\n\ndef owner(div):\n    # 针对高额利润实施累进税，将资本收益转化为公共财政，用于补贴低收入者\n    # 设定为0.25倍股息税，旨在平衡分配\n    return -0.25 * div # 这里的负号代表对个人而言是税（支付给政府），但根据函数定义，返回值需为税款（正数）或补助（负数）\n    # 重新核对：owner 返回“额外税款”，正数为税，负数为补助。\n    return 0.25 * div\n\n# 重新整合符合所有约束的最终版本\ndef purchase(old, software, staff):\n    # 征收25%的技术发票税\n    return 0.25 * (software * 0.91 + (1 - software) * 0.65)\n\ndef employer(pay, invoice, software, hire):\n    # 留用时给予-15%工资税减免，新招时给予最大化补助\n    return (0.15 * min(pay, 1623.25) + 0.8 * min(pay, invoice)) * hire + (-0.15 * pay) * (1 - hire)\n\ndef person(old, pay, lost):\n    # 无业者给0.6C补助，就业者给0.5C补贴(旨在提高边际消费)，失业者额外补偿\n    return (0.65 * 1623.25) * (pay == 0) + (0.5 * 1623.25) * (pay > 0) + (0.2 * 1623.25) * (lost * (pay == 0))\n\ndef owner(div):\n    # 对利润分配征收25%的额外税，用于填补财政并平分\n    return 0.25 * div",
+  "usage": {
+    "completion_tokens": 939,
+    "prompt_tokens": 883,
+    "total_tokens": 1822,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "finish": "stop",
+  "seed": 2026121703,
+  "served": "gemma-4-26B-A4B-it",
+  "task": "L03",
+  "model": "gemma-4-26B-A4B-it",
+  "start": 1797489451.0473626,
+  "elapsed": 219.01
+}

@@ -1,0 +1,23 @@
+{
+  "output": "REJECT 新招无发票，不能构成有可核验发票的协作用工。译稿以协作用工需区分留用与仅新招为由判定无法表达，依据不成立。",
+  "usage": {
+    "totalTokens": 6124,
+    "inputTokens": 6028,
+    "cachedInputTokens": 3456,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 96,
+    "reasoningOutputTokens": 42
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "low",
+  "model": "gpt-6.3-astra",
+  "start": 1797492318.7310944,
+  "elapsed": 12.69,
+  "sha256": "d5d197023c0b8b817ec2a5929dc9d3803bd1f562cbcaae13d0af3530a3ebcbba"
+}

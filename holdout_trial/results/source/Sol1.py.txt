@@ -1,0 +1,20 @@
+def purchase(old, software, staff):
+    rate = 0.5 * (a if software == 1 else b)
+    return 0 if staff == 1 else rate
+
+def employer(pay, invoice, software, hire):
+    retention = 0.15 * d * min(pay, C) * C / max(C, pay)
+    assistance = 0.8 * c * min(pay, invoice)
+    return 0 if hire == 1 else retention + assistance
+
+def person(old, pay, lost):
+    floor = 0.65 * e * C
+    low_pay = 0.18 * j * max(0, C - pay)
+    transition = f * (floor + 0.15 * C) * C / (C + max(0, pay)) if lost == 1 else 0
+    tax = 0.35 * g * max(0, pay - C)
+    return floor if pay == 0 else min(0.8 * C, low_pay + transition) - tax
+
+def owner(div):
+    rate = 0.35 * h
+    excess = max(0, div - 0.25 * C)
+    return rate * div + (0.35 - rate) * i * excess

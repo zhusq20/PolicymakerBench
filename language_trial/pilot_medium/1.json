@@ -1,0 +1,23 @@
+{
+  "sample": "采购无。普通留用向雇主征工资8%，新招补现工资和C较小值的12%。个人未就业补原周薪的45%，原岗留用补足扣基准工资税后工资低于700美元的差额。股息每人补50美元。",
+  "output": "def purchase(old, software, staff):\n    rate = 0\n    return rate\n\ndef employer(pay, invoice, software, hire):\n    amount = 0.12 * min(pay, C) if hire == 1 else -0.08 * pay\n    return amount\n\ndef person(old, pay, lost):\n    amount = 0.45 * old if lost == 1 and pay == 0 else 0 if lost == 1 else max(0, 700 - 0.9 * pay)\n    return amount\n\ndef owner(div):\n    amount = -50\n    return amount",
+  "usage": {
+    "totalTokens": 6052,
+    "inputTokens": 5405,
+    "cachedInputTokens": 3200,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 647,
+    "reasoningOutputTokens": 516
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "medium",
+  "model": "gpt-6-luna",
+  "start": 1797490768.2598338,
+  "elapsed": 20.93
+}

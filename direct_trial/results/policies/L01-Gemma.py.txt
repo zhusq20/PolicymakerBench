@@ -1,0 +1,15 @@
+def purchase(old, software, staff):
+    # 通过高额技术发票征费（35%）来筹集财政资金，同时通过低税率鼓励技术替代以提高产出
+    return 0.35 * (software * 1.0 + (1 - software) * 0.0) if software == 1 else 0.0
+
+def employer(pay, invoice, software, hire):
+    # 采用“留用补贴+新招减税”策略：留用者获得高额税收抵免，新招者获得基于产出的净补助
+    return (0.15 * pay + 0.5 * invoice) if (hire == 0) else (0.1 * pay if hire == 1 else 0.0)
+
+def person(old, pay, lost):
+    # 核心分配逻辑：对未就业者提供高额失业保障（0.5C），对复工者提供就业转型补贴
+    return (0.5 * 1623.25) if pay == 0 else (0.2 * 1623.25 if lost == 1 else 0.0)
+
+def owner(div):
+    # 实施累进股息税（25%）并将其转化为全民基本收入（UBI）的再分配来源
+    return -0.25 * div

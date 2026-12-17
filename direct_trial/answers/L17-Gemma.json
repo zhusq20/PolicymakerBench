@@ -1,0 +1,18 @@
+{
+  "output": "# 设计意图：通过大幅降低新招员工的税负并提供高额失业补助，同时对高额利润征收高额附加税以实现财政盈余，从而提高全体居民的平均消费水平并降低失业率。\nC = 1623.25\ndef purchase(old, software, staff):\n    return 0.15 * (software + staff) # 征收技术采购附加税，用于填补财政缺口\ndef employer(pay, invoice, software, hire):\n    return (0.1 * pay + 0.3 * invoice) * (0 if hire == 1 else 1) - (0.15 * pay if hire == 1 else 0) # 对新招工提供高额补贴，对留用工维持基准税负\ndef person(old, pay, lost):\n    return (0.6 * C if pay == 0 else 0.1 * C) * (1 if lost == 1 else 0) # 提供高额失业/转型补助，激励求职\ndef owner(div):\n    return -0.2 * div # 对分红征收20%附加税，将其转化为公共消费资源\n```",
+  "usage": {
+    "completion_tokens": 272,
+    "prompt_tokens": 884,
+    "total_tokens": 1156,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "finish": "stop",
+  "seed": 2026121717,
+  "served": "gemma-4-26B-A4B-it",
+  "task": "L17",
+  "model": "gemma-4-26B-A4B-it",
+  "start": 1797489763.3656979,
+  "elapsed": 135.47
+}

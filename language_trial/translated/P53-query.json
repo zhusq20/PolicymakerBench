@@ -1,0 +1,24 @@
+{
+  "output": "{\"sw0\":\"0.3\",\"robot0\":\"0.3\",\"sw1\":\"0\",\"robot1\":\"0\",\"keep\":\"0.25*pay\",\"hire\":\"0.1*pay+0.15*min(pay,C)\",\"stay\":\"-0.2*pay\",\"out\":\"0.65*C\",\"back\":\"0.8*C-0.2*pay\",\"owner\":\"0.25*div-max(0,0.8*C-0.65*div)\"}",
+  "usage": {
+    "totalTokens": 6045,
+    "inputTokens": 5770,
+    "cachedInputTokens": 3200,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 275,
+    "reasoningOutputTokens": 167
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "low",
+  "model": "gpt-6.1-terra",
+  "start": 1797490991.6537936,
+  "elapsed": 13.04,
+  "prompt_sha256": "8cd3866975ce5d226ca677115242aa6a96f566f96ebe9e03660a0822fc2293e1",
+  "note": "雇主部分所称工资免税与保留基准税的关系不明确。股息补足计算税后股息时要计原有基准税。"
+}

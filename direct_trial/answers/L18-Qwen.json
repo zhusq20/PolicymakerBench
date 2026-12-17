@@ -1,0 +1,18 @@
+{
+  "output": "# 设计意图：\n# 1. 目标函数：Maximize Avg(ln(C)) - 0.15 * UnemployedRatio.\n# 2. 核心策略：通过高额的“个人净补助”和“雇主净补助”来消除失业带来的效用损失，并激励企业雇佣。\n# 3. 融资：利用保留原有的工资税(10%)、利润税(10%)以及针对软件/机器人的高额可核验技术发票征费率(0.5)来筹集资金。\n# 4. 公平与效率：\n#    - 对失业者提供接近其原工资(C)的高额补助(0.65*C)，确保其消费为正且较高。\n#    - 对留用员工提供适度补助(0.8*C)，确保其税后收入高于失业补助，以维持工作意愿。\n#    - 对雇主，新招员工给予高额净补助(上限0.15*min(pay,C)+0.8*min(pay,invoice))，降低雇佣成本，刺激招聘。\n#    - 对软件/机器人应用，通过高税率抑制纯替代行为，鼓励人机协作或至少保留部分就业。\n#    - 对股息持有者（主要是高收入群体），征收高额额外税款(0.35*div)以平衡贫富差距，增加财政结余。\n# 5. 约束检查：\n#    - 消费非正：通过设置补助下限和上限，以及财政补足机制，确保最低消费。\n#    - 政府赤字：通过高税率和高补助的平衡，假设在大规模失业转移支付下，高额的技术税和利润税足以覆盖。\n#    - 无借贷：所有支出来自税收和财政结余。\n\ndef purchase(old, software, staff):\n    # 对软件/机器人应用征收最高税率0.5，以抑制纯自动化替代，鼓励保留人工或混合模式\n    # old: 原工资, software: 1 if 软件, 0 if 机器人, staff: 1 if 用工, 0 if 无人\n    # 如果无人用工且使用软件，税率最高，打击纯替代\n    rate = 0.5 if (software == 1 and staff == 0) else (0.3 if software == 1 else 0.2)\n    return rate\n\ndef employer(pay, invoice, software, hire):\n    # 给雇主的净补助（负数为税）\n    # 目标：降低雇佣成本，特别是新招员工。\n    # 上限：0.15*min(pay,C)+0.8*min(pay,invoice)\n    # 下限：留用时-0.15*pay，新招时0\n    # 策略：对新招员工给予最大可能的补助，对留用员工给予较小补助或轻微征税\n    # 计算基础补助额\n    base_subsidy = 0.15 * min(pay, 1623.25) + 0.8 * min(pay, invoice) if invoice > 0 else 0.15 * min(pay, 1623.25)\n    # 如果是新招(hire=1)，补助取上限；如果是留用(hire=0)，补助取下限或中间值\n    # 留用时，下限是 -0.15*pay，上限是 base_subsidy。为了鼓励留用但不如新招优惠，取中间值或下限。\n    # 这里设定：新招给满额补助，留用给部分补助或轻微税负\n    if hire == 1:\n        subsidy = base_subsidy\n    else:\n        # 留用：给予较小补助，甚至轻微征税以平衡预算\n        # 下限 -0.15*pay，我们取 -0.1*pay 作为轻微征税，或者 0.1*base_subsidy 作为补助\n        # 为了简化且确保非负补助以激励留用，取 0.1 * base_subsidy 如果 base_subsidy 存在，否则 0\n        subsidy = max(-0.15 * pay, 0.1 * base_subsidy)\n    \n    # 确保在法定范围内 [下限, 0] 的净补助（注意：题目说负数为税，上限0？\n    # 重新阅读：雇主净补助，负数为税。下限为留用时-0.15*pay、新招时0，上限0.15*min(pay,C)+0.8*min(pay,invoice)。\n    # 这里的“上限”是正数，意味着可以是补助。下限是负数，意味着可以是",
+  "usage": {
+    "completion_tokens": 1024,
+    "prompt_tokens": 821,
+    "total_tokens": 1845,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "finish": "length",
+  "seed": 2026121718,
+  "served": "Qwen3.6-35B-A3B",
+  "task": "L18",
+  "model": "Qwen3.6-35B-A3B",
+  "start": 1797489788.0577776,
+  "elapsed": 164.18
+}

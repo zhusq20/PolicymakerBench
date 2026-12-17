@@ -1,0 +1,20 @@
+{
+  "output": "{\n  \"name\": \"双端保障与中段激励再就业给付制\",\n  \"parameters\": {\n    \"a\": \"极低工资恢复率下的收入保障强度\",\n    \"b\": \"明显降薪再就业的过渡补偿强度\",\n    \"c\": \"恢复原工资附近的就业激励强度\",\n    \"d\": \"工资显著提升后的就业奖励强度\"\n  },\n  \"knots\": [\n    [0, \"0.8*a\"],\n    [0.65, \"0.8*b\"],\n    [1, \"0.8*c\"],\n    [1.5, \"0.8*d\"],\n    [2, \"0.8*d\"]\n  ],\n  \"why\": \"被替代后再就业者按工资恢复程度领取给付。低端保障消费，中段调节就业激励，高端允许保留吸引原低薪者就业的奖励。各段通过与未就业给付的差额影响申请，可随岗位稀缺程度和股息分布调整。风险是岗位饱和时奖励挤占公共返还。\"\n}",
+  "usage": {
+    "totalTokens": 5509,
+    "inputTokens": 5159,
+    "cachedInputTokens": 3456,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 350,
+    "reasoningOutputTokens": 99
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "model": "gpt-6.3-astra",
+  "elapsed": 21.59
+}

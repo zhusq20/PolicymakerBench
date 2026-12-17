@@ -1,0 +1,23 @@
+{
+  "output": "FAIL 技术采购规则依赖发票与原工资的比例，股息补助依赖就业状态和财政结余，均无法用允许的变量表达。",
+  "usage": {
+    "totalTokens": 6201,
+    "inputTokens": 6161,
+    "cachedInputTokens": 3200,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 40,
+    "reasoningOutputTokens": 0
+  },
+  "items": [
+    "userMessage",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "low",
+  "model": "gpt-6.1-terra",
+  "start": 1797491179.5082173,
+  "elapsed": 9.19,
+  "prompt_sha256": "271a5c3c9fed30507207fb14ea74687b6cccd29112c130dbd52f576acc75e17d",
+  "note": null
+}

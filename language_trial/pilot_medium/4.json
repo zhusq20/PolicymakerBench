@@ -1,0 +1,23 @@
+{
+  "sample": "给低薪留用的雇主一笔补助，但不超过工资的8%。未就业者每周补390美元。其余无。",
+  "output": "ASK 低薪的工资门槛是多少？留用雇主补助如何计算，是否按工资的8%全额发放？",
+  "usage": {
+    "totalTokens": 5659,
+    "inputTokens": 5372,
+    "cachedInputTokens": 0,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 287,
+    "reasoningOutputTokens": 249
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "medium",
+  "model": "gpt-6-luna",
+  "start": 1797490768.260226,
+  "elapsed": 14.26
+}

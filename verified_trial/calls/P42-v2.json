@@ -1,0 +1,23 @@
+{
+  "output": "REJECT 规则明确新招无发票（金额为零），译稿却假设仅新招员工的工序仍有可核验采购发票，据此认定无法区分留用与新招，依据不成立。",
+  "usage": {
+    "totalTokens": 6230,
+    "inputTokens": 6056,
+    "cachedInputTokens": 3456,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 174,
+    "reasoningOutputTokens": 116
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "medium",
+  "model": "gpt-6.3-astra",
+  "start": 1797492384.7820988,
+  "elapsed": 58.97,
+  "sha256": "4d5eb98136a7c0133ba427136f4e08057522a372eab300d5a6a4588731b8eabb"
+}

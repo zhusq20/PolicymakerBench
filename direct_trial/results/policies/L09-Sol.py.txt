@@ -1,0 +1,21 @@
+def purchase(old, software, staff):
+    return 0 if staff == 1 else 0.50
+
+
+def employer(pay, invoice, software, hire):
+    retention = 0.05 * min(pay, 1100) + 0.38 * min(pay, invoice)
+    recruitment = 0.15 * min(pay, C)
+    return recruitment if hire == 1 else retention
+
+
+def person(old, pay, lost):
+    floor = max(580, 850 - 0.16 * max(0, old - 1350))
+    reemployment = max(0, floor + 115 - 0.34 * max(0, pay - 1000))
+    low_wage = 0.45 * max(0, 1100 - pay)
+    tax = 0.28 * max(0, pay - 1250) + 0.07 * max(0, pay - 2700)
+    credit = reemployment if lost == 1 else low_wage
+    return floor if pay == 0 else credit - tax
+
+
+def owner(div):
+    return 0.35 * div

@@ -1,0 +1,23 @@
+{
+  "output": "PASS",
+  "usage": {
+    "totalTokens": 6183,
+    "inputTokens": 6162,
+    "cachedInputTokens": 3456,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 21,
+    "reasoningOutputTokens": 14
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "low",
+  "model": "gpt-6.3-astra",
+  "start": 1797492259.548161,
+  "elapsed": 8.49,
+  "sha256": "da032327d0fc60010fce40aa46fe4089ef5ddda626319c94d8fd62b0ab912358"
+}

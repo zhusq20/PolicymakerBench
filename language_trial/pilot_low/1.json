@@ -1,0 +1,22 @@
+{
+  "sample": "采购无。普通留用向雇主征工资8%，新招补现工资和C较小值的12%。个人未就业补原周薪的45%，原岗留用补足扣基准工资税后工资低于700美元的差额。股息每人补50美元。",
+  "output": "ASK 请明确留用者的700美元差额是否按税后工资与补助合计计算，以及股息补助是否以每人50美元为固定金额。",
+  "usage": {
+    "totalTokens": 5336,
+    "inputTokens": 5295,
+    "cachedInputTokens": 3200,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 41,
+    "reasoningOutputTokens": 0
+  },
+  "items": [
+    "userMessage",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "low",
+  "model": "gpt-6-luna",
+  "start": 1797490746.6157944,
+  "elapsed": 9.73
+}

@@ -1,0 +1,24 @@
+{
+  "output": "{\"name\":\"双轨技术调节与转岗共享制\",\"why\":\"区分无人替代与人机协作，对替代采购分类征费，以留岗和协作抵免调整企业选择。通过工资税、股息税及无股息补助共享收益，转岗奖励兼顾求职激励与低薪保障。风险是发票不可见削弱调节能力，过度留岗可能挤出新增就业。\",\"params\":{\"a\":\"无人软件采购征费强度\",\"b\":\"无人机器人采购征费强度\",\"c\":\"原岗工资税补调节系数\",\"d\":\"人机协作发票抵免强度\",\"e\":\"在职工资附加税强度\",\"f\":\"未就业基本保障水平\",\"g\":\"再就业奖励水平\",\"h\":\"再就业奖励随现工资退出的强度\",\"i\":\"股息附加税强度\",\"j\":\"低股息居民共享补助水平\"},\"code\":\"def purchase(old, software, staff):\\n    rate = a if software == 1 else b\\n    return 0 if staff == 1 else 0.5 * rate\\n\\ndef employer(pay, invoice, software, hire):\\n    base = 0.15 * (2 * c - 1) * pay\\n    credit = 0.8 * d * min(pay, invoice)\\n    return -0.15 * pay if hire == 1 else base + credit\\n\\ndef person(old, pay, lost):\\n    tax = 0.35 * e * pay\\n    floor = 0.65 * f * C\\n    reward = max(0, 0.8 * g * C - 0.8 * h * pay)\\n    work = reward - tax if lost == 1 else -tax\\n    return floor if pay == 0 else work\\n\\ndef owner(div):\\n    tax = 0.35 * i * div\\n    share = 0.8 * j * C * C / (C + 4 * max(0, div))\\n    return tax - share\"}",
+  "usage": {
+    "totalTokens": 6405,
+    "inputTokens": 5504,
+    "cachedInputTokens": 0,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 901,
+    "reasoningOutputTokens": 441
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "model": "gpt-6.3-astra",
+  "start": 1797488585.0968165,
+  "elapsed": 47.82
+}

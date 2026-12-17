@@ -1,0 +1,23 @@
+{
+  "output": "FAIL 无法表达全部税后股息按人头均分。",
+  "usage": {
+    "totalTokens": 5756,
+    "inputTokens": 5737,
+    "cachedInputTokens": 3200,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 19,
+    "reasoningOutputTokens": 0
+  },
+  "items": [
+    "userMessage",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "low",
+  "model": "gpt-6.1-terra",
+  "start": 1797491211.9124734,
+  "elapsed": 9.92,
+  "prompt_sha256": "fc76325ae295a5bbfd82672ca51c3b153784ba0a8c942187b5d2195719b36136",
+  "note": "请复核第四条‘所有税后股息及财政结余’。模拟器只自动平分财政结余，不平分全部税后股息，不能表达请按规则处理。"
+}

@@ -1,0 +1,15 @@
+def purchase(old, software, staff):
+    # 设定极低的技术发票征费率(0.05)以鼓励企业进行低成本的技术转型，降低转型阻力
+    return 0.05 * (software * 0.61 + (1 - software) * 0.70) * (1 - staff)
+
+def employer(pay, invoice, software, hire):
+    # 通过高额新招补贴(0.15*C)对抗失业，同时对留用员工实施轻微税收以平衡财政
+    return (0.15 * 1623.25 if hire == 1 else -0.1 * pay)
+
+def person(old, pay, lost):
+    # 实施高额失业保障(0.6*C)与低额就业税收，利用财政补足机制维持消费水平并诱导复工
+    return (0.6 * 1623.25 if pay == 0 else (0.1 * 1623.25 if lost == 1 else -0.1 * pay))
+
+def owner(div):
+    # 对利润分红征收25%的重税，将资本盈余转化为公共财政结余，用于支持居民消费
+    return -0.25 * div

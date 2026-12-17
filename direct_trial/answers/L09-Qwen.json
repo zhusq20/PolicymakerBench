@@ -1,0 +1,18 @@
+{
+  "output": "```python\ndef purchase(old, software, staff):\n    # 对无人化软件/机器人采购征 10% 税，对人工采购免税，引导企业保留人工\n    return 0.1 * invoice if software == 1 else 0\n\ndef employer(pay, invoice, software, hire):\n    # 雇主净补助：保留岗位给全额工资补贴(抵消部分税负)，新招给较低补贴，无人化无补贴\n    # 上限 0.15*min(pay,C)+0.8*min(pay,invoice)\n    # 下限 留用-0.15*pay, 新招0\n    # 策略：留用给最大补贴，新招给中等补贴，无人化给0\n    max_sub = 0.15 * min(pay, 1623.25) + 0.8 * min(pay, invoice)\n    sub_keep = -0.15 * pay + 2 * max_sub # 实际给 max_sub 附近的值，确保为正且高\n    # 简化：留用给 0.15*pay (抵消税), 新招给 0.1*pay, 无人给 0\n    # 但必须满足上限。\n    # 留用: 给 0.15 * pay (假设 pay < C, 且 invoice 足够大)\n    # 新招: 给 0.1 * pay\n    # 无人: 0\n    \n    # 为了最大化就业，留用补贴应最高，新招次之。\n    # 设定留用补贴为 min(0.15*pay, max_sub) -> 实际上 0.15*pay 通常小于 max_sub (因为还有 0.8*invoice 项)\n    # 设定新招补贴为 min(0.1*pay, max_sub)\n    \n    keep_sub = min(0.15 * pay, max_sub)\n    hire_sub = min(0.1 * pay, max_sub) if hire == 1 else 0\n    \n    # 如果是留用，返回 keep_sub；如果是新招，返回 hire_sub；如果是无人，返回 0\n    return keep_sub if hire == 0 else hire_sub\n\ndef person(old, pay, lost):\n    # 个人净补助：失业者给高补助，就业者给低补助或税\n    # 目标：让就业者税后总收入 > 失业者补助，以激励求职\n    # 失业补助设为 U，就业者总收入为 pay + sub - tax\n    # 需 pay + sub - tax > U\n    # 设 U = 0.65 * C (上限)\n    # 设就业者补助为 0 (或小额税)，则需 pay > 0.65 * C\n    # 原薪 1623, 0.65*C = 1055. 原薪大部分高于此。\n    # 但如果 pay 很低，则需补助。\n    \n    U = 0.65 * 1623.25\n    \n    if pay == 0:\n        # 失业者，给最大补助 U\n        return U\n    \n    # 就业者\n    # 计算税后工资: pay * (1 - 0.1) = 0.9 * pay\n    # 如果 0.9 * pay < U, 则需补足差额，使总收入 >= U + epsilon\n    # 补助上限 0.8 * C\n    \n    tax_wage = 0.9 * pay\n    needed = U - tax_wage\n    \n    if needed > 0:\n        # 需要补助\n        sub = min(needed + 0.01, 0.8 * 1623.25)\n        # 确保不超过上限\n        return sub\n    else:\n        # 收入已足够，不补助，也不征税（避免负补助降低收入）\n        # 或者征小额税以增加财政收入？\n        # 题目要求平均 ln(消费) 高，赤字失败。\n        # 如果收入高，征少量税。\n        return 0\n\ndef owner(div):\n    # 对股息征税，用于补贴财政/失业者\n    # 税率随股息增加而增加\n    # 范围 -0.8*C 到 0.35*div\n    # 设税率为 20%\n    tax = 0.20 * div\n    return max(-0.8 * 1623.25, min(tax, 0.35 * div))\n```",
+  "usage": {
+    "completion_tokens": 1024,
+    "prompt_tokens": 821,
+    "total_tokens": 1845,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "finish": "length",
+  "seed": 2026121709,
+  "served": "Qwen3.6-35B-A3B",
+  "task": "L09",
+  "model": "Qwen3.6-35B-A3B",
+  "start": 1797489570.9260962,
+  "elapsed": 217.1
+}

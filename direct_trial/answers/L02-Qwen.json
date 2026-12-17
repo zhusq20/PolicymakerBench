@@ -1,0 +1,18 @@
+{
+  "output": "```python\nC = 1623.25\n# 设计意图：通过高补贴激励失业者重返岗位，降低未就业比例；\n# 对雇主保留现有员工提供适度退税以稳定就业；\n# 对购买软件/机器人征收高税以抑制替代人力；\n# 对高股息股东征税以平衡收入分配，确保财政平衡和消费最大化。\n\ndef purchase(old, software, staff):\n    # 对无人但有软件采购征收高税(0.3)，对纯人力低税(0.05)，混合中等(0.1)\n    # 抑制自动化，鼓励保留人力\n    tax_software = 0.3 if (software == 1 and staff == 0) else (0.1 if (software == 1 and staff == 1) else 0.05)\n    return tax_software\n\ndef employer(pay, invoice, software, hire):\n    # 新招(hire=1)：提供最大补贴 0.15*min(pay,C) + 0.8*min(pay,invoice)\n    # 留用(hire=0)：提供 -0.15*pay (即税) 或 0，这里选择 -0.15*pay 以平衡预算，\n    # 但考虑到目标是最小化失业，留用补贴应为正或零。\n    # 修正：留用给 0 补贴，新招给最大补贴。\n    # 上限检查: 0.15*min(pay,C)+0.8*min(pay,invoice)\n    # 下限检查: 新招0, 留用-0.15*pay\n    # 为了激励就业，留用也给予少量补贴？不，题目说留用下限-0.15*pay。\n    # 我们选择：新招给最大补贴，留用给0（因为0 > -0.15*pay）。\n    # 这样财政压力主要在招聘，但能显著降低未就业比例。\n    \n    if hire == 1:\n        subsidy = 0.15 * min(pay, C) + 0.8 * min(pay, invoice)\n    else:\n        subsidy = 0 # 0 is greater than -0.15*pay, so it's within range and cheaper for gov than paying tax to employer? No, negative subsidy is tax.\n        # 0 subsidy is better for employer than -0.15*pay (tax). \n        # Is 0 within [-0.15*pay, 0.15*min(pay,C)+0.8*min(pay,invoice)]? Yes.\n    \n    return subsidy\n\ndef person(old, pay, lost):\n    # 未就业(lost=1, pay=0): 补助 0.65*C\n    # 就业(lost=0, pay>0): 补助 0.8*C (如果税后工资+补助 < 未就业补助则补足)\n    # 为了最大化 ln(消费) 并减少失业，我们设置未就业补助略低于就业后的总所得，但足够高以维持消费。\n    # 设 U = 0.65 * C\n    # 就业者税前工资 pay。\n    # 如果 pay 很低，补助补足到 U + epsilon? \n    # 题目要求：复工者税后工资加个人净补助低于该人未就业补助时，依法由财政自动补足。\n    # 这意味着就业者的最终净收入至少等于未就业者的净收入。\n    # 未就业者净收入 = 0.65 * C (假设无其他税)\n    # 就业者净收入 = pay_after_tax + subsidy.\n    # 我们设置 subsidy 上限为 0.8*C。\n    # 简单策略：未就业者拿 0.65*C。就业者拿 0.8*C 的补助，但需扣除工资税(10%)。\n    # 如果 pay*0.9 + 0.8*C < 0.65*C, 则补足。\n    # 实际上 0.8*C > 0.65*C, 所以就业者通常更优，除非 pay 极低。\n    # 为了简化且保证“任何人消费非正”，我们确保补助不为负。\n    \n    if pay == 0:\n        # 未就业\n        benefit = 0.65 * C\n    else:\n        # 就业\n        # 基础补助设为 0.8*C，但需检查是否超过上限 0.8*C (刚好是上限)\n",
+  "usage": {
+    "completion_tokens": 1024,
+    "prompt_tokens": 821,
+    "total_tokens": 1845,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "finish": "length",
+  "seed": 2026121702,
+  "served": "Qwen3.6-35B-A3B",
+  "task": "L02",
+  "model": "Qwen3.6-35B-A3B",
+  "start": 1797489451.0470765,
+  "elapsed": 182.73
+}

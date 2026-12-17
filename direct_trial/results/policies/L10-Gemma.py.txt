@@ -1,0 +1,10 @@
+# 策略：通过高额技术补贴鼓励企业保留人工并引入软件，通过高额失业补助维持消费，通过股息税平抑分配，确保财政平衡。
+C = 1623.25
+def purchase(old, software, staff):
+    return 0.12 * (software + (1 - staff))
+def employer(pay, invoice, software, hire):
+    return (0.12 * min(pay, invoice) + 0.15 * pay) if (software == 1 and hire == 1) else (0.08 * min(pay, invoice) if (software == 1 or hire == 1) else 0)
+def person(old, pay, lost):
+    return (0.55 * C) if (pay == 0 and lost == 1) else (0.15 * C if pay > 0 else 0)
+def owner(div):
+    return -0.15 * div

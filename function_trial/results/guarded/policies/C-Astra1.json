@@ -1,0 +1,17 @@
+{
+  "family": "Astra1",
+  "mode": "guarded",
+  "params": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0,
+    "d": 0.9777274914272999,
+    "e": 0.4866771913442884,
+    "f": 1.0,
+    "g": 1.0,
+    "h": 0.4516412061285631,
+    "i": 0.026393952303558565,
+    "j": 0.4999999110099899
+  },
+  "code": "def purchase(old, software, staff):\n    rate = a if software == 1 else b\n    return 0 if staff == 1 else 0.5 * rate\n\ndef employer(pay, invoice, software, hire):\n    base = 0.15 * c * min(pay, C)\n    rate = d if software == 1 else e\n    assist = 0.8 * rate * min(pay, invoice)\n    return -0.15 * pay if hire == 1 else base + assist\n\ndef person(old, pay, lost):\n    tilt = (2 * j - 1) * (min(old, 2 * C) - C)\n    benefit = min(0.65 * C, max(0, 0.65 * f * C + 0.4 * tilt))\n    retained = max(-0.35 * pay, 0.8 * g * C - 0.9 * pay)\n    reward = 0.8 * h * C + (1.2 * i - 0.6) * pay\n    hired = min(0.8 * C, max(-0.35 * pay, reward))\n    employed = hired if lost == 1 else retained\n    return benefit if pay == 0 else employed\n\ndef owner(div):\n    return 0.35 * div"
+}

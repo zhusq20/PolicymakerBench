@@ -1,0 +1,23 @@
+{
+  "output": "{\"sw0\":\"0.4\",\"robot0\":\"0.45\",\"sw1\":\"0\",\"robot1\":\"0\",\"keep\":\"min(max(0,pay-C),0.15*min(pay,C)+0.8*min(pay,invoice))-0.15*pay\",\"hire\":\"0\",\"stay\":\"0.8*C-0.35*pay\",\"out\":\"0.65*C\",\"back\":\"0.8*C-0.35*pay\",\"owner\":\"0.35*div\"}",
+  "usage": {
+    "totalTokens": 5837,
+    "inputTokens": 5730,
+    "cachedInputTokens": 3200,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 107,
+    "reasoningOutputTokens": 0
+  },
+  "items": [
+    "userMessage",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "low",
+  "model": "gpt-6.1-terra",
+  "start": 1797490945.0886903,
+  "elapsed": 11.61,
+  "prompt_sha256": "3da7df4c29e9adc843eace27ffd180379e4183018628f4e57931007b3e9dfd96",
+  "note": "第五条是重复法定预算、消费合规条件，评分端负责判定，无需另写。原岗留用时原工资等于留用工资，原案补助差额按该工资超过C的部分计算，不要遗漏其单独上限。"
+}

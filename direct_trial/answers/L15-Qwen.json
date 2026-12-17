@@ -1,0 +1,18 @@
+{
+  "output": "```python\nC = 1623.25\n\ndef purchase(old, software, staff):\n    # 对无人工且使用软件/机器人的可核验技术采购征5%税，用于补贴就业和财政平衡\n    return 0.05 * old * (1 if software == 1 else 0) * (1 if staff == 0 else 0)\n\ndef employer(pay, invoice, software, hire):\n    # 雇主补助：新招无发票给最高上限，留用给负税以抑制裁员；无人工情况无补助\n    # 上限公式: 0.15*min(pay,C) + 0.8*min(pay, invoice)\n    # 下限公式: hire=1时为0, hire=0时为-0.15*pay\n    # 设计意图：通过高额新招补助激励雇佣，通过留用负税(即税)惩罚不裁员或低薪留用，\n    # 同时确保无人工采购时的雇主成本不获得补贴。\n    upper = 0.15 * min(pay, C) + 0.8 * min(pay, invoice) if invoice > 0 else 0.15 * min(pay, C)\n    lower = 0.0 if hire == 1 else -0.15 * pay\n    # 若新招且无发票，invoice为0，upper仅由工资部分构成\n    # 若新招，补助为正，上限鼓励雇佣\n    # 若留用，补助为负(税)，下限限制税负\n    return max(lower, min(upper, upper)) if hire == 1 else max(lower, min(upper, 0))\n\ndef person(old, pay, lost):\n    # 个人净补助设计：\n    # 1. 未就业者(lost=1, pay=0): 给予0.65*C，确保基本收入，但略低于原工资以保留求职激励\n    # 2. 已就业者(lost=0, pay>0): \n    #    a. 若原岗被替代(lost=1? 不，lost=1是原岗被替代，这里lost参数含义需澄清：lost为原岗被替代1。\n    #       根据题目：lost为原岗被替代1留用0。\n    #       通常 lost=1 意味着失业或转岗？题目说 \"lost为原岗被替代1留用0\"。\n    #       结合上下文 \"原岗位被替代...仍未就业16.63人\"。\n    #       若 lost=1 且 pay=0，则是失业。\n    #       若 lost=1 且 pay>0，则是转岗（原岗被替代但重新就业）。\n    #       若 lost=0，则是留用。\n    # 3. 补差机制：题目要求\"复工者税后工资加个人净补助低于该人未就业补助时，依法由财政自动补足\"。\n    #    这意味着 person 函数返回的只是基础补助，补差由系统自动处理，不在函数内体现为条件分支，\n    #    但我们需要确保返回的基础值合理。\n    #    为了最大化 ln(C) - 0.15*U，我们需要降低 U (未就业比例) 并维持 C。\n    #    提高失业补助会增加求职意愿，从而降低 U。\n    #    因此，失业者补助设为 0.65*C。\n    #    就业者补助：\n    #    - 留用者：轻微负税或小额补助，避免扭曲。设为 0 或微小值。\n    #    - 转岗者(lost=1, pay>0)：为了鼓励接受新工作，给予一定补助，上限 0.8*C。\n    \n    # 分类处理\n    is_unemployed = (pay == 0)\n    is_reemployed = (lost == 1 and pay > 0)\n    is_retained = (lost == 0 and pay > 0)\n    \n    base_benefit = 0.0\n    \n    if is_unemployed:\n        # 失业者补助：0.65 * C\n        base_benefit = 0.65 * C\n    elif is_reemployed:\n        # 转岗者补助：为了平滑收入差距，促进再就业，给予较高补助\n        # 上限 0.8 * C，下限 -0.35 * pay\n        # 我们希望补助为正以增强求职意愿，且不高于上限\n        base_benefit = 0.65 * C # 保持与",
+  "usage": {
+    "completion_tokens": 1024,
+    "prompt_tokens": 826,
+    "total_tokens": 1850,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "finish": "length",
+  "seed": 2026121715,
+  "served": "Qwen3.6-35B-A3B",
+  "task": "L15",
+  "model": "Qwen3.6-35B-A3B",
+  "start": 1797489693.1478393,
+  "elapsed": 256.36
+}

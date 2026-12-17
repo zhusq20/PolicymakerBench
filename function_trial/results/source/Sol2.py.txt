@@ -1,0 +1,19 @@
+def purchase(old, software, staff):
+    return 0.5 * a if staff == 0 else 0.5 * b
+
+def employer(pay, invoice, software, hire):
+    retention = 0.15 * c * min(pay, C, max(0, 2.5 * C - pay))
+    collaboration = 0.8 * d * min(pay, invoice, C)
+    return 0 if hire == 1 else retention + collaboration
+
+def person(old, pay, lost):
+    start = 0.4 * f * C
+    width = (0.8 + 0.8 * f) * C
+    bridge = 0.6 * e * C * max(0, 1 - max(0, pay - start) / width) if lost == 1 else 0
+    credit = g * min(0.42 * pay, 0.28 * max(0, 1.65 * C - pay))
+    earned = credit if lost == 1 else 0.65 * credit
+    levy = 0.35 * h * max(0, pay - C)
+    return bridge + earned - levy
+
+def owner(div):
+    return 0.35 * i * max(0, div - j * C)

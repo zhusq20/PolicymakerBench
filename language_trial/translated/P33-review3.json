@@ -1,0 +1,24 @@
+{
+  "output": "{\"sw0\":\"0.4\",\"robot0\":\"0.4\",\"sw1\":\"0.15\",\"robot1\":\"0.15\",\"keep\":\"0.15*pay\",\"hire\":\"0.15*min(pay,C)\",\"stay\":\"min(max(-0.25*pay,0.65*C-0.9*pay),0.8*C-0.9*pay)\",\"out\":\"0.65*C\",\"back\":\"min(max(-0.25*pay,0.65*C-0.9*pay),0.8*C-0.9*pay)\",\"owner\":\"0.35*div-max(0,0.8*C-0.55*div)\"}",
+  "usage": {
+    "totalTokens": 6151,
+    "inputTokens": 5835,
+    "cachedInputTokens": 5504,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 316,
+    "reasoningOutputTokens": 164
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "effort": "low",
+  "model": "gpt-6.1-terra",
+  "start": 1797491270.0186906,
+  "elapsed": 14.43,
+  "prompt_sha256": "ba9b83d7b6a1fd04d314e81eb9c46c3afbc973d4a8953a4ed2c99bfd1e26b186",
+  "note": "请按澄清明确的总额上限、原案下限及附加税计算，所有政策法定截断由引擎统一执行，超出法定边界不导致无法表达。留任者与复工者均要适用。内置利润税和额外股息税都要计入税后水平。"
+}

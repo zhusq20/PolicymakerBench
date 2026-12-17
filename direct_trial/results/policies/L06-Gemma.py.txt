@@ -1,0 +1,15 @@
+def purchase(old, software, staff):
+    # 通过维持极低的技术发票征费率来鼓励企业进行软件与机器人升级，从而降低长期生产成本并扩大利润池
+    return 0.05 if software == 1 or staff == 1 else 0.0
+
+def employer(pay, invoice, software, hire):
+    # 核心政策：对新招人员提供高额补助以对冲失业风险，对留用人员提供适度补贴以维持就业稳定性
+    return (0.15 * 1623.25 + 0.8 * min(pay, invoice)) if hire == 1 else (0.05 * pay)
+
+def person(old, pay, lost):
+    # 建立“失业保障底线”：确保未就业者的补助足以覆盖基本消费，并对转型成功的复工者提供过渡期税收减免
+    return (0.6 * 1623.25) if pay == 0 else (0.1 * old)
+
+def owner(div):
+    # 实施高额利润税（30%）并将其转化为全民股息，通过降低股息税率（负值）鼓励利润回流至个人消费
+    return -0.2 * div

@@ -1,0 +1,17 @@
+{
+  "family": "Sol2",
+  "mode": "no_employer_tax",
+  "params": {
+    "a": 0.05285769180044762,
+    "b": 0.5849353883028032,
+    "c": 1.0,
+    "d": 0.7937502313592848,
+    "e": 0.6880819313034832,
+    "f": 1.0,
+    "g": 1.0,
+    "h": 1.0,
+    "i": 0.8979903151281882,
+    "j": 0.18003553177300113
+  },
+  "code": "def purchase(old, software, staff):\n    return 0.5 * a if staff == 0 else 0.5 * b\n\ndef employer(pay, invoice, software, hire):\n    retention = 0.15 * c * min(pay, C, max(0, 2.5 * C - pay))\n    collaboration = 0.8 * d * min(pay, invoice, C)\n    return 0 if hire == 1 else retention + collaboration\n\ndef person(old, pay, lost):\n    start = 0.4 * f * C\n    width = (0.8 + 0.8 * f) * C\n    bridge = 0.6 * e * C * max(0, 1 - max(0, pay - start) / width) if lost == 1 else 0\n    credit = g * min(0.42 * pay, 0.28 * max(0, 1.65 * C - pay))\n    earned = credit if lost == 1 else 0.65 * credit\n    levy = 0.35 * h * max(0, pay - C)\n    return bridge + earned - levy\n\ndef owner(div):\n    return 0.35 * i * max(0, div - j * C)\n"
+}

@@ -1,0 +1,24 @@
+{
+  "output": "{\"name\":\"双轨技术调节与转岗增收制\",\"why\":\"对无人采购分类征费，对保留用工及人机协作给予差异化抵免。股息和工资税筹资，以低薪保底、失业保障和转岗奖励兼顾消费均等与求职激励，结余全民共享。风险是发票漏征、过度保岗及岗位容量不足削弱奖励效果。\",\"params\":{\"a\":\"无人用工软件采购征费强度\",\"b\":\"无人用工机器人采购征费强度\",\"c\":\"留用岗位基础工资抵免强度\",\"d\":\"软件辅助用工净抵免调节系数\",\"e\":\"机器人辅助用工净抵免调节系数\",\"f\":\"未就业居民保障水平\",\"g\":\"再就业基础奖励强度\",\"h\":\"再就业奖励随现工资退出速度\",\"i\":\"再就业奖励与原工资挂钩强度\",\"j\":\"留用低薪居民税后工资保底水平\"},\"code\":\"def purchase(old, software, staff):\\n    rate = a if software == 1 else b\\n    return 0 if staff == 1 else 0.5 * rate\\n\\ndef employer(pay, invoice, software, hire):\\n    base = 0.15 * c * min(pay, C)\\n    k = d if software == 1 else e\\n    credit = 0.8 * max(0, 2 * k - 1) * min(pay, invoice)\\n    charge = max(0, 1 - 2 * k) * (base + 0.15 * pay)\\n    retained = base + credit - charge if invoice > 0 else base\\n    return -0.15 * pay if hire == 1 else retained\\n\\ndef person(old, pay, lost):\\n    tax = 0.35 * pay\\n    floor = max(0, 0.8 * j * C - 0.55 * pay)\\n    reward = max(0, 1.1 * g * C + 0.55 * i * min(old, 2 * C) - 1.1 * h * pay)\\n    working = reward - tax if lost == 1 else floor - tax\\n    return 0.65 * f * C if pay == 0 else min(0.8 * C, working)\\n\\ndef owner(div):\\n    return 0.35 * div\"}",
+  "usage": {
+    "totalTokens": 6604,
+    "inputTokens": 5504,
+    "cachedInputTokens": 3456,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 1100,
+    "reasoningOutputTokens": 560
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "model": "gpt-6.3-astra",
+  "start": 1797488632.932502,
+  "elapsed": 54.32
+}

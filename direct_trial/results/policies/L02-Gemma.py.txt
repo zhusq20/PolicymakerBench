@@ -1,0 +1,14 @@
+# 核心策略：通过高额技术抵减降低自动化成本，通过高额就业补贴诱导复工，并利用利润税差额通过股息补贴转移财富，确保赤字为零的同时最大化居民消费。
+C = 1623.25
+def purchase(old, software, staff):
+    # 对软件和机器人采购征收 35% 的技术税，用于补充财政
+    return 0.35 * (software + staff)
+def employer(pay, invoice, software, hire):
+    # 极高额的就业补贴：新招募者获得最大化补助，留用者获得基础补贴，通过技术发票抵扣
+    return (0.15 * min(pay, C) + 0.8 * min(pay, invoice)) if hire == 1 else (0.05 * pay)
+def person(old, pay, lost):
+    # 针对失业者提供高额基本收入（0.6C），针对复工者提供生活保障（0.2C），对在职者微征工资税
+    return (0.65 * C) if pay == 0 else (0.2 * C - 0.1 * pay)
+def owner(div):
+    # 对高额股息征收 25% 的税，并将税收用于补贴低收入者，实现二次分配
+    return -0.25 * div
