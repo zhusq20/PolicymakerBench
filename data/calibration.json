@@ -1,0 +1,866 @@
+{
+  "groups": [
+    "professional",
+    "service",
+    "sales_office",
+    "trades",
+    "production_transport"
+  ],
+  "cells": [
+    {
+      "origin": 0,
+      "age": "20-54",
+      "wage_n": 3016,
+      "population": 49611050.30959991,
+      "wages": [
+        667.3229372240459,
+        1144.8034040795076,
+        1558.468063964121,
+        2182.7040687509334,
+        5276.833420268909
+      ],
+      "loss_n": 957,
+      "wage_pair_n": 647,
+      "employment": 0.8034813455747934,
+      "flows": [
+        {
+          "destination": 0,
+          "share": 0.16754650819036263,
+          "earnings_ratio": 0.5090826968386896
+        },
+        {
+          "destination": 0,
+          "share": 0.08752248993901804,
+          "earnings_ratio": 0.9026681224170832
+        },
+        {
+          "destination": 0,
+          "share": 0.500580862917902,
+          "earnings_ratio": 1.3325376702348988
+        },
+        {
+          "destination": 1,
+          "share": 0.02444427552047889,
+          "earnings_ratio": 0.48394936222427803
+        },
+        {
+          "destination": 1,
+          "share": 0.008859759392047988,
+          "earnings_ratio": 0.8536728825194638
+        },
+        {
+          "destination": 1,
+          "share": 0.030507419101698494,
+          "earnings_ratio": 1.6707389530202348
+        },
+        {
+          "destination": 2,
+          "share": 0.04999068074291588,
+          "earnings_ratio": 0.5135787609946881
+        },
+        {
+          "destination": 2,
+          "share": 0.021544074772291658,
+          "earnings_ratio": 0.8735398376670285
+        },
+        {
+          "destination": 2,
+          "share": 0.06226153021294209,
+          "earnings_ratio": 1.4205089713212131
+        },
+        {
+          "destination": 3,
+          "share": 0.006385632137839149,
+          "earnings_ratio": 0.5613150617159074
+        },
+        {
+          "destination": 3,
+          "share": 0.0013574921391114102,
+          "earnings_ratio": 0.8235294117647057
+        },
+        {
+          "destination": 3,
+          "share": 0.015631287866537048,
+          "earnings_ratio": 1.5338191402069674
+        },
+        {
+          "destination": 4,
+          "share": 0.01009493577793978,
+          "earnings_ratio": 0.5123579548672128
+        },
+        {
+          "destination": 4,
+          "share": 0.0005083044616822225,
+          "earnings_ratio": 0.9013687685483007
+        },
+        {
+          "destination": 4,
+          "share": 0.01276474682723411,
+          "earnings_ratio": 1.5609745659302567
+        }
+      ]
+    },
+    {
+      "origin": 0,
+      "age": "55+",
+      "wage_n": 1027,
+      "population": 13391938.464899994,
+      "wages": [
+        543.7334540577558,
+        1120.1523108209722,
+        1705.0263358420746,
+        2374.5327844519347,
+        5441.4990484482505
+      ],
+      "loss_n": 441,
+      "wage_pair_n": 207,
+      "employment": 0.5738964083030789,
+      "flows": [
+        {
+          "destination": 0,
+          "share": 0.2152239772208373,
+          "earnings_ratio": 0.4882596495588811
+        },
+        {
+          "destination": 0,
+          "share": 0.14899052935881535,
+          "earnings_ratio": 0.9046070113042635
+        },
+        {
+          "destination": 0,
+          "share": 0.40141306133633875,
+          "earnings_ratio": 1.2431458137855098
+        },
+        {
+          "destination": 1,
+          "share": 0.03345368310668741,
+          "earnings_ratio": 0.466662175643971
+        },
+        {
+          "destination": 1,
+          "share": 0.007218885400539899,
+          "earnings_ratio": 0.8626362259749826
+        },
+        {
+          "destination": 2,
+          "share": 0.07970068218378767,
+          "earnings_ratio": 0.3953824472056065
+        },
+        {
+          "destination": 2,
+          "share": 0.024635013468984623,
+          "earnings_ratio": 0.841705644590596
+        },
+        {
+          "destination": 2,
+          "share": 0.030324988038464284,
+          "earnings_ratio": 1.670630630828604
+        },
+        {
+          "destination": 3,
+          "share": 0.005662188746003672,
+          "earnings_ratio": 0.4
+        },
+        {
+          "destination": 3,
+          "share": 0.011413495179142646,
+          "earnings_ratio": 0.9638842120027404
+        },
+        {
+          "destination": 3,
+          "share": 0.0009363172221885846,
+          "earnings_ratio": 1.0833209202811218
+        },
+        {
+          "destination": 4,
+          "share": 0.017454716612217896,
+          "earnings_ratio": 0.33948640445750966
+        },
+        {
+          "destination": 4,
+          "share": 0.00677790265867139,
+          "earnings_ratio": 0.8914244963451595
+        },
+        {
+          "destination": 4,
+          "share": 0.016794559467320815,
+          "earnings_ratio": 1.1479404890661153
+        }
+      ]
+    },
+    {
+      "origin": 1,
+      "age": "20-54",
+      "wage_n": 998,
+      "population": 17251346.74129998,
+      "wages": [
+        288.8885278953963,
+        535.9931259776536,
+        722.6339034854137,
+        910.8853033779573,
+        1911.5088491783565
+      ],
+      "loss_n": 435,
+      "wage_pair_n": 237,
+      "employment": 0.7240220212341408,
+      "flows": [
+        {
+          "destination": 0,
+          "share": 0.012289358993681236,
+          "earnings_ratio": 0.5499076083022093
+        },
+        {
+          "destination": 0,
+          "share": 0.007209898675452099,
+          "earnings_ratio": 0.9109311740890689
+        },
+        {
+          "destination": 0,
+          "share": 0.11998842042032944,
+          "earnings_ratio": 1.6425369406436587
+        },
+        {
+          "destination": 1,
+          "share": 0.12569188928862302,
+          "earnings_ratio": 0.5837441046415557
+        },
+        {
+          "destination": 1,
+          "share": 0.042162598981022335,
+          "earnings_ratio": 0.8787753031026966
+        },
+        {
+          "destination": 1,
+          "share": 0.3470993770480022,
+          "earnings_ratio": 1.4141664558775662
+        },
+        {
+          "destination": 2,
+          "share": 0.06358265853157437,
+          "earnings_ratio": 0.4430901915458026
+        },
+        {
+          "destination": 2,
+          "share": 0.012505103398806984,
+          "earnings_ratio": 0.8594471049947553
+        },
+        {
+          "destination": 2,
+          "share": 0.10391453582607171,
+          "earnings_ratio": 1.4783799358186323
+        },
+        {
+          "destination": 3,
+          "share": 0.01095222253666296,
+          "earnings_ratio": 0.2649407459456066
+        },
+        {
+          "destination": 3,
+          "share": 0.043260020951424345,
+          "earnings_ratio": 1.5444902446153908
+        },
+        {
+          "destination": 4,
+          "share": 0.021715391666541684,
+          "earnings_ratio": 0.7035691922273788
+        },
+        {
+          "destination": 4,
+          "share": 0.009975747297143452,
+          "earnings_ratio": 0.883553593062222
+        },
+        {
+          "destination": 4,
+          "share": 0.0796527763846643,
+          "earnings_ratio": 1.616884612156662
+        }
+      ]
+    },
+    {
+      "origin": 1,
+      "age": "55+",
+      "wage_n": 359,
+      "population": 4790042.702400002,
+      "wages": [
+        242.05905683251183,
+        487.0351064473218,
+        673.750127205129,
+        883.2204961709992,
+        1795.4413238882394
+      ],
+      "loss_n": 106,
+      "wage_pair_n": 51,
+      "employment": 0.5869599272092408,
+      "flows": [
+        {
+          "destination": 0,
+          "share": 0.02403698728527624,
+          "earnings_ratio": 1.0
+        },
+        {
+          "destination": 1,
+          "share": 0.24125664312266012,
+          "earnings_ratio": 0.568384492809297
+        },
+        {
+          "destination": 1,
+          "share": 0.1632375513043404,
+          "earnings_ratio": 0.9077315374821076
+        },
+        {
+          "destination": 1,
+          "share": 0.21836467419022554,
+          "earnings_ratio": 1.3651489052603694
+        },
+        {
+          "destination": 2,
+          "share": 0.10504256201010655,
+          "earnings_ratio": 0.4928198205027461
+        },
+        {
+          "destination": 2,
+          "share": 0.0711101002413215,
+          "earnings_ratio": 1.3662387867105665
+        },
+        {
+          "destination": 3,
+          "share": 0.01530721419464506,
+          "earnings_ratio": 0.5555555555555556
+        },
+        {
+          "destination": 3,
+          "share": 0.004564353515181415,
+          "earnings_ratio": 0.8645
+        },
+        {
+          "destination": 4,
+          "share": 0.0038924757908755494,
+          "earnings_ratio": 0.25
+        },
+        {
+          "destination": 4,
+          "share": 0.03473084580978983,
+          "earnings_ratio": 0.9333333333333333
+        },
+        {
+          "destination": 4,
+          "share": 0.11845659253557768,
+          "earnings_ratio": 1.4136077914948737
+        }
+      ]
+    },
+    {
+      "origin": 2,
+      "age": "20-54",
+      "wage_n": 1180,
+      "population": 19143071.4615,
+      "wages": [
+        394.2498413325476,
+        700.9162139353274,
+        906.384108913127,
+        1242.5232496621638,
+        3717.554692895683
+      ],
+      "loss_n": 638,
+      "wage_pair_n": 355,
+      "employment": 0.7229691255062878,
+      "flows": [
+        {
+          "destination": 0,
+          "share": 0.02961084953650729,
+          "earnings_ratio": 0.5337649377602671
+        },
+        {
+          "destination": 0,
+          "share": 0.03747905451477276,
+          "earnings_ratio": 0.8972277699830905
+        },
+        {
+          "destination": 0,
+          "share": 0.1298252239716758,
+          "earnings_ratio": 1.4613935975041592
+        },
+        {
+          "destination": 1,
+          "share": 0.05735461212788784,
+          "earnings_ratio": 0.4570203668980746
+        },
+        {
+          "destination": 1,
+          "share": 0.006913066109008557,
+          "earnings_ratio": 0.8564800969173226
+        },
+        {
+          "destination": 1,
+          "share": 0.08318623669575066,
+          "earnings_ratio": 1.4915902211912502
+        },
+        {
+          "destination": 2,
+          "share": 0.12413026050579015,
+          "earnings_ratio": 0.5564795234534884
+        },
+        {
+          "destination": 2,
+          "share": 0.09875217625524901,
+          "earnings_ratio": 0.910239551326711
+        },
+        {
+          "destination": 2,
+          "share": 0.31321586783544175,
+          "earnings_ratio": 1.3514286169241434
+        },
+        {
+          "destination": 3,
+          "share": 0.011102306151144515,
+          "earnings_ratio": 0.6622154318171046
+        },
+        {
+          "destination": 3,
+          "share": 0.026525153724710884,
+          "earnings_ratio": 1.7949730576669145
+        },
+        {
+          "destination": 4,
+          "share": 0.016864807114781367,
+          "earnings_ratio": 0.34391933113316286
+        },
+        {
+          "destination": 4,
+          "share": 0.014639789534558835,
+          "earnings_ratio": 0.9641202258073462
+        },
+        {
+          "destination": 4,
+          "share": 0.05040059592272099,
+          "earnings_ratio": 1.4829320257224212
+        }
+      ]
+    },
+    {
+      "origin": 2,
+      "age": "55+",
+      "wage_n": 474,
+      "population": 6291081.6657,
+      "wages": [
+        333.37207763250996,
+        703.9380851661609,
+        975.4309749680551,
+        1355.75115900432,
+        3367.4266211836193
+      ],
+      "loss_n": 259,
+      "wage_pair_n": 92,
+      "employment": 0.5113957531680343,
+      "flows": [
+        {
+          "destination": 0,
+          "share": 0.039409196490825825,
+          "earnings_ratio": 0.32912911746068
+        },
+        {
+          "destination": 0,
+          "share": 0.028176095306622358,
+          "earnings_ratio": 0.9553946514359766
+        },
+        {
+          "destination": 0,
+          "share": 0.15075418313408046,
+          "earnings_ratio": 1.3964916330823038
+        },
+        {
+          "destination": 1,
+          "share": 0.048224532724682016,
+          "earnings_ratio": 0.6504901373222388
+        },
+        {
+          "destination": 1,
+          "share": 0.021536041044816705,
+          "earnings_ratio": 1.75049025914527
+        },
+        {
+          "destination": 2,
+          "share": 0.3543237763155711,
+          "earnings_ratio": 0.5502676658504932
+        },
+        {
+          "destination": 2,
+          "share": 0.07954405811355254,
+          "earnings_ratio": 0.9152076563314742
+        },
+        {
+          "destination": 2,
+          "share": 0.1845131628373871,
+          "earnings_ratio": 1.2905096093981057
+        },
+        {
+          "destination": 3,
+          "share": 0.004232471469690649,
+          "earnings_ratio": 0.25
+        },
+        {
+          "destination": 3,
+          "share": 0.0028995535193810248,
+          "earnings_ratio": 1.7
+        },
+        {
+          "destination": 4,
+          "share": 0.010283093256026409,
+          "earnings_ratio": 0.4753167780414802
+        },
+        {
+          "destination": 4,
+          "share": 0.03241149875738832,
+          "earnings_ratio": 0.8643896322827727
+        },
+        {
+          "destination": 4,
+          "share": 0.043692337029975464,
+          "earnings_ratio": 1.8681088141548308
+        }
+      ]
+    },
+    {
+      "origin": 3,
+      "age": "20-54",
+      "wage_n": 545,
+      "population": 8803368.6699,
+      "wages": [
+        541.4507027332236,
+        808.5483966916332,
+        1044.1680835999132,
+        1356.000141854289,
+        2640.0157153202745
+      ],
+      "loss_n": 363,
+      "wage_pair_n": 212,
+      "employment": 0.717431079159318,
+      "flows": [
+        {
+          "destination": 0,
+          "share": 0.04082912689478668,
+          "earnings_ratio": 0.49194006379876387
+        },
+        {
+          "destination": 0,
+          "share": 0.005940556585300036,
+          "earnings_ratio": 0.8583835485413678
+        },
+        {
+          "destination": 0,
+          "share": 0.042176231540295754,
+          "earnings_ratio": 1.3752640051382476
+        },
+        {
+          "destination": 1,
+          "share": 0.05210318219276305,
+          "earnings_ratio": 0.47221250040624396
+        },
+        {
+          "destination": 1,
+          "share": 0.009614015109583839,
+          "earnings_ratio": 0.91465382014824
+        },
+        {
+          "destination": 1,
+          "share": 0.017773318982475066,
+          "earnings_ratio": 1.2255877880928436
+        },
+        {
+          "destination": 2,
+          "share": 0.03696055053571482,
+          "earnings_ratio": 0.3705816811464499
+        },
+        {
+          "destination": 2,
+          "share": 0.011913978570885648,
+          "earnings_ratio": 1.18214614594462
+        },
+        {
+          "destination": 3,
+          "share": 0.1460369857185806,
+          "earnings_ratio": 0.5277352129309201
+        },
+        {
+          "destination": 3,
+          "share": 0.05396819574210848,
+          "earnings_ratio": 0.890611905437076
+        },
+        {
+          "destination": 3,
+          "share": 0.4346729704476714,
+          "earnings_ratio": 1.2994331102869858
+        },
+        {
+          "destination": 4,
+          "share": 0.051370497575723005,
+          "earnings_ratio": 0.504110779871515
+        },
+        {
+          "destination": 4,
+          "share": 0.03745138936848023,
+          "earnings_ratio": 0.9334110967822034
+        },
+        {
+          "destination": 4,
+          "share": 0.05918900073563179,
+          "earnings_ratio": 1.482786087904016
+        }
+      ]
+    },
+    {
+      "origin": 3,
+      "age": "55+",
+      "wage_n": 175,
+      "population": 2266420.8248,
+      "wages": [
+        480.6215994218658,
+        879.3736246076344,
+        1205.748653001435,
+        1674.546710275621,
+        2679.6061640149805
+      ],
+      "loss_n": 99,
+      "wage_pair_n": 41,
+      "employment": 0.5933187562866346,
+      "flows": [
+        {
+          "destination": 0,
+          "share": 0.02902049449152296,
+          "earnings_ratio": 0.7391320075603426
+        },
+        {
+          "destination": 1,
+          "share": 0.03728346346608439,
+          "earnings_ratio": 0.5285412262156448
+        },
+        {
+          "destination": 1,
+          "share": 0.03249779387262948,
+          "earnings_ratio": 0.8333333333333334
+        },
+        {
+          "destination": 1,
+          "share": 0.012010140812866766,
+          "earnings_ratio": 1.515057227633965
+        },
+        {
+          "destination": 2,
+          "share": 0.026747831590799825,
+          "earnings_ratio": 0.8216216216216217
+        },
+        {
+          "destination": 2,
+          "share": 0.029810331148242296,
+          "earnings_ratio": 1.0769230769230769
+        },
+        {
+          "destination": 3,
+          "share": 0.06893452940050755,
+          "earnings_ratio": 0.4980645431450971
+        },
+        {
+          "destination": 3,
+          "share": 0.12930876200575322,
+          "earnings_ratio": 0.896025819992795
+        },
+        {
+          "destination": 3,
+          "share": 0.3149939650343213,
+          "earnings_ratio": 1.2544480054164127
+        },
+        {
+          "destination": 4,
+          "share": 0.13431172442450404,
+          "earnings_ratio": 0.5670237683044327
+        },
+        {
+          "destination": 4,
+          "share": 0.06636787830874996,
+          "earnings_ratio": 0.9067135714272484
+        },
+        {
+          "destination": 4,
+          "share": 0.11871308544401823,
+          "earnings_ratio": 1.3378166413489183
+        }
+      ]
+    },
+    {
+      "origin": 4,
+      "age": "20-54",
+      "wage_n": 796,
+      "population": 13992998.416000009,
+      "wages": [
+        451.33476391955054,
+        709.4996872824631,
+        902.9886473872666,
+        1163.3443400436968,
+        2568.6900645009887
+      ],
+      "loss_n": 432,
+      "wage_pair_n": 233,
+      "employment": 0.6827402524065518,
+      "flows": [
+        {
+          "destination": 0,
+          "share": 0.025088245390397248,
+          "earnings_ratio": 0.6441555292415994
+        },
+        {
+          "destination": 0,
+          "share": 0.02140876585821105,
+          "earnings_ratio": 0.9018235002494602
+        },
+        {
+          "destination": 0,
+          "share": 0.04618559972627721,
+          "earnings_ratio": 1.568267441034967
+        },
+        {
+          "destination": 1,
+          "share": 0.028961289442260937,
+          "earnings_ratio": 0.3438031180683782
+        },
+        {
+          "destination": 1,
+          "share": 0.012208502784019205,
+          "earnings_ratio": 0.9096670615447289
+        },
+        {
+          "destination": 1,
+          "share": 0.04766003738821996,
+          "earnings_ratio": 1.452416508830245
+        },
+        {
+          "destination": 2,
+          "share": 0.026302483035692225,
+          "earnings_ratio": 0.6165585759067373
+        },
+        {
+          "destination": 2,
+          "share": 0.020360704290048978,
+          "earnings_ratio": 0.8842525998220335
+        },
+        {
+          "destination": 2,
+          "share": 0.0789060653452027,
+          "earnings_ratio": 1.5298826177983078
+        },
+        {
+          "destination": 3,
+          "share": 0.023640218848572266,
+          "earnings_ratio": 0.6143141518121598
+        },
+        {
+          "destination": 3,
+          "share": 0.021398028439929703,
+          "earnings_ratio": 0.8795593802640879
+        },
+        {
+          "destination": 3,
+          "share": 0.10110891399889305,
+          "earnings_ratio": 1.2758435677361675
+        },
+        {
+          "destination": 4,
+          "share": 0.09359344407676796,
+          "earnings_ratio": 0.5847981565354946
+        },
+        {
+          "destination": 4,
+          "share": 0.07596732380325684,
+          "earnings_ratio": 0.8899271171828929
+        },
+        {
+          "destination": 4,
+          "share": 0.37721037757225157,
+          "earnings_ratio": 1.3610806102732853
+        }
+      ]
+    },
+    {
+      "origin": 4,
+      "age": "55+",
+      "wage_n": 336,
+      "population": 4778823.9992,
+      "wages": [
+        392.0151523417921,
+        693.2334598699567,
+        918.4563165340185,
+        1246.488629275235,
+        2645.085971637234
+      ],
+      "loss_n": 169,
+      "wage_pair_n": 70,
+      "employment": 0.5386131130871674,
+      "flows": [
+        {
+          "destination": 0,
+          "share": 0.04276342777335248,
+          "earnings_ratio": 0.4662842579417565
+        },
+        {
+          "destination": 0,
+          "share": 0.022923985099366714,
+          "earnings_ratio": 0.8475353394417164
+        },
+        {
+          "destination": 0,
+          "share": 0.017898387932218724,
+          "earnings_ratio": 1.3402023169417656
+        },
+        {
+          "destination": 1,
+          "share": 0.08055982603760059,
+          "earnings_ratio": 0.2893584562433709
+        },
+        {
+          "destination": 1,
+          "share": 0.008222662165738788,
+          "earnings_ratio": 0.9333333333333333
+        },
+        {
+          "destination": 1,
+          "share": 0.04048373529035528,
+          "earnings_ratio": 1.0186137520404646
+        },
+        {
+          "destination": 2,
+          "share": 0.029962080015878433,
+          "earnings_ratio": 0.33119192554238586
+        },
+        {
+          "destination": 2,
+          "share": 0.04157920347376829,
+          "earnings_ratio": 1.1973559148939508
+        },
+        {
+          "destination": 3,
+          "share": 0.024617084442104427,
+          "earnings_ratio": 0.2777777777777778
+        },
+        {
+          "destination": 3,
+          "share": 0.0216626776039936,
+          "earnings_ratio": 1.0909090909090908
+        },
+        {
+          "destination": 4,
+          "share": 0.18281293594636885,
+          "earnings_ratio": 0.608415323281414
+        },
+        {
+          "destination": 4,
+          "share": 0.1877505962399441,
+          "earnings_ratio": 0.9262937997277804
+        },
+        {
+          "destination": 4,
+          "share": 0.29876339797930984,
+          "earnings_ratio": 1.222664853287287
+        }
+      ]
+    }
+  ]
+}

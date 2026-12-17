@@ -1,0 +1,77 @@
+{
+  "tested": 324,
+  "feasible_all": 295,
+  "protected": 3,
+  "best_central_of_feasible": {
+    "software": 0.5,
+    "robot": 0.5,
+    "payroll": 0.0,
+    "joint": 0.4,
+    "profits": 0.35,
+    "nonemployment": 0.6,
+    "wage_loss": 0.0,
+    "feasible_all": true,
+    "central_cev_pct": 47.0663870183332,
+    "worst_cev_pct": -0.10322314969448548,
+    "worst_world": "broad_ownership",
+    "min_bottom_cev_pct": -6.977047164403345
+  },
+  "best_worst_of_feasible": {
+    "software": 0.15,
+    "robot": 0.15,
+    "payroll": 0.0,
+    "joint": 0.4,
+    "profits": 0.0,
+    "nonemployment": 0.3,
+    "wage_loss": 0.4,
+    "feasible_all": true,
+    "central_cev_pct": 11.517290654818996,
+    "worst_cev_pct": 0.7778006362580872,
+    "worst_world": "broad_ownership",
+    "min_bottom_cev_pct": -3.636899746899902
+  },
+  "best_worst_of_protected_ties": [
+    {
+      "software": 0.0,
+      "robot": 0.0,
+      "payroll": 0.0,
+      "joint": 0.0,
+      "profits": 0.0,
+      "nonemployment": 0.0,
+      "wage_loss": 0.0,
+      "feasible_all": true,
+      "central_cev_pct": 0.0,
+      "worst_cev_pct": 0.0,
+      "worst_world": "central",
+      "min_bottom_cev_pct": 0.0
+    },
+    {
+      "software": 0.0,
+      "robot": 0.0,
+      "payroll": 0.0,
+      "joint": 0.0,
+      "profits": 0.175,
+      "nonemployment": 0.0,
+      "wage_loss": 0.0,
+      "feasible_all": true,
+      "central_cev_pct": 18.126315879831363,
+      "worst_cev_pct": 0.0,
+      "worst_world": "broad_ownership",
+      "min_bottom_cev_pct": 0.0
+    },
+    {
+      "software": 0.0,
+      "robot": 0.0,
+      "payroll": 0.0,
+      "joint": 0.0,
+      "profits": 0.35,
+      "nonemployment": 0.0,
+      "wage_loss": 0.0,
+      "feasible_all": true,
+      "central_cev_pct": 34.005385168111985,
+      "worst_cev_pct": 0.0,
+      "worst_world": "broad_ownership",
+      "min_bottom_cev_pct": 0.0
+    }
+  ]
+}

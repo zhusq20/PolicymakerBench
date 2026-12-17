@@ -1,0 +1,107 @@
+{
+  "urls": {
+    "2018": "https://www2.census.gov/programs-surveys/cps/datasets/2018/supp/jan18pub.zip",
+    "2020": "https://www2.census.gov/programs-surveys/cps/datasets/2020/supp/jan20pub.zip",
+    "2022": "https://www2.census.gov/programs-surveys/cps/datasets/2022/supp/jan22pub.zip",
+    "2024": "https://www2.census.gov/programs-surveys/cps/datasets/2024/supp/jan24pub.zip",
+    "2026": "https://www2.census.gov/programs-surveys/cps/datasets/2026/supp/jan26pub.zip"
+  },
+  "sha256": {
+    "2018": "1700df5e46e211fdfcc67d2b163124136e74d04874aa043014f2040a9e63f9e0",
+    "2020": "9575d48ce5e99a20609e5df794120db088e77a612d22c3f065fc23441105e7f4",
+    "2022": "fc3a359e4cdee6ddac72af55e1b6b16346b01c82734d39ac8c786cb22b50aec7",
+    "2024": "22b94a94371197f905ef0b814940e4819aaad6f33cb9e0b3a41d129a895da86a",
+    "2026": "c03eec5e0ff330f9dff24fb33f170ad87f520cc5d224a465cd037f50f6f487c4"
+  },
+  "waves": {
+    "2018": {
+      "long_n": 1005,
+      "long_weight": 2981423,
+      "long_employed": 0.6635556264251526,
+      "employed": {
+        "n": 2112,
+        "observed": 0.6833320501522664
+      },
+      "wage_drop_20": {
+        "n": 1167,
+        "observed": 0.29599471598921784
+      }
+    },
+    "2020": {
+      "long_n": 809,
+      "long_weight": 2672150,
+      "long_employed": 0.7007193448190762,
+      "employed": {
+        "n": 1787,
+        "observed": 0.7120059952417991
+      },
+      "wage_drop_20": {
+        "n": 978,
+        "observed": 0.24876673610259006
+      }
+    },
+    "2022": {
+      "long_n": 914,
+      "long_weight": 3596314,
+      "long_employed": 0.6523609419395676,
+      "employed": {
+        "n": 1977,
+        "observed": 0.6729379088995097,
+        "predicted": 0.6996066302885632,
+        "pooled": 0.6971732304472947,
+        "brier": 0.21397345844425422,
+        "pooled_brier": 0.22067983047598969
+      },
+      "wage_drop_20": {
+        "n": 1032,
+        "observed": 0.23905639654104666,
+        "predicted": 0.2709685824096022,
+        "pooled": 0.2733035752373028,
+        "brier": 0.179055411809318,
+        "pooled_brier": 0.1830813050625098
+      }
+    },
+    "2024": {
+      "long_n": 650,
+      "long_weight": 2578128,
+      "long_employed": 0.6566971732863144,
+      "employed": {
+        "n": 1446,
+        "observed": 0.6896142135864122,
+        "predicted": 0.7005799914966537,
+        "pooled": 0.6971732304472947,
+        "brier": 0.20965364617814256,
+        "pooled_brier": 0.21410358874190885
+      },
+      "wage_drop_20": {
+        "n": 803,
+        "observed": 0.2971573096678647,
+        "predicted": 0.2716587292574507,
+        "pooled": 0.2733035752373028,
+        "brier": 0.2082084606246888,
+        "pooled_brier": 0.2094238436251048
+      }
+    },
+    "2026": {
+      "long_n": 750,
+      "long_weight": 3324076,
+      "long_employed": 0.6605930188215426,
+      "employed": {
+        "n": 1529,
+        "observed": 0.6810726086997453,
+        "predicted": 0.7059417091553689,
+        "pooled": 0.6971732304472947,
+        "brier": 0.21201894653124953,
+        "pooled_brier": 0.21747194039932746
+      },
+      "wage_drop_20": {
+        "n": 840,
+        "observed": 0.2778284445462854,
+        "predicted": 0.273332350687396,
+        "pooled": 0.2733035752373028,
+        "brier": 0.20396415549279087,
+        "pooled_brier": 0.2006602743895408
+      }
+    }
+  }
+}

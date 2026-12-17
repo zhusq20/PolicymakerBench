@@ -1,0 +1,9 @@
+# One-year unemployment changes in Italy
+
+**Caption.** The horizontal axis gives the quarter in which each forecast starts. The vertical axis shows the change in the unemployment rate over the following four quarters, in percentage points (pp). Circles show observed changes. Squares show the mean of 64 BeforeIT simulations. Triangles show forecasts from an autoregression fitted to past quarterly changes. The shaded area spans the 10th to 90th percentiles of simulated changes at each origin.
+
+**Conditions.** The seven origins run from 2010 Q4 through 2016 Q4. The data come from the Italian calibration bundled with [BeforeIT revision a031602](https://github.com/bancaditalia/BeforeIT.jl/tree/a03160252203488d70661284b9a50403454c92dd). Simulations use a scale factor of 0.0001. The model counts idle workers among workers in its active worker array. We compare changes to limit the impact of differences in population coverage. The AR(1) regression includes an intercept and uses data beginning in 1996 Q1, expanding to each origin. Revised data and historical annual inputs limit the interpretation of this exercise as a real-time forecast.
+
+**Interpretation.** The largest miss occurs at the 2011 Q4 origin. The observed rate rose 2.20 pp over the next year, while the simulation mean fell 0.13 pp. Across the seven origins the root mean squared errors were 1.138 pp for BeforeIT, 1.140 pp for a constant rate and 0.967 pp for AR(1). The shaded range captures simulation variability conditional on a fixed model and initial calibration. It excludes uncertainty in the model structure and data. Seven observations provide limited evidence about comparative performance.
+
+[Plotting script](plot.py) · [Forecasts by origin](../results/by_origin.csv) · [Vector figure](italy_unemployment.pdf) · [LaTeX](italy_unemployment.tex)
