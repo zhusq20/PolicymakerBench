@@ -26,7 +26,7 @@
 
 ## 怎样运行
 
-在项目根目录 `/ossfs/workspace/labor_policy_bench` 执行以下命令。样题只需要 Python 3.10 及以上的标准库，日常运行只读小型汇总表。宏观实验另见[复现说明](macro_review/REPRODUCE_zh.md)。
+在项目根目录执行以下命令。样题只需要 Python 3.10 及以上的标准库，日常运行只读小型汇总表。宏观实验另见[复现说明](macro_review/REPRODUCE_zh.md)。
 
 ```bash
 python simulator.py examples/levy.json
@@ -37,7 +37,17 @@ python audit.py
 
 第一条复算上表。第二条演示自定义再就业补贴曲线。第三条检查调查口径、企业选择、账目、边界和重放。第四条重建 [9 份样例的结果](reports/examples.csv)、[关闭新增自动化的对照](reports/control.csv) 和 [324 组简单政策的比较](reports/grid.json)。
 
-[原始数据目录](data/raw/)保留两份 FRED 参照序列和八份文件的 SHA-256 校验清单。六份美国人口普查局公开调查压缩包未随仓库分发。执行 `python prepare.py data/raw/cps` 可下载缺少的压缩包、核对 SHA-256 并重建调查汇总表和历史报告。已有压缩包时可离线重建。下载后可运行 `(cd data/raw && sha256sum -c SHA256SUMS)` 校验全部八份文件。
+## 下载数据
+
+运行样题直接使用仓库里的汇总表。要从原始调查重建汇总表，在仓库根目录运行一条命令即可（Python 3.10 及以上，无需安装额外依赖）。
+
+```bash
+python prepare.py data/raw/cps
+```
+
+脚本将美国人口普查局的 [CPS 失去工作者调查](https://www.census.gov/data/datasets/2026/demo/cps/cps-displaced-worker.html)（2018 至 2026 年，每两年一期）和 [2026 年 CPS 年度社会经济补充调查](https://www.census.gov/data/datasets/2026/demo/cps/cps-asec-2026.html) 下载到 `data/raw/cps/`，共六个压缩包，约 207 MB。
+
+参照数据已随仓库提供。需要最新版时，可从圣路易斯联储 FRED 直接下载 [失业率 CSV](https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE) 和 [职位空缺率 CSV](https://fred.stlouisfed.org/graph/fredgraph.csv?id=JTSJOR)。
 
 ## 可以和不可以从这里得出什么
 
