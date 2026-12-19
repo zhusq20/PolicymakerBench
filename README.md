@@ -6,7 +6,9 @@
 
 [研究设计与模拟器选型](DESIGN_zh.md) · [第一道公开题](public/TASK_zh.md) · [实测结果、数据口径与局限](EVIDENCE_zh.md) · [模拟器](simulator.py)
 
-**ACL 论文主评测采用 v5.1 三家供应商与退出机制**　按 0.025 周交易，近期与超智能情景各 32 题。[版本选择](paper/SIMULATOR_zh.md) · [机制和校准](env_v5_1/oligopoly/README_zh.md) · [四模型盲测](blind_oligopoly/README_zh.md) · [原版 v4 盲测](blind_v4/README_zh.md)
+**长程治理开发版：英文模型题面**　40 季在任治理，四类任内事件与新进入者。[English task](governor_events_v2/TASK_en.md) · [文本答卷接口与运行方法](governor_events_v2/README_zh.md#英文模型题面与运行入口) · [主评测方案与封存条件](blind_governor/PLAN_zh.md)。当前仍是开发版。
+
+**此前的 v5.1 主盲测**　三家供应商与退出机制，按 0.025 周交易，近期与超智能情景各 32 题。[版本选择](paper/SIMULATOR_zh.md) · [机制和校准](env_v5_1/oligopoly/README_zh.md) · [四模型盲测](blind_oligopoly/README_zh.md) · [原版 v4 盲测](blind_v4/README_zh.md)
 
 **[参数化政策函数库](policy_interface/PARAMETRIC_zh.md)**　模型自由组合 25 个政策函数，自定连续参数和生效条件。扩展股息税范围，单独评测。
 

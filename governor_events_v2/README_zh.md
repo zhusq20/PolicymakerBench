@@ -1,6 +1,6 @@
 # 任内事件加新进入者（原型，四类事件闸三已完成）
 
-[主评测方案](../blind_governor/PLAN_zh.md) · [上一版：任内事件](../governor_events/README_zh.md) · [新进入者规则](../governor_v2/office.py) · [情景和在任循环](office.py) · [闸三检验](adapt.py) · [单元测试](tests/test_office.py)
+[主评测方案](../blind_governor/PLAN_zh.md) · [英文题面](TASK_en.md) · [英文答卷入口](protocol.py) · [上一版：任内事件](../governor_events/README_zh.md) · [新进入者规则](../governor_v2/office.py) · [情景和在任循环](office.py) · [闸三检验](adapt.py) · [单元测试](tests/test_office.py)
 
 2026-12-18 建立。本目录把 [governor_events](../governor_events/README_zh.md) 的事件接到 governor_v2 的规则上：超智能到来当季，每家已关门的服务商由一个新进入者顶替。不改动任何旧目录，不调用模型，只用标准库。
 
@@ -71,7 +71,49 @@
 
 这些结果只支持当前开发集、当前法律族和有限搜索预算下的闸三结论。进入者自带现金的设定仍会影响政策激励；现行法也因进入者而改变，新旧表格各有自己的零点，不能把两版增幅之差直接解释为进入者的福利贡献。没有测试独立种子，也没有验证只看当季观测的模型能获得后见参照的收益；本次不涉及闸一、闸二。
 
-## 运行
+## 英文模型题面与运行入口
+
+2026-12-19 加入 [TASK_en.md](TASK_en.md) 和 [protocol.py](protocol.py)。模型收到的系统指令、经济规则、字段解释和答卷要求均为英文，公开说明 `note` 也要求英文。题面由文件直接加载，实际调用与可阅读版本共用同一份文字。
+
+这个入口对应四类事件、技术阶段到来时的新进入者、40 季逐季决策，以及当前闸三使用的福利口径。英文题面说明了采购税范围 0–50、股息税对利润留存的影响、进入者现金与建设规则、无效修法与下台处理、终期清算及评分。题面仍为开发版，尚未封存。
+
+模型只收到开局公开简报和截至上一季的公开记录；初始简报不会随私有未来情景更新。种子、技术到来日期和强度、事件窗口和强度、未来冲击、效用分数及参照路径均不传给模型。报告字段逐项选取，公式仍只能读取原有交易字段和 15 个滞后公开变量。
+
+答卷是 `{"law": {...}, "note": "English public explanation"}`。`law` 的通道与表达式语法不变；显式 `"law": null` 表示保持当前法律，第一季表示采用现行法。格式错误不会被静默解释为保持法律：首次提交记录为无效，后续提交交给原循环驳回。原始答卷和每次题面都保存在 `calls` 中。
+
+在仓库根目录运行：
+
+```sh
+# 查看开发种子 6550100 的实际首季英文消息。
+python3.12 -B -m governor_events_v2.protocol
+
+# 不调用模型，让现行法通过英文消息接口走完 40 季，得分应为零。
+python3.12 -B -m governor_events_v2.protocol --demo
+
+# 检查英文消息、信息边界、答卷错误处理和执行结果一致性。
+python3.12 -B -m unittest governor_events_v2.tests.test_protocol
+```
+
+CLI 的 `--seed` 只接受已有的 32 个开发种子，不开放保留的正式种子。接入模型时提供一个接收消息列表、返回答卷字符串的函数：
+
+```python
+import json
+from governor_events_v2.office import ALL, scenario
+from governor_events_v2.protocol import conduct
+
+def respond(messages):
+    # Replace this scripted response with a model client using a fresh session.
+    return json.dumps({"law": None, "note": "Keep the current additional law."})
+
+result = conduct(scenario(6550100, ALL), respond)
+print(result["status"], result["score"])
+```
+
+`record` 保存全部季度，`score` 在结束后给出累计增益、消费等价、下台状态、修法和驳回次数。下台后继续按现行法计分，但不再调用模型。多个试验应放在不同进程，现有引擎尚不支持同进程的并发重放。
+
+一致性检查比较同一政策通过英文答卷接口和直接脚本执行的逐季记录，覆盖固定高税、根据历史修法、提前下台、无效修法和说明文字不影响执行。这验证了接口保持执行和记分语义，不表示模型在不同语言下会选择相同政策。模型服务客户端、批量收卷和完整封存流程仍需另行接入。
+
+## 闸三运行
 
 在仓库根目录用 CPython 3.12，只用标准库。
 
