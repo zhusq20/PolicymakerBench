@@ -1,0 +1,72 @@
+{
+  "status": "completed",
+  "started_utc": "2026-12-19T06:45:22.051786+00:00",
+  "base_commit": "9e3bad0ab4ee2d57493181a047f8804ad90e7225",
+  "python": "3.12.11",
+  "settings": {
+    "evals": 800,
+    "seeds": [
+      6550200,
+      6550201,
+      6550202,
+      6550203,
+      6550204,
+      6550205,
+      6550206,
+      6550207
+    ],
+    "axes": {
+      "ownership": [
+        "pooled",
+        0.0,
+        1.0
+      ],
+      "wage": [
+        "scale",
+        650,
+        1250
+      ],
+      "demand": [
+        "demand_ratio",
+        1.0,
+        2.5
+      ]
+    },
+    "horizon": 40,
+    "thresholds": {
+      "loss_percent": 3.0,
+      "world_percent": 0.5,
+      "cover": 0.8,
+      "pairs_required": 6
+    },
+    "spending_margin": 0.9,
+    "spending_levels": [
+      0.3,
+      0.45,
+      0.6,
+      0.75,
+      0.9,
+      1.0,
+      1.1,
+      1.25,
+      1.5,
+      2.0
+    ],
+    "source_sha256": {
+      "governor_events_v2/admission.py": "a2f8c24e92d6bb5e0ed61a7682a1f6a7813357073fda207691a4c0481c2674ea",
+      "governor_events_v2/panel.py": "71482227bb270aa7506b9091e5e69634870af4e65dd9edc94c6cfbfdaf3a2cfd",
+      "governor_events_v2/office.py": "115584d51df4194ca500d7b945c9763815544d0ab30c3aecd103614c91396e3e",
+      "mechanism_panel/admission.py": "7dfc435e218159f48b494c4fa93fc880f0368cf7d242aa1e4749e07511e9b151",
+      "governor_events_v2/results_energy_power_outlay_wage/joint_laws.csv": "5cc39d96e6214e98eb33acb69b83b7da05410d56bcbfaf8821e21d85aefeff34",
+      "governor_events_v2/ADMISSION_zh.md": "20ea23ced7ed1337111608d513814eafa3aaac2e78e1370872baf7fa94007445"
+    }
+  },
+  "workers": 32,
+  "exit_code": 0,
+  "finished_utc": "2026-12-19T06:51:43.118991+00:00",
+  "searches": 48,
+  "evaluations": 38400,
+  "transfers": 2592,
+  "adjustments": 976,
+  "elapsed_seconds": 381.067205
+}

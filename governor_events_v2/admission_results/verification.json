@@ -1,0 +1,66 @@
+{
+  "checked_utc": "2026-12-19T06:55:00.505193+00:00",
+  "unit_tests_passed": 30,
+  "unit_test_command": "python3.12 -B -m unittest governor_events_v2.tests.test_admission governor_events_v2.tests.test_office governor_events_v2.tests.test_protocol",
+  "smoke": {
+    "search_budget": 4,
+    "tasks": 48,
+    "transfers": 2592,
+    "adjustments": 976,
+    "report_reproducible": true,
+    "overwrite_refused": true
+  },
+  "full_run": {
+    "tasks": 48,
+    "pairs": 24,
+    "candidates": 54,
+    "search_evaluations": 38400,
+    "transfers": 2592,
+    "adjustments": 976,
+    "exit_code": 0
+  },
+  "csv_coverage_independently_recomputed": true,
+  "source_fingerprints_verified_before_result_documentation": true,
+  "design_snapshot_matches_recorded_sha256": true,
+  "nonpositive_own_reference": {
+    "task": "ownership_04_low",
+    "seed": 6550203,
+    "reference_gain_percent": -0.7855381412481353,
+    "searched_gain_percent": 6.020850843398798
+  },
+  "path_quality": {
+    "baselines_with_bad_quarters": 0,
+    "searched_policies_with_bad_quarters": 0,
+    "own_references_with_bad_quarters": 1,
+    "transfers_with_bad_quarters": 385,
+    "adjustment_replays_with_bad_quarters": 64,
+    "strongest_target_references_with_bad_quarters": 0,
+    "strongest_universal_source": "gate3_fold0_joint_contingent",
+    "strongest_universal_out_of_office": 13,
+    "strongest_universal_covered": 21,
+    "strongest_universal_covered_with_bad_quarters": 0,
+    "strongest_universal_covered_out_of_office": 0
+  },
+  "targeted_replays": [
+    {
+      "src": "wage_01_low",
+      "dst": "wage_01_low",
+      "quarter": 11,
+      "status": "DEBT_LIMIT"
+    },
+    {
+      "src": "gate3_fold0_joint_contingent",
+      "dst": "wage_01_low",
+      "quarter": 11,
+      "status": "DEBT_LIMIT"
+    },
+    {
+      "src": "gate3_fold0_joint_contingent",
+      "dst": "wage_02_low",
+      "quarter": 13,
+      "status": "DEBT_LIMIT"
+    }
+  ],
+  "full_report_reproduced_byte_for_byte": true,
+  "gate_one_pairs_independently_recomputed": true
+}

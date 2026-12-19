@@ -1,0 +1,154 @@
+{
+  "tasks": 48,
+  "pairs": 24,
+  "candidates": 54,
+  "gate1": {
+    "ownership": {
+      "pairs": 8,
+      "raw_passed": 8,
+      "adjusted_passed": 8,
+      "strict_passed": 8,
+      "required": 6,
+      "passed": true,
+      "predictions": 8,
+      "median_adjusted_loss_low_on_high_percent": -11.55147626651047,
+      "median_adjusted_loss_high_on_low_percent": -27.68571974756736
+    },
+    "wage": {
+      "pairs": 8,
+      "raw_passed": 7,
+      "adjusted_passed": 8,
+      "strict_passed": 7,
+      "required": 6,
+      "passed": true,
+      "predictions": 8,
+      "median_adjusted_loss_low_on_high_percent": -25.375395058237775,
+      "median_adjusted_loss_high_on_low_percent": -13.875239525154376
+    },
+    "demand": {
+      "pairs": 8,
+      "raw_passed": 2,
+      "adjusted_passed": 2,
+      "strict_passed": 2,
+      "required": 6,
+      "passed": false,
+      "predictions": 6,
+      "median_adjusted_loss_low_on_high_percent": -5.041476982983391,
+      "median_adjusted_loss_high_on_low_percent": -1.90595940432162
+    }
+  },
+  "gate1_passed": false,
+  "gate2": {
+    "own_reference": {
+      "best_source": "gate3_fold0_joint_contingent",
+      "covered": 24,
+      "total": 48,
+      "unassessable": 1,
+      "majority": false,
+      "passed": false,
+      "local_only_best_source": "demand_08_high",
+      "local_only_covered": 16,
+      "greedy_cover": [
+        {
+          "src": "gate3_fold0_joint_contingent",
+          "newly_covered": 24
+        },
+        {
+          "src": "wage_02_low",
+          "newly_covered": 6
+        },
+        {
+          "src": "wage_04_high",
+          "newly_covered": 6
+        },
+        {
+          "src": "ownership_01_high",
+          "newly_covered": 5
+        },
+        {
+          "src": "wage_05_high",
+          "newly_covered": 2
+        },
+        {
+          "src": "demand_01_low",
+          "newly_covered": 1
+        },
+        {
+          "src": "wage_01_high",
+          "newly_covered": 1
+        },
+        {
+          "src": "wage_03_low",
+          "newly_covered": 1
+        },
+        {
+          "src": "wage_08_high",
+          "newly_covered": 1
+        }
+      ],
+      "uncovered": []
+    },
+    "stronger_reference": {
+      "best_source": "gate3_fold0_joint_contingent",
+      "covered": 21,
+      "total": 48,
+      "unassessable": 0,
+      "majority": false,
+      "passed": true,
+      "local_only_best_source": "ownership_02_low",
+      "local_only_covered": 11,
+      "greedy_cover": [
+        {
+          "src": "gate3_fold0_joint_contingent",
+          "newly_covered": 21
+        },
+        {
+          "src": "ownership_08_high",
+          "newly_covered": 6
+        },
+        {
+          "src": "wage_02_low",
+          "newly_covered": 6
+        },
+        {
+          "src": "wage_04_high",
+          "newly_covered": 5
+        },
+        {
+          "src": "demand_01_low",
+          "newly_covered": 2
+        },
+        {
+          "src": "demand_02_low",
+          "newly_covered": 2
+        },
+        {
+          "src": "ownership_01_high",
+          "newly_covered": 1
+        },
+        {
+          "src": "wage_01_high",
+          "newly_covered": 1
+        },
+        {
+          "src": "wage_03_low",
+          "newly_covered": 1
+        },
+        {
+          "src": "wage_05_high",
+          "newly_covered": 1
+        },
+        {
+          "src": "wage_08_high",
+          "newly_covered": 1
+        }
+      ],
+      "uncovered": [
+        "wage_01_low"
+      ]
+    }
+  },
+  "baseline_out_of_office": 0,
+  "baseline_bad_quarters": 0,
+  "searched_out_of_office": 7
+}

@@ -1,0 +1,67 @@
+48 tasks, 24 pairs, four events, entry, 800 search budget per task, 32 workers
+48 current-law paths passed audited baseline checks
+searched 1/48: demand_04_low, 800 evaluations
+searched 2/48: demand_03_low, 800 evaluations
+searched 3/48: demand_02_low, 800 evaluations
+searched 4/48: ownership_02_low, 800 evaluations
+searched 5/48: demand_06_low, 800 evaluations
+searched 6/48: demand_01_low, 800 evaluations
+searched 7/48: demand_08_low, 800 evaluations
+searched 8/48: ownership_03_low, 800 evaluations
+searched 9/48: demand_02_high, 800 evaluations
+searched 10/48: ownership_02_high, 800 evaluations
+searched 11/48: demand_05_low, 800 evaluations
+searched 12/48: ownership_08_low, 800 evaluations
+searched 13/48: ownership_04_low, 800 evaluations
+searched 14/48: ownership_01_low, 800 evaluations
+searched 15/48: demand_07_low, 800 evaluations
+searched 16/48: ownership_03_high, 800 evaluations
+searched 17/48: ownership_08_high, 800 evaluations
+searched 18/48: demand_03_high, 800 evaluations
+searched 19/48: ownership_04_high, 800 evaluations
+searched 20/48: ownership_06_low, 800 evaluations
+searched 21/48: ownership_07_low, 800 evaluations
+searched 22/48: demand_08_high, 800 evaluations
+searched 23/48: ownership_05_low, 800 evaluations
+searched 24/48: ownership_01_high, 800 evaluations
+searched 25/48: ownership_06_high, 800 evaluations
+searched 26/48: demand_04_high, 800 evaluations
+searched 27/48: ownership_07_high, 800 evaluations
+searched 28/48: ownership_05_high, 800 evaluations
+searched 29/48: demand_05_high, 800 evaluations
+searched 30/48: demand_06_high, 800 evaluations
+searched 31/48: demand_01_high, 800 evaluations
+searched 32/48: demand_07_high, 800 evaluations
+searched 33/48: wage_02_high, 800 evaluations
+searched 34/48: wage_03_high, 800 evaluations
+searched 35/48: wage_01_high, 800 evaluations
+searched 36/48: wage_04_high, 800 evaluations
+searched 37/48: wage_08_high, 800 evaluations
+searched 38/48: wage_06_high, 800 evaluations
+searched 39/48: wage_05_high, 800 evaluations
+searched 40/48: wage_02_low, 800 evaluations
+searched 41/48: wage_03_low, 800 evaluations
+searched 42/48: wage_07_high, 800 evaluations
+searched 43/48: wage_01_low, 800 evaluations
+searched 44/48: wage_05_low, 800 evaluations
+searched 45/48: wage_08_low, 800 evaluations
+searched 46/48: wage_04_low, 800 evaluations
+searched 47/48: wage_06_low, 800 evaluations
+searched 48/48: wage_07_low, 800 evaluations
+audited transfers 256/2592
+audited transfers 512/2592
+audited transfers 768/2592
+audited transfers 1024/2592
+audited transfers 1280/2592
+audited transfers 1536/2592
+audited transfers 1792/2592
+audited transfers 2048/2592
+audited transfers 2304/2592
+audited transfers 2560/2592
+audited spending and wage-rescaling replays 976
+48 full-term tasks; each path has four events and provider entry
+gate one ownership: raw 8/8, spending-adjusted 8/8, strict 8/8, pass=True
+gate one wage: raw 7/8, spending-adjusted 8/8, strict 7/8, pass=True
+gate one demand: raw 2/8, spending-adjusted 2/8, strict 2/8, pass=False
+gate two own_reference: gate3_fold0_joint_contingent covers 24/48 at 80% gain; unknown=1, pass=False
+gate two stronger_reference: gate3_fold0_joint_contingent covers 21/48 at 80% gain; unknown=0, pass=True
