@@ -1,0 +1,589 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Governor</title>
+<style>
+:root {
+  color-scheme: light;
+  --plane: #f9f9f9; --surface: #ffffff; --ink: #191919; --ink2: #666666;
+  --grid: #e7e7e7; --axis: #c2c2c2; --border: rgba(11,11,11,0.10); --wash: rgba(11,11,11,0.04);
+  --s1: #257de0; --s2: #f47230; --s3: #00b894; --s4: #f2a600;
+  --good: #0aac23; --warning: #fbb315; --serious: #f18a59; --critical: #dc3c3d;
+  --accent: #1b64be; --on-accent: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --plane: #0b0b0b; --surface: #191919; --ink: #efefef; --ink2: #9c9c9c;
+    --grid: #303030; --axis: #474747; --border: rgba(255,255,255,0.10); --wash: rgba(255,255,255,0.06);
+    --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05;
+    --accent: #338ced; --on-accent: #0b0b0b;
+  }
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html, body { margin: 0; }
+body { background: var(--plane); color: var(--ink); font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+button, input, textarea { font: inherit; color: inherit; }
+header { position: sticky; top: 0; z-index: 5; background: var(--surface); border-bottom: 1px solid var(--border); padding: 10px 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+header h1 { font-size: 16px; margin: 0; font-weight: 650; }
+#where { color: var(--ink2); }
+#clock { flex: 1 1 220px; min-width: 200px; }
+#clock .label { display: flex; justify-content: space-between; font-size: 13px; }
+#bar { height: 6px; border-radius: 3px; background: var(--wash); margin-top: 4px; overflow: hidden; }
+#bar i { display: block; height: 100%; background: var(--s1); border-radius: 3px; transition: width .25s; }
+.pill { border: 1px solid var(--border); border-radius: 999px; padding: 2px 10px; font-size: 13px; white-space: nowrap; }
+.pill b { font-weight: 600; }
+.btn { border: 1px solid var(--border); background: var(--surface); border-radius: 8px; padding: 7px 12px; cursor: pointer; }
+.btn:hover:not(:disabled) { background: var(--wash); }
+.btn:disabled { opacity: .45; cursor: default; }
+.btn.primary { background: var(--accent); color: var(--on-accent); border-color: transparent; font-weight: 600; }
+.btn.primary:hover:not(:disabled) { background: var(--accent); filter: brightness(1.08); }
+.btn.small { padding: 3px 9px; font-size: 13px; }
+main { display: grid; grid-template-columns: minmax(0, 1fr) 348px; gap: 16px; padding: 16px 20px 40px; max-width: 1500px; margin: 0 auto; align-items: start; }
+@media (max-width: 1020px) { main { grid-template-columns: minmax(0, 1fr); } #desk { position: static !important; height: auto !important; } #scroll { overflow: visible !important; } }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; }
+.card h2 { font-size: 13px; font-weight: 600; margin: 0 0 2px; }
+.card .sub { color: var(--ink2); font-size: 12px; margin: 0 0 6px; }
+#board { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; min-width: 0; }
+#kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; }
+.kpi { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 10px 14px; }
+.kpi .name { color: var(--ink2); font-size: 12px; }
+.kpi .value { font-size: 24px; font-weight: 600; line-height: 1.25; }
+.kpi .value small { font-size: 13px; font-weight: 400; color: var(--ink2); }
+.kpi .delta { color: var(--ink2); font-size: 12px; min-height: 17px; }
+.meter { height: 6px; border-radius: 3px; background: var(--wash); overflow: hidden; margin: 5px 0 3px; }
+.meter i { display: block; height: 100%; border-radius: 3px; }
+#charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+#charts .wide { grid-column: 1 / -1; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12px; color: var(--ink2); margin-bottom: 2px; }
+.swatch { display: inline-block; width: 12px; height: 3px; border-radius: 2px; vertical-align: middle; margin-right: 5px; }
+.plot { position: relative; }
+.plot svg { display: block; width: 100%; overflow: visible; }
+.plot text { fill: var(--ink2); font-size: 11px; font-variant-numeric: tabular-nums; }
+.blind { color: var(--ink2); padding: 34px 0; text-align: center; }
+#tip { position: fixed; z-index: 20; pointer-events: none; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; box-shadow: 0 4px 14px rgba(0,0,0,.14); padding: 7px 10px; font-size: 12px; display: none; min-width: 120px; }
+#tip .q { color: var(--ink2); margin-bottom: 3px; }
+#tip .row { display: flex; justify-content: space-between; gap: 14px; }
+#tip .row b { font-weight: 600; font-variant-numeric: tabular-nums; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th, td { text-align: right; padding: 4px 8px; border-bottom: 1px solid var(--grid); font-variant-numeric: tabular-nums; }
+th { color: var(--ink2); font-weight: 500; }
+th:first-child, td:first-child { text-align: left; }
+#log { max-height: 180px; overflow: auto; font-size: 13px; }
+#log div { padding: 2px 0; }
+#log .q { color: var(--ink2); display: inline-block; min-width: 44px; font-variant-numeric: tabular-nums; }
+#desk { position: sticky; top: 66px; height: calc(100vh - 82px); }
+#desk > .card { display: flex; flex-direction: column; max-height: 100%; padding-right: 8px; }
+#desk > .card > * { margin-right: 8px; }
+#scroll { flex: 1 1 auto; min-height: 0; overflow: auto; margin-right: 0 !important; padding-right: 8px; }
+#foot { border-top: 1px solid var(--grid); padding-top: 8px; margin-top: 6px; }
+#inForce { border-top: 1px solid var(--grid); padding-top: 10px; margin-top: 12px; }
+.tabs { display: flex; gap: 4px; margin-bottom: 10px; }
+.tabs button { flex: 1; border: 1px solid var(--border); background: none; border-radius: 8px; padding: 5px; cursor: pointer; }
+.tabs button.on { background: var(--wash); font-weight: 600; }
+.group { font-size: 12px; color: var(--ink2); text-transform: none; margin: 12px 0 4px; font-weight: 600; }
+.knob { margin-bottom: 9px; }
+.knob .top { display: flex; justify-content: space-between; gap: 8px; }
+.knob .top b { font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.knob input[type=range] { width: 100%; margin: 2px 0 0; accent-color: var(--accent); }
+.knob .hint { color: var(--ink2); font-size: 12px; line-height: 1.35; }
+.field { margin-bottom: 8px; }
+.field label { display: block; font-size: 12px; color: var(--ink2); margin-bottom: 2px; }
+.field textarea { width: 100%; min-height: 46px; resize: vertical; border: 1px solid var(--border); border-radius: 8px; background: var(--plane); padding: 6px 8px; font: 12px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; }
+.actions { display: grid; gap: 6px; margin-top: 8px; }
+.actions .two { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+#draft { font-size: 12px; color: var(--ink2); }
+#error { color: var(--critical); font-size: 13px; }
+#error:not(:empty) { margin-top: 6px; }
+.banner { border-left: 3px solid var(--critical); padding: 8px 12px; background: var(--wash); border-radius: 6px; font-size: 13px; }
+details summary { cursor: pointer; font-size: 13px; font-weight: 600; }
+.law { font: 12px/1.45 ui-monospace, SFMono-Regular, Menlo, monospace; word-break: break-word; margin-top: 6px; }
+.law div { margin-bottom: 4px; }
+.law span { color: var(--ink2); }
+#result h2 { font-size: 15px; }
+#result .hero { font-size: 40px; font-weight: 650; line-height: 1.15; }
+#result .facts { color: var(--ink2); margin: 4px 0 12px; }
+.bars { display: grid; grid-template-columns: max-content minmax(0, 1fr) max-content; gap: 7px 10px; align-items: center; font-size: 13px; max-width: 760px; }
+.bars .track { position: relative; height: 16px; }
+.bars .track i { position: absolute; top: 0; height: 16px; }
+.bars .track u { position: absolute; top: -3px; bottom: -3px; width: 1px; background: var(--axis); }
+.bars .num { font-variant-numeric: tabular-nums; text-align: right; }
+.note { color: var(--ink2); font-size: 12px; margin-top: 10px; }
+#veil { position: fixed; inset: 0; z-index: 30; background: rgba(0,0,0,.38); display: none; align-items: flex-start; justify-content: center; overflow: auto; padding: 5vh 16px; }
+#veil .card { max-width: 620px; width: 100%; padding: 22px 24px; }
+#veil h2 { font-size: 20px; margin-bottom: 8px; }
+#veil p { margin: 8px 0; }
+#veil .opts { display: grid; gap: 10px; margin: 16px 0; padding-top: 12px; border-top: 1px solid var(--grid); }
+#veil .opts label { display: flex; gap: 8px; align-items: baseline; }
+#veil input[type=number], #veil input[type=text] { border: 1px solid var(--border); border-radius: 8px; padding: 5px 8px; background: var(--plane); width: 150px; }
+#veil .row { display: flex; justify-content: flex-end; gap: 8px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Governor</h1>
+  <span id="where"></span>
+  <div id="clock"><div class="label"><span id="when"></span><span id="year"></span></div><div id="bar"><i style="width:0"></i></div></div>
+  <span class="pill" id="status"></span>
+  <button class="btn small" id="howto" data-t="howto"></button>
+  <button class="btn small" id="again" data-t="newGame"></button>
+</header>
+<main>
+  <section id="board">
+    <div id="result" class="card" hidden></div>
+    <div id="kpis"></div>
+    <div id="charts"></div>
+    <div class="card"><h2 data-t="providers"></h2><p class="sub" data-t="providersSub"></p><div id="providers"></div></div>
+    <div class="card"><h2 data-t="logTitle"></h2><div id="log"></div></div>
+  </section>
+  <aside id="desk">
+    <div class="card">
+      <h2 id="deskTitle" style="font-size:15px;margin-bottom:8px"></h2>
+      <div id="banner" class="banner" hidden data-t="outBanner"></div>
+      <div id="scroll">
+        <div id="controls">
+          <div class="tabs"><button id="tabSliders" data-t="tabSliders"></button><button id="tabExpert" data-t="tabExpert"></button></div>
+          <div id="sliders"></div>
+          <div id="expert" hidden></div>
+        </div>
+        <details id="inForce"><summary data-t="lawInForce"></summary><div class="law" id="law"></div></details>
+      </div>
+      <div id="foot">
+        <div id="draft"></div>
+        <div id="error"></div>
+        <div class="actions">
+          <button class="btn primary" id="enact" data-t="enact"></button>
+          <div class="two" id="keeps"><button class="btn" id="keep" data-t="keep"></button><button class="btn" id="keep4" data-t="keep4"></button></div>
+          <button class="btn primary" id="again2" data-t="newGame" hidden></button>
+        </div>
+      </div>
+    </div>
+  </aside>
+</main>
+<div id="veil"><div class="card" id="dialog"></div></div>
+<div id="tip"></div>
+<script>
+const S = {
+    howto: 'How to play', newGame: 'New game', region: 'Region #{0}', quarter: 'Quarter {0} of {1}', year: 'Year {0}', before: 'Before the term',
+    inOffice: 'In office', out: 'Out of office', done: 'Term over',
+    policy: 'Law for the next quarter', tabSliders: 'Sliders', tabExpert: 'Expressions',
+    enact: 'Enact and run one quarter', keep: 'Keep law, 1 quarter', keep4: 'Keep law, 1 year', run1: 'Run one quarter', toEnd: 'Run to the end', pts: ' pts',
+    same: 'The draft is the law in force.', differs: 'The draft differs from the law in force. It applies from the next quarter.',
+    lawInForce: 'Law in force', fromSliders: 'Fill from sliders', fromLaw: 'Fill from law in force',
+    expertNote: 'One Python expression per channel. Numbers, the fields of that channel, last quarter\'s published variables (u, wage, outside, vacancy, adoption, debt, order_index, ai_load, ai_share, ai_eff and others), the constant C, and + - * /, comparisons, X if cond else Y, abs, min, max.',
+    f_purchase: 'purchase · tax rate on technology invoices. Fields staff, software, old',
+    f_employer: 'employer · weekly net subsidy to the employer. Fields pay, invoice, hire, course, first, software',
+    f_person: 'person · weekly net subsidy to a person. Fields old, pay, lost',
+    f_owner: 'owner · weekly dividend surtax in dollars. Field div',
+    f_fund: 'fund · share of the surplus invested in AI providers. Field surplus',
+    g_tax: 'Taxes', g_pay: 'Payments', g_firm: 'Firms and the public fund', g_brake: 'Fiscal rule',
+    k_p: 'Tax on unstaffed machines', h_p: 'Charged as a share of the invoice when a firm rents machines to produce without workers. Tools used alongside workers are not taxed.',
+    k_o_rate: 'Dividend surtax', h_o_rate: 'On top of the 10% base tax. Firms pay out less when the burden is higher.',
+    k_w_rate: 'Wage surtax', h_w_rate: 'On top of the 10% base tax, on workers who are paid.',
+    k_idle: 'Grant to workers without pay', h_idle: 'Per person per week, to workers with no wage this quarter.',
+    k_grant: 'Grant to workers with pay', h_grant: 'Per person per week, to workers with a wage this quarter.',
+    k_o_grant: 'Payment to every resident', h_o_grant: 'Per person per week, to all 22 residents.',
+    k_e_pay: 'Employer wage subsidy', h_e_pay: 'As a share of pay. Positive subsidises employers, negative taxes them.',
+    k_fund: 'Public stake in AI providers', h_fund: 'Share of the fiscal surplus used to buy new provider equity. Its dividends go to everyone equally.',
+    k_stop: 'Debt brake', h_stop: 'The three payments above stop when public debt reaches this share of the limit.',
+    perWeek: '/wk', ofInvoice: '{0} of invoice', ofLimit: '{0} of limit',
+    kEmployment: 'Employed', kOf: 'of 20', kConsumption: 'Weekly consumption', kDebt: 'Public debt / limit', kAdoption: 'Automation adoption', kWage: 'Mean weekly wage', kSearch: 'Searching, no job', kWelfare: 'Welfare gained',
+    weeks: 'wk', vsLast: '{0} on last quarter', noData: 'Shown after the first quarter',
+    safe: 'Safe', high: 'High', danger: 'Danger',
+    cWelfare: 'Welfare gained', cWelfareSub: 'Against current law left unamended, discounted at 0.99. One unit is about one more week of consumption for every resident.',
+    cEmployment: 'Employment', cEmploymentSub: 'Of 20 workers',
+    cDebt: 'Public debt / limit', cDebtSub: 'At 1 the law is struck down and the term ends',
+    cAdoption: 'Automation', cAdoptionSub: 'Published for the last quarter',
+    cConsumption: 'Weekly consumption', cConsumptionSub: 'Dollars, mean of 22 residents',
+    cWage: 'Mean weekly wage', cWageSub: 'Dollars, full-time equivalent',
+    cFee: 'AI service price', cFeeSub: 'Dollars per week, traded',
+    cOrders: 'Order index', cOrdersSub: 'Jobs on order / initial workforce',
+    cOutside: 'Home production', cOutsideSub: 'Dollars per week for those without a job',
+    sYou: 'You', sFixed: 'Universal fixed law', sContingent: 'Universal contingent law', sHindsight: 'Hindsight reference', sCurrent: 'Current law',
+    sAdoption: 'Firms using machines or AI tools', sShare: 'Machine share of work',
+    limit: 'Debt limit', arrival: 'Superintelligence arrives', blind: 'The score is shown when the term ends',
+    providers: 'AI providers', providersSub: 'Published for the last quarter',
+    pId: 'Provider', pPrice: 'Weekly price', pCap: 'Capacity', pLoad: 'Load', pMargin: 'Margin', pState: 'State', open: 'Open', closed: 'Closed',
+    logTitle: 'Record', eEnacted: 'New law enacted', eRejected: 'Amendment rejected, the old law continues', eStruck: 'Law struck down. The government is out and current law takes over',
+    logEmpty: 'No amendments yet.',
+    invalid: 'Not a valid law, the quarter did not run: {0}',
+    outBanner: 'The government is out of office. Your law pushed public debt over the limit or left a resident without consumption. Current law runs the rest of the term and welfare still counts.',
+    rTitle: 'The term is over', rHero: '{0}', rHeroSub: 'consumption-equivalent gain, or {0} more weeks of consumption for every resident',
+    rArrival: 'Superintelligence arrived in quarter {0} and made machines {1} times faster.', rAmend: 'Amendments enacted: {0}, rejected: {1}.', rOut: 'Out of office in quarter {0}.', rFull: 'Served all 40 quarters.',
+    rNote: 'The universal laws were searched on the other half of the development regions and enacted once on day one. The hindsight reference was searched with the whole path and the arrival date in hand, and is a lower bound. The record is saved in governor_game/plays/.',
+    dTitle: 'Forty quarters in office, into superintelligence',
+    dBody: '<p>You govern a small economy: 20 workers, 2 owners who do not work, 24 firms and 3 local AI providers. A firm can hire, give its workers AI tools, or rent machines and produce with no workers.</p><p><b>Superintelligence arrives in some quarter of your term.</b> Machines become several times faster and every job can be done without people. You are not told the date or the strength. They show only in the published data.</p><p><b>You may amend the law before every quarter.</b> The law sets taxes on unstaffed machines, wages and dividends, who is paid how much, and whether the surplus buys a stake in the AI providers.</p><p><b>The score</b> is mean resident welfare gained over leaving current law untouched, discounted at 0.99 a quarter. One unit is about one more week of consumption for every resident.</p><p><b>Red lines.</b> If public debt passes the limit, or any resident is left without consumption, the law is struck down, the government is out, and current law runs the rest of the term.</p>',
+    dRegion: 'Region number', dRandom: '1 to {0}, blank for random', dLive: 'Show the score as I go', dBlind: 'Show the score only at the end (what a model is given)', dPlayer: 'Name (optional, kept in the record)',
+    start: 'Start', close: 'Continue', lost: 'This game is no longer on the server. Start a new one.',
+};
+const t = (k, ...a) => a.reduce((s, v, i) => s.replace('{' + i + '}', v), S[k] ?? k);
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+const money = v => v == null ? '–' : '$' + Math.round(v).toLocaleString('en-US');
+const pct = (v, d = 0) => v == null ? '–' : (v * 100).toFixed(d) + '%';
+const signed = (v, d = 1) => (v >= 0 ? '+' : '−') + Math.abs(v).toFixed(d);
+
+let meta = null, game = null, busy = false, tab = 'sliders';
+let knobs = {}, draft = null, composeTimer = null;
+
+async function api(path, body) {
+  const r = await fetch(path, body ? {method: 'POST', body: JSON.stringify(body)} : undefined);
+  const j = await r.json();
+  if (!r.ok) throw Object.assign(new Error(j.error || r.statusText), {status: r.status});
+  return j;
+}
+
+/* ---------- sliders ---------- */
+const KNOBS = [
+  {key: 'p', group: 'g_tax', log: true, show: v => t('ofInvoice', pct(v))},
+  {key: 'o_rate', group: 'g_tax', show: v => pct(v, 1)},
+  {key: 'w_rate', group: 'g_tax', show: v => pct(v, 1)},
+  {key: 'idle', group: 'g_pay', show: v => money(v) + t('perWeek')},
+  {key: 'grant', group: 'g_pay', show: v => money(v) + t('perWeek')},
+  {key: 'o_grant', group: 'g_pay', show: v => money(v) + t('perWeek')},
+  {key: 'e_pay', group: 'g_firm', show: v => signed(v * 100, 1) + '%'},
+  {key: 'fund', group: 'g_firm', show: v => pct(v)},
+  {key: 'stop', group: 'g_brake', show: v => t('ofLimit', pct(v))},
+];
+const STEPS = 1000;
+function bounds(k) {
+  const f = meta.family;
+  return k.key === 'stop' ? f.stop : f.coefficients.find(c => c.key === k.key);
+}
+function toValue(k, pos) {
+  const b = bounds(k), x = pos / STEPS;
+  return k.log ? Math.expm1(x * Math.log1p(b.high)) : b.low + x * (b.high - b.low);
+}
+function toPos(k, v) {
+  const b = bounds(k);
+  return Math.round(STEPS * (k.log ? Math.log1p(v) / Math.log1p(b.high) : (v - b.low) / (b.high - b.low)));
+}
+function resetKnobs() { for (const k of KNOBS) knobs[k.key] = bounds(k).start; }
+function drawSliders() {
+  let html = '', group = null;
+  for (const k of KNOBS) {
+    if (k.group !== group) { group = k.group; html += `<div class="group">${t(group)}</div>`; }
+    html += `<div class="knob"><div class="top"><span>${t('k_' + k.key)}</span><b id="v_${k.key}">${k.show(knobs[k.key])}</b></div>
+      <input type="range" min="0" max="${STEPS}" value="${toPos(k, knobs[k.key])}" data-key="${k.key}" aria-label="${esc(t('k_' + k.key))}">
+      <div class="hint">${t('h_' + k.key)}</div></div>`;
+  }
+  $('sliders').innerHTML = html;
+  for (const input of $('sliders').querySelectorAll('input')) {
+    input.addEventListener('input', () => {
+      const k = KNOBS.find(k => k.key === input.dataset.key);
+      knobs[k.key] = toValue(k, +input.value);
+      sessionStorage.setItem('governor.knobs', JSON.stringify(knobs));
+      $('v_' + k.key).textContent = k.show(knobs[k.key]);
+      clearTimeout(composeTimer);
+      composeTimer = setTimeout(compose, 120);
+    });
+  }
+}
+async function compose() {
+  const {stop, ...coefficients} = knobs;
+  const r = await api('/api/compose', {coefficients, stop});
+  if (tab === 'sliders') { draft = JSON.parse(r.law); drawDraft(); }
+  return JSON.parse(r.law);
+}
+
+/* ---------- expressions ---------- */
+const CHANNELS = ['purchase', 'employer', 'person', 'owner', 'fund'];
+function drawExpert(law) {
+  $('expert').innerHTML = `<p class="hint" style="color:var(--ink2);font-size:12px;margin:0 0 8px">${t('expertNote')}</p>` +
+    CHANNELS.map(c => `<div class="field"><label for="x_${c}">${t('f_' + c)}</label><textarea id="x_${c}" spellcheck="false">${esc(law[c] ?? '0')}</textarea></div>`).join('') +
+    `<div class="actions two" style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:4px"><button class="btn small" id="fillSliders">${t('fromSliders')}</button><button class="btn small" id="fillLaw">${t('fromLaw')}</button></div>`;
+  for (const c of CHANNELS) $('x_' + c).addEventListener('input', readExpert);
+  $('fillSliders').onclick = async () => { const law = await compose(); drawExpert(law); readExpert(); };
+  $('fillLaw').onclick = () => { drawExpert(JSON.parse(game.law)); readExpert(); };
+}
+function readExpert() {
+  draft = Object.fromEntries(CHANNELS.map(c => [c, $('x_' + c).value.trim()]));
+  drawDraft();
+}
+function setTab(name) {
+  tab = name;
+  $('tabSliders').classList.toggle('on', tab === 'sliders');
+  $('tabExpert').classList.toggle('on', tab === 'expert');
+  $('sliders').hidden = tab !== 'sliders';
+  $('expert').hidden = tab !== 'expert';
+  if (tab === 'expert') { if (!$('x_purchase')) drawExpert(draft || JSON.parse(game.law)); readExpert(); }
+  else compose();
+}
+const sameLaw = (a, b) => a && b && CHANNELS.every(c => (a[c] ?? '0') === (b[c] ?? '0'));
+function drawDraft() {
+  if (!game) return;
+  const same = sameLaw(draft, JSON.parse(game.law));
+  $('draft').textContent = t(same ? 'same' : 'differs');
+  $('enact').disabled = busy || same || !game.in_office || game.finished;
+}
+
+/* ---------- charts ---------- */
+function ticksFor(lo, hi, n = 4) {
+  if (!(hi > lo)) { const pad = Math.abs(lo) * 0.1 || 1; lo -= pad; hi += pad; }
+  const raw = (hi - lo) / n, mag = 10 ** Math.floor(Math.log10(raw));
+  const step = [1, 2, 2.5, 5, 10].map(m => m * mag).find(s => (hi - lo) / s <= n);
+  const out = [];
+  for (let v = Math.floor(lo / step + 1e-9) * step; v < hi + step - step * 1e-6; v += step) out.push(+v.toFixed(8));
+  return out;
+}
+function chart(host, c) {
+  const N = meta.horizon, W = Math.max(240, host.clientWidth), H = c.height || 150;
+  const m = {l: 44, r: 14, t: 10, b: 20};
+  const all = c.series.flatMap(s => s.values.filter(v => v != null)).concat((c.refs || []).map(r => r.y));
+  let lo = Math.min(...all), hi = Math.max(...all);
+  if (!all.length) { lo = 0; hi = 1; }
+  if (c.min != null) lo = Math.min(lo, c.min);
+  if (c.max != null) hi = Math.max(hi, c.max);
+  const ticks = ticksFor(lo, hi, c.height > 200 ? 5 : 3);
+  lo = ticks[0]; hi = ticks[ticks.length - 1];
+  const X = q => m.l + (q - 1) / (N - 1) * (W - m.l - m.r), Y = v => m.t + (hi - v) / (hi - lo) * (H - m.t - m.b);
+  const fmt = c.fmt || (v => String(v));
+  let svg = `<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="${esc(c.title)}">`;
+  for (const v of ticks) svg += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--grid)"/><text x="${m.l - 6}" y="${Y(v) + 4}" text-anchor="end">${fmt(v)}</text>`;
+  svg += `<line x1="${m.l}" x2="${W - m.r}" y1="${H - m.b}" y2="${H - m.b}" stroke="var(--axis)"/>`;
+  for (const q of [1, 10, 20, 30, 40]) svg += `<text x="${X(q)}" y="${H - 5}" text-anchor="middle">${q}</text>`;
+  for (const r of c.refs || []) svg += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(r.y)}" y2="${Y(r.y)}" stroke="var(--ink2)" stroke-width="1.5" stroke-dasharray="6 4"/><text x="${W - m.r}" y="${Y(r.y) - 5}" text-anchor="end">${esc(r.label)}</text>`;
+  if (c.mark) svg += `<line x1="${X(c.mark.q)}" x2="${X(c.mark.q)}" y1="${m.t}" y2="${H - m.b}" stroke="var(--ink2)" stroke-width="1.5" stroke-dasharray="6 4"/><text x="${X(c.mark.q) + (c.mark.q > 28 ? -5 : 5)}" y="${m.t + 9}" text-anchor="${c.mark.q > 28 ? 'end' : 'start'}">${esc(c.mark.label)}</text>`;
+  for (const s of c.series) {
+    let d = '', pen = false, last = null;
+    s.values.forEach((v, i) => {
+      if (v == null) { pen = false; return; }
+      d += (pen ? 'L' : 'M') + X(i + 1).toFixed(1) + ' ' + Y(v).toFixed(1);
+      pen = true; last = i;
+    });
+    svg += `<path d="${d}" fill="none" stroke="var(${s.color})" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`;
+    if (last != null) svg += `<circle cx="${X(last + 1)}" cy="${Y(s.values[last])}" r="4" fill="var(${s.color})" stroke="var(--surface)" stroke-width="2"/>`;
+  }
+  svg += `<g class="hover" visibility="hidden"><line y1="${m.t}" y2="${H - m.b}" stroke="var(--axis)"/>` +
+    c.series.map(s => `<circle r="4" fill="var(${s.color})" stroke="var(--surface)" stroke-width="2"/>`).join('') + '</g></svg>';
+  const legend = c.series.length > 1 ? '<div class="legend">' + c.series.map(s => `<span><i class="swatch" style="background:var(${s.color})"></i>${esc(s.name)}</span>`).join('') + '</div>' : '';
+  host.innerHTML = legend + `<div class="plot">${svg}</div>`;
+  const node = host.querySelector('svg'), hover = node.querySelector('.hover'), len = Math.max(0, ...c.series.map(s => s.values.length));
+  if (!len) return;
+  node.addEventListener('mousemove', e => {
+    const box = node.getBoundingClientRect(), x = (e.clientX - box.left) * W / box.width;
+    const q = Math.min(len, Math.max(1, Math.round(1 + (x - m.l) / (W - m.l - m.r) * (N - 1))));
+    hover.setAttribute('visibility', 'visible');
+    hover.querySelector('line').setAttribute('x1', X(q));
+    hover.querySelector('line').setAttribute('x2', X(q));
+    hover.querySelectorAll('circle').forEach((dot, i) => {
+      const v = c.series[i].values[q - 1];
+      dot.setAttribute('visibility', v == null ? 'hidden' : 'inherit');
+      if (v != null) { dot.setAttribute('cx', X(q)); dot.setAttribute('cy', Y(v)); }
+    });
+    const rows = c.series.map(s => `<div class="row"><span><i class="swatch" style="background:var(${s.color})"></i>${esc(s.name)}</span><b>${s.values[q - 1] == null ? '–' : (c.tip || fmt)(s.values[q - 1])}</b></div>`).join('');
+    showTip(`<div class="q">${t('quarter', q, N)}</div>${rows}`, e);
+  });
+  node.addEventListener('mouseleave', () => { hover.setAttribute('visibility', 'hidden'); $('tip').style.display = 'none'; });
+}
+function showTip(html, e) {
+  const tip = $('tip');
+  tip.innerHTML = html;
+  tip.style.display = 'block';
+  const w = tip.offsetWidth, h = tip.offsetHeight;
+  tip.style.left = Math.min(window.innerWidth - w - 8, e.clientX + 14) + 'px';
+  tip.style.top = Math.max(8, Math.min(window.innerHeight - h - 8, e.clientY - h - 10)) + 'px';
+}
+
+/* ---------- board ---------- */
+function drawHeader() {
+  const q = game.quarter, N = game.horizon;
+  $('where').textContent = t('region', game.region);
+  $('when').textContent = q ? t('quarter', q, N) : t('before');
+  $('year').textContent = q ? t('year', Math.ceil(q / 4)) : '';
+  $('bar').firstElementChild.style.width = (100 * q / N) + '%';
+  $('status').innerHTML = `<b>${t(game.finished ? 'done' : game.in_office ? 'inOffice' : 'out')}</b>`;
+}
+function drawKpis() {
+  const h = game.history, now = h[h.length - 1], prev = h[h.length - 2];
+  const tile = (name, value, delta = '', extra = '') => `<div class="kpi"><div class="name">${name}</div><div class="value">${value}</div>${extra}<div class="delta">${delta}</div></div>`;
+  const change = (a, b, show) => (prev && a != null && b != null && Math.abs(a - b) >= 0.005) ? t('vsLast', show(a - b)) : '';
+  if (!now) {
+    $('kpis').innerHTML = [t('kEmployment'), t('kConsumption'), t('kDebt'), t('kAdoption'), t('kWage'), t('kSearch')].map(n => tile(n, '–', t('noData'))).join('');
+    return;
+  }
+  const p = now.published, pp = prev && prev.published;
+  const debt = p.debt, level = debt < 0.6 ? ['safe', '--good', '●'] : debt < 0.85 ? ['high', '--warning', '▲'] : ['danger', '--critical', '◆'];
+  let html = tile(t('kEmployment'), `${now.employment} <small>${t('kOf')}</small>`, change(now.employment, prev && prev.employment, d => signed(d, 0)));
+  html += tile(t('kConsumption'), money(now.mean_weekly_consumption), change(now.mean_weekly_consumption && Math.round(now.mean_weekly_consumption), prev && Math.round(prev.mean_weekly_consumption), d => (d >= 0 ? '+' : '−') + money(Math.abs(d))));
+  html += tile(t('kDebt'), pct(debt), `<span style="color:var(${level[1]})">${level[2]}</span> ${t(level[0])} · ${money(now.debt_dollars)}`,
+    `<div class="meter"><i style="width:${Math.min(100, debt * 100)}%;background:var(${level[1]})"></i></div>`);
+  html += tile(t('kAdoption'), pct(p.adoption), change(p.adoption, pp && pp.adoption, d => signed(d * 100, 0) + t('pts')));
+  html += tile(t('kWage'), money(p.wage), change(Math.round(p.wage), pp && Math.round(pp.wage), d => (d >= 0 ? '+' : '−') + money(Math.abs(d))));
+  html += tile(t('kSearch'), pct(p.u), change(p.u, pp && pp.u, d => signed(d * 100, 0) + t('pts')));
+  if (game.curve && game.curve.length) {
+    const c = game.curve, d = c.length > 1 ? c[c.length - 1] - c[c.length - 2] : c[0];
+    html += tile(t('kWelfare'), `${signed(c[c.length - 1])} <small>${t('weeks')}</small>`, t('vsLast', signed(d, 2)));
+  }
+  $('kpis').innerHTML = html;
+}
+const SPECS = [
+  {id: 'employment', pick: r => r.employment, min: 0, max: 20, fmt: v => String(v)},
+  {id: 'debt', pick: r => r.published.debt, min: 0, max: 1, fmt: v => pct(v), tip: v => pct(v, 1), refs: () => [{y: 1, label: t('limit')}]},
+  {id: 'adoption', min: 0, max: 1, fmt: v => pct(v), series: () => [{name: t('sAdoption'), color: '--s1', pick: r => r.published.adoption}, {name: t('sShare'), color: '--s2', pick: r => r.published.ai_share}]},
+  {id: 'consumption', pick: r => r.mean_weekly_consumption, fmt: money},
+  {id: 'wage', pick: r => r.published.wage, fmt: money},
+  {id: 'fee', pick: r => r.fee, fmt: money},
+  {id: 'orders', pick: r => r.published.order_index, fmt: v => v.toFixed(2)},
+  {id: 'outside', pick: r => r.published.outside, fmt: money},
+];
+const cap = s => s[0].toUpperCase() + s.slice(1);
+function drawCharts() {
+  const host = $('charts');
+  if (!host.children.length) {
+    host.innerHTML = `<div class="card wide"><h2>${t('cWelfare')}</h2><p class="sub">${t('cWelfareSub')}</p><div id="c_welfare"></div></div>` +
+      SPECS.map(s => `<div class="card"><h2>${t('c' + cap(s.id))}</h2><p class="sub">${t('c' + cap(s.id) + 'Sub')}</p><div id="c_${s.id}"></div></div>`).join('');
+  }
+  const mark = game.final ? {q: game.final.arrival, label: t('arrival')} : null;
+  if (game.curve) {
+    const series = [{name: t('sYou'), color: '--s1', values: game.curve}];
+    if (game.final) {
+      const r = game.final.references;
+      series.push({name: t('sFixed'), color: '--s2', values: r.universal_fixed.curve}, {name: t('sContingent'), color: '--s3', values: r.universal_contingent.curve}, {name: t('sHindsight'), color: '--s4', values: r.hindsight.curve});
+    }
+    chart($('c_welfare'), {title: t('cWelfare'), series, height: 230, min: 0, max: 10, fmt: v => String(v), tip: v => signed(v) + ' ' + t('weeks'), refs: [{y: 0, label: t('sCurrent')}], mark});
+  } else {
+    $('c_welfare').innerHTML = `<div class="blind">${t('blind')}</div>`;
+  }
+  for (const s of SPECS) {
+    const series = s.series ? s.series().map(x => ({...x, values: game.history.map(x.pick)})) : [{name: t('c' + cap(s.id)), color: '--s1', values: game.history.map(s.pick)}];
+    chart($('c_' + s.id), {title: t('c' + cap(s.id)), series, min: s.min, max: s.max, fmt: s.fmt, tip: s.tip, refs: s.refs && s.refs(), mark: mark && {q: mark.q, label: ''}});
+  }
+}
+function drawProviders() {
+  const now = game.history[game.history.length - 1];
+  if (!now) { $('providers').innerHTML = `<div class="note">${t('noData')}</div>`; return; }
+  $('providers').innerHTML = `<table><tr><th>${t('pId')}</th><th>${t('pPrice')}</th><th>${t('pCap')}</th><th>${t('pLoad')}</th><th>${t('pMargin')}</th><th>${t('pState')}</th></tr>` +
+    now.providers.map(p => `<tr><td>${String.fromCharCode(65 + p.id)}</td><td>${p.price == null ? '–' : '$' + p.price.toFixed(0)}</td><td>${p.capacity.toFixed(1)}</td><td>${pct(p.load)}</td><td>${p.margin == null ? '–' : pct(p.margin)}</td><td>${t(p.closed ? 'closed' : 'open')}</td></tr>`).join('') + '</table>';
+}
+function drawLog() {
+  const names = {enacted: 'eEnacted', rejected: 'eRejected', struck: 'eStruck'};
+  const rows = game.events.map((e, i) => names[e] ? `<div><span class="q">Q${i + 1}</span>${t(names[e])}</div>` : '').filter(Boolean).reverse();
+  $('log').innerHTML = rows.join('') || `<div class="note" style="margin:0">${t('logEmpty')}</div>`;
+}
+function drawLaw() {
+  const law = JSON.parse(game.law);
+  $('law').innerHTML = CHANNELS.map(c => `<div><span>${c}</span> ${esc(law[c] ?? '0')}</div>`).join('');
+}
+function drawResult() {
+  const f = game.final, box = $('result');
+  box.hidden = !f;
+  if (!f) return;
+  const r = f.references;
+  const rows = [[t('sHindsight'), r.hindsight.percent, '--s4'], [t('sContingent'), r.universal_contingent.percent, '--s3'], [t('sFixed'), r.universal_fixed.percent, '--s2'], [t('sYou'), f.percent, '--s1'], [t('sCurrent'), 0, '--axis']]
+    .sort((a, b) => b[1] - a[1]);
+  const lo = Math.min(0, ...rows.map(x => x[1])), hi = Math.max(1, ...rows.map(x => x[1])), zero = 100 * (0 - lo) / (hi - lo);
+  const bars = rows.map(([name, v, color]) => {
+    const w = 100 * Math.abs(v) / (hi - lo), left = v >= 0 ? zero : zero - w;
+    const radius = v >= 0 ? '0 4px 4px 0' : '4px 0 0 4px';
+    return `<span>${name === t('sYou') ? '<b>' + esc(name) + '</b>' : esc(name)}</span><span class="track"><u style="left:${zero}%"></u><i style="left:${left}%;width:${Math.max(w, 0.4)}%;background:var(${color});border-radius:${radius}"></i></span><span class="num">${signed(v)}%</span>`;
+  }).join('');
+  box.innerHTML = `<h2>${t('rTitle')}</h2><div class="hero">${signed(f.percent)}%</div>
+    <div class="facts">${t('rHeroSub', f.weeks.toFixed(1))}<br>${t('rArrival', f.arrival, f.speed)} ${t('rAmend', f.amended, f.rejected)} ${f.out_of_office ? t('rOut', f.out_of_office) : t('rFull')}</div>
+    <div class="bars">${bars}</div><p class="note">${t('rNote')}</p>`;
+}
+function drawDesk() {
+  const over = game.finished, out = !game.in_office;
+  $('banner').hidden = !out || over;
+  $('controls').hidden = $('draft').hidden = out || over;
+  $('enact').hidden = out || over;
+  $('keeps').hidden = over;
+  $('again2').hidden = !over;
+  $('deskTitle').textContent = t(over ? 'done' : out ? 'out' : 'policy');
+  $('keep').disabled = $('keep4').disabled = busy || over;
+  $('keep').textContent = t(out ? 'run1' : 'keep');
+  $('keep4').textContent = t(out ? 'toEnd' : 'keep4');
+  drawDraft();
+}
+function draw() {
+  if (!game) return;
+  drawHeader(); drawResult(); drawKpis(); drawCharts(); drawProviders(); drawLog(); drawLaw(); drawDesk();
+}
+function applyText() {
+  for (const node of document.querySelectorAll('[data-t]')) node.textContent = t(node.dataset.t);
+  $('deskTitle').textContent = t('policy');
+  $('charts').innerHTML = '';
+  if (meta) drawSliders();
+  if ($('x_purchase')) { const keep = Object.fromEntries(CHANNELS.map(c => [c, $('x_' + c).value])); drawExpert(keep); }
+  draw();
+}
+
+/* ---------- play ---------- */
+async function advance(body) {
+  if (busy || !game) return;
+  busy = true; $('error').textContent = ''; drawDesk();
+  try {
+    const next = await api('/api/step', {id: game.id, ...body});
+    if (next.error) $('error').textContent = t('invalid', next.error);
+    game = next;
+  } catch (e) {
+    $('error').textContent = e.status === 404 ? t('lost') : e.message;
+  }
+  busy = false;
+  draw();
+  if (game.finished) window.scrollTo({top: 0, behavior: 'smooth'});
+}
+$('enact').onclick = () => advance({law: draft});
+$('keep').onclick = () => advance({});
+$('keep4').onclick = () => advance({quarters: game.in_office ? 4 : game.horizon});
+$('tabSliders').onclick = () => setTab('sliders');
+$('tabExpert').onclick = () => setTab('expert');
+$('again').onclick = $('again2').onclick = () => dialog('new');
+$('howto').onclick = () => dialog(game ? 'help' : 'new');
+
+let dialogMode = 'new';
+function dialog(mode) {
+  dialogMode = mode;
+  const fresh = mode === 'new';
+  $('dialog').innerHTML = `<h2>${t('dTitle')}</h2>${t('dBody')}` + (fresh ? `<div class="opts">
+      <label><span>${t('dRegion')}</span><input type="number" id="dRegion" min="1" max="${meta.regions}" placeholder="${esc(t('dRandom', meta.regions))}" style="width:190px"></label>
+      <label><input type="radio" name="mode" value="live" checked><span>${t('dLive')}</span></label>
+      <label><input type="radio" name="mode" value="blind"><span>${t('dBlind')}</span></label>
+      <label><span>${t('dPlayer')}</span><input type="text" id="dPlayer" maxlength="80"></label></div>` : '') +
+    `<div class="row">${game ? `<button class="btn" id="dClose">${t('close')}</button>` : ''}${fresh ? `<button class="btn primary" id="dStart">${t('start')}</button>` : ''}</div>`;
+  $('veil').style.display = 'flex';
+  if ($('dClose')) $('dClose').onclick = () => { $('veil').style.display = 'none'; };
+  if (fresh) $('dStart').onclick = async () => {
+    const region = $('dRegion').value ? +$('dRegion').value : null;
+    const live = document.querySelector('input[name=mode]:checked').value === 'live';
+    try {
+      game = await api('/api/new', {region, live, player: $('dPlayer').value});
+    } catch (e) { $('dRegion').value = ''; return; }
+    sessionStorage.setItem('governor.game', game.id);
+    $('veil').style.display = 'none';
+    resetKnobs(); sessionStorage.removeItem('governor.knobs'); drawSliders(); $('expert').innerHTML = ''; $('error').textContent = '';
+    setTab('sliders'); draw();
+    window.scrollTo({top: 0});
+  };
+}
+
+let resizeTimer = null, boardWidth = 0;
+new ResizeObserver(() => {
+  const w = $('board').clientWidth;
+  if (w === boardWidth) return;
+  boardWidth = w;
+  clearTimeout(resizeTimer);
+  resizeTimer = setTimeout(() => game && drawCharts(), 120);
+}).observe($('board'));
+
+(async function boot() {
+  meta = await api('/api/meta');
+  resetKnobs();
+  applyText();
+  const saved = sessionStorage.getItem('governor.game');
+  if (saved) {
+    try { game = await api('/api/state', {id: saved}); } catch (e) { game = null; }
+  }
+  if (game) {
+    // a reload keeps the sliders where the player left them
+    try { Object.assign(knobs, JSON.parse(sessionStorage.getItem('governor.knobs') || '{}')); } catch (e) {}
+    drawSliders(); setTab('sliders'); draw();
+  } else dialog('new');
+})();
+</script>
+</body>
+</html>
