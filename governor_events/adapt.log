@@ -1,0 +1,61 @@
+events energy,power,outlay, 96 processes, results in results/
+fold 0: day-one laws fitted
+fold 1: day-one laws fitted
+path 1 of 32 searched
+path 2 of 32 searched
+path 3 of 32 searched
+path 4 of 32 searched
+path 5 of 32 searched
+path 6 of 32 searched
+path 7 of 32 searched
+path 8 of 32 searched
+path 9 of 32 searched
+path 10 of 32 searched
+path 11 of 32 searched
+path 12 of 32 searched
+path 13 of 32 searched
+path 14 of 32 searched
+path 15 of 32 searched
+path 16 of 32 searched
+path 17 of 32 searched
+path 18 of 32 searched
+path 19 of 32 searched
+path 20 of 32 searched
+path 21 of 32 searched
+path 22 of 32 searched
+path 23 of 32 searched
+path 24 of 32 searched
+path 25 of 32 searched
+path 26 of 32 searched
+path 27 of 32 searched
+path 28 of 32 searched
+path 29 of 32 searched
+path 30 of 32 searched
+path 31 of 32 searched
+path 32 of 32 searched
+32 paths with events energy,power,outlay - gain over current law in weeks of consumption (and consumption equivalent)
+  current law out of office on 0 paths
+  events                        +124.0 weeks (+33.4%)  out of office 1
+  joint_constant_held_out        +84.9 weeks (+21.8%)  out of office 1
+  joint_constant_fitted          +88.9 weeks (+22.9%)  out of office 0
+  joint_contingent_held_out      +90.7 weeks (+23.5%)  out of office 5
+  joint_contingent_fitted       +101.2 weeks (+26.5%)  out of office 0
+  joint_reactive_held_out        +90.7 weeks (+23.5%)  out of office 5
+  joint_reactive_fitted         +101.2 weeks (+26.5%)  out of office 0
+  path_constant                  +97.9 weeks (+25.5%)  out of office 0
+  piecewise                     +119.0 weeks (+31.9%)  out of office 1
+  events_on_joint               +108.1 weeks (+28.5%)  out of office 1
+  late_2                        +106.9 weeks (+28.2%)  out of office 6
+  hindsight                     +129.1 weeks (+35.0%)
+  hindsight over joint_reactive_held_out: mean +38.4 weeks (+11.5 points), median +31.9, min -6.8, max +112.0, below on 1 paths
+  events over joint_reactive_held_out: mean +33.2 weeks (+9.9 points), median +26.1, min -50.7, max +112.0, below on 2 paths
+  piecewise over joint_reactive_held_out: mean +28.3 weeks (+8.4 points), median +18.8, min -52.3, max +104.1, below on 2 paths
+  events over piecewise: mean +4.9 weeks (+1.5 points), median +3.9, min -0.5, max +26.1, below on 1 paths
+  hindsight over joint_contingent_fitted: mean +27.9 weeks (+8.5 points), median +24.4, min -36.3, max +85.6, below on 3 paths
+  late_2 over events: mean -17.1 weeks (-5.2 points), median -8.1, min -112.0, max +0.1, below on 31 paths
+  energy  before arrival  12 events, override kept on 11, worth +3.7 weeks each (median +1.2)
+  energy  after arrival   20 events, override kept on 19, worth +2.4 weeks each (median +0.8)
+  outlay  before arrival  12 events, override kept on  9, worth +6.3 weeks each (median +1.1)
+  outlay  after arrival   20 events, override kept on 20, worth +5.0 weeks each (median +1.3)
+  power   before arrival  22 events, override kept on 20, worth +1.6 weeks each (median +0.8)
+  power   after arrival   10 events, override kept on 10, worth +4.0 weeks each (median +1.7)
