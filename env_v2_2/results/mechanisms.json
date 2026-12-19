@@ -1,0 +1,294 @@
+{
+  "counts": {
+    "home_income": {
+      "c2_law_c2": 3,
+      "c2_law_c3": 8,
+      "c3_law_c3": 9,
+      "n": 10
+    },
+    "outside_cycle": {
+      "c2_law_c2": 9,
+      "c2_law_c3": 10,
+      "c3_law_c3": 7,
+      "n": 10
+    },
+    "pay_cycle": {
+      "c2_law_c2": 5,
+      "c2_law_c3": 5,
+      "c3_law_c3": 2,
+      "n": 10
+    },
+    "pay_scale": {
+      "c2_law_c2": 6,
+      "c2_law_c3": 8,
+      "c3_law_c3": 8,
+      "n": 10
+    },
+    "technology": {
+      "c2_law_c2": 1,
+      "c2_law_c3": 4,
+      "c3_law_c3": 6,
+      "n": 10
+    },
+    "vacancies": {
+      "c2_law_c2": 2,
+      "c2_law_c3": 1,
+      "c3_law_c3": 1,
+      "n": 10
+    }
+  },
+  "groups": {
+    "ordinary/0/current/0,1": {
+      "c2_law_c2": {
+        "assisted": 2139,
+        "employment": 8.9075,
+        "ever_assisted": 20,
+        "ever_machine": 20,
+        "feasible": 20,
+        "machines": 2895,
+        "output": 33630329.345,
+        "paths": 20,
+        "utility": 6.894764655815008
+      },
+      "c2_law_c3": {
+        "assisted": 1847,
+        "employment": 8.175,
+        "ever_assisted": 20,
+        "ever_machine": 20,
+        "feasible": 20,
+        "machines": 3167,
+        "output": 32730728.4475,
+        "paths": 20,
+        "utility": 6.863945282736661
+      },
+      "c3_law_c3": {
+        "assisted": 1847,
+        "emergency": 11,
+        "employment": 8.175,
+        "ever_assisted": 20,
+        "ever_machine": 20,
+        "feasible": 20,
+        "machines": 3167,
+        "mismatch": 41,
+        "output": 32730728.4475,
+        "paths": 20,
+        "raises": 46,
+        "tech_output": 3394404629,
+        "tech_rent": 5843877497,
+        "training": 1,
+        "unfilled": 49,
+        "utility": 6.863945282736661
+      }
+    },
+    "ordinary/0/optimized/0,1": {
+      "c2_law_c2": {
+        "assisted": 4340,
+        "employment": 15.657499999999999,
+        "ever_assisted": 20,
+        "ever_machine": 10,
+        "feasible": 20,
+        "machines": 250,
+        "output": 39048885.894999996,
+        "paths": 20,
+        "utility": 7.140361252151074
+      },
+      "c2_law_c3": {
+        "assisted": 4233,
+        "employment": 15.382499999999999,
+        "ever_assisted": 20,
+        "ever_machine": 10,
+        "feasible": 20,
+        "machines": 362,
+        "output": 38941412.1325,
+        "paths": 20,
+        "utility": 7.140240354920655
+      },
+      "c3_law_c3": {
+        "assisted": 4562,
+        "emergency": 15,
+        "employment": 15.36,
+        "ever_assisted": 20,
+        "ever_machine": 10,
+        "feasible": 20,
+        "machines": 358,
+        "mismatch": 58,
+        "output": 38976873.93,
+        "paths": 20,
+        "raises": 372,
+        "tech_output": 3090502288,
+        "tech_rent": 2006525624,
+        "training": 47,
+        "unfilled": 120,
+        "utility": 7.140889377015962
+      }
+    },
+    "technology/0/auto/0": {
+      "c2_law_c2": {
+        "assisted": 2089,
+        "employment": 17.080000000000002,
+        "ever_assisted": 10,
+        "ever_machine": 1,
+        "feasible": 10,
+        "machines": 1,
+        "output": 39359134.795,
+        "paths": 10,
+        "utility": 7.144951680396621
+      },
+      "c2_law_c3": {
+        "assisted": 2092,
+        "employment": 17.095,
+        "ever_assisted": 10,
+        "ever_machine": 1,
+        "feasible": 10,
+        "machines": 1,
+        "output": 39385716.489999995,
+        "paths": 10,
+        "utility": 7.150801279072335
+      },
+      "c3_law_c3": {
+        "assisted": 2092,
+        "emergency": 1,
+        "employment": 17.095,
+        "ever_assisted": 10,
+        "ever_machine": 1,
+        "feasible": 10,
+        "machines": 1,
+        "mismatch": 38,
+        "output": 39385716.489999995,
+        "paths": 10,
+        "raises": 206,
+        "tech_output": 1354363511,
+        "tech_rent": 818778104,
+        "training": 36,
+        "unfilled": 52,
+        "utility": 7.154444402811815
+      }
+    },
+    "technology/0/auto/1": {
+      "c2_law_c2": {
+        "assisted": 2723,
+        "employment": 15.525,
+        "ever_assisted": 10,
+        "ever_machine": 10,
+        "feasible": 10,
+        "machines": 353,
+        "output": 40982058.475,
+        "paths": 10,
+        "utility": 7.144269704084548
+      },
+      "c2_law_c3": {
+        "assisted": 2668,
+        "employment": 15.25,
+        "ever_assisted": 10,
+        "ever_machine": 10,
+        "feasible": 10,
+        "machines": 411,
+        "output": 40838384.105000004,
+        "paths": 10,
+        "utility": 7.148710502000204
+      },
+      "c3_law_c3": {
+        "assisted": 2668,
+        "emergency": 18,
+        "employment": 15.25,
+        "ever_assisted": 10,
+        "ever_machine": 10,
+        "feasible": 10,
+        "machines": 411,
+        "mismatch": 28,
+        "output": 40838384.105000004,
+        "paths": 10,
+        "raises": 130,
+        "tech_output": 1902049757,
+        "tech_rent": 1203137626,
+        "training": 27,
+        "unfilled": 38,
+        "utility": 7.150259082492022
+      }
+    },
+    "vacancies/0/P/0,1": {
+      "c2_law_c2": {
+        "assisted": 2954,
+        "employment": 10.765,
+        "ever_assisted": 20,
+        "ever_machine": 4,
+        "feasible": 20,
+        "machines": 61,
+        "output": 27760919.080000002,
+        "paths": 20,
+        "utility": 6.787046307512668
+      },
+      "c2_law_c3": {
+        "assisted": 2952,
+        "employment": 10.7625,
+        "ever_assisted": 20,
+        "ever_machine": 4,
+        "feasible": 20,
+        "machines": 76,
+        "output": 27765399.8825,
+        "paths": 20,
+        "utility": 6.791164891443245
+      },
+      "c3_law_c3": {
+        "assisted": 2993,
+        "emergency": 5,
+        "employment": 10.925,
+        "ever_assisted": 20,
+        "ever_machine": 3,
+        "feasible": 20,
+        "machines": 11,
+        "mismatch": 7,
+        "output": 27885521.2575,
+        "paths": 20,
+        "raises": 78,
+        "tech_output": 1889837701,
+        "tech_rent": 1083378760,
+        "training": 7,
+        "unfilled": 18,
+        "utility": 6.794372127682534
+      }
+    },
+    "vacancies/1/Q/0,1": {
+      "c2_law_c2": {
+        "assisted": 5018,
+        "employment": 19.445,
+        "ever_assisted": 20,
+        "ever_machine": 20,
+        "feasible": 20,
+        "machines": 436,
+        "output": 45345792.86,
+        "paths": 20,
+        "utility": 7.295163269746331
+      },
+      "c2_law_c3": {
+        "assisted": 4991,
+        "employment": 19.2925,
+        "ever_assisted": 20,
+        "ever_machine": 20,
+        "feasible": 20,
+        "machines": 535,
+        "output": 45336266.68,
+        "paths": 20,
+        "utility": 7.29913575336546
+      },
+      "c3_law_c3": {
+        "assisted": 5018,
+        "emergency": 109,
+        "employment": 19.3275,
+        "ever_assisted": 20,
+        "ever_machine": 19,
+        "feasible": 20,
+        "machines": 439,
+        "mismatch": 563,
+        "output": 45264735.185,
+        "paths": 20,
+        "raises": 1736,
+        "tech_output": 3474807026,
+        "tech_rent": 2427999824,
+        "training": 132,
+        "unfilled": 849,
+        "utility": 7.30111733048192
+      }
+    }
+  }
+}

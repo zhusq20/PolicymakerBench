@@ -1,0 +1,14 @@
+32 paths, gain over current law in weeks of consumption (and consumption equivalent)
+  joint_constant_held_out        +95.6 weeks (+24.9%)
+  joint_contingent_held_out     +119.8 weeks (+32.1%)
+  piecewise                     +140.8 weeks (+38.7%)
+  path_contingent               +142.3 weeks (+39.2%)
+  hindsight                     +144.5 weeks (+39.9%)
+  path_contingent out of office 0
+  piecewise over joint_contingent_held_out: mean +20.9 weeks (+6.6 points), median +21.0, min -48.2, max +86.7, below on 8 paths
+  path_contingent over joint_contingent_held_out: mean +22.4 weeks (+7.1 points), median +20.9, min -34.7, max +82.8, below on 7 paths
+  hindsight over joint_contingent_held_out: mean +24.7 weeks (+7.8 points), median +23.2, min -34.7, max +86.7, below on 7 paths
+  speed 2.0: 5 paths, hindsight over joint_contingent_held_out +48.9 weeks
+  speed 3.5: 8 paths, hindsight over joint_contingent_held_out +28.0 weeks
+  speed 5.0: 12 paths, hindsight over joint_contingent_held_out +18.2 weeks
+  speed 8.0: 7 paths, hindsight over joint_contingent_held_out +14.7 weeks

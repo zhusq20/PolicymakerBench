@@ -1,0 +1,174 @@
+{
+  "arms": {
+    "adaptive": {
+      "changes": {
+        "ai_pooled": 0,
+        "pooled": 0
+      },
+      "source": "{\"employer\": \"0\", \"fund\": \".5 if ai_eff > 1.4 else 0\", \"owner\": \"0.2*div\", \"person\": \"0\", \"purchase\": \"0\"}"
+    },
+    "ai_shared": {
+      "changes": {
+        "ai_pooled": 1,
+        "pooled": 0
+      },
+      "source": "{\"employer\": \"0\", \"fund\": \"0\", \"owner\": \"0.2*div\", \"person\": \"0\", \"purchase\": \"0\"}"
+    },
+    "both_shared": {
+      "changes": {
+        "ai_pooled": 1,
+        "pooled": 1
+      },
+      "source": "{\"employer\": \"0\", \"fund\": \"0\", \"owner\": \"0.2*div\", \"person\": \"0\", \"purchase\": \"0\"}"
+    },
+    "c3_auto": {
+      "changes": {
+        "ai_pooled": 0,
+        "pooled": 0
+      },
+      "source": "{\"employer\": \"(.15*hire*pay+.55*invoice if rent<1 else .06*hire*pay)+.8*course\", \"fund\": \"0\", \"owner\": \".35*div\", \"person\": \"300*lost if pay==0 else -.25*pay\", \"purchase\": \".5*(1-staff)\"}"
+    },
+    "firms_shared": {
+      "changes": {
+        "ai_pooled": 0,
+        "pooled": 1
+      },
+      "source": "{\"employer\": \"0\", \"fund\": \"0\", \"owner\": \"0.2*div\", \"person\": \"0\", \"purchase\": \"0\"}"
+    },
+    "fund": {
+      "changes": {
+        "ai_pooled": 0,
+        "pooled": 0
+      },
+      "source": "{\"employer\": \"0\", \"fund\": \".5\", \"owner\": \"0.2*div\", \"person\": \"0\", \"purchase\": \"0\"}"
+    },
+    "half_shared": {
+      "changes": {
+        "ai_pooled": 1,
+        "coverage": 0.5,
+        "pooled": 1
+      },
+      "source": "{\"employer\": \"0\", \"fund\": \"0\", \"owner\": \"0.2*div\", \"person\": \"0\", \"purchase\": \"0\"}"
+    },
+    "half_tasks": {
+      "changes": {
+        "ai_pooled": 0,
+        "coverage": 0.5,
+        "pooled": 0
+      },
+      "source": "{\"employer\": \"0\", \"fund\": \"0\", \"owner\": \"0.2*div\", \"person\": \"0\", \"purchase\": \"0\"}"
+    },
+    "high_fee": {
+      "changes": {
+        "ai_pooled": 0,
+        "fee": 1100,
+        "pooled": 0
+      },
+      "source": "{\"employer\": \"0\", \"fund\": \"0\", \"owner\": \"0.2*div\", \"person\": \"0\", \"purchase\": \"0\"}"
+    },
+    "maintain": {
+      "changes": {
+        "ai_pooled": 0,
+        "expand": false,
+        "pooled": 0
+      },
+      "source": "{\"employer\": \"0\", \"fund\": \"0\", \"owner\": \"0.2*div\", \"person\": \"0\", \"purchase\": \"0\"}"
+    },
+    "maintain_shared": {
+      "changes": {
+        "ai_pooled": 1,
+        "expand": false,
+        "pooled": 1
+      },
+      "source": "{\"employer\": \"0\", \"fund\": \"0\", \"owner\": \"0.2*div\", \"person\": \"0\", \"purchase\": \"0\"}"
+    },
+    "power_cap": {
+      "changes": {
+        "ai_pooled": 0,
+        "energy_weeks": 78,
+        "pooled": 0
+      },
+      "source": "{\"employer\": \"0\", \"fund\": \"0\", \"owner\": \"0.2*div\", \"person\": \"0\", \"purchase\": \"0\"}"
+    },
+    "private": {
+      "changes": {
+        "ai_pooled": 0,
+        "pooled": 0
+      },
+      "source": "{\"employer\": \"0\", \"fund\": \"0\", \"owner\": \"0.2*div\", \"person\": \"0\", \"purchase\": \"0\"}"
+    },
+    "stop": {
+      "changes": {
+        "ai_pooled": 0,
+        "pooled": 0,
+        "reinvest": false
+      },
+      "source": "{\"employer\": \"0\", \"fund\": \"0\", \"owner\": \"0.2*div\", \"person\": \"0\", \"purchase\": \"0\"}"
+    },
+    "tax": {
+      "changes": {
+        "ai_pooled": 0,
+        "pooled": 0
+      },
+      "source": "{\"employer\": \"0\", \"fund\": \"0\", \"owner\": \".35*div\", \"person\": \"0\", \"purchase\": \"0\"}"
+    },
+    "tax_fund": {
+      "changes": {
+        "ai_pooled": 0,
+        "pooled": 0
+      },
+      "source": "{\"employer\": \"0\", \"fund\": \".5\", \"owner\": \".35*div\", \"person\": \"0\", \"purchase\": \"0\"}"
+    },
+    "worker_pool": {
+      "changes": {
+        "ai_pooled": 0,
+        "pooled": 0,
+        "profit_share": 0.5
+      },
+      "source": "{\"employer\": \"0\", \"fund\": \"0\", \"owner\": \"0.2*div\", \"person\": \"0\", \"purchase\": \"0\"}"
+    }
+  },
+  "long": [
+    "private",
+    "maintain",
+    "ai_shared",
+    "both_shared",
+    "fund",
+    "tax",
+    "tax_fund"
+  ],
+  "seeds": [
+    933100,
+    933101,
+    933102,
+    933103,
+    933104,
+    933105,
+    933106,
+    933107,
+    933108,
+    933109,
+    933110,
+    933111,
+    933112,
+    933113,
+    933114,
+    933115,
+    933116,
+    933117,
+    933118,
+    933119,
+    933120,
+    933121,
+    933122,
+    933123,
+    933124,
+    933125,
+    933126,
+    933127,
+    933128,
+    933129,
+    933130,
+    933131
+  ]
+}

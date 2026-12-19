@@ -1,0 +1,52 @@
+\section{A Superintelligence Economy}
+\label{sec:economy}
+
+Who earns the income when a firm replaces a worker with an artificial intelligence (AI) agent? We model automation at the task level \citep{Acemoglu_2019} and trace wages, dividends, and transfers to households. The language model sets policy. Firms rent agents to fill orders.
+
+\subsection{AI Labor Supply}
+\label{sec:capacity}
+
+Computing capacity limits how many agents can work at once \citep{erdil2025gateintegratedassessmentmodel}. An \emph{agent-week} is one week of service from one agent. Output per week varies by task.
+
+Only completed projects add productive capacity \citep{KydlandPrescott1982}. Project $j$ costs $I_j$ dollars, buys $h_j$ units of compute per dollar, and enters service in quarter $\tau_j$. With quarterly depreciation $\delta$, installed compute $Q_t$ evolves as
+\begin{equation}
+ Q_{t+1}=(1-\delta)Q_t+
+ \sum_{j:\,\tau_j=t+1} h_j I_j .
+ \label{eq:stock}
+\end{equation}
+Better hardware raises $h_j$ only for new purchases. Better software raises quarterly agent-weeks per unit of compute, $a_t$, across all servers.
+
+Given electricity supply $E_t$ and energy use $e_t$ per agent-week, the provider can sell at most
+\begin{equation}
+ \bar M_t=\left\lfloor\min\{a_t Q_t,\, E_t/e_t\}\right\rfloor
+ \label{eq:capacity}
+\end{equation}
+agent-weeks in quarter $t$. When electricity limits supply, installing another server adds no usable capacity that quarter.
+
+\subsection{Orders and Automation}
+\label{sec:orders}
+
+Product demand shapes the employment effects of automation \citep{Bessen2019Demand}. At fixed prices, sales revenue is $R=\min\{D,Y\}$ for an order worth $D$. We measure human labor $H$ in full-time equivalent weeks and AI labor $m$ in agent-weeks. Potential output in dollars is
+\begin{equation}
+ Y=\begin{cases}
+ AH & \text{unaided worker},\\
+ (1+g)AH & \text{assisted worker},\\
+ bAm & \text{autonomous agent}.
+ \end{cases}
+ \label{eq:orders}
+\end{equation}
+Here $A$ is weekly output per unaided worker, $g$ is the gain from assistance, and $b$ is an agent's productivity relative to that worker. Firms compare expected profits after taxes and subsidies across the modes available for their task.
+
+An agent needs $\lceil D/(bA)\rceil$ weeks to fill an order if the contract allows enough time. For $D=10A$, raising $b$ from one to five frees eight weeks for other firms. Total purchases depend on how many additional orders firms automate.
+
+Our \emph{superintelligence} stress test makes all tasks eligible for automation and multiplies each agent's baseline weekly output by five.
+
+\subsection{Who Gains from Automation?}
+\label{sec:returns}
+
+Displaced workers can share in automation gains through equity or transfers \citep{KorinekJuelfs2023}. Residents split the public share $s_t$ of the provider's dividend $P_t$ equally. Resident $r$ owns a fraction $\omega_r$ of private equity and receives
+\begin{equation}
+ d_{rt}=P_t\left[(1-s_t)\omega_r+s_t/N\right],
+ \label{eq:dividend}
+\end{equation}
+where $N$ is the number of residents. For a fixed positive payout, a larger public share raises dividends for residents with $\omega_r<1/N$. Public investment leaves less for transfers today.

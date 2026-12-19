@@ -1,0 +1,37 @@
+\section{Experiments}
+\label{sec:experiments}
+
+\paragraph{Order size.}
+\label{sec:checks}
+We test the simulator separately from the policy tasks. In 32 additional economies, all tasks qualify for automation. Each order is worth $k$ times the firm's reference output over 13 weeks. At each $k$, we raise agent productivity fivefold while holding policy and shocks fixed.
+
+At the default $k=1.25$, automation rises from 29.4\% to 92.6\% of initially active positions in year five. Mean employment falls from 12.9 to 1.7 workers. All 32 economies buy fewer agent-weeks at $k=1.25$, yet all buy more at $k=2$ (Table~\ref{tab:productivity}).
+
+\begin{table}[htbp]
+\centering
+\captionsetup{font=footnotesize}
+\small
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Agent-weeks} & \multicolumn{2}{c}{Paired change} & \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+$k$ & Base & $5\times$ & Mean & SE & Increases \\
+\midrule
+1.25 & 49.80 & 47.03 & $-2.77$ & 0.13 & 0/32 \\
+1.50 & 49.36 & 49.77 & $+0.41$ & 0.17 & 20/32 \\
+2.00 & 49.36 & 52.75 & $+3.40$ & 0.12 & 32/32 \\
+2.50 & 49.36 & 52.42 & $+3.06$ & 0.13 & 32/32 \\
+3.00 & 49.36 & 52.11 & $+2.75$ & 0.12 & 32/32 \\
+\bottomrule
+\end{tabular*}
+\caption{Quintupling agent productivity reduces total purchases for small orders. Each order is $k$ times quarterly reference output. We average purchases over 20 quarters in each of 32 economies. SE denotes the standard error of the paired change. The last column counts economies that buy more.}
+\label{tab:productivity}
+\end{table}
+
+Faster agents can complete each order in fewer weeks. They can also make automation profitable for more firms. For larger orders, the second effect can outweigh the first.
+
+\paragraph{Investment.}
+With technology fixed, we let the provider invest beyond the cost of replacing depreciated equipment. Mean quarterly deliveries rise from 36.45 to 37.27 agent-weeks. Expansion raises deliveries in 19 economies and leaves them unchanged in 13.
+
+\paragraph{Contract size.}
+Whole-week billing can raise the cost of automation when an agent needs only a fraction of a week to finish an order. We replay all 256 one-shot submissions from four models on the same 64 tasks, allowing purchases and capacity in increments of 0.025 agent-weeks. The four models retain their order by mean rank in each scenario. The winner changes on 2 of 32 near-term tasks and 4 of 32 superintelligence tasks. Only one submission changes feasibility, clearing the debt limit under finer billing. Models wrote these policies for whole weeks, so this check measures how fixed policies transfer across contract sizes.

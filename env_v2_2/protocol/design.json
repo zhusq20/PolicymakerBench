@@ -1,0 +1,31 @@
+{
+  "version": "2.2.0-c3",
+  "threshold_pct": 0.5,
+  "required_majorities": 2,
+  "sample_size": 10,
+  "seed_start": {
+    "pay_scale": 296000,
+    "home_income": 296100,
+    "vacancies": 296200,
+    "pay_cycle": 296300,
+    "outside_cycle": 296400,
+    "technology": 296500,
+    "ordinary": 296600
+  },
+  "models": [
+    "Astra",
+    "Gemma",
+    "Qwen",
+    "Sol"
+  ],
+  "archived_question": "L01",
+  "disputes": [],
+  "weights": [
+    0.5,
+    0.5
+  ],
+  "sensitivity": [
+    0.75,
+    0.25
+  ]
+}

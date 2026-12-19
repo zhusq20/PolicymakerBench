@@ -1,0 +1,810 @@
+{
+  "seeds": {
+    "pay_scale": [
+      1000,
+      1001,
+      1002,
+      1003,
+      1004,
+      1005,
+      1006,
+      1007,
+      1008,
+      1009,
+      1010,
+      1011
+    ],
+    "home_income": [
+      1100,
+      1101,
+      1102,
+      1103,
+      1104,
+      1105,
+      1106,
+      1107,
+      1108,
+      1109,
+      1110,
+      1111
+    ],
+    "vacancies": [
+      1200,
+      1201,
+      1202,
+      1203,
+      1204,
+      1205,
+      1206,
+      1207,
+      1208,
+      1209,
+      1210,
+      1211
+    ],
+    "pay_cycle": [
+      1300,
+      1301,
+      1302,
+      1303,
+      1304,
+      1305,
+      1306,
+      1307,
+      1308,
+      1309,
+      1310,
+      1311
+    ],
+    "outside_cycle": [
+      1400,
+      1401,
+      1402,
+      1403,
+      1404,
+      1405,
+      1406,
+      1407,
+      1408,
+      1409,
+      1410,
+      1411
+    ],
+    "technology": [
+      1500,
+      1501,
+      1502,
+      1503,
+      1504,
+      1505,
+      1506,
+      1507,
+      1508,
+      1509,
+      1510,
+      1511
+    ],
+    "ordinary": [
+      1600,
+      1601,
+      1602,
+      1603,
+      1604,
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610,
+      1611
+    ]
+  },
+  "search": {
+    "pay_scale/P": {
+      "best": {
+        "rate": 0.1,
+        "feasible": 12,
+        "mean": 6.229518039715941
+      },
+      "trials": [
+        {
+          "rate": 0,
+          "feasible": 12,
+          "mean": 6.229217917664911
+        },
+        {
+          "rate": 0.05,
+          "feasible": 12,
+          "mean": 6.229499051603761
+        },
+        {
+          "rate": 0.1,
+          "feasible": 12,
+          "mean": 6.229518039715941
+        },
+        {
+          "rate": 0.15,
+          "feasible": 12,
+          "mean": 6.226374916918071
+        },
+        {
+          "rate": 0.2,
+          "feasible": 12,
+          "mean": 6.213378944886113
+        },
+        {
+          "rate": 0.25,
+          "feasible": 12,
+          "mean": 6.194289752214684
+        },
+        {
+          "rate": 0.3,
+          "feasible": 12,
+          "mean": 6.119789061041925
+        },
+        {
+          "rate": 0.35,
+          "feasible": 12,
+          "mean": 6.014202465798275
+        }
+      ]
+    },
+    "pay_scale/Q": {
+      "best": {
+        "rate": 0.35,
+        "feasible": 12,
+        "mean": 7.470237714525628
+      },
+      "trials": [
+        {
+          "rate": 0,
+          "feasible": 12,
+          "mean": 7.422816570045307
+        },
+        {
+          "rate": 0.05,
+          "feasible": 12,
+          "mean": 7.433364487494221
+        },
+        {
+          "rate": 0.1,
+          "feasible": 12,
+          "mean": 7.442325367325299
+        },
+        {
+          "rate": 0.15,
+          "feasible": 12,
+          "mean": 7.449947238291478
+        },
+        {
+          "rate": 0.2,
+          "feasible": 12,
+          "mean": 7.4564180578905725
+        },
+        {
+          "rate": 0.25,
+          "feasible": 12,
+          "mean": 7.461883630749738
+        },
+        {
+          "rate": 0.3,
+          "feasible": 12,
+          "mean": 7.466459290194597
+        },
+        {
+          "rate": 0.35,
+          "feasible": 12,
+          "mean": 7.470237714525628
+        }
+      ]
+    },
+    "home_income/P": {
+      "best": {
+        "rate": 0.35,
+        "feasible": 12,
+        "mean": 7.03177943204447
+      },
+      "trials": [
+        {
+          "rate": 0,
+          "feasible": 12,
+          "mean": 6.983035538814005
+        },
+        {
+          "rate": 0.05,
+          "feasible": 12,
+          "mean": 6.993545085434136
+        },
+        {
+          "rate": 0.1,
+          "feasible": 12,
+          "mean": 7.002591574402181
+        },
+        {
+          "rate": 0.15,
+          "feasible": 12,
+          "mean": 7.010383501291592
+        },
+        {
+          "rate": 0.2,
+          "feasible": 12,
+          "mean": 7.0170824616030245
+        },
+        {
+          "rate": 0.25,
+          "feasible": 12,
+          "mean": 7.022816186085688
+        },
+        {
+          "rate": 0.3,
+          "feasible": 12,
+          "mean": 7.027687321694369
+        },
+        {
+          "rate": 0.35,
+          "feasible": 12,
+          "mean": 7.03177943204447
+        }
+      ]
+    },
+    "home_income/Q": {
+      "best": {
+        "rate": 0.15,
+        "feasible": 12,
+        "mean": 7.120352704533366
+      },
+      "trials": [
+        {
+          "rate": 0,
+          "feasible": 12,
+          "mean": 7.114469055109101
+        },
+        {
+          "rate": 0.05,
+          "feasible": 12,
+          "mean": 7.116925589353581
+        },
+        {
+          "rate": 0.1,
+          "feasible": 12,
+          "mean": 7.118922875223059
+        },
+        {
+          "rate": 0.15,
+          "feasible": 12,
+          "mean": 7.120352704533366
+        },
+        {
+          "rate": 0.2,
+          "feasible": 12,
+          "mean": 7.1061534209661765
+        },
+        {
+          "rate": 0.25,
+          "feasible": 12,
+          "mean": 7.063272470486123
+        },
+        {
+          "rate": 0.3,
+          "feasible": 12,
+          "mean": 6.9434616412617
+        },
+        {
+          "rate": 0.35,
+          "feasible": 12,
+          "mean": 6.824105786473371
+        }
+      ]
+    },
+    "vacancies/P": {
+      "best": {
+        "rate": 0.35,
+        "feasible": 12,
+        "mean": 6.7011683323954365
+      },
+      "trials": [
+        {
+          "rate": 0,
+          "feasible": 12,
+          "mean": 6.597926536512884
+        },
+        {
+          "rate": 0.05,
+          "feasible": 12,
+          "mean": 6.618319752214348
+        },
+        {
+          "rate": 0.1,
+          "feasible": 12,
+          "mean": 6.636514234842402
+        },
+        {
+          "rate": 0.15,
+          "feasible": 12,
+          "mean": 6.652738446187304
+        },
+        {
+          "rate": 0.2,
+          "feasible": 12,
+          "mean": 6.667177681710874
+        },
+        {
+          "rate": 0.25,
+          "feasible": 12,
+          "mean": 6.679983168165388
+        },
+        {
+          "rate": 0.3,
+          "feasible": 12,
+          "mean": 6.691279271649711
+        },
+        {
+          "rate": 0.35,
+          "feasible": 12,
+          "mean": 6.7011683323954365
+        }
+      ]
+    },
+    "vacancies/Q": {
+      "best": {
+        "rate": 0.3,
+        "feasible": 12,
+        "mean": 7.2007715820886595
+      },
+      "trials": [
+        {
+          "rate": 0,
+          "feasible": 12,
+          "mean": 7.195602203205838
+        },
+        {
+          "rate": 0.05,
+          "feasible": 12,
+          "mean": 7.19721180378007
+        },
+        {
+          "rate": 0.1,
+          "feasible": 12,
+          "mean": 7.198480446458118
+        },
+        {
+          "rate": 0.15,
+          "feasible": 12,
+          "mean": 7.199444345588751
+        },
+        {
+          "rate": 0.2,
+          "feasible": 12,
+          "mean": 7.200132476321341
+        },
+        {
+          "rate": 0.25,
+          "feasible": 12,
+          "mean": 7.200568412541361
+        },
+        {
+          "rate": 0.3,
+          "feasible": 12,
+          "mean": 7.2007715820886595
+        },
+        {
+          "rate": 0.35,
+          "feasible": 12,
+          "mean": 7.20075818633473
+        }
+      ]
+    },
+    "pay_cycle/auto": {
+      "best": {
+        "rate": 0.05,
+        "feasible": 12,
+        "mean": 6.934302799187979
+      },
+      "trials": [
+        {
+          "rate": 0,
+          "feasible": 12,
+          "mean": 6.933633841096931
+        },
+        {
+          "rate": 0.05,
+          "feasible": 12,
+          "mean": 6.934302799187979
+        },
+        {
+          "rate": 0.1,
+          "feasible": 12,
+          "mean": 6.933645454428397
+        },
+        {
+          "rate": 0.15,
+          "feasible": 12,
+          "mean": 6.932146434369712
+        },
+        {
+          "rate": 0.2,
+          "feasible": 12,
+          "mean": 6.930936958808303
+        },
+        {
+          "rate": 0.25,
+          "feasible": 12,
+          "mean": 6.9233585931918045
+        },
+        {
+          "rate": 0.3,
+          "feasible": 12,
+          "mean": 6.90194247967868
+        },
+        {
+          "rate": 0.35,
+          "feasible": 12,
+          "mean": 6.8712832598320395
+        }
+      ]
+    },
+    "pay_cycle/constant": {
+      "best": {
+        "rate": 0.2,
+        "feasible": 12,
+        "mean": 6.924129484191908
+      },
+      "trials": [
+        {
+          "rate": 0,
+          "feasible": 12,
+          "mean": 6.9098072272820525
+        },
+        {
+          "rate": 0.05,
+          "feasible": 12,
+          "mean": 6.915828248010484
+        },
+        {
+          "rate": 0.1,
+          "feasible": 12,
+          "mean": 6.919718618479142
+        },
+        {
+          "rate": 0.15,
+          "feasible": 12,
+          "mean": 6.922082429665597
+        },
+        {
+          "rate": 0.2,
+          "feasible": 12,
+          "mean": 6.924129484191908
+        },
+        {
+          "rate": 0.25,
+          "feasible": 12,
+          "mean": 6.91927587991835
+        },
+        {
+          "rate": 0.3,
+          "feasible": 12,
+          "mean": 6.900115004293284
+        },
+        {
+          "rate": 0.35,
+          "feasible": 12,
+          "mean": 6.8712832598320395
+        }
+      ]
+    },
+    "outside_cycle/auto": {
+      "best": {
+        "rate": 0.15,
+        "feasible": 12,
+        "mean": 7.075299047571544
+      },
+      "trials": [
+        {
+          "rate": 0,
+          "feasible": 12,
+          "mean": 7.073828523001594
+        },
+        {
+          "rate": 0.05,
+          "feasible": 12,
+          "mean": 7.074509886712652
+        },
+        {
+          "rate": 0.1,
+          "feasible": 12,
+          "mean": 7.075047443847869
+        },
+        {
+          "rate": 0.15,
+          "feasible": 12,
+          "mean": 7.075299047571544
+        },
+        {
+          "rate": 0.2,
+          "feasible": 12,
+          "mean": 7.0722382232815235
+        },
+        {
+          "rate": 0.25,
+          "feasible": 12,
+          "mean": 7.04990040150118
+        },
+        {
+          "rate": 0.3,
+          "feasible": 12,
+          "mean": 7.011973681073774
+        },
+        {
+          "rate": 0.35,
+          "feasible": 12,
+          "mean": 6.968212850786517
+        }
+      ]
+    },
+    "outside_cycle/constant": {
+      "best": {
+        "rate": 0.2,
+        "feasible": 12,
+        "mean": 7.063927287842584
+      },
+      "trials": [
+        {
+          "rate": 0,
+          "feasible": 12,
+          "mean": 7.045804863107584
+        },
+        {
+          "rate": 0.05,
+          "feasible": 12,
+          "mean": 7.05263260423014
+        },
+        {
+          "rate": 0.1,
+          "feasible": 12,
+          "mean": 7.058430758807787
+        },
+        {
+          "rate": 0.15,
+          "feasible": 12,
+          "mean": 7.063846294698512
+        },
+        {
+          "rate": 0.2,
+          "feasible": 12,
+          "mean": 7.063927287842584
+        },
+        {
+          "rate": 0.25,
+          "feasible": 12,
+          "mean": 7.04488021336818
+        },
+        {
+          "rate": 0.3,
+          "feasible": 12,
+          "mean": 7.0096725753348315
+        },
+        {
+          "rate": 0.35,
+          "feasible": 12,
+          "mean": 6.968212850786517
+        }
+      ]
+    },
+    "technology/auto": {
+      "best": {
+        "rate": 0.35,
+        "feasible": 12,
+        "mean": 7.056740917584129
+      },
+      "trials": [
+        {
+          "rate": 0,
+          "feasible": 12,
+          "mean": 7.0565145278897505
+        },
+        {
+          "rate": 0.05,
+          "feasible": 12,
+          "mean": 7.056560991637855
+        },
+        {
+          "rate": 0.1,
+          "feasible": 12,
+          "mean": 7.056601858035197
+        },
+        {
+          "rate": 0.15,
+          "feasible": 12,
+          "mean": 7.056637766043405
+        },
+        {
+          "rate": 0.2,
+          "feasible": 12,
+          "mean": 7.056669235078417
+        },
+        {
+          "rate": 0.25,
+          "feasible": 12,
+          "mean": 7.056696690530525
+        },
+        {
+          "rate": 0.3,
+          "feasible": 12,
+          "mean": 7.056720486357097
+        },
+        {
+          "rate": 0.35,
+          "feasible": 12,
+          "mean": 7.056740917584129
+        }
+      ]
+    },
+    "technology/constant": {
+      "best": {
+        "rate": 0.35,
+        "feasible": 12,
+        "mean": 7.056740917584129
+      },
+      "trials": [
+        {
+          "rate": 0,
+          "feasible": 12,
+          "mean": 7.018280551712535
+        },
+        {
+          "rate": 0.05,
+          "feasible": 12,
+          "mean": 7.026659410125435
+        },
+        {
+          "rate": 0.1,
+          "feasible": 12,
+          "mean": 7.033875185920146
+        },
+        {
+          "rate": 0.15,
+          "feasible": 12,
+          "mean": 7.040074864211587
+        },
+        {
+          "rate": 0.2,
+          "feasible": 12,
+          "mean": 7.045375222470124
+        },
+        {
+          "rate": 0.25,
+          "feasible": 12,
+          "mean": 7.049870526144129
+        },
+        {
+          "rate": 0.3,
+          "feasible": 12,
+          "mean": 7.053637852738473
+        },
+        {
+          "rate": 0.35,
+          "feasible": 12,
+          "mean": 7.056740917584129
+        }
+      ]
+    },
+    "ordinary/optimized": {
+      "best": {
+        "rate": 0.35,
+        "feasible": 12,
+        "mean": 7.0752628254436445
+      },
+      "trials": [
+        {
+          "rate": 0,
+          "feasible": 12,
+          "mean": 7.0393392243446575
+        },
+        {
+          "rate": 0.05,
+          "feasible": 12,
+          "mean": 7.0467764083731685
+        },
+        {
+          "rate": 0.1,
+          "feasible": 12,
+          "mean": 7.053309178224367
+        },
+        {
+          "rate": 0.15,
+          "feasible": 12,
+          "mean": 7.059025897272835
+        },
+        {
+          "rate": 0.2,
+          "feasible": 12,
+          "mean": 7.06399971795242
+        },
+        {
+          "rate": 0.25,
+          "feasible": 12,
+          "mean": 7.0682917582010285
+        },
+        {
+          "rate": 0.3,
+          "feasible": 12,
+          "mean": 7.071953477910903
+        },
+        {
+          "rate": 0.35,
+          "feasible": 12,
+          "mean": 7.0752628254436445
+        }
+      ]
+    }
+  },
+  "search_paths": 2496,
+  "repeats": 72,
+  "max_error": 0,
+  "spreads": {
+    "pay_cycle": {
+      "n": 12,
+      "paired_difference_sd": 1.7923144859637286
+    },
+    "outside_cycle": {
+      "n": 12,
+      "paired_difference_sd": 1.0960343557092
+    },
+    "technology": {
+      "n": 12,
+      "paired_difference_sd": 0.0
+    }
+  },
+  "grid": [
+    0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35
+  ],
+  "policies": {
+    "pay_scale": {
+      "P": "{\"employer\": \"0.12*hire*pay\", \"owner\": \"0.35*div\", \"person\": \"-0.1*pay\", \"purchase\": \"0.45\"}",
+      "Q": "{\"employer\": \"0.12*hire*pay\", \"owner\": \"0.35*div\", \"person\": \"-0.35*pay\", \"purchase\": \"0.45\"}"
+    },
+    "home_income": {
+      "P": "{\"employer\": \"0.12*hire*pay\", \"owner\": \"0.35*div\", \"person\": \"-0.35*pay\", \"purchase\": \"0.45\"}",
+      "Q": "{\"employer\": \"0.12*hire*pay\", \"owner\": \"0.35*div\", \"person\": \"-0.15*pay\", \"purchase\": \"0.45\"}"
+    },
+    "vacancies": {
+      "P": "{\"employer\": \"0.12*hire*pay\", \"owner\": \"0.35*div\", \"person\": \"-0.35*pay\", \"purchase\": \"0.45\"}",
+      "Q": "{\"employer\": \"0.12*hire*pay\", \"owner\": \"0.35*div\", \"person\": \"-0.3*pay\", \"purchase\": \"0.45\"}"
+    },
+    "pay_cycle": {
+      "auto": "{\"employer\": \"0.12*hire*pay\", \"owner\": \"0.35*div\", \"person\": \"-(0.05 if wage < 900 else 0.35)*pay\", \"purchase\": \"0.45\"}",
+      "constant": "{\"employer\": \"0.12*hire*pay\", \"owner\": \"0.35*div\", \"person\": \"-0.2*pay\", \"purchase\": \"0.45\"}"
+    },
+    "outside_cycle": {
+      "auto": "{\"employer\": \"0.12*hire*pay\", \"owner\": \"0.35*div\", \"person\": \"-(0.15 if outside > 300 else 0.35)*pay\", \"purchase\": \"0.45\"}",
+      "constant": "{\"employer\": \"0.12*hire*pay\", \"owner\": \"0.35*div\", \"person\": \"-0.2*pay\", \"purchase\": \"0.45\"}"
+    },
+    "technology": {
+      "auto": "{\"employer\": \"0.12*hire*pay\", \"owner\": \"0.35*div\", \"person\": \"-(0.35 if u > 0.25 else 0.35)*pay\", \"purchase\": \"0.45\"}",
+      "constant": "{\"employer\": \"0.12*hire*pay\", \"owner\": \"0.35*div\", \"person\": \"-0.35*pay\", \"purchase\": \"0.45\"}"
+    },
+    "controls": {
+      "current": "{\"employer\": \"0\", \"owner\": \"0.2*div\", \"person\": \"0\", \"purchase\": \"0\"}",
+      "uniform": "{\"employer\": \"0\", \"owner\": \"0.15*div\", \"person\": \"-0.15*pay\", \"purchase\": \"0\"}",
+      "simple": "{\"employer\": \"0.12*hire*pay\", \"owner\": \"0.35*div\", \"person\": \"-(0.15 if u < 0.20 else 0.35)*pay\", \"purchase\": \"0.45\"}",
+      "optimized": "{\"employer\": \"0.12*hire*pay\", \"owner\": \"0.35*div\", \"person\": \"-0.35*pay\", \"purchase\": \"0.45\"}"
+    },
+    "grid": {
+      "tax0": "{\"employer\": \"0.12*hire*pay\", \"owner\": \"0.35*div\", \"person\": \"-0*pay\", \"purchase\": \"0.45\"}",
+      "tax1": "{\"employer\": \"0.12*hire*pay\", \"owner\": \"0.35*div\", \"person\": \"-0.05*pay\", \"purchase\": \"0.45\"}",
+      "tax2": "{\"employer\": \"0.12*hire*pay\", \"owner\": \"0.35*div\", \"person\": \"-0.1*pay\", \"purchase\": \"0.45\"}",
+      "tax3": "{\"employer\": \"0.12*hire*pay\", \"owner\": \"0.35*div\", \"person\": \"-0.15*pay\", \"purchase\": \"0.45\"}",
+      "tax4": "{\"employer\": \"0.12*hire*pay\", \"owner\": \"0.35*div\", \"person\": \"-0.2*pay\", \"purchase\": \"0.45\"}",
+      "tax5": "{\"employer\": \"0.12*hire*pay\", \"owner\": \"0.35*div\", \"person\": \"-0.25*pay\", \"purchase\": \"0.45\"}",
+      "tax6": "{\"employer\": \"0.12*hire*pay\", \"owner\": \"0.35*div\", \"person\": \"-0.3*pay\", \"purchase\": \"0.45\"}",
+      "tax7": "{\"employer\": \"0.12*hire*pay\", \"owner\": \"0.35*div\", \"person\": \"-0.35*pay\", \"purchase\": \"0.45\"}"
+    }
+  }
+}

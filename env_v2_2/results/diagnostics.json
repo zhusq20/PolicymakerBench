@@ -1,0 +1,5419 @@
+{
+  "passed": {
+    "feedback": true,
+    "local": true
+  },
+  "samples": {
+    "home_income": [
+      {
+        "a": 2.4266867857005647,
+        "b": 14.146712121366289,
+        "best": "outside_cycle",
+        "common": 0.6386814801458337,
+        "failures": [],
+        "feasible": true,
+        "fiscal_fit": false,
+        "passed": true,
+        "scores": [
+          {
+            "P": 7.1174020323288225,
+            "Q": 7.093424926523605,
+            "current": 6.60782438991798,
+            "home_income": 7.10392180872123,
+            "home_income_P": 7.1174020323288225,
+            "home_income_Q": 7.093424926523605,
+            "optimized": 7.110035714057933,
+            "ordinary": 7.110035714057933,
+            "outside_cycle": 7.102368818189754,
+            "pay_cycle": 7.085273601152461,
+            "pay_scale": 7.097702670406125,
+            "pay_scale_P": 7.095823903422376,
+            "pay_scale_Q": 7.112074160688445,
+            "simple": 7.099728430331213,
+            "tax0": 7.020326055657948,
+            "tax1": 7.030138798174088,
+            "tax2": 7.038608529940721,
+            "tax3": 7.04591871907206,
+            "tax4": 7.052212872031589,
+            "tax5": 7.057605345375061,
+            "tax6": 7.062188618655168,
+            "tax7": 7.066038401256791,
+            "technology": 7.117168105819811,
+            "uniform": 6.638149695275617,
+            "vacancies": 7.118667311786982,
+            "vacancies_P": 7.124321293264775,
+            "vacancies_Q": 7.113577885402975
+          },
+          {
+            "P": 7.060002682090696,
+            "Q": 7.192317065521815,
+            "current": 7.006509124487577,
+            "home_income": 7.189900256986,
+            "home_income_P": 7.060002682090696,
+            "home_income_Q": 7.192317065521815,
+            "optimized": 6.975646662754528,
+            "ordinary": 6.975646662754528,
+            "outside_cycle": 7.194617268604255,
+            "pay_cycle": 7.189937127576796,
+            "pay_scale": 7.191808366913176,
+            "pay_scale_P": 7.195439420807176,
+            "pay_scale_Q": 6.977105578380588,
+            "simple": 7.04586935339763,
+            "tax0": 7.152419552880902,
+            "tax1": 7.154809042536827,
+            "tax2": 7.156757714498053,
+            "tax3": 7.158289558785885,
+            "tax4": 7.159425488669456,
+            "tax5": 7.139604288010921,
+            "tax6": 7.096508612051901,
+            "tax7": 7.046957026739527,
+            "technology": null,
+            "uniform": 7.00824778081833,
+            "vacancies": null,
+            "vacancies_P": null,
+            "vacancies_Q": null
+          }
+        ],
+        "seed": 296100
+      },
+      {
+        "a": 3.0413376318905017,
+        "b": 7.204877425045675,
+        "best": "outside_cycle",
+        "common": 0.9306783494059954,
+        "failures": [],
+        "feasible": true,
+        "fiscal_fit": false,
+        "passed": true,
+        "scores": [
+          {
+            "P": 7.198501814922398,
+            "Q": 7.168541756962751,
+            "current": 6.702225032510778,
+            "home_income": 7.178513256724122,
+            "home_income_P": 7.198501814922398,
+            "home_income_Q": 7.168541756962751,
+            "optimized": 7.195142338375024,
+            "ordinary": 7.195142338375024,
+            "outside_cycle": 7.178603463583685,
+            "pay_cycle": 7.165948753900524,
+            "pay_scale": 7.173789232007,
+            "pay_scale_P": 7.173882040925426,
+            "pay_scale_Q": 7.185610986978652,
+            "simple": 7.168929056940091,
+            "tax0": 7.099923038351982,
+            "tax1": 7.107248713412327,
+            "tax2": 7.113576003590176,
+            "tax3": 7.1190303702926805,
+            "tax4": 7.123711664172761,
+            "tax5": 7.127700641975483,
+            "tax6": 7.131063572526663,
+            "tax7": 7.13385530806772,
+            "technology": 7.197192020211503,
+            "uniform": 6.735265572789491,
+            "vacancies": 7.196484264653797,
+            "vacancies_P": 7.19500143084059,
+            "vacancies_Q": 7.1881278476478965
+          },
+          {
+            "P": 7.17988729158591,
+            "Q": 7.249458851567464,
+            "current": 7.061015416419355,
+            "home_income": 7.2455325017847585,
+            "home_income_P": 7.17988729158591,
+            "home_income_Q": 7.249458851567464,
+            "optimized": 7.093318703057587,
+            "ordinary": 7.093318703057587,
+            "outside_cycle": 7.2508297184482675,
+            "pay_cycle": 7.247618686495285,
+            "pay_scale": 7.248580397334703,
+            "pay_scale_P": 7.250853338016427,
+            "pay_scale_Q": 7.0497986098175565,
+            "simple": 7.180709980489557,
+            "tax0": 7.1980760579657215,
+            "tax1": 7.199968897000128,
+            "tax2": 7.201490813908022,
+            "tax3": 7.2026621276478755,
+            "tax4": 7.203500704239445,
+            "tax5": 7.198466611809537,
+            "tax6": 7.17009539779229,
+            "tax7": 7.129607586316397,
+            "technology": null,
+            "uniform": 7.065210338040513,
+            "vacancies": 7.035560164526029,
+            "vacancies_P": 7.032450934331051,
+            "vacancies_Q": 7.077278766446581
+          }
+        ],
+        "seed": 296101
+      },
+      {
+        "a": 2.378621237228209,
+        "b": 7.945318059209681,
+        "best": "pay_scale_P",
+        "common": 0.750035340902613,
+        "failures": [],
+        "feasible": true,
+        "fiscal_fit": false,
+        "passed": true,
+        "scores": [
+          {
+            "P": 7.13425442950761,
+            "Q": 7.110746701667435,
+            "current": 6.76040905305101,
+            "home_income": 7.120506601361583,
+            "home_income_P": 7.13425442950761,
+            "home_income_Q": 7.110746701667435,
+            "optimized": 7.128869140922285,
+            "ordinary": 7.128869140922285,
+            "outside_cycle": 7.1234129860489475,
+            "pay_cycle": 7.114465431829865,
+            "pay_scale": 7.11436957730161,
+            "pay_scale_P": 7.117757041671544,
+            "pay_scale_Q": 7.132035277395085,
+            "simple": 7.118765122674132,
+            "tax0": 7.048365124111427,
+            "tax1": 7.057455529556061,
+            "tax2": 7.065304141693648,
+            "tax3": 7.07207665277128,
+            "tax4": 7.077903469836086,
+            "tax5": 7.082888922043387,
+            "tax6": 7.087117866528971,
+            "tax7": 7.090659962651419,
+            "technology": 7.136316673830569,
+            "uniform": 6.794899529327742,
+            "vacancies": 7.145104960041178,
+            "vacancies_P": 7.141393456242687,
+            "vacancies_Q": 7.140830965431093
+          },
+          {
+            "P": 7.1299550027909735,
+            "Q": 7.206409601440175,
+            "current": 7.074619468007239,
+            "home_income": 7.197053004011923,
+            "home_income_P": 7.1299550027909735,
+            "home_income_Q": 7.206409601440175,
+            "optimized": 7.034378978697695,
+            "ordinary": 7.034378978697695,
+            "outside_cycle": 7.1984175993412585,
+            "pay_cycle": 7.207401725117295,
+            "pay_scale": 7.206196994975324,
+            "pay_scale_P": 7.207962258042583,
+            "pay_scale_Q": 7.01653770251221,
+            "simple": 7.080822702409705,
+            "tax0": 7.169407626546411,
+            "tax1": 7.171604220183825,
+            "tax2": 7.173384328571888,
+            "tax3": 7.174771419222833,
+            "tax4": 7.172676036040631,
+            "tax5": 7.1556163088712115,
+            "tax6": 7.122641023051928,
+            "tax7": 7.075030382721875,
+            "technology": null,
+            "uniform": 7.078882254560302,
+            "vacancies": null,
+            "vacancies_P": null,
+            "vacancies_Q": null
+          }
+        ],
+        "seed": 296102
+      },
+      {
+        "a": 2.177910262803076,
+        "b": 13.884377167313012,
+        "best": "outside_cycle",
+        "common": 0.5866606378247151,
+        "failures": [],
+        "feasible": true,
+        "fiscal_fit": false,
+        "passed": true,
+        "scores": [
+          {
+            "P": 7.158063132023557,
+            "Q": 7.136517805846776,
+            "current": 6.723171355180677,
+            "home_income": 7.145273459241068,
+            "home_income_P": 7.158063132023557,
+            "home_income_Q": 7.136517805846776,
+            "optimized": 7.152783565902117,
+            "ordinary": 7.152783565902117,
+            "outside_cycle": 7.146469300349063,
+            "pay_cycle": 7.1269665372168,
+            "pay_scale": 7.1395559040554755,
+            "pay_scale_P": 7.140788521834297,
+            "pay_scale_Q": 7.153866299753713,
+            "simple": 7.13963240028958,
+            "tax0": 7.092590389344808,
+            "tax1": 7.100471529254235,
+            "tax2": 7.107247028239911,
+            "tax3": 7.113065010166354,
+            "tax4": 7.118041659178196,
+            "tax5": 7.122269770324642,
+            "tax6": 7.1258244786962255,
+            "tax7": 7.128767454506318,
+            "technology": 7.165530680920828,
+            "uniform": 6.753276691434619,
+            "vacancies": 7.166114834524181,
+            "vacancies_P": 7.163949213028159,
+            "vacancies_Q": 7.152380194599551
+          },
+          {
+            "P": 7.091667819897843,
+            "Q": 7.2216813322450655,
+            "current": 7.0621526178869125,
+            "home_income": 7.220466704084065,
+            "home_income_P": 7.091667819897843,
+            "home_income_Q": 7.2216813322450655,
+            "optimized": 7.0026357692870285,
+            "ordinary": 7.0026357692870285,
+            "outside_cycle": 7.221576234215361,
+            "pay_cycle": 7.21675909811146,
+            "pay_scale": 7.220636808042953,
+            "pay_scale_P": 7.2218528554107575,
+            "pay_scale_Q": 7.05212835357468,
+            "simple": 7.087144961816861,
+            "tax0": 7.195005412559671,
+            "tax1": 7.196907536760085,
+            "tax2": 7.198427866083369,
+            "tax3": 7.199587405674432,
+            "tax4": 7.200404468662133,
+            "tax5": 7.196744162626521,
+            "tax6": 7.145436528489073,
+            "tax7": 7.060132832283868,
+            "technology": null,
+            "uniform": 7.0644545560737395,
+            "vacancies": 7.0277411861810775,
+            "vacancies_P": 7.026726553042799,
+            "vacancies_Q": 7.069817265167968
+          }
+        ],
+        "seed": 296103
+      },
+      {
+        "a": 2.318383502252178,
+        "b": 9.235289048795831,
+        "best": "outside_cycle",
+        "common": 0.5439921186504979,
+        "failures": [],
+        "feasible": true,
+        "fiscal_fit": false,
+        "passed": true,
+        "scores": [
+          {
+            "P": 7.1206147127121975,
+            "Q": 7.097695540007859,
+            "current": 6.825386870500327,
+            "home_income": 7.107707174986693,
+            "home_income_P": 7.1206147127121975,
+            "home_income_Q": 7.097695540007859,
+            "optimized": 7.114070539839243,
+            "ordinary": 7.114070539839243,
+            "outside_cycle": 7.109755139334801,
+            "pay_cycle": 7.089479863444987,
+            "pay_scale": 7.099761718474186,
+            "pay_scale_P": 7.101937162375961,
+            "pay_scale_Q": 7.1151947236700845,
+            "simple": 7.0997411347962025,
+            "tax0": 7.019663234859047,
+            "tax1": 7.02984262058949,
+            "tax2": 7.0385288620084685,
+            "tax3": 7.045945444365941,
+            "tax4": 7.052263871128856,
+            "tax5": 7.057618453950829,
+            "tax6": 7.0621163094325246,
+            "tax7": 7.065844074090912,
+            "technology": 7.119207173689713,
+            "uniform": 6.861072725119979,
+            "vacancies": 7.130639218345096,
+            "vacancies_P": 7.127318604946051,
+            "vacancies_Q": 7.118472380636996
+          },
+          {
+            "P": 7.0973575753649225,
+            "Q": 7.185691560270266,
+            "current": 7.081996458815605,
+            "home_income": 7.18367789289267,
+            "home_income_P": 7.0973575753649225,
+            "home_income_Q": 7.185691560270266,
+            "optimized": 7.001185119279263,
+            "ordinary": 7.001185119279263,
+            "outside_cycle": 7.185700777131679,
+            "pay_cycle": 7.182703156463793,
+            "pay_scale": 7.183129001693897,
+            "pay_scale_P": 7.185385947059501,
+            "pay_scale_Q": 7.022899581937196,
+            "simple": 7.105731746565793,
+            "tax0": 7.142787541493734,
+            "tax1": 7.1449729070857195,
+            "tax2": 7.146706173455496,
+            "tax3": 7.148013131804776,
+            "tax4": 7.163351102204292,
+            "tax5": 7.155635477209733,
+            "tax6": 7.133558463151226,
+            "tax7": 7.076313234058507,
+            "technology": null,
+            "uniform": 7.084110487280707,
+            "vacancies": null,
+            "vacancies_P": null,
+            "vacancies_Q": 7.025527433365178
+          }
+        ],
+        "seed": 296104
+      },
+      {
+        "a": 1.8506147645194773,
+        "b": 8.452266154880228,
+        "best": "outside_cycle",
+        "common": 0.583438181868023,
+        "failures": [],
+        "feasible": true,
+        "fiscal_fit": false,
+        "passed": true,
+        "scores": [
+          {
+            "P": 7.179172174917456,
+            "Q": 7.160835182271376,
+            "current": 6.87707679084118,
+            "home_income": 7.168573340839583,
+            "home_income_P": 7.179172174917456,
+            "home_income_Q": 7.160835182271376,
+            "optimized": 7.173441694448709,
+            "ordinary": 7.173441694448709,
+            "outside_cycle": 7.169350295415862,
+            "pay_cycle": 7.164237175999083,
+            "pay_scale": 7.163065845503681,
+            "pay_scale_P": 7.164158010647566,
+            "pay_scale_Q": 7.176913529582829,
+            "simple": 7.164770293474376,
+            "tax0": 7.099135973704594,
+            "tax1": 7.107092427112505,
+            "tax2": 7.113884562884817,
+            "tax3": 7.119677965664726,
+            "tax4": 7.124600960520954,
+            "tax5": 7.128755065978687,
+            "tax6": 7.132221827413465,
+            "tax7": 7.1350676470683,
+            "technology": 7.178585050806969,
+            "uniform": 6.904545738123101,
+            "vacancies": 7.183111817680823,
+            "vacancies_P": 7.184661096774752,
+            "vacancies_Q": 7.184952371237799
+          },
+          {
+            "P": 7.156299525669976,
+            "Q": 7.2374394725859705,
+            "current": 7.121214564960466,
+            "home_income": 7.2348639294655985,
+            "home_income_P": 7.156299525669976,
+            "home_income_Q": 7.2374394725859705,
+            "optimized": 7.070921187205661,
+            "ordinary": 7.070921187205661,
+            "outside_cycle": 7.235626496636465,
+            "pay_cycle": 7.23668221150025,
+            "pay_scale": 7.235807594117581,
+            "pay_scale_P": 7.2367846542257475,
+            "pay_scale_Q": 7.023931599177015,
+            "simple": 7.173975283181015,
+            "tax0": 7.1994676384400895,
+            "tax1": 7.201307936713424,
+            "tax2": 7.202761782636118,
+            "tax3": 7.203851695499537,
+            "tax4": 7.203487717106059,
+            "tax5": 7.200406188629203,
+            "tax6": 7.165565988045907,
+            "tax7": 7.105884879270287,
+            "technology": null,
+            "uniform": 7.122950068898778,
+            "vacancies": 7.056194266136611,
+            "vacancies_P": 7.055573052158079,
+            "vacancies_Q": 7.078104923233338
+          }
+        ],
+        "seed": 296105
+      },
+      {
+        "a": 1.9361697240838958,
+        "b": 9.845293604013449,
+        "best": "pay_cycle",
+        "common": 0.6691098874017445,
+        "failures": [],
+        "feasible": true,
+        "fiscal_fit": false,
+        "passed": true,
+        "scores": [
+          {
+            "P": 7.197409236285763,
+            "Q": 7.178232591894791,
+            "current": 6.8008135877028,
+            "home_income": 7.1859481791328506,
+            "home_income_P": 7.197409236285763,
+            "home_income_Q": 7.178232591894791,
+            "optimized": 7.192996096907163,
+            "ordinary": 7.192996096907163,
+            "outside_cycle": 7.186896375065336,
+            "pay_cycle": 7.183253492043237,
+            "pay_scale": 7.1817418092905445,
+            "pay_scale_P": 7.182983513941183,
+            "pay_scale_Q": 7.195227204882279,
+            "simple": 7.183275740901065,
+            "tax0": 7.097523604774729,
+            "tax1": 7.106340286682613,
+            "tax2": 7.113940014112674,
+            "tax3": 7.120488683079186,
+            "tax4": 7.126116024948469,
+            "tax5": 7.130925362387819,
+            "tax6": 7.135000244188898,
+            "tax7": 7.1384091002692,
+            "technology": 7.198122354238981,
+            "uniform": 6.832673591048847,
+            "vacancies": 7.2052634091932966,
+            "vacancies_P": 7.203383098898409,
+            "vacancies_Q": 7.203725381576711
+          },
+          {
+            "P": 7.162610948205398,
+            "Q": 7.256513716288622,
+            "current": 7.092906403614071,
+            "home_income": 7.24577659592166,
+            "home_income_P": 7.162610948205398,
+            "home_income_Q": 7.256513716288622,
+            "optimized": 7.112809058676131,
+            "ordinary": 7.112809058676131,
+            "outside_cycle": 7.246743794400066,
+            "pay_cycle": 7.257331834873547,
+            "pay_scale": 7.256073327181831,
+            "pay_scale_P": 7.257258809642128,
+            "pay_scale_Q": 7.1331193140611795,
+            "simple": 7.155993791248896,
+            "tax0": 7.20915610035046,
+            "tax1": 7.211423980757111,
+            "tax2": 7.213282384362843,
+            "tax3": 7.214754542954876,
+            "tax4": 7.215860713724654,
+            "tax5": 7.21379723318928,
+            "tax6": 7.163338489369907,
+            "tax7": 7.133638860029786,
+            "technology": null,
+            "uniform": 7.097078460400027,
+            "vacancies": 7.0225927018374,
+            "vacancies_P": 7.022736165892798,
+            "vacancies_Q": 7.0727507291667475
+          }
+        ],
+        "seed": 296106
+      },
+      {
+        "a": 2.4427890592506807,
+        "b": 7.004257986871186,
+        "best": "outside_cycle",
+        "common": 0.8014184475798793,
+        "failures": [],
+        "feasible": true,
+        "fiscal_fit": false,
+        "passed": true,
+        "scores": [
+          {
+            "P": 7.164711809224013,
+            "Q": 7.140577507979925,
+            "current": 6.563907871739848,
+            "home_income": 7.149493463912051,
+            "home_income_P": 7.164711809224013,
+            "home_income_Q": 7.140577507979925,
+            "optimized": 7.160395567510983,
+            "ordinary": 7.160395567510983,
+            "outside_cycle": 7.1503111262146914,
+            "pay_cycle": 7.125710516333795,
+            "pay_scale": 7.145098775151368,
+            "pay_scale_P": 7.146449605947968,
+            "pay_scale_Q": 7.1597951947317,
+            "simple": 7.147880581011875,
+            "tax0": 7.080193003643185,
+            "tax1": 7.089086924385006,
+            "tax2": 7.0968043771982865,
+            "tax3": 7.10349542594075,
+            "tax4": 7.109279230529777,
+            "tax5": 7.11425192849474,
+            "tax6": 7.1184921540992026,
+            "tax7": 7.1220649525840045,
+            "technology": 7.167601533461536,
+            "uniform": 6.591727621845516,
+            "vacancies": 7.169673743999556,
+            "vacancies_P": 7.169835791387342,
+            "vacancies_Q": 7.152332485453648
+          },
+          {
+            "P": 7.160678018708395,
+            "Q": 7.228376460660263,
+            "current": 7.0069516923010156,
+            "home_income": 7.226101657621728,
+            "home_income_P": 7.160678018708395,
+            "home_income_Q": 7.228376460660263,
+            "optimized": 7.067244268842073,
+            "ordinary": 7.067244268842073,
+            "outside_cycle": 7.226812660768059,
+            "pay_cycle": 7.224251884598634,
+            "pay_scale": 7.228725396483808,
+            "pay_scale_P": 7.229872543145406,
+            "pay_scale_Q": 7.040155948489993,
+            "simple": 7.144890021315125,
+            "tax0": 7.1921881041725015,
+            "tax1": 7.194692432905383,
+            "tax2": 7.196761912527144,
+            "tax3": 7.198420416611096,
+            "tax4": 7.1996888422915415,
+            "tax5": 7.192450336261275,
+            "tax6": 7.16436744450097,
+            "tax7": 7.125000204062824,
+            "technology": null,
+            "uniform": 7.0098629235859224,
+            "vacancies": 7.0491718334756435,
+            "vacancies_P": 7.062482854783164,
+            "vacancies_Q": 7.09291507501209
+          }
+        ],
+        "seed": 296107
+      },
+      {
+        "a": 2.0786217285396216,
+        "b": 7.4565558652426684,
+        "best": "outside_cycle",
+        "common": 0.8208170373442292,
+        "failures": [],
+        "feasible": true,
+        "fiscal_fit": false,
+        "passed": true,
+        "scores": [
+          {
+            "P": 7.15337443080635,
+            "Q": 7.132801299164704,
+            "current": 6.646117284342559,
+            "home_income": 7.141898245653072,
+            "home_income_P": 7.15337443080635,
+            "home_income_Q": 7.132801299164704,
+            "optimized": 7.146826549660743,
+            "ordinary": 7.146826549660743,
+            "outside_cycle": 7.143629387194807,
+            "pay_cycle": 7.11301440480164,
+            "pay_scale": 7.134205529519639,
+            "pay_scale_P": 7.123134926620013,
+            "pay_scale_Q": 7.147502442116681,
+            "simple": 7.127519337203936,
+            "tax0": 7.050003486922034,
+            "tax1": 7.059473689675066,
+            "tax2": 7.067602576116594,
+            "tax3": 7.074577084736276,
+            "tax4": 7.080543114680193,
+            "tax5": 7.085616553923714,
+            "tax6": 7.089890984276092,
+            "tax7": 7.093442813927855,
+            "technology": 7.151686024749562,
+            "uniform": 6.674906250988952,
+            "vacancies": 7.155657878314333,
+            "vacancies_P": 7.159344883212764,
+            "vacancies_Q": 7.142070283119988
+          },
+          {
+            "P": 7.144601536383449,
+            "Q": 7.216517984793824,
+            "current": 7.039903066920004,
+            "home_income": 7.208325739773118,
+            "home_income_P": 7.144601536383449,
+            "home_income_Q": 7.216517984793824,
+            "optimized": 7.053607793341301,
+            "ordinary": 7.053607793341301,
+            "outside_cycle": 7.209913695295677,
+            "pay_cycle": 7.209323717943782,
+            "pay_scale": 7.213973630333204,
+            "pay_scale_P": 7.210122254649927,
+            "pay_scale_Q": 7.066474250378265,
+            "simple": 7.119906327366092,
+            "tax0": 7.171225333506918,
+            "tax1": 7.1732873956852625,
+            "tax2": 7.1749179930798865,
+            "tax3": 7.176140835828607,
+            "tax4": 7.176976570631269,
+            "tax5": 7.159036422855377,
+            "tax6": 7.135372585461521,
+            "tax7": 7.094477135778315,
+            "technology": null,
+            "uniform": 7.040889811568643,
+            "vacancies": null,
+            "vacancies_P": null,
+            "vacancies_Q": 7.06680409240353
+          }
+        ],
+        "seed": 296108
+      },
+      {
+        "a": 2.037622814119173,
+        "b": 12.18141649848818,
+        "best": "outside_cycle",
+        "common": 0.29044893663915394,
+        "failures": [],
+        "feasible": true,
+        "fiscal_fit": false,
+        "passed": false,
+        "scores": [
+          {
+            "P": 7.162566588018823,
+            "Q": 7.142395177612679,
+            "current": 6.458513393019469,
+            "home_income": 7.150975045715508,
+            "home_income_P": 7.162566588018823,
+            "home_income_Q": 7.142395177612679,
+            "optimized": 7.156365179982059,
+            "ordinary": 7.156365179982059,
+            "outside_cycle": 7.153252062642019,
+            "pay_cycle": 7.092679225475846,
+            "pay_scale": 7.1433517983359085,
+            "pay_scale_P": 7.1461137294123835,
+            "pay_scale_Q": 7.156152483925448,
+            "simple": 7.143438384751136,
+            "tax0": 7.067170420453438,
+            "tax1": 7.075911672556385,
+            "tax2": 7.083371015526461,
+            "tax3": 7.089732835230371,
+            "tax4": 7.095139790542278,
+            "tax5": 7.099704509584193,
+            "tax6": 7.1035174205415474,
+            "tax7": 7.106652114576099,
+            "technology": 7.159986817846194,
+            "uniform": 6.478444865511646,
+            "vacancies": 7.170702245220811,
+            "vacancies_P": 7.167243855039084,
+            "vacancies_Q": 7.123389976359704
+          },
+          {
+            "P": 7.107557073903534,
+            "Q": 7.222504238930427,
+            "current": 6.958935958791066,
+            "home_income": 7.223802778126512,
+            "home_income_P": 7.107557073903534,
+            "home_income_Q": 7.222504238930427,
+            "optimized": 7.02169275223239,
+            "ordinary": 7.02169275223239,
+            "outside_cycle": 7.226018205333466,
+            "pay_cycle": 7.201756368947896,
+            "pay_scale": 7.219354810139835,
+            "pay_scale_P": 7.221960858202731,
+            "pay_scale_Q": 7.0161310412460764,
+            "simple": 7.110659911607705,
+            "tax0": 7.176709455982785,
+            "tax1": 7.178624788040625,
+            "tax2": 7.1801227346874885,
+            "tax3": 7.181227410397166,
+            "tax4": 7.181959805777064,
+            "tax5": 7.182338236425419,
+            "tax6": 7.161880090472634,
+            "tax7": 7.090472443060966,
+            "technology": null,
+            "uniform": 6.956270077571949,
+            "vacancies": null,
+            "vacancies_P": 7.009693916623908,
+            "vacancies_Q": 7.047635856603913
+          }
+        ],
+        "seed": 296109
+      }
+    ],
+    "outside_cycle": [
+      {
+        "constant": 0.33224683250925835,
+        "events": {
+          "auto": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 18573565,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 20,
+              "changed_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "direct_cost": 72698062,
+              "fiscal_cost": 20868725,
+              "status": "FEASIBLE",
+              "trigger_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ]
+            }
+          ],
+          "constant": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 20111867,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 22732406,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "frozen": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 18573565,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 51024114,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ]
+        },
+        "feasible": true,
+        "frozen": 4.19467617453316,
+        "passed": false,
+        "scores": {
+          "auto": 7.185802078175772,
+          "constant": 7.182485117053599,
+          "frozen": 7.144711228524779
+        },
+        "seed": 296400
+      },
+      {
+        "constant": 0.7103782411044096,
+        "events": {
+          "auto": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 23408597,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 20,
+              "changed_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "direct_cost": 71771809,
+              "fiscal_cost": 25299775,
+              "status": "FEASIBLE",
+              "trigger_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ]
+            }
+          ],
+          "constant": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 24902846,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 27351009,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "frozen": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 23408597,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 56303185,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ]
+        },
+        "feasible": true,
+        "frozen": 6.04766558273569,
+        "passed": true,
+        "scores": {
+          "auto": 7.168024651784415,
+          "constant": 7.160945982374253,
+          "frozen": 7.109306169425254
+        },
+        "seed": 296401
+      },
+      {
+        "constant": 0.4895750818624,
+        "events": {
+          "auto": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 19340985,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 19,
+              "changed_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "direct_cost": 67963460,
+              "fiscal_cost": 23714691,
+              "status": "FEASIBLE",
+              "trigger_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ]
+            }
+          ],
+          "constant": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 20781323,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 25486399,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "frozen": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 19340985,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 55434741,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ]
+        },
+        "feasible": true,
+        "frozen": 4.825283975332224,
+        "passed": false,
+        "scores": {
+          "auto": 7.136797732164904,
+          "constant": 7.131913926562981,
+          "frozen": 7.089672916057795
+        },
+        "seed": 296402
+      },
+      {
+        "constant": 0.8005047403493729,
+        "events": {
+          "auto": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 20517229,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 20,
+              "changed_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "direct_cost": 73420509,
+              "fiscal_cost": 18559850,
+              "status": "FEASIBLE",
+              "trigger_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ]
+            }
+          ],
+          "constant": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 22395747,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 20438368,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "frozen": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 20517229,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 47380253,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ]
+        },
+        "feasible": true,
+        "frozen": 5.806743535218534,
+        "passed": true,
+        "scores": {
+          "auto": 7.204526439673737,
+          "constant": 7.196553262692361,
+          "frozen": 7.148082369750709
+        },
+        "seed": 296403
+      },
+      {
+        "constant": 0.5286910197035173,
+        "events": {
+          "auto": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 19123040,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 19,
+              "changed_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "direct_cost": 72711151,
+              "fiscal_cost": 20506585,
+              "status": "FEASIBLE",
+              "trigger_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ]
+            }
+          ],
+          "constant": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 20847406,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 22230951,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "frozen": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 19123040,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 51902770,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ]
+        },
+        "feasible": true,
+        "frozen": 5.073526836257622,
+        "passed": true,
+        "scores": {
+          "auto": 7.193172245826117,
+          "constant": 7.1878992622744144,
+          "frozen": 7.143682071137822
+        },
+        "seed": 296404
+      },
+      {
+        "constant": 0.2586562418331109,
+        "events": {
+          "auto": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 20402713,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 19,
+              "changed_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "direct_cost": 72350938,
+              "fiscal_cost": 20727788,
+              "status": "FEASIBLE",
+              "trigger_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ]
+            }
+          ],
+          "constant": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 21270868,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 22582495,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "frozen": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 20402713,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 53324762,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ]
+        },
+        "feasible": true,
+        "frozen": 5.651379659377166,
+        "passed": false,
+        "scores": {
+          "auto": 7.159393184725297,
+          "constant": 7.1568099617024075,
+          "frozen": 7.104418567963496
+        },
+        "seed": 296405
+      },
+      {
+        "constant": 1.0002780620857938,
+        "events": {
+          "auto": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 24971916,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 20,
+              "changed_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "direct_cost": 70809358,
+              "fiscal_cost": 24818223,
+              "status": "FEASIBLE",
+              "trigger_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ]
+            }
+          ],
+          "constant": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 26470474,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 26316781,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "frozen": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 24971916,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 57050206,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ]
+        },
+        "feasible": true,
+        "frozen": 5.492627884255677,
+        "passed": true,
+        "scores": {
+          "auto": 7.1530548261795435,
+          "constant": 7.143101742240207,
+          "frozen": 7.09958393956744
+        },
+        "seed": 296406
+      },
+      {
+        "constant": 0.9438668956634177,
+        "events": {
+          "auto": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 23004456,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 19,
+              "changed_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "direct_cost": 69774882,
+              "fiscal_cost": 24706222,
+              "status": "FEASIBLE",
+              "trigger_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ]
+            }
+          ],
+          "constant": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 24856402,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 26557545,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "frozen": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 23004456,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 61629829,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ]
+        },
+        "feasible": true,
+        "frozen": 6.9680350683436965,
+        "passed": true,
+        "scores": {
+          "auto": 7.141074342162535,
+          "constant": 7.131679939118864,
+          "frozen": 7.073714475998741
+        },
+        "seed": 296407
+      },
+      {
+        "constant": 0.5673047338390419,
+        "events": {
+          "auto": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 20117942,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 20,
+              "changed_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "direct_cost": 74014488,
+              "fiscal_cost": 21784005,
+              "status": "FEASIBLE",
+              "trigger_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ]
+            }
+          ],
+          "constant": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 21954135,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 23951925,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "frozen": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 20117942,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 45145286,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ]
+        },
+        "feasible": true,
+        "frozen": 3.773240771152157,
+        "passed": true,
+        "scores": {
+          "auto": 7.2053501056631415,
+          "constant": 7.199693089456135,
+          "frozen": 7.168312150193552
+        },
+        "seed": 296408
+      },
+      {
+        "constant": 0.69926354890324,
+        "events": {
+          "auto": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 21313185,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 18,
+              "changed_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "direct_cost": 66839866,
+              "fiscal_cost": 27360160,
+              "status": "FEASIBLE",
+              "trigger_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ]
+            }
+          ],
+          "constant": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 22815306,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 28862045,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "frozen": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 21313185,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 44017339,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ]
+        },
+        "feasible": true,
+        "frozen": 2.4666780408427664,
+        "passed": true,
+        "scores": {
+          "auto": 7.18289869524424,
+          "constant": 7.1759303948523,
+          "frozen": 7.158531227792281
+        },
+        "seed": 296409
+      }
+    ],
+    "pay_cycle": [
+      {
+        "constant": 1.0730004153156578,
+        "events": {
+          "auto": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 19,
+              "changed_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "direct_cost": 16394531,
+              "fiscal_cost": 1496941,
+              "status": "FEASIBLE",
+              "trigger_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ]
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 4427886,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "constant": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 1472063,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 4427886,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "frozen": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 1547574,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 4427886,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ]
+        },
+        "feasible": true,
+        "frozen": 2.090898252659586,
+        "passed": true,
+        "scores": {
+          "auto": 7.018340577791333,
+          "constant": 7.007667731625963,
+          "frozen": 6.9976471880020865
+        },
+        "seed": 296300
+      },
+      {
+        "constant": 0.34345055099280136,
+        "events": {
+          "auto": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 19,
+              "changed_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "direct_cost": 15530918,
+              "fiscal_cost": 1916918,
+              "status": "FEASIBLE",
+              "trigger_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ]
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 5175165,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "constant": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 1916918,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 5175165,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "frozen": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 1642156,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 5175165,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ]
+        },
+        "feasible": true,
+        "frozen": 6.700295120717333,
+        "passed": false,
+        "scores": {
+          "auto": 7.010590512683736,
+          "constant": 7.007161891618268,
+          "frozen": 6.945736774475561
+        },
+        "seed": 296301
+      },
+      {
+        "constant": 0.4090303161806626,
+        "events": {
+          "auto": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 18,
+              "changed_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "direct_cost": 16174672,
+              "fiscal_cost": 1146762,
+              "status": "FEASIBLE",
+              "trigger_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ]
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 4611881,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "constant": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 1146762,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 4611881,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "frozen": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 1344367,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 4611881,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ]
+        },
+        "feasible": true,
+        "frozen": 4.488269038010459,
+        "passed": false,
+        "scores": {
+          "auto": 7.037260879299779,
+          "constant": 7.033178918686652,
+          "frozen": 6.9933562581938755
+        },
+        "seed": 296302
+      },
+      {
+        "constant": 0.2958424990638495,
+        "events": {
+          "auto": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 20,
+              "changed_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "direct_cost": 16235807,
+              "fiscal_cost": 1454675,
+              "status": "FEASIBLE",
+              "trigger_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ]
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 4574045,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "constant": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 1454887,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 4574544,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "frozen": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 1531765,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 4574045,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ]
+        },
+        "feasible": true,
+        "frozen": 0.4239573154964078,
+        "passed": false,
+        "scores": {
+          "auto": 7.031061984777341,
+          "constant": 7.028107927314034,
+          "frozen": 7.026831373292469
+        },
+        "seed": 296303
+      },
+      {
+        "constant": 0.3479029049166119,
+        "events": {
+          "auto": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 20,
+              "changed_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "direct_cost": 15597320,
+              "fiscal_cost": 1358535,
+              "status": "FEASIBLE",
+              "trigger_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ]
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 5012015,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "constant": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 1358535,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 5012015,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "frozen": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 1544586,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 5012015,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ]
+        },
+        "feasible": true,
+        "frozen": 4.165520285868155,
+        "passed": false,
+        "scores": {
+          "auto": 7.016273650898036,
+          "constant": 7.0128006596706465,
+          "frozen": 6.975462661694005
+        },
+        "seed": 296304
+      },
+      {
+        "constant": 0.3524394902041243,
+        "events": {
+          "auto": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 19,
+              "changed_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "direct_cost": 16340348,
+              "fiscal_cost": 1805973,
+              "status": "FEASIBLE",
+              "trigger_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ]
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 5385287,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "constant": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 1805973,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 5385287,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "frozen": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 1899946,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 5385287,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ]
+        },
+        "feasible": true,
+        "frozen": 3.3548602649889716,
+        "passed": false,
+        "scores": {
+          "auto": 7.036934561358975,
+          "constant": 7.033416362582519,
+          "frozen": 7.003936435087599
+        },
+        "seed": 296305
+      },
+      {
+        "constant": 0.49847701044415227,
+        "events": {
+          "auto": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 19,
+              "changed_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "direct_cost": 15575802,
+              "fiscal_cost": 1492061,
+              "status": "FEASIBLE",
+              "trigger_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ]
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 4288507,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "constant": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 1492061,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 4289093,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "frozen": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 1550830,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 4288507,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ]
+        },
+        "feasible": true,
+        "frozen": 2.7989065892439493,
+        "passed": false,
+        "scores": {
+          "auto": 6.971008208688122,
+          "constant": 6.966035821416842,
+          "frozen": 6.943403678003116
+        },
+        "seed": 296306
+      },
+      {
+        "constant": 0.6460525488846495,
+        "events": {
+          "auto": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 19,
+              "changed_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "direct_cost": 15405821,
+              "fiscal_cost": 1849996,
+              "status": "FEASIBLE",
+              "trigger_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ]
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 6122587,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "constant": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 1849996,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 6122587,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "frozen": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 1777427,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 6122587,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ]
+        },
+        "feasible": true,
+        "frozen": 4.3527542799255885,
+        "passed": true,
+        "scores": {
+          "auto": 6.943954874272146,
+          "constant": 6.937515128527403,
+          "frozen": 6.901348032452628
+        },
+        "seed": 296307
+      },
+      {
+        "constant": 0.4792838122737876,
+        "events": {
+          "auto": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 18,
+              "changed_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "direct_cost": 16093736,
+              "fiscal_cost": 2022457,
+              "status": "FEASIBLE",
+              "trigger_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ]
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 6188251,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "constant": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 2022457,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 6188251,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "frozen": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 1934669,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 6188251,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ]
+        },
+        "feasible": true,
+        "frozen": 5.016158997167318,
+        "passed": false,
+        "scores": {
+          "auto": 7.003932308163074,
+          "constant": 6.999150919121152,
+          "frozen": 6.954988260623178
+        },
+        "seed": 296308
+      },
+      {
+        "constant": 0.39281049639423843,
+        "events": {
+          "auto": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 19,
+              "changed_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "direct_cost": 15578626,
+              "fiscal_cost": 1829065,
+              "status": "FEASIBLE",
+              "trigger_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ]
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 5215146,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "constant": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 1829214,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 5215146,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "frozen": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 1607572,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 5215146,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ]
+        },
+        "feasible": true,
+        "frozen": 5.462239232330438,
+        "passed": false,
+        "scores": {
+          "auto": 6.99400726484788,
+          "constant": 6.990086854744012,
+          "frozen": 6.9408244839576385
+        },
+        "seed": 296309
+      }
+    ],
+    "pay_scale": [
+      {
+        "a": 11.33693200201974,
+        "b": 1.580917086432668,
+        "best": "pay_scale",
+        "common": 0.5527196601510376,
+        "failures": [],
+        "feasible": true,
+        "fiscal_fit": false,
+        "passed": true,
+        "scores": [
+          {
+            "P": 6.3246151111739675,
+            "Q": 6.217224270004422,
+            "current": 6.10574537886384,
+            "home_income": null,
+            "home_income_P": null,
+            "home_income_Q": 6.29546250692465,
+            "optimized": 6.163526843548912,
+            "ordinary": 6.163526843548912,
+            "outside_cycle": null,
+            "pay_cycle": 6.323462008253873,
+            "pay_scale": 6.328455680275958,
+            "pay_scale_P": 6.3246151111739675,
+            "pay_scale_Q": 6.217224270004422,
+            "simple": 6.305013934740486,
+            "tax0": 6.287379883138521,
+            "tax1": 6.289700263982361,
+            "tax2": 6.291703169383628,
+            "tax3": 6.293406921843181,
+            "tax4": 6.294827692857565,
+            "tax5": 6.295979799015686,
+            "tax6": 6.296004434562228,
+            "tax7": 6.269963623775247,
+            "technology": null,
+            "uniform": 6.112807669355945,
+            "vacancies": null,
+            "vacancies_P": null,
+            "vacancies_Q": null
+          },
+          {
+            "P": 7.556991264580473,
+            "Q": 7.572676772143201,
+            "current": 7.117713030920499,
+            "home_income": 7.552122264814036,
+            "home_income_P": 7.570557509815538,
+            "home_income_Q": 7.542956164662924,
+            "optimized": 7.573698377145426,
+            "ordinary": 7.573698377145426,
+            "outside_cycle": 7.55455022941766,
+            "pay_cycle": 7.548759732871461,
+            "pay_scale": 7.557812247634845,
+            "pay_scale_P": 7.556991264580473,
+            "pay_scale_Q": 7.572676772143201,
+            "simple": 7.560876103707134,
+            "tax0": 7.4914414624856835,
+            "tax1": 7.501684856294956,
+            "tax2": 7.5104751973041655,
+            "tax3": 7.518025089317616,
+            "tax4": 7.5244984189749164,
+            "tax5": 7.530024079617629,
+            "tax6": 7.534705263580344,
+            "tax7": 7.538625810171474,
+            "technology": 7.576591630357269,
+            "uniform": 7.1565028800201285,
+            "vacancies": 7.581740441233261,
+            "vacancies_P": 7.579725178857848,
+            "vacancies_Q": 7.569629023540916
+          }
+        ],
+        "seed": 296000
+      },
+      {
+        "a": 16.520638729378835,
+        "b": 4.652952801444582,
+        "best": "pay_scale",
+        "common": 1.0341945298172563,
+        "failures": [],
+        "feasible": true,
+        "fiscal_fit": false,
+        "passed": true,
+        "scores": [
+          {
+            "P": 6.290277273657877,
+            "Q": 6.137379045855214,
+            "current": 6.060357396276585,
+            "home_income": null,
+            "home_income_P": null,
+            "home_income_Q": null,
+            "optimized": 6.003572161504913,
+            "ordinary": 6.003572161504913,
+            "outside_cycle": null,
+            "pay_cycle": 6.279490390153878,
+            "pay_scale": 6.286223773971431,
+            "pay_scale_P": 6.290277273657877,
+            "pay_scale_Q": 6.137379045855214,
+            "simple": 6.2608831985989415,
+            "tax0": 6.252106990909522,
+            "tax1": 6.253960015455821,
+            "tax2": 6.255519531080554,
+            "tax3": 6.256802407167384,
+            "tax4": 6.257823638939589,
+            "tax5": 6.258237425878017,
+            "tax6": 6.240708399022848,
+            "tax7": 6.179687052942461,
+            "technology": null,
+            "uniform": 6.064547727635854,
+            "vacancies": null,
+            "vacancies_P": null,
+            "vacancies_Q": null
+          },
+          {
+            "P": 7.481337646976954,
+            "Q": 7.526817125454567,
+            "current": 7.017892092325741,
+            "home_income": 7.506261078294973,
+            "home_income_P": 7.524285285973952,
+            "home_income_Q": 7.498122069427606,
+            "optimized": 7.52416570107691,
+            "ordinary": 7.52416570107691,
+            "outside_cycle": 7.507018514451144,
+            "pay_cycle": 7.496712041290288,
+            "pay_scale": 7.5102929586291625,
+            "pay_scale_P": 7.481337646976954,
+            "pay_scale_Q": 7.526817125454567,
+            "simple": 7.495859926807432,
+            "tax0": 7.380573468846874,
+            "tax1": 7.393892255465577,
+            "tax2": 7.4052857556585,
+            "tax3": 7.41505214345942,
+            "tax4": 7.423418304438781,
+            "tax5": 7.430560665521823,
+            "tax6": 7.436619103627815,
+            "tax7": 7.441706213900536,
+            "technology": 7.529309152472369,
+            "uniform": 7.052821569128318,
+            "vacancies": 7.5353694512977585,
+            "vacancies_P": 7.533477051734145,
+            "vacancies_Q": 7.519617273726818
+          }
+        ],
+        "seed": 296001
+      },
+      {
+        "a": 30.547557388745943,
+        "b": 0.8789942979283238,
+        "best": "pay_scale_P",
+        "common": 0.43853558168215534,
+        "failures": [],
+        "feasible": true,
+        "fiscal_fit": false,
+        "passed": false,
+        "scores": [
+          {
+            "P": 6.2981496446440115,
+            "Q": 6.031582245820976,
+            "current": 6.138685383865929,
+            "home_income": null,
+            "home_income_P": null,
+            "home_income_Q": null,
+            "optimized": null,
+            "ordinary": null,
+            "outside_cycle": null,
+            "pay_cycle": 6.295016409050944,
+            "pay_scale": 6.2957139040328745,
+            "pay_scale_P": 6.2981496446440115,
+            "pay_scale_Q": 6.031582245820976,
+            "simple": 6.2929304404909026,
+            "tax0": 6.280880665066352,
+            "tax1": 6.282045492595584,
+            "tax2": 6.282961359857083,
+            "tax3": 6.283408482007863,
+            "tax4": 6.266364659321189,
+            "tax5": 6.236613321139119,
+            "tax6": 6.1977300134534525,
+            "tax7": 6.103161900054393,
+            "technology": null,
+            "uniform": 6.136965357316026,
+            "vacancies": null,
+            "vacancies_P": null,
+            "vacancies_Q": null
+          },
+          {
+            "P": 7.551187915468006,
+            "Q": 7.559939451795929,
+            "current": 7.185003485809274,
+            "home_income": 7.54799780528044,
+            "home_income_P": 7.5614152461299975,
+            "home_income_Q": 7.541411339962611,
+            "optimized": 7.559645860654577,
+            "ordinary": 7.559645860654577,
+            "outside_cycle": 7.5499143191106155,
+            "pay_cycle": 7.54536433227382,
+            "pay_scale": 7.548968521530973,
+            "pay_scale_P": 7.551187915468006,
+            "pay_scale_Q": 7.559939451795929,
+            "simple": 7.548287637677539,
+            "tax0": 7.489844926089847,
+            "tax1": 7.4979064594041755,
+            "tax2": 7.504737519580828,
+            "tax3": 7.51051363130594,
+            "tax4": 7.515370727559042,
+            "tax5": 7.5194162265090405,
+            "tax6": 7.522736408342045,
+            "tax7": 7.525401497064223,
+            "technology": 7.561050801348587,
+            "uniform": 7.21190850338758,
+            "vacancies": 7.571884139799666,
+            "vacancies_P": 7.568547162080322,
+            "vacancies_Q": 7.563995939787349
+          }
+        ],
+        "seed": 296002
+      },
+      {
+        "a": 31.83778201696083,
+        "b": 1.1637633917773955,
+        "best": "pay_scale_P",
+        "common": 0.5801985441355678,
+        "failures": [],
+        "feasible": true,
+        "fiscal_fit": false,
+        "passed": true,
+        "scores": [
+          {
+            "P": 6.283244968806491,
+            "Q": 6.006842912068617,
+            "current": 6.138778358682425,
+            "home_income": null,
+            "home_income_P": null,
+            "home_income_Q": null,
+            "optimized": null,
+            "ordinary": null,
+            "outside_cycle": null,
+            "pay_cycle": 6.279480969842875,
+            "pay_scale": 6.280734170615412,
+            "pay_scale_P": 6.283244968806491,
+            "pay_scale_Q": 6.006842912068617,
+            "simple": 6.243377899271737,
+            "tax0": 6.241283393992633,
+            "tax1": 6.242630130682988,
+            "tax2": 6.243706490033609,
+            "tax3": 6.243216976735281,
+            "tax4": 6.241491074913958,
+            "tax5": 6.2031816746267925,
+            "tax6": 6.162845213027973,
+            "tax7": 6.056233812985374,
+            "technology": null,
+            "uniform": 6.139779164533204,
+            "vacancies": null,
+            "vacancies_P": null,
+            "vacancies_Q": null
+          },
+          {
+            "P": 7.5196570063038415,
+            "Q": 7.531227443795802,
+            "current": 7.204297078293407,
+            "home_income": 7.5148882790103855,
+            "home_income_P": 7.531217810290296,
+            "home_income_Q": 7.507680197838313,
+            "optimized": 7.529610705723156,
+            "ordinary": 7.529610705723156,
+            "outside_cycle": 7.517549283122545,
+            "pay_cycle": 7.514111459346687,
+            "pay_scale": 7.516753161253559,
+            "pay_scale_P": 7.5196570063038415,
+            "pay_scale_Q": 7.531227443795802,
+            "simple": 7.517053190773053,
+            "tax0": 7.438025689955335,
+            "tax1": 7.447456622786149,
+            "tax2": 7.455405180048491,
+            "tax3": 7.462104540822261,
+            "tax4": 7.467731140096744,
+            "tax5": 7.472421746300837,
+            "tax6": 7.476284442038831,
+            "tax7": 7.479406044413016,
+            "technology": 7.531024238238983,
+            "uniform": 7.239066201512411,
+            "vacancies": 7.541676484283496,
+            "vacancies_P": 7.537724868717929,
+            "vacancies_Q": 7.5340477296626585
+          }
+        ],
+        "seed": 296003
+      },
+      {
+        "a": 35.88579579097319,
+        "b": 0.3606726600025401,
+        "best": "pay_scale_P",
+        "common": 0.18017401661994525,
+        "failures": [],
+        "feasible": true,
+        "fiscal_fit": false,
+        "passed": false,
+        "scores": [
+          {
+            "P": 6.355009793471497,
+            "Q": 6.048365183331096,
+            "current": 6.155694124244637,
+            "home_income": null,
+            "home_income_P": null,
+            "home_income_Q": null,
+            "optimized": null,
+            "ordinary": null,
+            "outside_cycle": null,
+            "pay_cycle": 6.337365121564119,
+            "pay_scale": 6.3506191068012665,
+            "pay_scale_P": 6.355009793471497,
+            "pay_scale_Q": 6.048365183331096,
+            "simple": 6.227914203293238,
+            "tax0": 6.321059953918488,
+            "tax1": 6.322577390468641,
+            "tax2": 6.323843221590469,
+            "tax3": 6.324874964803228,
+            "tax4": 6.324336740353746,
+            "tax5": 6.313668220659694,
+            "tax6": 6.27589756703834,
+            "tax7": 6.172836467172831,
+            "technology": null,
+            "uniform": 6.1594103620490035,
+            "vacancies": null,
+            "vacancies_P": null,
+            "vacancies_Q": null
+          },
+          {
+            "P": 7.607195104438809,
+            "Q": 7.610795342397607,
+            "current": 7.142529935274657,
+            "home_income": 7.596415030477894,
+            "home_income_P": 7.609328765323298,
+            "home_income_Q": 7.59084460005991,
+            "optimized": 7.615073801127622,
+            "ordinary": 7.615073801127622,
+            "outside_cycle": 7.603987398275069,
+            "pay_cycle": 7.568090752484133,
+            "pay_scale": 7.599392469146224,
+            "pay_scale_P": 7.607195104438809,
+            "pay_scale_Q": 7.610795342397607,
+            "simple": 7.5938653895096895,
+            "tax0": 7.526177215510679,
+            "tax1": 7.534554290650708,
+            "tax2": 7.541790021392606,
+            "tax3": 7.548028735809492,
+            "tax4": 7.55338483900619,
+            "tax5": 7.557950509027194,
+            "tax6": 7.561801024827668,
+            "tax7": 7.564998541829519,
+            "technology": 7.609829124769767,
+            "uniform": 7.1769344539431135,
+            "vacancies": 7.615404295504977,
+            "vacancies_P": 7.615970620050643,
+            "vacancies_Q": 7.587047130373524
+          }
+        ],
+        "seed": 296004
+      },
+      {
+        "a": 28.784794760942834,
+        "b": 1.1681031618256696,
+        "best": "pay_scale_P",
+        "common": 0.5823558890054931,
+        "failures": [],
+        "feasible": true,
+        "fiscal_fit": false,
+        "passed": true,
+        "scores": [
+          {
+            "P": 6.306992554497533,
+            "Q": 6.054019986882457,
+            "current": 6.0978594775996395,
+            "home_income": null,
+            "home_income_P": null,
+            "home_income_Q": null,
+            "optimized": null,
+            "ordinary": null,
+            "outside_cycle": null,
+            "pay_cycle": 6.294054306487084,
+            "pay_scale": 6.300922151155203,
+            "pay_scale_P": 6.306992554497533,
+            "pay_scale_Q": 6.054019986882457,
+            "simple": 6.16915487064645,
+            "tax0": 6.267137828518941,
+            "tax1": 6.268493969133306,
+            "tax2": 6.2695923283889705,
+            "tax3": 6.270446107761986,
+            "tax4": 6.26629208968674,
+            "tax5": 6.252034312242157,
+            "tax6": 6.205963865800507,
+            "tax7": 6.124836040562908,
+            "technology": null,
+            "uniform": 6.099108226669729,
+            "vacancies": null,
+            "vacancies_P": null,
+            "vacancies_Q": null
+          },
+          {
+            "P": 7.530331881975997,
+            "Q": 7.541945217011709,
+            "current": 7.066845515190088,
+            "home_income": 7.526347247093847,
+            "home_income_P": 7.543545044568694,
+            "home_income_Q": 7.519015614715415,
+            "optimized": 7.544622236168853,
+            "ordinary": 7.544622236168853,
+            "outside_cycle": 7.527687449391562,
+            "pay_cycle": 7.521588522572296,
+            "pay_scale": 7.52854162537377,
+            "pay_scale_P": 7.530331881975997,
+            "pay_scale_Q": 7.541945217011709,
+            "simple": 7.528747082723665,
+            "tax0": 7.45929728124983,
+            "tax1": 7.468502905849716,
+            "tax2": 7.476337750327139,
+            "tax3": 7.483001328756371,
+            "tax4": 7.488647291690164,
+            "tax5": 7.493396281798373,
+            "tax6": 7.497344710514135,
+            "tax7": 7.500570654169077,
+            "technology": 7.545119494675678,
+            "uniform": 7.0981069217963775,
+            "vacancies": 7.554581185788454,
+            "vacancies_P": 7.55025430057176,
+            "vacancies_Q": 7.543070220727516
+          }
+        ],
+        "seed": 296005
+      },
+      {
+        "a": 27.84315597346137,
+        "b": 1.42742950197627,
+        "best": "pay_scale_P",
+        "common": 0.7111858246026016,
+        "failures": [],
+        "feasible": true,
+        "fiscal_fit": false,
+        "passed": true,
+        "scores": [
+          {
+            "P": 6.323893731180876,
+            "Q": 6.078259748554426,
+            "current": 6.113491258086386,
+            "home_income": null,
+            "home_income_P": null,
+            "home_income_Q": null,
+            "optimized": null,
+            "ordinary": null,
+            "outside_cycle": null,
+            "pay_cycle": 6.31662848652828,
+            "pay_scale": 6.32070386567692,
+            "pay_scale_P": 6.323893731180876,
+            "pay_scale_Q": 6.078259748554426,
+            "simple": 6.166192650105627,
+            "tax0": 6.289535056871197,
+            "tax1": 6.29099733270154,
+            "tax2": 6.292199526360999,
+            "tax3": 6.293155008840894,
+            "tax4": 6.296880563609342,
+            "tax5": 6.277621266559116,
+            "tax6": 6.232451052903425,
+            "tax7": 6.1293183662098,
+            "technology": null,
+            "uniform": 6.114055126596547,
+            "vacancies": null,
+            "vacancies_P": null,
+            "vacancies_Q": null
+          },
+          {
+            "P": 7.56057374374207,
+            "Q": 7.57474712023943,
+            "current": 7.107292451649933,
+            "home_income": 7.557808778693874,
+            "home_income_P": 7.572078323345156,
+            "home_income_Q": 7.554602077590747,
+            "optimized": 7.56945174729081,
+            "ordinary": 7.56945174729081,
+            "outside_cycle": 7.557646748687844,
+            "pay_cycle": 7.546554118301512,
+            "pay_scale": 7.55964433280341,
+            "pay_scale_P": 7.56057374374207,
+            "pay_scale_Q": 7.57474712023943,
+            "simple": 7.551942741896415,
+            "tax0": 7.460374975024881,
+            "tax1": 7.470734816090319,
+            "tax2": 7.4795997603872415,
+            "tax3": 7.487184545088503,
+            "tax4": 7.493655330452613,
+            "tax5": 7.499143318954847,
+            "tax6": 7.503753782209509,
+            "tax7": 7.507572396874697,
+            "technology": 7.572763940939485,
+            "uniform": 7.130486560158602,
+            "vacancies": 7.5804076899311825,
+            "vacancies_P": 7.579438883709776,
+            "vacancies_Q": 7.567012503924155
+          }
+        ],
+        "seed": 296006
+      },
+      {
+        "a": 35.7507240471123,
+        "b": 3.3853353167770828,
+        "best": "pay_scale",
+        "common": 0.7240846496296729,
+        "failures": [],
+        "feasible": true,
+        "fiscal_fit": false,
+        "passed": true,
+        "scores": [
+          {
+            "P": 6.316346939522488,
+            "Q": 6.010696833030373,
+            "current": 6.113060177253091,
+            "home_income": null,
+            "home_income_P": null,
+            "home_income_Q": null,
+            "optimized": null,
+            "ordinary": null,
+            "outside_cycle": null,
+            "pay_cycle": 6.315795607943594,
+            "pay_scale": 6.315528504113532,
+            "pay_scale_P": 6.316346939522488,
+            "pay_scale_Q": 6.010696833030373,
+            "simple": 6.131431719827462,
+            "tax0": 6.276111958127372,
+            "tax1": 6.277653790245309,
+            "tax2": 6.27893496206433,
+            "tax3": 6.278494284035572,
+            "tax4": 6.290170839450658,
+            "tax5": 6.268332356107972,
+            "tax6": 6.17723259954585,
+            "tax7": 6.112880131052432,
+            "technology": null,
+            "uniform": 6.115604353279696,
+            "vacancies": null,
+            "vacancies_P": null,
+            "vacancies_Q": null
+          },
+          {
+            "P": 7.508165644248777,
+            "Q": 7.541458585487538,
+            "current": 7.051941803758341,
+            "home_income": 7.524202379240475,
+            "home_income_P": 7.541014002519288,
+            "home_income_Q": 7.516020432295939,
+            "optimized": 7.547896104119104,
+            "ordinary": 7.547896104119104,
+            "outside_cycle": 7.5327038388184775,
+            "pay_cycle": 7.524379658093291,
+            "pay_scale": 7.527847506037379,
+            "pay_scale_P": 7.508165644248777,
+            "pay_scale_Q": 7.541458585487538,
+            "simple": 7.517333186723098,
+            "tax0": 7.423893045188817,
+            "tax1": 7.435158226693512,
+            "tax2": 7.4448562137460526,
+            "tax3": 7.453205810038295,
+            "tax4": 7.460377565144171,
+            "tax5": 7.466506711257139,
+            "tax6": 7.47170224473874,
+            "tax7": 7.476053036448149,
+            "technology": 7.546156139467607,
+            "uniform": 7.082751901343942,
+            "vacancies": 7.5582601434945715,
+            "vacancies_P": 7.549531795391008,
+            "vacancies_Q": 7.54439786582887
+          }
+        ],
+        "seed": 296007
+      },
+      {
+        "a": 27.817072834592548,
+        "b": 1.381798039424283,
+        "best": "pay_scale",
+        "common": 0.6264314402409105,
+        "failures": [],
+        "feasible": true,
+        "fiscal_fit": false,
+        "passed": true,
+        "scores": [
+          {
+            "P": 6.34391834215444,
+            "Q": 6.098488404866453,
+            "current": 6.1973039306417395,
+            "home_income": null,
+            "home_income_P": null,
+            "home_income_Q": null,
+            "optimized": 6.000702126424077,
+            "ordinary": 6.000702126424077,
+            "outside_cycle": null,
+            "pay_cycle": 6.333384276924316,
+            "pay_scale": 6.3430662904779815,
+            "pay_scale_P": 6.34391834215444,
+            "pay_scale_Q": 6.098488404866453,
+            "simple": 6.320961675507069,
+            "tax0": 6.295654515326201,
+            "tax1": 6.297029130899944,
+            "tax2": 6.2981605621831,
+            "tax3": 6.299061632885881,
+            "tax4": 6.298433237735099,
+            "tax5": 6.291886781126761,
+            "tax6": 6.251549422529613,
+            "tax7": 6.15604520033175,
+            "technology": null,
+            "uniform": 6.199100625154147,
+            "vacancies": null,
+            "vacancies_P": null,
+            "vacancies_Q": null
+          },
+          {
+            "P": 7.573850597766944,
+            "Q": 7.587573980308159,
+            "current": 7.308797087640553,
+            "home_income": 7.573344704978156,
+            "home_income_P": 7.587552067167216,
+            "home_income_Q": 7.566928972098328,
+            "optimized": 7.586136998388478,
+            "ordinary": 7.586136998388478,
+            "outside_cycle": 7.573968167692923,
+            "pay_cycle": 7.56440840430934,
+            "pay_scale": 7.5759364816995545,
+            "pay_scale_P": 7.573850597766944,
+            "pay_scale_Q": 7.587573980308159,
+            "simple": 7.5740740398660265,
+            "tax0": 7.479040529928554,
+            "tax1": 7.488392987626419,
+            "tax2": 7.4963902480601705,
+            "tax3": 7.5032266973766255,
+            "tax4": 7.509052528374763,
+            "tax5": 7.513986211803349,
+            "tax6": 7.518122777288393,
+            "tax7": 7.521539445190577,
+            "technology": 7.589136855328524,
+            "uniform": 7.334408207823051,
+            "vacancies": 7.595467195452515,
+            "vacancies_P": 7.594790582093924,
+            "vacancies_Q": 7.583276714673329
+          }
+        ],
+        "seed": 296008
+      },
+      {
+        "a": 22.307218414044005,
+        "b": 3.912548563646321,
+        "best": "pay_scale",
+        "common": 0.5772890539054334,
+        "failures": [],
+        "feasible": true,
+        "fiscal_fit": false,
+        "passed": true,
+        "scores": [
+          {
+            "P": 6.314362872526756,
+            "Q": 6.112996995371769,
+            "current": 6.118601437744971,
+            "home_income": null,
+            "home_income_P": null,
+            "home_income_Q": 6.265440236836859,
+            "optimized": null,
+            "ordinary": null,
+            "outside_cycle": null,
+            "pay_cycle": 6.305458189689146,
+            "pay_scale": 6.316881955548405,
+            "pay_scale_P": 6.314362872526756,
+            "pay_scale_Q": 6.112996995371769,
+            "simple": 6.159072395917332,
+            "tax0": 6.258208655425665,
+            "tax1": 6.260407591541677,
+            "tax2": 6.262290793817774,
+            "tax3": 6.263873823423978,
+            "tax4": 6.2676860518554065,
+            "tax5": 6.261911518800253,
+            "tax6": 6.186197324778435,
+            "tax7": 6.141840131919071,
+            "technology": null,
+            "uniform": 6.123439728251853,
+            "vacancies": null,
+            "vacancies_P": null,
+            "vacancies_Q": null
+          },
+          {
+            "P": 7.512501403240534,
+            "Q": 7.550880883460882,
+            "current": 7.123904835295997,
+            "home_income": 7.532625602080574,
+            "home_income_P": 7.550598947438017,
+            "home_income_Q": 7.523596394796656,
+            "optimized": 7.55352598855365,
+            "ordinary": 7.55352598855365,
+            "outside_cycle": 7.5348236297314894,
+            "pay_cycle": 7.508724908060586,
+            "pay_scale": 7.536849217919813,
+            "pay_scale_P": 7.512501403240534,
+            "pay_scale_Q": 7.550880883460882,
+            "simple": 7.52827393376498,
+            "tax0": 7.368368611268752,
+            "tax1": 7.382243785744668,
+            "tax2": 7.394263486230441,
+            "tax3": 7.404684805176167,
+            "tax4": 7.413708127376616,
+            "tax5": 7.421492426156513,
+            "tax6": 7.428165755057265,
+            "tax7": 7.433832593251147,
+            "technology": 7.552102214289095,
+            "uniform": 7.159252616617726,
+            "vacancies": 7.547325924862804,
+            "vacancies_P": 7.559720843481479,
+            "vacancies_Q": 7.5333688436375414
+          }
+        ],
+        "seed": 296009
+      }
+    ],
+    "technology": [
+      {
+        "constant": 1.8385414368854052,
+        "events": {
+          "auto": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 26621028,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 16,
+              "beneficiaries": 0,
+              "changed_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "direct_cost": 30292469,
+              "fiscal_cost": 73322782,
+              "status": "FEASIBLE",
+              "trigger_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ]
+            }
+          ],
+          "constant": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 42648887,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 66257062,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "frozen": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 26621028,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 56642572,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ]
+        },
+        "feasible": true,
+        "frozen": 1.760282243664089,
+        "passed": true,
+        "scores": {
+          "auto": 7.162105882568808,
+          "constant": 7.143887436514735,
+          "frozen": 7.144656195348021
+        },
+        "seed": 296500
+      },
+      {
+        "constant": -0.25501987268573567,
+        "events": {
+          "auto": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 27882457,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 17,
+              "beneficiaries": 0,
+              "changed_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "direct_cost": 33074864,
+              "fiscal_cost": 70204813,
+              "status": "FEASIBLE",
+              "trigger_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ]
+            }
+          ],
+          "constant": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 41972413,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 49727149,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "frozen": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 27882457,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 40470492,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ]
+        },
+        "feasible": true,
+        "frozen": -0.3382571844275725,
+        "passed": false,
+        "scores": {
+          "auto": 7.129063618111511,
+          "constant": 7.131617074134154,
+          "frozen": 7.13245192378564
+        },
+        "seed": 296501
+      },
+      {
+        "constant": 1.0314589071306801,
+        "events": {
+          "auto": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 26391237,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 17,
+              "beneficiaries": 0,
+              "changed_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "direct_cost": 29321782,
+              "fiscal_cost": 74081110,
+              "status": "FEASIBLE",
+              "trigger_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ]
+            }
+          ],
+          "constant": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 44325171,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 62731188,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "frozen": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 26391237,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 58923039,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ]
+        },
+        "feasible": true,
+        "frozen": 1.481606309862837,
+        "passed": true,
+        "scores": {
+          "auto": 7.13752753199221,
+          "constant": 7.127265775309073,
+          "frozen": 7.122820154542579
+        },
+        "seed": 296502
+      },
+      {
+        "constant": 0.9979341657710469,
+        "events": {
+          "auto": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 23970714,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 15,
+              "beneficiaries": 0,
+              "changed_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "direct_cost": 28179362,
+              "fiscal_cost": 72067163,
+              "status": "FEASIBLE",
+              "trigger_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ]
+            }
+          ],
+          "constant": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 41118895,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 63342387,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "frozen": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 23970714,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 55175344,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ]
+        },
+        "feasible": true,
+        "frozen": 0.8513737029204953,
+        "passed": true,
+        "scores": {
+          "auto": 7.141453576730738,
+          "constant": 7.131523699890999,
+          "frozen": 7.132975877162785
+        },
+        "seed": 296503
+      },
+      {
+        "constant": -0.9023283912474204,
+        "events": {
+          "auto": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 27022689,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 15,
+              "beneficiaries": 0,
+              "changed_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "direct_cost": 26532009,
+              "fiscal_cost": 76698708,
+              "status": "FEASIBLE",
+              "trigger_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ]
+            }
+          ],
+          "constant": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 39252882,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 59360312,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "frozen": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 27022689,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 57107413,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ]
+        },
+        "feasible": true,
+        "frozen": 0.7451362558059768,
+        "passed": false,
+        "scores": {
+          "auto": 7.1435889841357785,
+          "constant": 7.15265322443476,
+          "frozen": 7.136165245838987
+        },
+        "seed": 296504
+      },
+      {
+        "constant": 1.082383219981983,
+        "events": {
+          "auto": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 24527522,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 18,
+              "beneficiaries": 0,
+              "changed_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "direct_cost": 34896855,
+              "fiscal_cost": 65830891,
+              "status": "FEASIBLE",
+              "trigger_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ]
+            }
+          ],
+          "constant": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 36832727,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 52022153,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "frozen": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 24527522,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 43006972,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ]
+        },
+        "feasible": true,
+        "frozen": 1.4528244505314325,
+        "passed": true,
+        "scores": {
+          "auto": 7.162822985495037,
+          "constant": 7.1520573116789325,
+          "frozen": 7.1483992647853345
+        },
+        "seed": 296505
+      },
+      {
+        "constant": -0.2262915459690997,
+        "events": {
+          "auto": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 25972852,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 16,
+              "beneficiaries": 0,
+              "changed_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "direct_cost": 24219739,
+              "fiscal_cost": 69547416,
+              "status": "FEASIBLE",
+              "trigger_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ]
+            }
+          ],
+          "constant": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 42310910,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 57256427,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "frozen": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 25972852,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 55600754,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ]
+        },
+        "feasible": true,
+        "frozen": 1.327113233814276,
+        "passed": false,
+        "scores": {
+          "auto": 7.160212201512209,
+          "constant": 7.162477681234292,
+          "frozen": 7.147028359207218
+        },
+        "seed": 296506
+      },
+      {
+        "constant": 1.2012589661204272,
+        "events": {
+          "auto": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 25423941,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 18,
+              "beneficiaries": 0,
+              "changed_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "direct_cost": 28798325,
+              "fiscal_cost": 66810698,
+              "status": "FEASIBLE",
+              "trigger_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ]
+            }
+          ],
+          "constant": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 42209268,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 58577204,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "frozen": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 25423941,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 53920015,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ]
+        },
+        "feasible": true,
+        "frozen": 1.5120974622706127,
+        "passed": true,
+        "scores": {
+          "auto": 7.13403840746124,
+          "constant": 7.122097396296663,
+          "frozen": 7.119030615249274
+        },
+        "seed": 296507
+      },
+      {
+        "constant": 1.2142284590521715,
+        "events": {
+          "auto": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 27703590,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 18,
+              "beneficiaries": 0,
+              "changed_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "direct_cost": 32265933,
+              "fiscal_cost": 65029602,
+              "status": "FEASIBLE",
+              "trigger_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ]
+            }
+          ],
+          "constant": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 43718687,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 53934395,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "frozen": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 27703590,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 50974241,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ]
+        },
+        "feasible": true,
+        "frozen": 1.980979213334056,
+        "passed": true,
+        "scores": {
+          "auto": 7.161455405061345,
+          "constant": 7.149386246657498,
+          "frozen": 7.1418392734550515
+        },
+        "seed": 296508
+      },
+      {
+        "constant": 0.8204145398487819,
+        "events": {
+          "auto": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 23759248,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 18,
+              "beneficiaries": 0,
+              "changed_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "direct_cost": 34326446,
+              "fiscal_cost": 68859072,
+              "status": "FEASIBLE",
+              "trigger_quarters": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ]
+            }
+          ],
+          "constant": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 41706632,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 53497833,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ],
+          "frozen": [
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 23759248,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            },
+            {
+              "aided_firms": 0,
+              "beneficiaries": 0,
+              "changed_quarters": [],
+              "direct_cost": 0,
+              "fiscal_cost": 39578242,
+              "status": "FEASIBLE",
+              "trigger_quarters": []
+            }
+          ]
+        },
+        "feasible": true,
+        "frozen": 0.21859984912389382,
+        "passed": false,
+        "scores": {
+          "auto": 7.191248833450305,
+          "constant": 7.183078159109675,
+          "frozen": 7.18906522077747
+        },
+        "seed": 296509
+      }
+    ],
+    "vacancies": [
+      {
+        "a": 1.7307540945907596,
+        "b": -0.40785039085225644,
+        "best": "vacancies_P",
+        "common": -0.20413354795312788,
+        "failures": [],
+        "feasible": true,
+        "fiscal_fit": false,
+        "passed": false,
+        "scores": [
+          {
+            "P": 6.798603604289468,
+            "Q": 6.781444132793284,
+            "current": 6.389514708320044,
+            "home_income": 6.747169600171423,
+            "home_income_P": 6.779647768899368,
+            "home_income_Q": 6.720556332424492,
+            "optimized": 6.772883966486863,
+            "ordinary": 6.772883966486863,
+            "outside_cycle": 6.7478631091696695,
+            "pay_cycle": 6.721197638307903,
+            "pay_scale": 6.733963895245985,
+            "pay_scale_P": 6.735406849130632,
+            "pay_scale_Q": 6.76793893023812,
+            "simple": 6.764696491856949,
+            "tax0": 6.61571203807724,
+            "tax1": 6.633760715781293,
+            "tax2": 6.65002899592362,
+            "tax3": 6.664669655164166,
+            "tax4": 6.677809022347836,
+            "tax5": 6.689551967412651,
+            "tax6": 6.6999856200709775,
+            "tax7": 6.70918225534527,
+            "technology": 6.781476716148504,
+            "uniform": 6.4244793516994445,
+            "vacancies": 6.78765212194161,
+            "vacancies_P": 6.798603604289468,
+            "vacancies_Q": 6.781444132793284
+          },
+          {
+            "P": 7.3377017807596765,
+            "Q": 7.333614937070479,
+            "current": 6.988213691041953,
+            "home_income": 7.33783323865813,
+            "home_income_P": 7.338734723429605,
+            "home_income_Q": 7.333128266613588,
+            "optimized": 7.335646818879409,
+            "ordinary": 7.335646818879409,
+            "outside_cycle": 7.341142959173872,
+            "pay_cycle": 7.329514718547398,
+            "pay_scale": 7.335937495116217,
+            "pay_scale_P": 7.3365324877254485,
+            "pay_scale_Q": 7.3320828423482025,
+            "simple": 7.344099485917127,
+            "tax0": 7.279373825684104,
+            "tax1": 7.281375334852079,
+            "tax2": 7.283037936616943,
+            "tax3": 7.284391973114363,
+            "tax4": 7.285462686002835,
+            "tax5": 7.2862713214953985,
+            "tax6": 7.28683592640758,
+            "tax7": 7.287171943379803,
+            "technology": 7.332464566711106,
+            "uniform": 7.00063193273104,
+            "vacancies": 7.342696769733262,
+            "vacancies_P": 7.3377017807596765,
+            "vacancies_Q": 7.333614937070479
+          }
+        ],
+        "seed": 296200
+      },
+      {
+        "a": 1.4850802132163516,
+        "b": 0.17085792763276667,
+        "best": "vacancies",
+        "common": 0.034660553708098604,
+        "failures": [],
+        "feasible": true,
+        "fiscal_fit": false,
+        "passed": false,
+        "scores": [
+          {
+            "P": 6.773474646071303,
+            "Q": 6.7587330373553165,
+            "current": 6.426555171565413,
+            "home_income": 6.719161060547323,
+            "home_income_P": 6.754153255055121,
+            "home_income_Q": 6.691808764253782,
+            "optimized": 6.740902494209161,
+            "ordinary": 6.740902494209161,
+            "outside_cycle": 6.71851481901121,
+            "pay_cycle": 6.689559205647128,
+            "pay_scale": 6.700684099483068,
+            "pay_scale_P": 6.7015965077169035,
+            "pay_scale_Q": 6.741276733893349,
+            "simple": 6.732046964400084,
+            "tax0": 6.608475901699519,
+            "tax1": 6.627407256243526,
+            "tax2": 6.644343454564141,
+            "tax3": 6.659478872252233,
+            "tax4": 6.672972682861897,
+            "tax5": 6.684955941953248,
+            "tax6": 6.6955371454552335,
+            "tax7": 6.704806270818818,
+            "technology": 6.76602089133114,
+            "uniform": 6.467493046724261,
+            "vacancies": 6.775091359373638,
+            "vacancies_P": 6.773474646071303,
+            "vacancies_Q": 6.7587330373553165
+          },
+          {
+            "P": 7.280873023036747,
+            "Q": 7.282580144351962,
+            "current": 7.0047388370079045,
+            "home_income": 7.28253696594763,
+            "home_income_P": 7.281283753108035,
+            "home_income_Q": 7.282387581532995,
+            "optimized": 7.274874449430428,
+            "ordinary": 7.274874449430428,
+            "outside_cycle": 7.283058657971331,
+            "pay_cycle": 7.277993646459866,
+            "pay_scale": 7.278042754322108,
+            "pay_scale_P": 7.277938152377267,
+            "pay_scale_Q": 7.27850280982266,
+            "simple": 7.274424418056427,
+            "tax0": 7.24481194533187,
+            "tax1": 7.245824469580885,
+            "tax2": 7.246551961871881,
+            "tax3": 7.247023700062478,
+            "tax4": 7.247263393678361,
+            "tax5": 7.247290537317133,
+            "tax6": 7.247121313941712,
+            "tax7": 7.246769362862947,
+            "technology": 7.271541081499754,
+            "uniform": 7.016024663780849,
+            "vacancies": 7.28027034008311,
+            "vacancies_P": 7.280873023036747,
+            "vacancies_Q": 7.282580144351962
+          }
+        ],
+        "seed": 296201
+      },
+      {
+        "a": 0.2752521996028171,
+        "b": 1.0203906694917027,
+        "best": "vacancies_Q",
+        "common": 0.13753152519924586,
+        "failures": [],
+        "feasible": true,
+        "fiscal_fit": false,
+        "passed": false,
+        "scores": [
+          {
+            "P": 6.780361885065638,
+            "Q": 6.777613144321216,
+            "current": 6.3886567360453945,
+            "home_income": 6.730771985881683,
+            "home_income_P": 6.76241547471971,
+            "home_income_Q": 6.703878377234743,
+            "optimized": 6.749027967971749,
+            "ordinary": 6.749027967971749,
+            "outside_cycle": 6.7332789949480505,
+            "pay_cycle": 6.714018648101312,
+            "pay_scale": 6.712867079992037,
+            "pay_scale_P": 6.712108211330193,
+            "pay_scale_Q": 6.747260963102767,
+            "simple": 6.742446465003793,
+            "tax0": 6.62556202175583,
+            "tax1": 6.643507488585659,
+            "tax2": 6.659572035749463,
+            "tax3": 6.673929380113408,
+            "tax4": 6.68672232949386,
+            "tax5": 6.698068653527782,
+            "tax6": 6.708066128574378,
+            "tax7": 6.716795509077544,
+            "technology": 6.775311587944799,
+            "uniform": 6.420877737542931,
+            "vacancies": 6.7806994608130005,
+            "vacancies_P": 6.780361885065638,
+            "vacancies_Q": 6.777613144321216
+          },
+          {
+            "P": 7.267675193645455,
+            "Q": 7.27782739193877,
+            "current": 6.956201069767024,
+            "home_income": 7.270679887889109,
+            "home_income_P": 7.270061205789946,
+            "home_income_Q": 7.274650843784476,
+            "optimized": 7.268912835178099,
+            "ordinary": 7.268912835178099,
+            "outside_cycle": 7.277118036223432,
+            "pay_cycle": 7.275686538205116,
+            "pay_scale": 7.266846979972934,
+            "pay_scale_P": 7.27295309468022,
+            "pay_scale_Q": 7.269201765885944,
+            "simple": 7.26932639713074,
+            "tax0": 7.247038994181443,
+            "tax1": 7.247358235593913,
+            "tax2": 7.247483341018981,
+            "tax3": 7.247430426572107,
+            "tax4": 7.247212704611767,
+            "tax5": 7.246841144350459,
+            "tax6": 7.246324987986869,
+            "tax7": 7.2456720465015,
+            "technology": 7.264964135407295,
+            "uniform": 6.960990153618033,
+            "vacancies": 7.273456214748206,
+            "vacancies_P": 7.267675193645455,
+            "vacancies_Q": 7.27782739193877
+          }
+        ],
+        "seed": 296202
+      },
+      {
+        "a": 1.0212846996547251,
+        "b": 1.055967721054366,
+        "best": "vacancies_Q",
+        "common": 0.5093451872285979,
+        "failures": [],
+        "feasible": true,
+        "fiscal_fit": false,
+        "passed": true,
+        "scores": [
+          {
+            "P": 6.821052816180341,
+            "Q": 6.8108917679291014,
+            "current": 6.4357702830886145,
+            "home_income": 6.768430021118903,
+            "home_income_P": 6.802926203556005,
+            "home_income_Q": 6.735850808914379,
+            "optimized": 6.792938173221037,
+            "ordinary": 6.792938173221037,
+            "outside_cycle": 6.7612351446354015,
+            "pay_cycle": 6.747928355992249,
+            "pay_scale": 6.754981192767338,
+            "pay_scale_P": 6.7479903871432105,
+            "pay_scale_Q": 6.783587996131974,
+            "simple": 6.77820465619247,
+            "tax0": 6.636328607499962,
+            "tax1": 6.6553535921240865,
+            "tax2": 6.672354001494369,
+            "tax3": 6.687529995401252,
+            "tax4": 6.701044739974351,
+            "tax5": 6.71303256987537,
+            "tax6": 6.7236045048730535,
+            "tax7": 6.732852377787017,
+            "technology": 6.817637277114363,
+            "uniform": 6.472798302950245,
+            "vacancies": 6.815212635060274,
+            "vacancies_P": 6.821052816180341,
+            "vacancies_Q": 6.8108917679291014
+          },
+          {
+            "P": 7.299984078725071,
+            "Q": 7.310488391953687,
+            "current": 7.008224780715576,
+            "home_income": 7.301672122290968,
+            "home_income_P": 7.300338259553429,
+            "home_income_Q": 7.306519819069971,
+            "optimized": 7.293402904411735,
+            "ordinary": 7.293402904411735,
+            "outside_cycle": 7.307446934226645,
+            "pay_cycle": 7.306586685860245,
+            "pay_scale": 7.298755275121042,
+            "pay_scale_P": 7.303187628433999,
+            "pay_scale_Q": 7.304027101807764,
+            "simple": 7.308081693526588,
+            "tax0": 7.264897365958925,
+            "tax1": 7.265884056210275,
+            "tax2": 7.266610102701332,
+            "tax3": 7.2670999089778965,
+            "tax4": 7.267373387950538,
+            "tax5": 7.26744703438054,
+            "tax6": 7.267334655556086,
+            "tax7": 7.267047934745712,
+            "technology": 7.290177160556055,
+            "uniform": 7.019442746697962,
+            "vacancies": 7.287944727820037,
+            "vacancies_P": 7.299984078725071,
+            "vacancies_Q": 7.310488391953687
+          }
+        ],
+        "seed": 296203
+      },
+      {
+        "a": 0.0024660089568147047,
+        "b": 0.17374173692281106,
+        "best": "vacancies",
+        "common": -0.11404553934387864,
+        "failures": [],
+        "feasible": true,
+        "fiscal_fit": false,
+        "passed": false,
+        "scores": [
+          {
+            "P": 6.783608217890701,
+            "Q": 6.783583558105188,
+            "current": 6.536445201840321,
+            "home_income": 6.736116443745704,
+            "home_income_P": 6.768187873323132,
+            "home_income_Q": 6.7079948079798655,
+            "optimized": 6.75983573347512,
+            "ordinary": 6.75983573347512,
+            "outside_cycle": 6.736909329966542,
+            "pay_cycle": 6.721744732018447,
+            "pay_scale": 6.720910511236322,
+            "pay_scale_P": 6.721568553170602,
+            "pay_scale_Q": 6.7626233118151164,
+            "simple": 6.751786483871049,
+            "tax0": 6.638037177560703,
+            "tax1": 6.65637692320289,
+            "tax2": 6.672850100366906,
+            "tax3": 6.687625129479766,
+            "tax4": 6.700840758061027,
+            "tax5": 6.7126117006070825,
+            "tax6": 6.723033345118185,
+            "tax7": 6.732184607425554,
+            "technology": 6.78153211962998,
+            "uniform": 6.579680933227258,
+            "vacancies": 6.7848644341447955,
+            "vacancies_P": 6.783608217890701,
+            "vacancies_Q": 6.783583558105188
+          },
+          {
+            "P": 7.310566225747136,
+            "Q": 7.3123021355527325,
+            "current": 6.983543339024537,
+            "home_income": 7.310142753288176,
+            "home_income_P": 7.310511555807032,
+            "home_income_Q": 7.309495261722423,
+            "optimized": 7.308021147868457,
+            "ordinary": 7.308021147868457,
+            "outside_cycle": 7.311928709017714,
+            "pay_cycle": 7.30778894439174,
+            "pay_scale": 7.307802956621731,
+            "pay_scale_P": 7.310304894142215,
+            "pay_scale_Q": 7.308691632950021,
+            "simple": 7.308592312383693,
+            "tax0": 7.263034736196869,
+            "tax1": 7.264725571802641,
+            "tax2": 7.2660831272736655,
+            "tax3": 7.2671413331597545,
+            "tax4": 7.26792786599763,
+            "tax5": 7.268465609101446,
+            "tax6": 7.268773684194923,
+            "tax7": 7.268868264524855,
+            "technology": 7.304896378578967,
+            "uniform": 7.000571687607409,
+            "vacancies": 7.313328131713746,
+            "vacancies_P": 7.310566225747136,
+            "vacancies_Q": 7.3123021355527325
+          }
+        ],
+        "seed": 296204
+      },
+      {
+        "a": 1.6165488794891536,
+        "b": 0.6358164537755532,
+        "best": "vacancies_P",
+        "common": 0.3174044988084128,
+        "failures": [],
+        "feasible": true,
+        "fiscal_fit": false,
+        "passed": false,
+        "scores": [
+          {
+            "P": 6.841861936107966,
+            "Q": 6.825825717543481,
+            "current": 6.577891241462785,
+            "home_income": 6.789320935290119,
+            "home_income_P": 6.823423367622879,
+            "home_income_Q": 6.765895322161625,
+            "optimized": 6.814117747426597,
+            "ordinary": 6.814117747426597,
+            "outside_cycle": 6.790585700224742,
+            "pay_cycle": 6.764623301577293,
+            "pay_scale": 6.777034847055665,
+            "pay_scale_P": 6.778212872906661,
+            "pay_scale_Q": 6.8124954900247925,
+            "simple": 6.8062864660750915,
+            "tax0": 6.6727051742814005,
+            "tax1": 6.690671122412558,
+            "tax2": 6.706770559815272,
+            "tax3": 6.721176491241232,
+            "tax4": 6.734031045404791,
+            "tax5": 6.745451717189813,
+            "tax6": 6.755535933573002,
+            "tax7": 6.764364545189873,
+            "technology": 6.8367599640053935,
+            "uniform": 6.620187359233531,
+            "vacancies": 6.843785563112277,
+            "vacancies_P": 6.841861936107966,
+            "vacancies_Q": 6.825825717543481
+          },
+          {
+            "P": 7.326850020403151,
+            "Q": 7.333188057085188,
+            "current": 7.095792172115831,
+            "home_income": 7.32431927421856,
+            "home_income_P": 7.3228426280719825,
+            "home_income_Q": 7.324795755293557,
+            "optimized": 7.318863673144849,
+            "ordinary": 7.318863673144849,
+            "outside_cycle": 7.324840057596991,
+            "pay_cycle": 7.325031172100667,
+            "pay_scale": 7.321953609553189,
+            "pay_scale_P": 7.315948904246273,
+            "pay_scale_Q": 7.32089214929706,
+            "simple": 7.315923168080751,
+            "tax0": 7.285591063806091,
+            "tax1": 7.285963445982471,
+            "tax2": 7.286164478657639,
+            "tax3": 7.286205463481906,
+            "tax4": 7.286095860084423,
+            "tax5": 7.285843684592317,
+            "tax6": 7.2854557757445795,
+            "tax7": 7.2849380040989145,
+            "technology": 7.319572922170066,
+            "uniform": 7.103127156014738,
+            "vacancies": 7.32462504939423,
+            "vacancies_P": 7.326850020403151,
+            "vacancies_Q": 7.333188057085188
+          }
+        ],
+        "seed": 296205
+      },
+      {
+        "a": 0.3623147203648165,
+        "b": 0.46432220751926834,
+        "best": "vacancies",
+        "common": 0.08434765544261737,
+        "failures": [],
+        "feasible": true,
+        "fiscal_fit": false,
+        "passed": false,
+        "scores": [
+          {
+            "P": 6.785595299026177,
+            "Q": 6.781978699609394,
+            "current": 6.42314843401648,
+            "home_income": 6.730704166359754,
+            "home_income_P": 6.7658395086620065,
+            "home_income_Q": 6.703270049959254,
+            "optimized": 6.754808184345547,
+            "ordinary": 6.754808184345547,
+            "outside_cycle": 6.730462896333979,
+            "pay_cycle": 6.715923243905495,
+            "pay_scale": 6.71499072679215,
+            "pay_scale_P": 6.715235587201381,
+            "pay_scale_Q": 6.753405420695216,
+            "simple": 6.746887091187645,
+            "tax0": 6.608162341888763,
+            "tax1": 6.627782230787314,
+            "tax2": 6.6453249385186695,
+            "tax3": 6.660998736578497,
+            "tax4": 6.674973241481908,
+            "tax5": 6.687387664991048,
+            "tax6": 6.698356924566652,
+            "tax7": 6.7079757846112145,
+            "technology": 6.781595100867955,
+            "uniform": 6.461824997425001,
+            "vacancies": 6.7863834622715515,
+            "vacancies_P": 6.785595299026177,
+            "vacancies_Q": 6.781978699609394
+          },
+          {
+            "P": 7.2659950656433505,
+            "Q": 7.270627541215683,
+            "current": 7.0058592601337555,
+            "home_income": 7.26539022402503,
+            "home_income_P": 7.266268211440257,
+            "home_income_Q": 7.263267197131067,
+            "optimized": 7.262629833706095,
+            "ordinary": 7.262629833706095,
+            "outside_cycle": 7.265504568760516,
+            "pay_cycle": 7.266729841266848,
+            "pay_scale": 7.262679817882729,
+            "pay_scale_P": 7.263463657620364,
+            "pay_scale_Q": 7.2626141255882,
+            "simple": 7.264257223061976,
+            "tax0": 7.221633008588821,
+            "tax1": 7.223358255116898,
+            "tax2": 7.2247365350518855,
+            "tax3": 7.2258045972241325,
+            "tax4": 7.226592013931967,
+            "tax5": 7.227122958387023,
+            "tax6": 7.227417462214149,
+            "tax7": 7.227492262651222,
+            "technology": 7.259427017428252,
+            "uniform": 7.017974210722119,
+            "vacancies": 7.2681531359143445,
+            "vacancies_P": 7.2659950656433505,
+            "vacancies_Q": 7.270627541215683
+          }
+        ],
+        "seed": 296206
+      },
+      {
+        "a": 3.55655113376364,
+        "b": -1.1541924007292317,
+        "best": "vacancies_P",
+        "common": -0.5787710801808403,
+        "failures": [],
+        "feasible": true,
+        "fiscal_fit": false,
+        "passed": false,
+        "scores": [
+          {
+            "P": 6.796100008974769,
+            "Q": 6.7611523437070495,
+            "current": 6.4005282290687955,
+            "home_income": 6.744726278493779,
+            "home_income_P": 6.776729897167227,
+            "home_income_Q": 6.7027529571330655,
+            "optimized": 6.769402731152253,
+            "ordinary": 6.769402731152253,
+            "outside_cycle": 6.733105843667728,
+            "pay_cycle": 6.696842772053888,
+            "pay_scale": 6.728593819220551,
+            "pay_scale_P": 6.717294755423538,
+            "pay_scale_Q": 6.75772799248111,
+            "simple": 6.745949886101037,
+            "tax0": 6.638845638155878,
+            "tax1": 6.657131084621362,
+            "tax2": 6.673600955602923,
+            "tax3": 6.688413868166584,
+            "tax4": 6.701700782015903,
+            "tax5": 6.713569618576222,
+            "tax6": 6.724110036082198,
+            "tax7": 6.733395916198156,
+            "technology": 6.796791941919957,
+            "uniform": 6.437340134327634,
+            "vacancies": 6.776487004650271,
+            "vacancies_P": 6.796100008974769,
+            "vacancies_Q": 6.7611523437070495
+          },
+          {
+            "P": 7.302455542258568,
+            "Q": 7.29084649324537,
+            "current": 7.026133610208514,
+            "home_income": 7.301475835841132,
+            "home_income_P": 7.300810930693981,
+            "home_income_Q": 7.296245321865685,
+            "optimized": 7.296755969284092,
+            "ordinary": 7.296755969284092,
+            "outside_cycle": 7.299465248323019,
+            "pay_cycle": 7.284022724564914,
+            "pay_scale": 7.298404665455201,
+            "pay_scale_P": 7.302304735268978,
+            "pay_scale_Q": 7.29491611761973,
+            "simple": 7.293738921087854,
+            "tax0": 7.2764210343025555,
+            "tax1": 7.2777547673164635,
+            "tax2": 7.278804369484536,
+            "tax3": 7.279594143797534,
+            "tax4": 7.280144406610751,
+            "tax5": 7.2804722769492605,
+            "tax6": 7.280592356823609,
+            "tax7": 7.2805171627000185,
+            "technology": 7.29234861332597,
+            "uniform": 7.032152012948318,
+            "vacancies": 7.3020453466069375,
+            "vacancies_P": 7.302455542258568,
+            "vacancies_Q": 7.29084649324537
+          }
+        ],
+        "seed": 296207
+      },
+      {
+        "a": 0.3390394424086425,
+        "b": 0.5787777935848475,
+        "best": "vacancies",
+        "common": -0.07220746193453886,
+        "failures": [],
+        "feasible": true,
+        "fiscal_fit": false,
+        "passed": false,
+        "scores": [
+          {
+            "P": 6.785835980285491,
+            "Q": 6.7824513202909165,
+            "current": 6.379815786070455,
+            "home_income": 6.724511739184516,
+            "home_income_P": 6.764508672155925,
+            "home_income_Q": 6.697991387899229,
+            "optimized": 6.753172551979008,
+            "ordinary": 6.753172551979008,
+            "outside_cycle": 6.728875010016326,
+            "pay_cycle": 6.71012770580735,
+            "pay_scale": 6.708762486515345,
+            "pay_scale_P": 6.71158500527066,
+            "pay_scale_Q": 6.755545972002647,
+            "simple": 6.74238249616116,
+            "tax0": 6.595297540738743,
+            "tax1": 6.6161838613417325,
+            "tax2": 6.6348070575140685,
+            "tax3": 6.651406978820571,
+            "tax4": 6.666177663078695,
+            "tax5": 6.67927721566332,
+            "tax6": 6.690835048711383,
+            "tax7": 6.700957689434576,
+            "technology": 6.778263557565952,
+            "uniform": 6.422161964436188,
+            "vacancies": 6.789577684372844,
+            "vacancies_P": 6.785835980285491,
+            "vacancies_Q": 6.7824513202909165
+          },
+          {
+            "P": 7.275302291310721,
+            "Q": 7.281073384407659,
+            "current": 6.987730779045464,
+            "home_income": 7.276515180014439,
+            "home_income_P": 7.278516935384076,
+            "home_income_Q": 7.276243875161449,
+            "optimized": 7.275338268008335,
+            "ordinary": 7.275338268008335,
+            "outside_cycle": 7.279020883781998,
+            "pay_cycle": 7.277095815586491,
+            "pay_scale": 7.272584934254141,
+            "pay_scale_P": 7.279090885684554,
+            "pay_scale_Q": 7.273038233118841,
+            "simple": 7.275573340166,
+            "tax0": 7.220146656622017,
+            "tax1": 7.222032076051542,
+            "tax2": 7.223513692225108,
+            "tax3": 7.224639558749132,
+            "tax4": 7.225447595995616,
+            "tax5": 7.22596824958994,
+            "tax6": 7.226226326119706,
+            "tax7": 7.226242333579034,
+            "technology": 7.269680816467391,
+            "uniform": 6.998746537623756,
+            "vacancies": 7.278776351201878,
+            "vacancies_P": 7.275302291310721,
+            "vacancies_Q": 7.281073384407659
+          }
+        ],
+        "seed": 296208
+      },
+      {
+        "a": -0.035765597551446614,
+        "b": 0.7679560743255738,
+        "best": "vacancies_Q",
+        "common": -0.017884398034188533,
+        "failures": [],
+        "feasible": true,
+        "fiscal_fit": false,
+        "passed": false,
+        "scores": [
+          {
+            "P": 6.777226882933494,
+            "Q": 6.777584602883161,
+            "current": 6.374321372849348,
+            "home_income": 6.729225372321519,
+            "home_income_P": 6.766087421387393,
+            "home_income_Q": 6.699587419103439,
+            "optimized": 6.758798401665689,
+            "ordinary": 6.758798401665689,
+            "outside_cycle": 6.731064655474238,
+            "pay_cycle": 6.708827133191051,
+            "pay_scale": 6.714170310811747,
+            "pay_scale_P": 6.716750141500136,
+            "pay_scale_Q": 6.753591959178935,
+            "simple": 6.748594394416607,
+            "tax0": 6.636603374116278,
+            "tax1": 6.65685849221725,
+            "tax2": 6.674953830778675,
+            "tax3": 6.691115027583601,
+            "tax4": 6.705525109186877,
+            "tax5": 6.7183338737152045,
+            "tax6": 6.7296642664528115,
+            "tax7": 6.739617893577353,
+            "technology": 6.773923467772997,
+            "uniform": 6.414430062591597,
+            "vacancies": 6.777929282618262,
+            "vacancies_P": 6.777226882933494,
+            "vacancies_Q": 6.777584602883161
+          },
+          {
+            "P": 7.310974604976208,
+            "Q": 7.318624827997672,
+            "current": 6.8978292301752715,
+            "home_income": 7.31184015520552,
+            "home_income_P": 7.311369309479938,
+            "home_income_Q": 7.311571147386887,
+            "optimized": 7.309745963469335,
+            "ordinary": 7.309745963469335,
+            "outside_cycle": 7.313891619195652,
+            "pay_cycle": 7.315146461131096,
+            "pay_scale": 7.30983566829162,
+            "pay_scale_P": 7.306763543192358,
+            "pay_scale_Q": 7.308993022599633,
+            "simple": 7.312484587977108,
+            "tax0": 7.28016727346364,
+            "tax1": 7.2813501403564045,
+            "tax2": 7.282272207321095,
+            "tax3": 7.282955544607116,
+            "tax4": 7.283418529087969,
+            "tax5": 7.283676631292147,
+            "tax6": 7.283742999562719,
+            "tax7": 7.283628875735992,
+            "technology": 7.306207622849561,
+            "uniform": 6.911652089925969,
+            "vacancies": 7.313824487995799,
+            "vacancies_P": 7.310974604976208,
+            "vacancies_Q": 7.318624827997672
+          }
+        ],
+        "seed": 296209
+      }
+    ]
+  },
+  "summary": {
+    "home_income": {
+      "estimates": {
+        "a": {
+          "mean": 2.2688757510387374,
+          "n": 10,
+          "se": 0.10800861051835894
+        },
+        "b": {
+          "mean": 9.73563639312262,
+          "n": 10,
+          "se": 0.8616876689558997
+        },
+        "common": {
+          "mean": 0.6615280417762686,
+          "n": 10,
+          "se": 0.05666811169642946
+        }
+      },
+      "feasible": 1.0,
+      "majority": true,
+      "n": 10,
+      "passed": 9,
+      "wilson95": [
+        0.5958436145024278,
+        0.9821242504842788
+      ]
+    },
+    "outside_cycle": {
+      "estimates": {
+        "constant": {
+          "mean": 0.6330765397853563,
+          "n": 10,
+          "se": 0.0771952853207836
+        },
+        "frozen": {
+          "mean": 5.029985752804869,
+          "n": 10,
+          "se": 0.40670386820937376
+        }
+      },
+      "feasible": 1.0,
+      "majority": true,
+      "n": 10,
+      "passed": 7,
+      "wilson95": [
+        0.39677321997956516,
+        0.892210712513788
+      ]
+    },
+    "pay_cycle": {
+      "estimates": {
+        "constant": {
+          "mean": 0.48382900446705357,
+          "n": 10,
+          "se": 0.07290313288252691
+        },
+        "frozen": {
+          "mean": 3.8853859376408204,
+          "n": 10,
+          "se": 0.5677712098765021
+        }
+      },
+      "feasible": 1.0,
+      "majority": false,
+      "n": 10,
+      "passed": 2,
+      "wilson95": [
+        0.05668094798069326,
+        0.5098431532792767
+      ]
+    },
+    "pay_scale": {
+      "estimates": {
+        "a": {
+          "mean": 26.86316719582316,
+          "n": 10,
+          "se": 2.523378527576362
+        },
+        "b": {
+          "mean": 1.9912514821235134,
+          "n": 10,
+          "se": 0.45747400901283886
+        },
+        "common": {
+          "mean": 0.6007169189790074,
+          "n": 10,
+          "se": 0.06853684358018465
+        }
+      },
+      "feasible": 1.0,
+      "majority": true,
+      "n": 10,
+      "passed": 8,
+      "wilson95": [
+        0.49015684672072335,
+        0.9433190520193067
+      ]
+    },
+    "technology": {
+      "estimates": {
+        "constant": {
+          "mean": 0.680257988488824,
+          "n": 10,
+          "se": 0.26884427987368625
+        },
+        "frozen": {
+          "mean": 1.0991755536900096,
+          "n": 10,
+          "se": 0.22941463417372604
+        }
+      },
+      "feasible": 1.0,
+      "majority": true,
+      "n": 10,
+      "passed": 6,
+      "wilson95": [
+        0.3126695474501864,
+        0.8318224187964902
+      ]
+    },
+    "vacancies": {
+      "estimates": {
+        "a": {
+          "mean": 1.0353525794496274,
+          "n": 10,
+          "se": 0.3513466277553917
+        },
+        "b": {
+          "mean": 0.33057877927254015,
+          "n": 10,
+          "se": 0.21514646837219187
+        },
+        "common": {
+          "mean": 0.00962473929403983,
+          "n": 10,
+          "se": 0.09319449220060402
+        }
+      },
+      "feasible": 1.0,
+      "majority": false,
+      "n": 10,
+      "passed": 1,
+      "wilson95": [
+        0.01787574951572113,
+        0.4041563854975721
+      ]
+    }
+  }
+}

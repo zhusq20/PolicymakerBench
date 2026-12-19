@@ -1,3 +1,11 @@
 __pycache__/
 *.py[cod]
 /data/raw/cps/*.zip
+.DS_Store
+
+# Reproducible offline bundles
+/blind_v2_2/c3-blind-01.zip
+/blind_v2_2_cross/c3-six-models.zip
+
+# Local multiprocessing warning
+/governor_v2/adapt.log

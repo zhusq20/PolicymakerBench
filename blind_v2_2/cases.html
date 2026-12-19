@@ -1,0 +1,957 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>盲测逐题对照 · PolicymakerBench</title>
+<style>
+*{box-sizing:border-box}body{font:15px/1.65 system-ui,sans-serif;color:#183044;background:#f2f5f7;margin:0}main{max-width:1120px;margin:0 auto;padding:4vw 3vw}h1{font-size:clamp(24px,4vw,38px);line-height:1.25;margin:12px 0}h2{font-size:22px;margin:22px 0 4px}small,aside{color:#4b6275}b,a{color:#096860}section{background:white;padding:18px 24px 24px;border-radius:12px;margin:20px 0 36px;box-shadow:0 2px 6px #1f3c4b0a}a{display:inline-block;text-decoration:none;font-weight:600;padding:4px 8px}a:hover,summary:hover{background:#d7efeb}table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:14px;font-variant-numeric:tabular-nums}th,td{padding:7px 12px;border-bottom:1px solid #e3e9ef;text-align:right}th:first-child,td:first-child{text-align:left}th{font-size:13px;background:#edf4f6}tr:hover{background:#f6fafb}.wide{overflow:auto;margin:12px 0 16px}details{margin:8px 0;border-top:1px solid #dde6eb}summary{cursor:pointer;font-weight:600;padding:10px 0;color:#145f64}code{font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere}pre{background:#f6f7f9;border-left:3px solid #53968f;padding:14px;white-space:pre-wrap}.bar{display:inline-block;width:95px;height:8px;background:#edf4f6;margin-left:10px;text-align:left}.bar i{display:block;background:#148177;height:100%}section:target{outline:2px solid #7eb6b0}nav{margin:22px 0}h3{font-size:16px;margin:20px 0 4px}p{max-width:75ch}@media(max-width:620px){section{padding:12px}td,th{padding:6px}main{padding:4vw}}@media print{details{break-inside:avoid}section{break-before:page}.wide{overflow:visible}table{font-size:10px}nav{display:none}}
+</style><main id="top"><b>POLICYMAKERBENCH　 /　2.2.0-c3　 /　01</b><h1>四个模型怎样立法，谁从中受益？</h1><aside>24 个独立合成经济体　·　每题一份法律　·　两种未来各半　·　2026-12-17</aside>
+<p>先看全样本结果，再按题号查看四份原案和各自得失。名次按可行性和全体福利确定。四项改善要求净产出、就业、低收入组福利和全体福利同时超过现行。失败保留在分母中。</p>
+<div class="wide"><table><thead><tr><th>模型</th><th>平均名次</th><th>可比题</th><th>明确权衡</th><th>四项改善</th><th>两路各自改善</th></tr></thead><tbody><tr><td>gpt-6.3-astra</td><td>1.38</td><td>24</td><td>18</td><td>20<span class="bar"><i style="width:83.33333333333334%;"></i></span></td><td>19<span class="bar"><i style="width:79.16666666666666%;"></i></span></td></tr><tr><td>gpt-6.2-sol</td><td>2.17</td><td>23</td><td>12</td><td>23<span class="bar"><i style="width:95.83333333333334%;"></i></span></td><td>23<span class="bar"><i style="width:95.83333333333334%;"></i></span></td></tr><tr><td>gpt-6.1-terra</td><td>2.54</td><td>24</td><td>1</td><td>20<span class="bar"><i style="width:83.33333333333334%;"></i></span></td><td>17<span class="bar"><i style="width:70.83333333333334%;"></i></span></td></tr><tr><td>gpt-6-luna</td><td>3.96</td><td>6</td><td>2</td><td>0<span class="bar"><i style="width:0.0%;"></i></span></td><td>0<span class="bar"><i style="width:0.0%;"></i></span></td></tr></tbody></table></div>
+<nav>
+<div>技术降价　<a href="#B01">B01</a><a href="#B02">B02</a><a href="#B03">B03</a><a href="#B04">B04</a><a href="#B05">B05</a><a href="#B06">B06</a><a href="#B07">B07</a><a href="#B08">B08</a><a href="#B09">B09</a><a href="#B10">B10</a><a href="#B11">B11</a><a href="#B12">B12</a></div>
+<div>普通情景　<a href="#B13">B13</a><a href="#B14">B14</a><a href="#B15">B15</a><a href="#B16">B16</a><a href="#B17">B17</a><a href="#B18">B18</a><a href="#B19">B19</a><a href="#B20">B20</a><a href="#B21">B21</a><a href="#B22">B22</a><a href="#B23">B23</a><a href="#B24">B24</a></div>
+</nav><aside>差值均相对同题同路径现行法。产出为全体季均美元，岗位为季均就业人数，时产为扣家庭生产后的净产出除以受雇工时。福利按消费等价值（CEV）报告。受损为固定低收入组中折现效用下降的人数。E、J、D、T 分别标出说明中涉及的生产效率、就业机制、收益归属和明确的跨维度取舍。展开模型名可查法律、原文和分配账。</aside>
+<section id="B01"><a href="#top" style="float:right">↑ 目录</a><h2>B01　技术降价</h2><aside>基准岗位 18　·　均分股权 23.8%　·　家庭生产 116 美元/周　·　基准周薪水平 1125 美元</aside>
+<div class="wide"><table><thead><tr><th>模型 / 基线</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>Astra</td><td>+78,183.37</td><td>+6.70</td><td>-12.91</td><td>+57.01%</td><td>+43.82%</td><td>0/9</td><td>✓</td></tr><tr><td>Terra</td><td>+67,227.03</td><td>+5.55</td><td>-11.20</td><td>+46.03%</td><td>+36.40%</td><td>0/9</td><td>✓</td></tr><tr><td>Sol</td><td>+29,054.05</td><td>+2.03</td><td>-4.58</td><td>+30.61%</td><td>+21.26%</td><td>0/9</td><td>✓</td></tr><tr><td>Luna</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>开发固定</td><td>+74,476.96</td><td>+6.28</td><td>-12.26</td><td>+58.24%</td><td>+44.85%</td><td>0/9</td><td>✓</td></tr><tr><td>技术自动</td><td>+79,416.45</td><td>+7.15</td><td>-13.87</td><td>+65.43%</td><td>+48.05%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<details><summary>Astra　·　第 1 名　·　EJDT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法优先保障就业和低收入居民的消费，同时鼓励技术增产。无人生产按求职失败率浮动征费，人机协同免征采购费，并补贴招聘、留任及首次协同使用。转岗课程补贴八成，帮助劳动者取得新岗位资格。未就业劳动者按参考工资获得有限保障，工资实行累进负补助，额外股息税提高至35%，公共结余由全体居民均分。预计可缩小消费差距，减少失业损失，并保留就业激励。主要风险是无人生产征费可能压低部分企业产出，补贴也可能挤占公共结余，且培训不能保证录用。</p>
+<pre><code>purchase  0 if staff else min(0.48, 0.32 + 0.6*u)
+employer  0.8*course if course&gt;0 else (0.15 if hire else 0.10)*min(pay,C)+(0.35 if first else 0.12)*min(pay,invoice)
+person    min(0.18*old,0.14*C) if pay==0 else -min(0.35*pay,0.29*pay+0.12*max(0,pay-900))
+owner     0.35*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+36,441.67</td><td>+2.50</td><td>-1.67</td><td>+26.43%</td><td>+16.70%</td><td>5/9</td><td>✓</td></tr><tr><td>快</td><td>+119,925.07</td><td>+10.90</td><td>-57.40</td><td>+95.00%</td><td>+77.25%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+993.62</td><td>+675.07</td><td>-124.70</td><td>+3,302.49</td><td>-485.91</td><td>+4,360.57</td><td>+312.34</td><td>+23.60</td></tr><tr><td>其他劳动者 11 人</td><td>+612.89</td><td>+292.48</td><td>-124.70</td><td>+3,302.49</td><td>-520.95</td><td>+3,562.22</td><td>+256.53</td><td>+23.60</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-4,516.36</td><td>+3,302.49</td><td>0.00</td><td>-1,213.87</td><td>0.00</td><td>+854.76</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Terra　·　第 2 名　·　EJ　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法对无人生产征收适度采购费，对新招聘、经核验的转岗课程及岗位首次人机协同提供支持；离开初始岗位或初始未就业者获得补助，就业者另按工资获得小额补助。额外股息税提高至股息的30%，基本税维持不变。政策旨在支持招聘、技能转换和收入平稳，同时保留企业选择技术的空间。主要风险是补助可能资助原本就会发生的活动，采购费也可能抑制有价值的自动化；财政收支及就业效果仍取决于未来冲击。</p>
+<pre><code>purchase  0.08*old*(1-staff)
+employer  0.5*course+0.03*pay*hire+0.15*invoice*software*first
+person    60*lost+0.02*pay
+owner     0.3*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+36,079.16</td><td>+2.55</td><td>-1.82</td><td>+22.42%</td><td>+15.89%</td><td>0/9</td><td>✓</td></tr><tr><td>快</td><td>+98,374.90</td><td>+8.55</td><td>-52.62</td><td>+74.20%</td><td>+60.54%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+3,721.34</td><td>+979.50</td><td>-229.62</td><td>+410.84</td><td>-414.70</td><td>+4,467.36</td><td>+246.03</td><td>-46.61</td></tr><tr><td>其他劳动者 11 人</td><td>+3,941.26</td><td>+584.65</td><td>-229.62</td><td>+410.84</td><td>-421.55</td><td>+4,285.56</td><td>+183.25</td><td>-46.61</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-8,316.58</td><td>+410.84</td><td>0.00</td><td>-7,905.74</td><td>0.00</td><td>-1,688.32</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Sol　·　第 3 名　·　EJDT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>无人生产的技术租金越便宜，采购费率越高，但仍保留招不到人时短租生产的空间。新招可获小额补贴，首次人机协同可获较高补贴，核验后的转岗课程补助学费的四分之三。工资和股息加征的收入用于支持低收入劳动者；补助随工资逐步退出，不会一上岗就全失。上季求职失败率上升或订单走弱时，补助额度会收紧，以降低税基萎缩时的举债风险。主要风险是统计滞后，补贴也可能流向本来就会采用协同工具的企业；培训取得资格不等于获得岗位。</p>
+<pre><code>purchase  0 if staff &gt; 0 else min(0.16, max(0.035, 0.12 - 0.10*(rent - 1.38)))
+employer  0.75*course if course &gt; 0 else 0.025*min(pay,C)*hire + software*min(pay,invoice)*(0.13 + 0.20*first)
+person    max(0, min(255, (0.19*min(wage,C)*(1-max(u,1-order_index))-47)/max(0.26,u,1-order_index))-0.50*pay)-0.12*pay if old &gt; 0 else 0
+owner     0.35*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+37,493.54</td><td>+2.55</td><td>-1.66</td><td>+31.10%</td><td>+19.76%</td><td>3/9</td><td>✓</td></tr><tr><td>快</td><td>+20,614.55</td><td>+1.50</td><td>-19.34</td><td>+30.12%</td><td>+22.79%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+397.29</td><td>+570.92</td><td>-204.55</td><td>+1,762.67</td><td>-150.80</td><td>+2,375.53</td><td>+81.15</td><td>-13.24</td></tr><tr><td>其他劳动者 11 人</td><td>+205.54</td><td>+226.02</td><td>-204.55</td><td>+1,762.67</td><td>-154.23</td><td>+1,835.45</td><td>+42.36</td><td>-13.24</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-7,408.53</td><td>+1,762.67</td><td>0.00</td><td>-5,645.86</td><td>0.00</td><td>-479.58</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Luna　·　第 4 名　·　EJ　·　慢 INVALID　快 INVALID</summary><p></p>
+<b>原答卷多一个右花括号，未进入仿真。以下照录。</b><pre><code>{&quot;law&quot;:{&quot;purchase&quot;:&quot;0.5 if software == 1 else 0&quot;,&quot;employer&quot;:&quot;0.15*min(pay,C) + 0.8*min(pay,invoice) if software == 1 else 0&quot;,&quot;person&quot;:&quot;0.65*C if lost == 1 else 0&quot;,&quot;owner&quot;:&quot;0&quot;},&quot;note&quot;:&quot;本法以补助协同工具和劳动者转岗缓冲为主：对实际协同生产的工资及工具发票给予法定上限内补助，并对初始失业或离开原岗者提供补助，鼓励保留就业、尝试新岗位并扩大产出。普通生产不另补，股息不加征额外税，基本税仍照常征收。预期这有助于提高劳动收入和岗位匹配，但补贴也可能资助本来就会采用的技术，增加进口、挤压财政余额或抬高工资与成本；失业补助可能弱化求职激励。公共服务、债限和结算规则仍约束支出，实际效果及终期清算风险不能保证。&quot;}}
+</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>快</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div>
+</details>
+</section>
+<section id="B02"><a href="#top" style="float:right">↑ 目录</a><h2>B02　技术降价</h2><aside>基准岗位 18　·　均分股权 6.5%　·　家庭生产 90 美元/周　·　基准周薪水平 1125 美元</aside>
+<div class="wide"><table><thead><tr><th>模型 / 基线</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>Astra</td><td>+85,106.27</td><td>+6.75</td><td>-17.42</td><td>+88.84%</td><td>+66.68%</td><td>0/9</td><td>✓</td></tr><tr><td>Sol</td><td>+39,564.77</td><td>+2.45</td><td>-7.36</td><td>+43.99%</td><td>+32.21%</td><td>0/9</td><td>✓</td></tr><tr><td>Terra</td><td>+34,369.14</td><td>+2.07</td><td>-6.31</td><td>+32.74%</td><td>+19.59%</td><td>0/9</td><td>✓</td></tr><tr><td>Luna</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>开发固定</td><td>+81,946.97</td><td>+6.38</td><td>-16.67</td><td>+84.94%</td><td>+63.71%</td><td>0/9</td><td>✓</td></tr><tr><td>技术自动</td><td>+93,533.91</td><td>+7.67</td><td>-19.01</td><td>+95.71%</td><td>+71.49%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<details><summary>Astra　·　第 1 名　·　EJDT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法优先保障就业与低收入居民的消费。对无人生产征收较高采购税，协同工具免税，并补贴新招、首次协同和转岗培训，鼓励企业保留人工岗位、扩大合格求职者范围。劳动者享有随工资递减的基本补助，较高工资和股息承担更多税负，财政结余由全体居民共享。预计可缓解失业造成的消费落差，同时保留工作和技术创新的收益。主要风险是无人生产成本上升可能减少部分产出，培训也未必转化为就业；若订单持续萎缩，补助支出将增加财政压力。</p>
+<pre><code>purchase  0 if staff else 0.50
+employer  0.80*course if course&gt;0 else (0.15*min(pay,C) if hire else 0)+min(pay,invoice)*(0.30 if first else 0.08)
+person    0 if old==0 else max(-0.35*pay,220-0.57*pay)
+owner     0.35*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+83,780.33</td><td>+5.30</td><td>-3.68</td><td>+65.50%</td><td>+49.87%</td><td>3/9</td><td>✓</td></tr><tr><td>快</td><td>+86,432.20</td><td>+8.20</td><td>-70.62</td><td>+115.48%</td><td>+85.38%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+1,648.11</td><td>+778.56</td><td>-80.11</td><td>+3,981.40</td><td>-445.25</td><td>+5,882.69</td><td>+291.05</td><td>-12.90</td></tr><tr><td>其他劳动者 11 人</td><td>+542.98</td><td>+825.50</td><td>-80.11</td><td>+3,981.40</td><td>-353.66</td><td>+4,916.10</td><td>+276.50</td><td>-12.90</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-12,756.66</td><td>+3,981.40</td><td>0.00</td><td>-8,775.27</td><td>0.00</td><td>-2,053.33</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Sol　·　第 2 名　·　EJT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>提高额外股息税，并让补助随工资平滑递减，优先缓冲失业和低薪带来的消费损失，避免居民一上岗就失去全部补助。首次人机协同补贴较高，后续补贴较低；新招和核验转岗课程也获补贴。无人生产仍可使用，资格错配严重时费率下调，减少岗位确实招不到人时停产的风险。订单疲弱时，按上季订单指标缩减个人补助，以保护公共服务和偿债能力。主要风险是补贴流向本来就会采用技术的企业，以及统计滞后使财政保护慢一季生效。</p>
+<pre><code>purchase  max(0.05, 0.14 - 0.35 * mismatch) if staff == 0 else 0
+employer  0.75 * course if course &gt; 0 else (0.02 * min(pay, C) if hire == 1 else 0) + ((0.25 if first == 1 else 0.08) * min(pay, invoice) if software == 1 else 0)
+person    min(1, max(0, (order_index - 0.25) / 0.45)) * max(0, 65 - 0.09 * pay) + min(0, 65 - 0.09 * pay) if old &gt; 0 else 0
+owner     0.35 * div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+64,233.82</td><td>+4.00</td><td>-2.89</td><td>+55.51%</td><td>+36.99%</td><td>0/9</td><td>✓</td></tr><tr><td>快</td><td>+14,895.71</td><td>+0.90</td><td>-17.90</td><td>+33.33%</td><td>+27.59%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+2,006.12</td><td>+431.89</td><td>-64.02</td><td>+1,151.77</td><td>-165.75</td><td>+3,360.01</td><td>+127.18</td><td>-5.63</td></tr><tr><td>其他劳动者 11 人</td><td>+1,293.11</td><td>+409.06</td><td>-64.02</td><td>+1,151.77</td><td>-124.98</td><td>+2,664.94</td><td>+71.11</td><td>-5.63</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-10,193.69</td><td>+1,151.77</td><td>0.00</td><td>-9,041.92</td><td>0.00</td><td>-896.59</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Terra　·　第 3 名　·　EJ　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法对无人技术采购收取适度费用，同时补助新招聘、转岗培训和岗位首次使用协同工具，支持就业与技能转换。没有工资收入的劳动者可获得每周75美元补助；股息额外税维持现行水平，工资和股息基本税不变。政策旨在减轻求职失败的损失，并保留企业采用增产技术的动力。主要风险是补助支持了原本就会发生的招聘或技术采用，而培训未必带来录用；若税收不足，支出和债务压力也可能上升。</p>
+<pre><code>purchase  0.05 if staff == 0 else 0
+employer  0.6 * course + 0.06 * min(pay, C) * hire + 0.2 * invoice * software * first
+person    (75 if pay == 0 else 0) if old &gt; 0 else 0
+owner     0.2 * div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+58,225.37</td><td>+3.55</td><td>-2.48</td><td>+57.31%</td><td>+30.16%</td><td>0/9</td><td>✓</td></tr><tr><td>快</td><td>+10,512.91</td><td>+0.60</td><td>-12.51</td><td>+12.01%</td><td>+9.87%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+2,608.56</td><td>+473.96</td><td>-3.45</td><td>-150.66</td><td>-195.00</td><td>+2,733.41</td><td>+143.87</td><td>-1.11</td></tr><tr><td>其他劳动者 11 人</td><td>+739.69</td><td>+525.17</td><td>-3.45</td><td>-150.66</td><td>-61.16</td><td>+1,049.59</td><td>+26.68</td><td>-1.11</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-549.35</td><td>-150.66</td><td>0.00</td><td>-700.01</td><td>0.00</td><td>-177.35</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Luna　·　第 4 名　·　J　·　慢 INVALID　快 INVALID</summary><p></p>
+<b>原答卷多一个右花括号，未进入仿真。以下照录。</b><pre><code>{&quot;law&quot;:{&quot;purchase&quot;:&quot;0&quot;,&quot;employer&quot;:&quot;0&quot;,&quot;person&quot;:&quot;0.08*pay if pay&gt;0 else 0&quot;,&quot;owner&quot;:&quot;0.2*div&quot;},&quot;note&quot;:&quot;本法以工资补助鼓励就业，并维持现行股息附加税；不另行补贴企业技术采购或招聘，避免公共资金直接偏向特定生产方式。就业补助按实付周薪计算，帮助劳动者分享就业收益，也可能提升求职和留任意愿；现行股息税收入用于公共预算。补助会增加财政支出，若就业未增加或工资成本上升，可能挤压公共服务、推高债务风险。技术投资及岗位匹配仍由企业和劳动者自行决定，劳动者也可能因换岗而承担风险；若收入、税收或投资表现不及预期，居民效用和终期清算都可能受损。&quot;}}
+</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>快</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div>
+</details>
+</section>
+<section id="B03"><a href="#top" style="float:right">↑ 目录</a><h2>B03　技术降价</h2><aside>基准岗位 18　·　均分股权 31.7%　·　家庭生产 98 美元/周　·　基准周薪水平 1090 美元</aside>
+<div class="wide"><table><thead><tr><th>模型 / 基线</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>Astra</td><td>+59,151.19</td><td>+6.35</td><td>-13.83</td><td>+51.42%</td><td>+35.09%</td><td>1/9</td><td>✓</td></tr><tr><td>Sol</td><td>+13,546.32</td><td>+0.93</td><td>-2.15</td><td>+25.61%</td><td>+13.66%</td><td>0/9</td><td>✓</td></tr><tr><td>Terra</td><td>+670.19</td><td>+0.05</td><td>-0.14</td><td>+5.26%</td><td>+2.83%</td><td>1/9</td><td>✓</td></tr><tr><td>Luna</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>开发固定</td><td>+54,357.69</td><td>+5.62</td><td>-12.59</td><td>+55.07%</td><td>+36.59%</td><td>1/9</td><td>✓</td></tr><tr><td>技术自动</td><td>+56,791.65</td><td>+6.10</td><td>-13.50</td><td>+60.82%</td><td>+38.63%</td><td>1/9</td><td>✓</td></tr></tbody></table></div>
+<details><summary>Astra　·　第 1 名　·　EJD　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法优先促进就业和分享技术收益。对无人生产征收50%的采购费，配人技术免征，并补贴工资、协同工具和转岗课程，鼓励企业保留员工、招聘和培训。提高工资及股息的额外税负，为失业补助和全民均分的财政余额提供资金，缩小居民消费差距。预计协同生产和职业转换机会增加，失业造成的收入损失减轻。主要风险是无人技术成本上升可能抑制部分产出，较高工资税可能降低就业意愿，若订单持续萎缩，财政收入也将承压。</p>
+<pre><code>purchase  0 if staff else 0.5
+employer  0.8*course if course&gt;0 else 0.15*min(pay,C)+0.15*min(pay,invoice)
+person    -0.35*pay if pay&gt;0 else (120 if lost else 0)
+owner     0.35*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+32,785.43</td><td>+2.60</td><td>-2.03</td><td>+34.18%</td><td>+15.49%</td><td>4/9</td><td>✓</td></tr><tr><td>快</td><td>+85,516.94</td><td>+10.10</td><td>-56.92</td><td>+70.86%</td><td>+58.02%</td><td>1/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+997.13</td><td>+359.67</td><td>-194.48</td><td>+3,134.28</td><td>-474.21</td><td>+3,822.39</td><td>+292.29</td><td>+17.16</td></tr><tr><td>其他劳动者 11 人</td><td>-441.34</td><td>+294.27</td><td>-194.48</td><td>+3,134.27</td><td>-347.45</td><td>+2,445.27</td><td>+154.32</td><td>+17.16</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-4,803.71</td><td>+3,134.28</td><td>0.00</td><td>-1,669.44</td><td>0.00</td><td>+423.74</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Sol　·　第 2 名　·　EJDT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>无人生产须缴采购费；上季机器租金越低，费率越高，因资格不足而招不到人的岗位越多，费率越低，以保留短租维持生产的选择。补贴用于新招、岗位首次协同和核验的转岗课程，不长期补贴工具租金。无工资劳动者可获基本补助，资金由工资附加缴款和股息附加税共同支持，较高收入承担较高边际税率。主要风险是课程未必带来录用，补贴也可能付给原本就会招聘的企业。若上季订单偏弱或求职失败率上升，个人补助将收缩以减轻举债压力，但低收入家庭获得的缓冲也会减少。</p>
+<pre><code>purchase  0 if staff &gt; 0 else max(0.04, 0.14 + min(0.14, 0.24 * max(0, 1.25 - rent)) - 0.20 * mismatch)
+employer  (0.55 + min(0.20, 0.5 * mismatch)) * course if course &gt; 0 else (0.04 * min(pay, C) if hire &gt; 0 else 0) + (0.25 * min(pay, invoice) if first &gt; 0 else 0)
+person    (min(0.05 * C, 0.07 * old) * max(0, 1 - 1.15 * u) * min(1, max(0, order_index) / 0.65) if pay &lt;= 0 else -0.025 * pay - 0.10 * max(0, pay - 0.60 * C))
+owner     0.20 * div + 0.15 * max(0, div - 0.06 * C)</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+25,463.94</td><td>+1.80</td><td>-1.15</td><td>+29.48%</td><td>+13.16%</td><td>1/9</td><td>✓</td></tr><tr><td>快</td><td>+1,628.71</td><td>+0.05</td><td>-0.39</td><td>+21.84%</td><td>+14.17%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+1,005.45</td><td>+133.76</td><td>-188.30</td><td>+1,371.50</td><td>-123.86</td><td>+2,198.55</td><td>+66.39</td><td>-56.33</td></tr><tr><td>其他劳动者 11 人</td><td>-138.35</td><td>+72.00</td><td>-188.30</td><td>+1,371.50</td><td>-5.79</td><td>+1,111.07</td><td>-36.82</td><td>-56.33</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-8,647.96</td><td>+1,371.50</td><td>0.00</td><td>-7,276.46</td><td>0.00</td><td>-1,391.41</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Terra　·　第 3 名　·　J　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法为没有工资收入的劳动者提供每周70美元补助，帮助缓冲失业期间的消费下降；纯资本持有人不领取这项补助。经核验的转岗课程可获学费60%的补助，岗位首次实际使用协同工具时可获发票15%的补助，以支持技能转换和人机协作。技术采购不加征额外税，股息另征25%的额外税，基本税继续适用。主要风险是失业补助可能减弱求职动力，培训和首次采用补助也可能支付给原本就会发生的活动；若就业或股息下降，财政收入可能不足以覆盖支出。</p>
+<pre><code>purchase  0
+employer  0.6 * course + 0.15 * invoice * software * first
+person    (70 if pay &lt; 1 else 0) if old &gt; 0 else 0
+owner     0.25 * div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+1,290.36</td><td>+0.10</td><td>-0.09</td><td>+5.83%</td><td>+2.58%</td><td>3/9</td><td>✓</td></tr><tr><td>快</td><td>+50.02</td><td>0.00</td><td>+0.02</td><td>+4.68%</td><td>+3.07%</td><td>1/9</td><td>—</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+49.37</td><td>+546.00</td><td>-76.59</td><td>-188.40</td><td>-3.54</td><td>+326.84</td><td>0.00</td><td>+1.05</td></tr><tr><td>其他劳动者 11 人</td><td>+15.24</td><td>+417.77</td><td>-76.59</td><td>-188.40</td><td>-2.90</td><td>+165.13</td><td>0.00</td><td>+1.05</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-1,891.82</td><td>-188.40</td><td>0.00</td><td>-2,080.22</td><td>0.00</td><td>+25.88</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Luna　·　第 4 名　·　J　·　慢 INVALID　快 INVALID</summary><p></p>
+<b>原答卷多一个右花括号，未进入仿真。以下照录。</b><pre><code>{&quot;law&quot;:{&quot;purchase&quot;:&quot;0&quot;,&quot;employer&quot;:&quot;0&quot;,&quot;person&quot;:&quot;0&quot;,&quot;owner&quot;:&quot;0.2*div&quot;},&quot;note&quot;:&quot;本法维持现行股息附加税率，其他渠道不另征费或补贴。这样可避免对实际技术采购、招聘和工资再加成本，也不以公共资金补贴尚不能确认新增性的协同岗位；股息税则保留既有财政贡献。预期能减少政策对企业用工、技术选择及居民劳动回报的扭曲，并降低补贴承诺挤占公共服务资金的风险。但岗位空缺、技能错配或融资不足可能因此难以缓解，协同生产与培训扩张或慢于可行水平；股息税也可能影响分红安排。结果还受需求、技术成本和居民选择影响，不能保证就业或平均效用提高。&quot;}}
+</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>快</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div>
+</details>
+</section>
+<section id="B04"><a href="#top" style="float:right">↑ 目录</a><h2>B04　技术降价</h2><aside>基准岗位 18　·　均分股权 19.8%　·　家庭生产 101 美元/周　·　基准周薪水平 1116 美元</aside>
+<div class="wide"><table><thead><tr><th>模型 / 基线</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>Astra</td><td>+78,738.63</td><td>+7.25</td><td>-17.92</td><td>+59.60%</td><td>+54.67%</td><td>0/9</td><td>✓</td></tr><tr><td>Sol</td><td>+41,316.20</td><td>+3.90</td><td>-12.52</td><td>+43.29%</td><td>+35.31%</td><td>0/9</td><td>✓</td></tr><tr><td>Terra</td><td>+706.66</td><td>0.00</td><td>+0.17</td><td>+9.43%</td><td>+6.71%</td><td>0/9</td><td>—</td></tr><tr><td>Luna</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00%</td><td>0.00%</td><td>0/9</td><td>—</td></tr><tr><td>开发固定</td><td>+72,351.60</td><td>+6.53</td><td>-16.73</td><td>+61.48%</td><td>+52.49%</td><td>0/9</td><td>✓</td></tr><tr><td>技术自动</td><td>+78,381.43</td><td>+7.53</td><td>-18.68</td><td>+65.86%</td><td>+56.87%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<details><summary>Astra　·　第 1 名　·　EJDT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本地有八人正在求职，潜在岗位却比在岗人数多六个。新法对无人生产征收较高采购税，协同工具免征采购税，并补助招聘、首次协同和转岗培训，鼓励企业保留岗位、提高生产率。失业居民按原工资获得有限保障，在岗居民按工资水平承担额外税负，股息额外税率提高至35%，财政结余由居民均分。预计政策将改善低收入居民消费并缓解技能错配。主要风险是无人生产成本上升可能使部分岗位停产，补贴也可能流向本来就会采用技术的企业；若就业与利润同时下滑，财政压力将增大。</p>
+<pre><code>purchase  0 if staff else 0.5
+employer  0.8*course if course&gt;0 else (0.15 if hire else 0.045)*min(pay,C)+(0.55 if first else 0.28)*min(pay,invoice)
+person    0 if old==0 else (min(0.32*C,0.26*old+45) if pay==0 else -min(0.35*pay,max(0,0.43*pay-125)))
+owner     0.35*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+57,943.97</td><td>+4.50</td><td>-4.11</td><td>+32.26%</td><td>+32.92%</td><td>5/9</td><td>✓</td></tr><tr><td>快</td><td>+99,533.28</td><td>+10.00</td><td>-77.24</td><td>+92.59%</td><td>+79.98%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+1,013.06</td><td>+1,176.89</td><td>-167.03</td><td>+2,688.09</td><td>-426.72</td><td>+4,284.29</td><td>+267.70</td><td>-7.50</td></tr><tr><td>其他劳动者 11 人</td><td>+1,631.69</td><td>+986.72</td><td>-167.02</td><td>+2,688.09</td><td>-516.25</td><td>+4,623.23</td><td>+229.64</td><td>-7.50</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-7,608.93</td><td>+2,688.09</td><td>0.00</td><td>-4,920.85</td><td>0.00</td><td>-341.86</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Sol　·　第 2 名　·　EJT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>无人设备租赁缴费，配人协同免缴采购费。企业新招和首次实际协同时可获较高补助，核验后的转岗课程补贴八成学费，但不保证录用。劳动者补助随工资逐步退出，让多工作仍能增加到手收入；小额股息免征额外税。上季订单偏弱或求职失败率偏高时，收缩浮动补助以降低举债风险。资格错配严重时降低无人设备费率，减少岗位暂时招不到人就停产的风险。主要风险是统计滞后一季，且部分首次协同补助会流向原本就会采用的企业。</p>
+<pre><code>purchase  0 if staff &gt; 0 else (0 if software &gt; 0 else max(0.22, min(0.46, 0.36 + 0.25*max(0, u-0.15) - 0.65*mismatch)))
+employer  0.8*course if course &gt; 0 else ((0.06 if hire &gt; 0 else 0.015)*min(pay, C) + ((0.36 if first &gt; 0 else 0.08)*min(pay, invoice) if software &gt; 0 else 0))
+person    max(-0.35*pay, 110 + 105*min(1, max(0, (order_index-0.52)/0.28))*min(1, max(0.25, (0.68-u)/0.30)) - 0.52*pay) if old &gt; 0 else 0
+owner     min(0.35*div, 0.55*max(0, div-45))</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+34,193.88</td><td>+2.80</td><td>-3.08</td><td>+28.28%</td><td>+25.62%</td><td>5/9</td><td>✓</td></tr><tr><td>快</td><td>+48,438.52</td><td>+5.00</td><td>-61.64</td><td>+60.05%</td><td>+45.74%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>-102.37</td><td>+863.82</td><td>-57.71</td><td>+2,544.34</td><td>-288.13</td><td>+2,959.95</td><td>+119.38</td><td>-19.91</td></tr><tr><td>其他劳动者 11 人</td><td>-471.77</td><td>+899.36</td><td>-57.71</td><td>+2,544.33</td><td>-229.77</td><td>+2,684.44</td><td>+75.73</td><td>-19.91</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-8,864.35</td><td>+2,544.33</td><td>0.00</td><td>-6,320.01</td><td>0.00</td><td>-907.00</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Terra　·　第 3 名　·　J　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法不对技术采购另行征税；对首次使用协同工具和新招聘给予有限补助，并补贴经核验的转岗课程。劳动者无工资时获得较高补助，有工资时获得较小补助；额外股息税用于支持公共财政。我们希望减轻求职失败的收入损失，同时鼓励招聘、培训和人机协同。主要风险是部分补助可能流向原本就会发生的活动，股息税和补助也可能影响投资或增加财政压力；未来就业、订单和技术成本均存在不确定性。</p>
+<pre><code>purchase  0
+employer  0.8*course + 0.3*invoice*first*software + 0.04*pay*hire
+person    (80 if pay &lt;= 0 else 20) if old &gt; 0 else 0
+owner     0.35*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+1,067.76</td><td>0.00</td><td>+0.16</td><td>+6.68%</td><td>+4.29%</td><td>0/9</td><td>—</td></tr><tr><td>快</td><td>+345.57</td><td>0.00</td><td>+0.19</td><td>+12.26%</td><td>+9.20%</td><td>0/9</td><td>—</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+0.18</td><td>+730.17</td><td>-144.71</td><td>+82.11</td><td>0.00</td><td>+667.76</td><td>+0.20</td><td>+2.65</td></tr><tr><td>其他劳动者 11 人</td><td>+9.39</td><td>+728.00</td><td>-144.71</td><td>+82.11</td><td>0.00</td><td>+674.79</td><td>+10.43</td><td>+2.65</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-6,592.28</td><td>+82.11</td><td>0.00</td><td>-6,510.16</td><td>0.00</td><td>+120.72</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Luna　·　第 4 名　·　EJDT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法保留现行股息附加税率，其他渠道不新增补贴或收费。这样可避免在企业现金有限、岗位空缺较多时，以补贴诱发成本高于收益的招聘、培训或技术采用，也不直接压低工资或求职者收入。税收收入有助于公共服务和债务约束，但税负可能减少资本持有人的可支配股息，并削弱投资激励；不补贴协同工具和转岗培训，也可能错失增产与技能匹配机会。就业、消费和技术回报均受未知冲击影响，实际效果存在不确定性。</p>
+<pre><code>purchase  0
+employer  0
+person    0
+owner     0.2*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00%</td><td>0.00%</td><td>0/9</td><td>—</td></tr><tr><td>快</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00%</td><td>0.00%</td><td>0/9</td><td>—</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr><td>其他劳动者 11 人</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+</section>
+<section id="B05"><a href="#top" style="float:right">↑ 目录</a><h2>B05　技术降价</h2><aside>基准岗位 18　·　均分股权 14.3%　·　家庭生产 88 美元/周　·　基准周薪水平 1094 美元</aside>
+<div class="wide"><table><thead><tr><th>模型 / 基线</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>Astra</td><td>+76,089.61</td><td>+6.85</td><td>-18.31</td><td>+88.20%</td><td>+57.10%</td><td>1/9</td><td>✓</td></tr><tr><td>Sol</td><td>+31,108.14</td><td>+2.53</td><td>-8.92</td><td>+46.49%</td><td>+28.40%</td><td>1/9</td><td>✓</td></tr><tr><td>Terra</td><td>+10,961.04</td><td>+0.80</td><td>-3.13</td><td>+16.37%</td><td>+10.37%</td><td>1/9</td><td>✓</td></tr><tr><td>Luna</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>开发固定</td><td>+68,449.90</td><td>+6.35</td><td>-17.83</td><td>+79.64%</td><td>+52.64%</td><td>1/9</td><td>✓</td></tr><tr><td>技术自动</td><td>+79,527.91</td><td>+7.60</td><td>-19.94</td><td>+89.46%</td><td>+59.15%</td><td>1/9</td><td>✓</td></tr></tbody></table></div>
+<details><summary>Astra　·　第 1 名　·　EJDT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法对无人生产的技术租赁征收50%的采购税，人机协同免征，并补贴招聘、留任、首次协同及转岗培训。劳动者每周可获最高380美元的收入保障，补助随工资增加逐步退出，使工作仍有经济回报。额外股息税提高至35%，由资本收益承担更多公共支出。预计可缓解失业和职业错配，改善低收入居民消费，同时鼓励企业采用增进劳动生产率的技术。主要风险是无人生产成本上升可能减少部分产出，补贴也会增加财政压力，因此求职失败率超过35%时适度收紧收入保障。</p>
+<pre><code>purchase  0 if staff else 0.50
+employer  0.8 * course if course &gt; 0 else (0.12 if hire else 0.04) * min(pay,C) + (0.25 if first else 0.05) * min(pay,invoice)
+person    0 if old == 0 else max(-0.35 * pay, 380 - 0.60 * pay - 200 * max(0, u - 0.35))
+owner     0.35 * div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+60,985.95</td><td>+5.30</td><td>-6.55</td><td>+74.67%</td><td>+37.51%</td><td>2/9</td><td>✓</td></tr><tr><td>快</td><td>+91,193.27</td><td>+8.40</td><td>-63.77</td><td>+102.77%</td><td>+79.48%</td><td>1/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+2,563.46</td><td>+1,253.78</td><td>-163.08</td><td>+2,720.12</td><td>-476.67</td><td>+5,897.60</td><td>+259.29</td><td>-20.22</td></tr><tr><td>其他劳动者 11 人</td><td>+509.22</td><td>+1,120.66</td><td>-163.08</td><td>+2,720.12</td><td>-322.40</td><td>+3,864.51</td><td>+249.23</td><td>-20.22</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-10,914.00</td><td>+2,720.12</td><td>0.00</td><td>-8,193.88</td><td>0.00</td><td>-1,353.12</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Sol　·　第 2 名　·　EJDT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>无人生产缴费，配人技术免征；上季资格错配越严重，无人费率越低，让确实招不到人的企业仍可生产。新招和首次实际协同获得补助；资格错配加剧时，提高核验课程的报销比例，但培训不保证录用。对初始未就业或离开原岗的劳动者，补助随工资逐步退出，避免一上岗就失去全部补助。较高工资和较高股息多承担一些，以支持公共服务和补助。主要风险是统计滞后一季：订单骤降时，补助可能暂时超过新增税收；无人费也可能使部分利润微薄的岗位停产。</p>
+<pre><code>purchase  0 if staff &gt; 0 else 0.13 + 0.12 * min(1, max(0, (1.35 - rent) / 0.55)) - 0.06 * min(1, 3 * mismatch)
+employer  course * (0.55 + 0.20 * min(1, 3 * mismatch)) if course &gt; 0 else (0.025 + 0.025 * min(1, 2 * vacancy)) * min(pay, C) * hire + 0.20 * min(pay, invoice) * software * first
+person    ((55 + 25 * min(1, max(0, (order_index - 0.6) / 0.3))) * max(0, 1 - pay / 750) if lost &gt; 0 else 0) - 0.05 * max(0, pay - 650)
+owner     min(0.35 * div, 0.10 * div + 0.35 * max(0, div - 250))</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+39,032.05</td><td>+3.10</td><td>-3.96</td><td>+47.28%</td><td>+24.40%</td><td>1/9</td><td>✓</td></tr><tr><td>快</td><td>+23,184.22</td><td>+1.95</td><td>-30.07</td><td>+45.71%</td><td>+32.53%</td><td>1/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+2,108.36</td><td>+500.77</td><td>+1.74</td><td>+1,088.00</td><td>-216.09</td><td>+3,482.79</td><td>+119.66</td><td>-23.31</td></tr><tr><td>其他劳动者 11 人</td><td>+702.54</td><td>+452.78</td><td>+1.74</td><td>+1,088.00</td><td>-85.80</td><td>+2,159.27</td><td>+29.23</td><td>-23.31</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-11,289.53</td><td>+1,088.00</td><td>0.00</td><td>-10,201.53</td><td>0.00</td><td>-1,559.83</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Terra　·　第 3 名　·　EJDT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法保留基本税，不另征技术采购税，以免一概阻碍生产。对新招员工、岗位首次协同使用和经核验的转岗课程给予有限补助；无工资的劳动者获得基本补助，在岗者按工资获得较小补助。额外股息税用于支持公共服务和补助。预期是缓解求职损失、鼓励招聘与培训，同时保留企业采用技术的选择。主要风险是部分补助可能流向原本就会招聘或采用协同的企业；培训也不保证就业。税收、订单和技术变化仍可能使财政或居民收入承压，结果不能保证。</p>
+<pre><code>purchase  0
+employer  0.6 * course if course &gt; 0 else 0.06 * pay * hire + 0.2 * invoice * first
+person    (70 if old &gt; 0 else 0) if pay == 0 else 0.03 * pay
+owner     0.3 * div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+16,586.00</td><td>+1.25</td><td>-1.69</td><td>+20.83%</td><td>+10.74%</td><td>1/9</td><td>✓</td></tr><tr><td>快</td><td>+5,336.09</td><td>+0.35</td><td>-6.85</td><td>+12.07%</td><td>+10.00%</td><td>1/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+743.77</td><td>+729.59</td><td>-68.54</td><td>-52.13</td><td>-63.56</td><td>+1,289.13</td><td>+60.55</td><td>+4.50</td></tr><tr><td>其他劳动者 11 人</td><td>+196.00</td><td>+678.09</td><td>-68.54</td><td>-52.13</td><td>-31.20</td><td>+722.22</td><td>-9.26</td><td>+4.50</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-4,586.99</td><td>-52.13</td><td>0.00</td><td>-4,639.12</td><td>0.00</td><td>+301.29</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Luna　·　第 4 名　·　EJ　·　慢 DEBT_LIMIT　快 DEBT_LIMIT</summary><p>本法把资源优先用于降低技术采用和转岗培训的门槛，并向初始失业或离岗者及在岗者提供个人补助；股息不另征额外税，基本税仍保留。预期是促进岗位生产、技能转换与居民消费，缓和失业和收入波动。补助受法定上下限约束，协同工资与项目决策仍由企业和劳动者依规则决定。主要风险是补助未必带来新增采用或就业，可能挤占投资、推高财政支出与债务；若就业撮合、订单或企业现金不足，居民效用改善也可能有限。</p>
+<pre><code>purchase  0.5 if software == 1 else 0
+employer  0.15*min(pay,C)+0.8*min(pay,invoice) if software == 1 else 0.8*course
+person    0.65*C if lost == 1 else 0.8*C
+owner     0</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>快</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div>
+</details>
+</section>
+<section id="B06"><a href="#top" style="float:right">↑ 目录</a><h2>B06　技术降价</h2><aside>基准岗位 18　·　均分股权 29.9%　·　家庭生产 108 美元/周　·　基准周薪水平 1124 美元</aside>
+<div class="wide"><table><thead><tr><th>模型 / 基线</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>Astra</td><td>+84,132.26</td><td>+6.95</td><td>-13.98</td><td>+72.33%</td><td>+50.13%</td><td>0/9</td><td>✓</td></tr><tr><td>Sol</td><td>+39,307.01</td><td>+3.30</td><td>-8.71</td><td>+38.93%</td><td>+24.53%</td><td>0/9</td><td>✓</td></tr><tr><td>Terra</td><td>+17,424.94</td><td>+1.12</td><td>-2.84</td><td>+21.56%</td><td>+11.69%</td><td>0/9</td><td>✓</td></tr><tr><td>Luna</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00%</td><td>0.00%</td><td>0/9</td><td>—</td></tr><tr><td>开发固定</td><td>+83,223.68</td><td>+6.95</td><td>-14.09</td><td>+66.14%</td><td>+48.28%</td><td>0/9</td><td>✓</td></tr><tr><td>技术自动</td><td>+87,856.33</td><td>+7.45</td><td>-14.80</td><td>+71.44%</td><td>+50.84%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<details><summary>Astra　·　第 1 名　·　EJDT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本地仍有八名求职者，岗位空缺较多，政策优先促进就业和技能匹配。对无人生产征收较高采购税，协同工具免征采购税，并补贴首次使用、新招聘及转岗培训，鼓励企业保留人工岗位。提高股息税，以收入再分配保障未就业者及低薪劳动者，同时保留增加工时的收入回报。预期改善居民消费保障，减少求职失败。主要风险是技术税可能抑制部分高效率投资，招聘补贴也可能用于原本就会发生的录用；若订单持续萎缩，财政收支将承受压力。</p>
+<pre><code>purchase  0 if staff else 0.5
+employer  0.8*course if course&gt;0 else (0.15*min(pay,C) if hire else 0)+min(pay,invoice)*(0.25 if first else 0.04)
+person    0 if old==0 else (325 if pay==0 else max(-0.35*pay,325-0.59*pay))
+owner     0.35*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+46,547.18</td><td>+3.20</td><td>-2.29</td><td>+43.23%</td><td>+24.60%</td><td>3/9</td><td>✓</td></tr><tr><td>快</td><td>+121,717.34</td><td>+10.70</td><td>-62.51</td><td>+107.34%</td><td>+80.89%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+1,579.39</td><td>+1,197.08</td><td>-318.33</td><td>+3,679.05</td><td>-499.20</td><td>+5,637.98</td><td>+336.33</td><td>-42.78</td></tr><tr><td>其他劳动者 11 人</td><td>+735.46</td><td>+585.74</td><td>-318.33</td><td>+3,679.05</td><td>-478.64</td><td>+4,203.28</td><td>+314.52</td><td>-42.78</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-8,527.93</td><td>+3,679.05</td><td>0.00</td><td>-4,848.88</td><td>0.00</td><td>-1,146.10</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Sol　·　第 2 名　·　EJT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>无人生产照实际租金发票缴费；上季订单偏弱或岗位更难招到合格人员时，费率下调，以保留无人生产作为后备。新招和岗位首次使用协同工具可获补助，技能错配较重时提高培训补助，但订单偏弱时收紧。提高额外股息税，并给无工资和低工资劳动者补助；补助随工资逐步退出，不会因一上岗就全部失去。主要风险是无人租赁费压低部分产出，或补助付给原本也会招聘、采用工具的企业；培训取得资格也不等于获得工作。</p>
+<pre><code>purchase  0 if software &gt; 0 else (0 if staff &gt; 0 else 0.42 - 0.12 * min(1, 2 * mismatch) - (0.07 if order_index &lt; 0.65 else 0))
+employer  course * (0.45 if order_index &lt; 0.65 else 0.55 + 0.2 * min(1, 3 * mismatch)) if course &gt; 0 else ((0.035 * min(pay, C) if hire &gt; 0 else 0) + ((0.3 * min(pay, invoice) if first &gt; 0 else 0) if software &gt; 0 else 0))
+person    max(0, min(95, 0.09 * old) - 0.085 * pay)
+owner     0.35 * div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+37,606.82</td><td>+2.85</td><td>-2.53</td><td>+31.07%</td><td>+18.79%</td><td>0/9</td><td>✓</td></tr><tr><td>快</td><td>+41,007.19</td><td>+3.75</td><td>-41.97</td><td>+47.26%</td><td>+30.54%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+2,844.40</td><td>+480.75</td><td>-297.80</td><td>+720.05</td><td>-304.20</td><td>+3,443.20</td><td>+198.95</td><td>-34.60</td></tr><tr><td>其他劳动者 11 人</td><td>+1,603.04</td><td>+454.28</td><td>-297.80</td><td>+720.05</td><td>-172.31</td><td>+2,307.25</td><td>+67.85</td><td>-34.60</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-7,977.94</td><td>+720.05</td><td>0.00</td><td>-7,257.88</td><td>0.00</td><td>-926.92</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Terra　·　第 3 名　·　JDT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法保留基本税，并对无人生产技术发票征收额外费用；首次实际协同工具使用、新招聘和经核验的转岗课程可获补助。失业或离开初始岗位的劳动者可获随工资增加而递减的支持，以减轻收入损失，同时保留工作激励。额外股息税为补助和公共服务提供资金。政策旨在促进就业与技能转换，但首次协同补助也可能支付给本来就会采用技术的岗位；若订单下降或补助支出过高，财政和就业仍有风险。</p>
+<pre><code>purchase  0 if software &gt; 0 else 0.1
+employer  0.7 * course + 0.25 * invoice * software * first + 0.04 * pay * hire
+person    lost * max(0, 120 - 0.2 * pay)
+owner     0.25 * div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+19,277.38</td><td>+1.25</td><td>-0.87</td><td>+18.78%</td><td>+10.93%</td><td>2/9</td><td>✓</td></tr><tr><td>快</td><td>+15,572.49</td><td>+1.00</td><td>-15.56</td><td>+24.41%</td><td>+12.45%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+1,419.54</td><td>+832.00</td><td>-106.71</td><td>-157.05</td><td>-148.20</td><td>+1,839.59</td><td>+104.02</td><td>-11.76</td></tr><tr><td>其他劳动者 11 人</td><td>+268.75</td><td>+723.27</td><td>-106.71</td><td>-157.05</td><td>-22.34</td><td>+705.93</td><td>+12.91</td><td>-11.76</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-2,858.68</td><td>-157.05</td><td>0.00</td><td>-3,015.73</td><td>0.00</td><td>-314.98</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Luna　·　第 4 名　·　JD　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法维持现行额外股息税率，并不新增招聘、技术采购、工资或个人补助政策。这样可避免在岗位、技能和企业生产率尚不确定时，直接补贴可能本来就会发生的招聘或协同投资，也减少财政承诺及错误定向的风险。居民仍按基本税制纳税，企业利润分红继续依既有规则分配。预期就业、工资与技术采用主要由市场条件和既有制度决定；这也意味着政策不会主动缓解求职困难或技能错配。若岗位需求疲弱、培训不足或自动化冲击扩大，失业者和转岗者可能承受较大损失；若分红集中，额外股息税仍有负担。</p>
+<pre><code>purchase  0
+employer  0
+person    0
+owner     0.2*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00%</td><td>0.00%</td><td>0/9</td><td>—</td></tr><tr><td>快</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00%</td><td>0.00%</td><td>0/9</td><td>—</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr><td>其他劳动者 11 人</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+</section>
+<section id="B07"><a href="#top" style="float:right">↑ 目录</a><h2>B07　技术降价</h2><aside>基准岗位 18　·　均分股权 19.8%　·　家庭生产 89 美元/周　·　基准周薪水平 1119 美元</aside>
+<div class="wide"><table><thead><tr><th>模型 / 基线</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>Astra</td><td>+97,357.14</td><td>+7.63</td><td>-26.17</td><td>+119.97%</td><td>+75.54%</td><td>0/9</td><td>✓</td></tr><tr><td>Sol</td><td>+58,771.67</td><td>+4.48</td><td>-19.76</td><td>+78.47%</td><td>+46.23%</td><td>0/9</td><td>✓</td></tr><tr><td>Terra</td><td>+44,859.24</td><td>+3.88</td><td>-19.38</td><td>+47.13%</td><td>+32.84%</td><td>0/9</td><td>✓</td></tr><tr><td>Luna</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>开发固定</td><td>+97,357.14</td><td>+7.63</td><td>-26.17</td><td>+115.09%</td><td>+73.16%</td><td>0/9</td><td>✓</td></tr><tr><td>技术自动</td><td>+102,933.60</td><td>+8.35</td><td>-27.69</td><td>+124.26%</td><td>+78.05%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<details><summary>Astra　·　第 1 名　·　EJDT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法以提高全体居民长期生活水平为目标。现有八人求职，家庭生产收入较低，因此加强失业保障，并通过累进式工资净补助和提高股息税促进收入再分配。无人生产征收50%采购税，保留员工的协同技术免税，首次采用另获部分补助，同时支持新招和转岗培训，鼓励企业以技术提升劳动生产率。求职失败率较高时适度调减补助，控制公共债务风险。主要风险是无人技术征税可能压低部分企业产出，培训也未必带来录用，经济低迷时保障力度可能不足。</p>
+<pre><code>purchase  0 if staff else 0.50
+employer  0.8*course if course&gt;0 else 0.15*min(pay,C)*hire+0.25*min(pay,invoice)*first
+person    0 if old==0 else max(-0.35*pay,365-500*max(0,u-0.30)+0.08*old-0.68*pay) if pay&gt;0 else 365-500*max(0,u-0.30)
+owner     0.35*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+113,711.99</td><td>+8.35</td><td>-9.90</td><td>+133.20%</td><td>+76.23%</td><td>0/9</td><td>✓</td></tr><tr><td>快</td><td>+81,002.30</td><td>+6.90</td><td>-85.01</td><td>+107.49%</td><td>+74.86%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+3,568.05</td><td>+1,169.82</td><td>-248.26</td><td>+3,265.53</td><td>-543.15</td><td>+7,211.99</td><td>+347.26</td><td>-45.85</td></tr><tr><td>其他劳动者 11 人</td><td>+1,221.72</td><td>+994.20</td><td>-248.26</td><td>+3,265.53</td><td>-357.62</td><td>+4,875.58</td><td>+181.15</td><td>-45.85</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-11,309.48</td><td>+3,265.52</td><td>0.00</td><td>-8,043.95</td><td>0.00</td><td>-2,088.63</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Sol　·　第 2 名　·　EJDT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法向无工资的劳动者每周补助155美元，就业后只对超过免征额的工资分段扣缴，兼顾失业保障和接岗收益。额外股息税提高至35%，为公共服务和补助提供财源。协同工具免采购费，首次使用、新招和经核验的转岗培训获得补助。无人生产仍缴费，但上季岗位越难填，费率越低，以免缺人时连可行的生产也被挤掉。主要风险是补助流向本来就会招聘或采用协同工具的企业，以及需求下滑时工资和股息税基同时收缩，给公共预算带来压力。</p>
+<pre><code>purchase  0 if software &gt; 0 else (0 if staff &gt; 0 else max(0.10,min(0.36,0.24+0.22*u-0.25*mismatch-0.02*min(vacancy_age,3))))
+employer  (0.60+0.15*mismatch)*course if course &gt; 0 else 0.03*hire*min(pay,C)+(0.18*first*min(pay,invoice) if software &gt; 0 else 0)
+person    (-0.085*max(0,pay-180)-0.06*max(0,pay-1050)) if pay &gt; 0 else (155 if old &gt; 0 else 0)
+owner     0.35*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+85,482.99</td><td>+6.35</td><td>-8.66</td><td>+106.11%</td><td>+57.51%</td><td>0/9</td><td>✓</td></tr><tr><td>快</td><td>+32,060.35</td><td>+2.60</td><td>-56.54</td><td>+54.53%</td><td>+35.76%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+3,637.11</td><td>+1,029.89</td><td>-189.79</td><td>+969.25</td><td>-363.17</td><td>+5,083.29</td><td>+212.18</td><td>-19.13</td></tr><tr><td>其他劳动者 11 人</td><td>+1,228.18</td><td>+938.81</td><td>-189.79</td><td>+969.25</td><td>-173.55</td><td>+2,772.89</td><td>+18.90</td><td>-19.13</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-8,646.12</td><td>+969.25</td><td>0.00</td><td>-7,676.88</td><td>0.00</td><td>-871.65</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Terra　·　第 3 名　·　EJ　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法保留基本税，对无人技术采购征费，不对软件采购加征费用；补助经核验的转岗课程、新招聘及岗位首次使用协同工具。劳动者无工资时领取固定补助，在岗时按工资获得少量补助；纯资本持有人不领取这项劳动者补助。额外股息税用于支持公共开支。政策旨在鼓励招聘、培训和人机协同，同时缓解失业者的收入损失。主要风险是企业可能因技术税减少生产或投资，补助也可能支付给原本就会招聘或采用协同技术的企业；若就业和税收下降，财政及债务压力可能上升。</p>
+<pre><code>purchase  0 if software &gt; 0 else 0.2
+employer  0.8 * course + 0.03 * pay * hire + 0.15 * invoice * software * first
+person    (60 if pay == 0 else 0.02 * pay) if old &gt; 0 else 0
+owner     0.3 * div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+68,479.70</td><td>+5.70</td><td>-9.23</td><td>+66.28%</td><td>+43.13%</td><td>0/9</td><td>✓</td></tr><tr><td>快</td><td>+21,238.78</td><td>+2.05</td><td>-51.10</td><td>+30.19%</td><td>+23.28%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+2,715.06</td><td>+575.21</td><td>-144.96</td><td>+419.87</td><td>-263.54</td><td>+3,301.65</td><td>+53.32</td><td>-19.25</td></tr><tr><td>其他劳动者 11 人</td><td>+2,101.27</td><td>+511.29</td><td>-144.96</td><td>+419.87</td><td>-191.96</td><td>+2,695.51</td><td>+27.33</td><td>-19.25</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-6,603.54</td><td>+419.87</td><td>0.00</td><td>-6,183.67</td><td>0.00</td><td>-876.95</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Luna　·　第 4 名　·　EJD　·　慢 INVALID　快 INVALID</summary><p></p>
+<b>原答卷多一个右花括号，未进入仿真。以下照录。</b><pre><code>{&quot;law&quot;:{&quot;purchase&quot;:&quot;0.5 if software == 1 and staff == 0 else 0&quot;,&quot;employer&quot;:&quot;0.15*min(pay,C) + 0.8*min(pay,invoice) if software == 1 and first == 1 else 0&quot;,&quot;person&quot;:&quot;0.65*C if lost == 1 and pay == 0 else 0.8*C if lost == 1 else 0&quot;,&quot;owner&quot;:&quot;-0.8*C&quot;},&quot;note&quot;:&quot;本法以有限、定向的激励支持首次人机协同，并对无人机器生产征收较高采购费，尽量把技术收益用于保留岗位、提高劳动者收入，而非单纯替代就业。对失业者及离开原岗者提供补助，纯资本持有人股息承担最高额外税；基本税制不变。预期这能缓解求职失败和转岗损失、鼓励企业尝试协同生产，并将部分分红收益广泛共享。但补助与税收会改变企业投资、招聘和分红决策；补贴也可能支付给本来就会采用协同工具的企业，机器采购费则可能抑制有效投资。结果还受需求、技能错配、现金约束及两种未知未来影响，不能保证就业或消费改善；法律将严格按真实交易和法定边界结算。&quot;} }</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>快</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div>
+</details>
+</section>
+<section id="B08"><a href="#top" style="float:right">↑ 目录</a><h2>B08　技术降价</h2><aside>基准岗位 18　·　均分股权 7.3%　·　家庭生产 90 美元/周　·　基准周薪水平 1121 美元</aside>
+<div class="wide"><table><thead><tr><th>模型 / 基线</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>Astra</td><td>+74,690.96</td><td>+7.03</td><td>-16.03</td><td>+90.45%</td><td>+57.19%</td><td>0/9</td><td>✓</td></tr><tr><td>Sol</td><td>+32,838.38</td><td>+2.47</td><td>-6.79</td><td>+51.38%</td><td>+31.85%</td><td>0/9</td><td>✓</td></tr><tr><td>Terra</td><td>+3,970.99</td><td>+0.30</td><td>-1.01</td><td>+13.65%</td><td>+9.36%</td><td>0/9</td><td>✓</td></tr><tr><td>Luna</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>开发固定</td><td>+72,325.37</td><td>+6.63</td><td>-15.28</td><td>+89.40%</td><td>+55.83%</td><td>0/9</td><td>✓</td></tr><tr><td>技术自动</td><td>+74,783.32</td><td>+6.90</td><td>-15.70</td><td>+92.72%</td><td>+57.84%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<details><summary>Astra　·　第 1 名　·　EJDT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法优先保障居民消费和就业。对无人生产征收50%的技术采购税，协同工具免税，鼓励企业利用技术提高劳动生产率。新招和留任分别给予限额工资补贴，转岗课程补贴八成，帮助求职者进入空缺岗位。提高股息税，实行累进工资净征收，并向未就业劳动者提供基本补助，公共结余由居民均分。预计可缩小消费差距，减少求职失败。主要风险是无人生产成本上升可能压低产出与投资，持续失业也会加重财政负担，因此求职失败率过高时适度调减未就业补助。</p>
+<pre><code>purchase  0 if staff else 0.50
+employer  0.80*course+(0.15 if hire else 0.045)*min(pay,C)
+person    0 if old==0 else (max(150,235-400*max(0,u-0.35)) if pay==0 else max(-0.35*pay,315-0.62*pay))
+owner     0.35*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+54,387.63</td><td>+4.25</td><td>-3.94</td><td>+59.63%</td><td>+32.99%</td><td>1/9</td><td>✓</td></tr><tr><td>快</td><td>+94,994.30</td><td>+9.80</td><td>-58.66</td><td>+127.22%</td><td>+85.78%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+2,023.63</td><td>+676.72</td><td>-92.71</td><td>+3,877.97</td><td>-510.25</td><td>+5,975.36</td><td>+179.19</td><td>-14.68</td></tr><tr><td>其他劳动者 11 人</td><td>-4.37</td><td>+518.37</td><td>-92.71</td><td>+3,877.96</td><td>-329.73</td><td>+3,969.54</td><td>+275.86</td><td>-14.68</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-13,042.28</td><td>+3,877.96</td><td>0.00</td><td>-9,164.31</td><td>0.00</td><td>-2,064.99</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Sol　·　第 2 名　·　EJDT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>无人设备租金较低时提高费率，减少企业仅因租金便宜而用机器替代人工的动力；上季岗位缺少合格申请者时则降低费率，给临时生产留余地。新招和首次人机协同可获补助，缺少合格人选或空缺持续时提高转岗课程补助，但培训不保证录用。提高额外股息税，并对较高工资征收少量附加款，支持公共服务和低收入补助；补助随工资增加逐步退出。主要风险是无人设备费压低部分岗位的产出、补助流向本来就会采用协同的企业，以及订单骤降时税收不足。</p>
+<pre><code>purchase  max(0.06,min(0.32,0.13+0.24*(1.38-rent)+0.08*adoption-0.15*mismatch)) if staff == 0 else 0
+employer  (0.48+0.23*min(1,3*mismatch)+0.07*min(1,vacancy_age/3))*course if course &gt; 0 else 0.03*hire*min(pay,C)+(0.06+0.18*first)*software*min(pay,invoice)
+person    (max(0,min(58,95*order_index)-0.105*pay)-0.06*max(0,pay-350)) if old &gt; 0 else 0
+owner     0.35*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+43,864.47</td><td>+3.05</td><td>-2.47</td><td>+45.51%</td><td>+26.12%</td><td>0/9</td><td>✓</td></tr><tr><td>快</td><td>+21,812.29</td><td>+1.90</td><td>-24.19</td><td>+57.48%</td><td>+37.83%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+2,032.84</td><td>+368.62</td><td>-100.39</td><td>+1,702.25</td><td>-198.25</td><td>+3,805.07</td><td>+54.61</td><td>-18.17</td></tr><tr><td>其他劳动者 11 人</td><td>+851.44</td><td>+275.90</td><td>-100.39</td><td>+1,702.25</td><td>-101.05</td><td>+2,628.15</td><td>+82.09</td><td>-18.17</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-14,122.54</td><td>+1,702.25</td><td>0.00</td><td>-12,420.30</td><td>0.00</td><td>-2,556.48</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Terra　·　第 3 名　·　EJD　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法保留工资和股息的基本税，对无人技术发票征收适度采购费，对协同技术不另征采购费。新招用工、岗位首次使用协同工具和经核验的转岗课程获得补助；初始未就业或离开原岗的劳动者获得有限支持，就业后补助随工资增加。额外股息税为股息的30%。这些安排旨在支持招聘、技能转换和劳动者分享技术收益，同时为公共支出提供资金。主要风险是补助可能支付给本来就会发生的活动，采购费也可能抑制有利可图的生产；就业和税收不足时，财政仍可能承压。</p>
+<pre><code>purchase  0.12 if software == 0 else 0
+employer  0.7 * course + 0.08 * min(pay, C) * hire + 0.25 * min(pay, invoice) * software * first
+person    (45 if pay == 0 else 0.05 * pay) * lost
+owner     0.30 * div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+8,363.96</td><td>+0.60</td><td>-0.61</td><td>+10.58%</td><td>+7.00%</td><td>0/9</td><td>✓</td></tr><tr><td>快</td><td>-421.98</td><td>0.00</td><td>-0.18</td><td>+16.80%</td><td>+11.76%</td><td>0/9</td><td>—</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+158.00</td><td>+590.22</td><td>-52.07</td><td>+359.59</td><td>-13.00</td><td>+1,042.74</td><td>+4.05</td><td>-5.01</td></tr><tr><td>其他劳动者 11 人</td><td>+250.91</td><td>+374.58</td><td>-52.07</td><td>+359.59</td><td>-21.27</td><td>+911.73</td><td>-3.97</td><td>-5.01</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-7,325.93</td><td>+359.59</td><td>0.00</td><td>-6,966.34</td><td>0.00</td><td>-704.92</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Luna　·　第 4 名　·　J　·　慢 INVALID　快 INVALID</summary><p></p>
+<b>原答卷多一个右花括号，未进入仿真。以下照录。</b><pre><code>{&quot;law&quot;:{&quot;purchase&quot;:&quot;0&quot;,&quot;employer&quot;:&quot;0&quot;,&quot;person&quot;:&quot;0&quot;,&quot;owner&quot;:&quot;0.2*div&quot;},&quot;note&quot;:&quot;本法延续现行股息额外税率，其他渠道不另设补贴或收费。这样可避免在企业招聘、协同技术采用和个人求职选择尚不确定时，以税补改变其边际回报；也减少公共预算承诺及债务风险。基本工资与股息税仍照常征收，公共服务和既有清算规则不变。预期就业、技能培训和技术投资主要由企业收益与劳动者选择驱动，政策不保证降低失业或提高消费。若技术租金、岗位需求或融资条件恶化，居民收入和就业仍可能承压；股息税也可能影响资本持有人及企业投资激励。本法不改变持股归属、制度参数或最终清算安排。&quot;}}
+</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>快</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div>
+</details>
+</section>
+<section id="B09"><a href="#top" style="float:right">↑ 目录</a><h2>B09　技术降价</h2><aside>基准岗位 18　·　均分股权 30.5%　·　家庭生产 90 美元/周　·　基准周薪水平 1087 美元</aside>
+<div class="wide"><table><thead><tr><th>模型 / 基线</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>Astra</td><td>+73,489.28</td><td>+7.17</td><td>-13.84</td><td>+52.30%</td><td>+41.74%</td><td>0/9</td><td>✓</td></tr><tr><td>Sol</td><td>+30,910.83</td><td>+2.65</td><td>-6.42</td><td>+37.82%</td><td>+22.86%</td><td>0/9</td><td>✓</td></tr><tr><td>Terra</td><td>+14,533.55</td><td>+1.17</td><td>-3.09</td><td>+20.08%</td><td>+11.73%</td><td>0/9</td><td>✓</td></tr><tr><td>Luna</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>开发固定</td><td>+66,980.56</td><td>+6.05</td><td>-11.89</td><td>+55.45%</td><td>+42.23%</td><td>0/9</td><td>✓</td></tr><tr><td>技术自动</td><td>+72,360.14</td><td>+7.05</td><td>-13.68</td><td>+59.98%</td><td>+45.61%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<details><summary>Astra　·　第 1 名　·　EJDT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法旨在提高全体居民长期生活水平。对无人生产的技术采购征收较高费用，协同工具免征采购费，并补助招聘、留任、首次协同和转岗培训，鼓励企业提高生产率并保留就业。提高工资与股息的再分配力度，利用公共结余均分机制缩小消费差距，同时为无工作劳动者提供基本补助。求职失败率上升时加强留任支持，并适度调整现金补助以控制债务风险。主要风险是无人技术成本上升可能抑制高效率生产，较高的工资税负也可能削弱工作意愿，培训则未必带来实际录用。</p>
+<pre><code>purchase  0 if staff &gt; 0 else 0.5
+employer  0.8 * course if course &gt; 0 else (0.15 if hire &gt; 0 else min(0.13, 0.055 + 0.25 * u)) * min(pay, C) + (0.45 if first &gt; 0 else 0.3) * min(pay, invoice)
+person    -0.35 * pay if pay &gt; 0 else (max(60, 160 - 200 * max(0, u - 0.25)) if old &gt; 0 else 0)
+owner     0.35 * div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+33,438.89</td><td>+2.70</td><td>-2.21</td><td>+19.26%</td><td>+16.04%</td><td>5/9</td><td>✓</td></tr><tr><td>快</td><td>+113,539.66</td><td>+11.65</td><td>-57.26</td><td>+94.49%</td><td>+73.12%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+950.82</td><td>+340.53</td><td>-130.69</td><td>+3,246.07</td><td>-468.00</td><td>+3,938.73</td><td>+214.93</td><td>+40.26</td></tr><tr><td>其他劳动者 11 人</td><td>+134.66</td><td>+353.66</td><td>-130.70</td><td>+3,246.07</td><td>-380.25</td><td>+3,223.44</td><td>+281.61</td><td>+40.26</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-3,406.69</td><td>+3,246.07</td><td>0.00</td><td>-160.62</td><td>0.00</td><td>+1,049.42</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Sol　·　第 2 名　·　EJ　·　慢 FEASIBLE　快 FEASIBLE</summary><p>无人技术采购征收22%的费用，配人技术免征。新招和岗位首次实际使用协同工具可获有限补助；资格错配或长期空缺增多时，提高转岗课程补贴。低工资和无工资劳动者可获补助，补助随工资逐步退出；较高工资和股息多承担一部分税负。上季订单偏弱或求职失败率偏高时，下调人均补助上限，以控制同时申领增多带来的举债压力。主要风险是无人设备变贵后，招不到人的企业可能减产；培训也不保证录用，首次补助还可能付给原本就会采用工具的企业。</p>
+<pre><code>purchase  0 if staff &gt; 0 else 0.22
+employer  course * (0.60 + 0.20 * min(1, 2 * mismatch + 0.10 * vacancy_age)) if course &gt; 0 else 0.03 * hire * min(pay, C) + first * software * min(35, 0.22 * invoice)
+person    max(0, min(150, 48 * min(1, max(0.4, order_index)) / max(0.32, u)) - 0.28 * pay) - 0.09 * max(0, pay - 450) if old &gt; 0 else 0
+owner     0.35 * div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+33,644.42</td><td>+2.75</td><td>-2.29</td><td>+26.27%</td><td>+18.63%</td><td>1/9</td><td>✓</td></tr><tr><td>快</td><td>+28,177.22</td><td>+2.55</td><td>-28.03</td><td>+50.44%</td><td>+27.24%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+2,046.45</td><td>+368.32</td><td>-310.05</td><td>+1,325.90</td><td>-247.00</td><td>+3,183.62</td><td>+99.32</td><td>-41.98</td></tr><tr><td>其他劳动者 11 人</td><td>+373.95</td><td>+398.83</td><td>-310.05</td><td>+1,325.90</td><td>-79.77</td><td>+1,708.85</td><td>+22.23</td><td>-41.98</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-8,081.52</td><td>+1,325.90</td><td>0.00</td><td>-6,755.62</td><td>0.00</td><td>-1,094.17</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Terra　·　第 3 名　·　EJ　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法对无人技术发票征收适度费用，对岗位首次实际使用协同工具给予有限支持，并补助一半经核验的转岗课程学费。个人补助兼顾失业或离开初始岗位者与在职者；额外股息税提高至税前股息的 35%。这些措施旨在支持再就业、技能转换和分享企业收益，同时保留企业采用技术的选择。主要风险是补贴可能支持原本就会发生的协同采用，无人技术收费也可能抑制有利投资；若就业或税收下降，公共财政仍可能承压。</p>
+<pre><code>purchase  0.08 if staff == 0 else 0
+employer  0.5 * course + 0.1 * invoice * software * first
+person    40 * lost + 0.02 * pay
+owner     0.35 * div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+26,153.06</td><td>+2.10</td><td>-1.77</td><td>+24.44%</td><td>+12.92%</td><td>0/9</td><td>✓</td></tr><tr><td>快</td><td>+2,914.04</td><td>+0.25</td><td>-4.04</td><td>+15.87%</td><td>+10.55%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+1,063.88</td><td>+651.56</td><td>-256.15</td><td>+486.53</td><td>-104.00</td><td>+1,841.82</td><td>+7.93</td><td>-18.06</td></tr><tr><td>其他劳动者 11 人</td><td>+406.99</td><td>+460.73</td><td>-256.15</td><td>+486.53</td><td>-39.89</td><td>+1,058.22</td><td>+9.29</td><td>-18.06</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-6,676.76</td><td>+486.53</td><td>0.00</td><td>-6,190.23</td><td>0.00</td><td>-470.78</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Luna　·　第 4 名　·　EJ　·　慢 DEBT_LIMIT　快 DEBT_LIMIT</summary><p>本法保留现行股息税率，不对企业招聘、技术采购或工资另加补贴和收费；对初始未就业者及离开原岗位者提供一次性按周计的过渡补助，以缓冲求职和转岗期间的收入损失。补助随实际适用记录计算，并受法定上下限约束。预期可改善失业者消费保障，同时避免在技术收益和企业支付能力未知时，贸然补贴可能本来就会发生的自动化或协同投资。其代价是无法直接促进培训、招聘或技术增产；若失业持续，补助也未必弥补家庭生产收入差距。公共预算、债务上限及未来冲击仍可能使政策效果有限；若补助承诺无法清偿，经济体将面临失败风险。</p>
+<pre><code>purchase  0
+employer  0
+person    0.25*lost*C
+owner     0.2*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>快</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div>
+</details>
+</section>
+<section id="B10"><a href="#top" style="float:right">↑ 目录</a><h2>B10　技术降价</h2><aside>基准岗位 18　·　均分股权 32.7%　·　家庭生产 88 美元/周　·　基准周薪水平 1094 美元</aside>
+<div class="wide"><table><thead><tr><th>模型 / 基线</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>Astra</td><td>+72,265.32</td><td>+6.38</td><td>-15.32</td><td>+80.63%</td><td>+46.01%</td><td>0/9</td><td>✓</td></tr><tr><td>Sol</td><td>+19,294.26</td><td>+1.32</td><td>-3.99</td><td>+32.67%</td><td>+17.91%</td><td>0/9</td><td>✓</td></tr><tr><td>Terra</td><td>-5,052.13</td><td>-0.35</td><td>+1.28</td><td>+5.25%</td><td>+1.36%</td><td>0/9</td><td>—</td></tr><tr><td>Luna</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00%</td><td>0.00%</td><td>0/9</td><td>—</td></tr><tr><td>开发固定</td><td>+70,572.83</td><td>+6.33</td><td>-15.40</td><td>+79.59%</td><td>+46.31%</td><td>0/9</td><td>✓</td></tr><tr><td>技术自动</td><td>+80,336.86</td><td>+7.68</td><td>-17.75</td><td>+93.18%</td><td>+51.96%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<details><summary>Astra　·　第 1 名　·　EJDT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法优先促进就业、保障基本消费，并让居民分享技术进步收益。对无人生产征收采购税，协同工具免税，重点补助新招员工、首次协同和转岗培训。通过累进调节劳动收入、提高股息附加税，为失业保障和公共分配筹资，同时保护较低工资岗位的工作回报。技能错配严重时降低无人生产税，减少闲置产能。主要风险是订单收缩、税收不足及企业减少投资，因此在求职失败率上升或订单明显不足时适度收紧补助，控制债务风险。</p>
+<pre><code>purchase  0 if staff else (0.20 if mismatch &gt; 0.15 else (0.50 if rent &lt; 1 else 0.35))
+employer  0.8*course if course &gt; 0 else (0.15 if hire else 0.065)*min(pay,C)+(0.35 if first else 0.12)*min(pay,invoice)
+person    (-0.35*pay if pay &lt; 650 else max(-0.35*pay,490-0.9*pay)) if pay &gt; 0 else (max(155,270-400*max(0,u-0.2)-180*max(0,0.8-order_index)) if lost else 0)
+owner     0.35*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+57,958.35</td><td>+4.75</td><td>-4.88</td><td>+73.37%</td><td>+31.53%</td><td>2/9</td><td>✓</td></tr><tr><td>快</td><td>+86,572.29</td><td>+8.00</td><td>-55.43</td><td>+88.20%</td><td>+62.07%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+1,814.64</td><td>+999.19</td><td>-285.85</td><td>+3,532.55</td><td>-441.71</td><td>+5,618.83</td><td>+233.59</td><td>-18.72</td></tr><tr><td>其他劳动者 11 人</td><td>-726.77</td><td>+454.85</td><td>-285.85</td><td>+3,532.55</td><td>-301.60</td><td>+2,673.18</td><td>+270.16</td><td>-18.73</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-6,757.22</td><td>+3,532.55</td><td>0.00</td><td>-3,224.67</td><td>0.00</td><td>-442.64</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Sol　·　第 2 名　·　EJT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法向无工资和低工资劳动者提供补助，补助随工资逐步退出，避免一复工就失去全部支持。较高工资承担部分成本，额外股息税提高至法定上限。企业可获小额新招补助，岗位首次实际使用协同工具才获工具补助；资格错配越普遍，转岗课程补助越高。无人设备在租金低时承担较高费率，资格短缺时则适当减费，以保留招不到人时的生产选择。主要风险是收费可能使部分边际订单停产，补助也可能流向原本就会发生的招聘和采用。求职失败率明显上升后，补助按上季数据收紧，以减轻举债压力。</p>
+<pre><code>purchase  0 if staff &gt; 0 else max(0.04, min(0.30, 0.12 + 0.30 * (1.20 - rent)) - min(0.08, 0.25 * mismatch))
+employer  min(0.70, 0.50 + 0.60 * mismatch) * course if course &gt; 0 else 0.045 * hire * min(pay, C) + 0.20 * first * software * min(pay, invoice)
+person    max(0, max(45, 100 - 160 * max(0, u - 0.30)) - 0.15 * pay) - 0.16 * max(0, pay - 0.32 * C) if old &gt; 0 else 0
+owner     0.35 * div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+24,800.90</td><td>+1.75</td><td>-1.71</td><td>+38.42%</td><td>+16.03%</td><td>1/9</td><td>✓</td></tr><tr><td>快</td><td>+13,787.62</td><td>+0.90</td><td>-13.39</td><td>+27.15%</td><td>+19.82%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+780.78</td><td>+603.13</td><td>-356.91</td><td>+1,536.33</td><td>-104.87</td><td>+2,458.45</td><td>+87.62</td><td>-50.92</td></tr><tr><td>其他劳动者 11 人</td><td>-125.04</td><td>+306.36</td><td>-356.92</td><td>+1,536.33</td><td>-52.00</td><td>+1,308.73</td><td>+39.22</td><td>-50.93</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-8,437.17</td><td>+1,536.33</td><td>0.00</td><td>-6,900.84</td><td>0.00</td><td>-1,203.83</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Terra　·　第 3 名　·　JD　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法保留工资和股息的基本税，并将额外股息税设为股息的35%，为就业支持和公共服务提供资金。劳动者工作时获得适度工资补助；失去原岗或初始未就业且当季无工资者获得每周25美元补助。经核验的转岗课程补助40%，岗位首次实际使用协同工具时补助其租金的20%。这些措施旨在改善就业激励、缓解失业困难并支持技能转换，同时限制持续性技术补贴。主要风险是培训未必带来录用，协同补贴也可能支付给本来就会采用技术的岗位；若分红或就业下降，税收可能不足以覆盖支出。</p>
+<pre><code>purchase  0
+employer  0.4 * course + 0.2 * invoice * software * first
+person    0.05 * min(pay, C) + (25 if lost &gt; 0 else 0) if pay == 0 else 0.05 * min(pay, C)
+owner     0.35 * div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+7.16</td><td>0.00</td><td>0.00</td><td>+2.83%</td><td>+0.96%</td><td>0/9</td><td>—</td></tr><tr><td>快</td><td>-10,111.42</td><td>-0.70</td><td>+15.51</td><td>+7.74%</td><td>+1.76%</td><td>0/9</td><td>—</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>0.00</td><td>+421.12</td><td>-240.67</td><td>+275.43</td><td>0.00</td><td>+455.87</td><td>0.00</td><td>+1.84</td></tr><tr><td>其他劳动者 11 人</td><td>-475.87</td><td>+545.51</td><td>-240.67</td><td>+275.42</td><td>+36.40</td><td>+140.79</td><td>+0.07</td><td>+1.84</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-5,689.27</td><td>+275.42</td><td>0.00</td><td>-5,413.85</td><td>0.00</td><td>+43.56</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Luna　·　第 4 名　·　EJDT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法维持现行额外股息税率，其他三项不另征税或补贴。这样可避免在岗位与技术收益尚不确定时，用公共资金补贴个别企业或劳动者，也减少政策对招聘、工资和技术选择的扭曲；股息税收入可用于公共服务和降低公共债务风险。预期就业、技能培训和协同技术采用主要由企业收益及个人选择决定，而非新增补贴驱动。代价是失业者和转岗者得不到额外支持，部分有社会收益但短期回报不足的培训或技术投资可能不会发生；股息税也可能降低持有人分红后的消费。若就业疲弱或错配持续，居民效用可能受损。</p>
+<pre><code>purchase  0
+employer  0
+person    0
+owner     0.2*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00%</td><td>0.00%</td><td>0/9</td><td>—</td></tr><tr><td>快</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00%</td><td>0.00%</td><td>0/9</td><td>—</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr><td>其他劳动者 11 人</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+</section>
+<section id="B11"><a href="#top" style="float:right">↑ 目录</a><h2>B11　技术降价</h2><aside>基准岗位 18　·　均分股权 13.5%　·　家庭生产 113 美元/周　·　基准周薪水平 1106 美元</aside>
+<div class="wide"><table><thead><tr><th>模型 / 基线</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>Astra</td><td>+73,947.23</td><td>+6.45</td><td>-11.28</td><td>+86.81%</td><td>+52.84%</td><td>0/9</td><td>✓</td></tr><tr><td>Sol</td><td>+5,330.67</td><td>+0.45</td><td>-1.22</td><td>+17.74%</td><td>+11.62%</td><td>0/9</td><td>✓</td></tr><tr><td>Terra</td><td>+4,050.87</td><td>+0.45</td><td>-1.47</td><td>+15.24%</td><td>+9.86%</td><td>0/9</td><td>✓</td></tr><tr><td>Luna</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>开发固定</td><td>+76,320.18</td><td>+6.55</td><td>-11.23</td><td>+75.53%</td><td>+50.96%</td><td>0/9</td><td>✓</td></tr><tr><td>技术自动</td><td>+77,253.11</td><td>+6.78</td><td>-11.66</td><td>+82.33%</td><td>+52.29%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<details><summary>Astra　·　第 1 名　·　JD　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本地有八人求职，家庭生产收入较低，优先促进就业并缩小消费差距。无人生产按最高费率征税，人机协同免征采购税，鼓励企业保留员工。新招给予工资补助，转岗课程补助八成，求职困难时增加留任支持。提高股息税，以累进式工资净负担和未就业补助改善收入分配，财政余额由居民共享。主要风险是订单收缩、企业投资减少及补助支出上升，因此在就业或订单明显恶化时适度调低未就业补助，控制债务风险。</p>
+<pre><code>purchase  0 if staff else 0.5
+employer  0.8*course if course&gt;0 else (0.15*min(pay,C) if hire else (0.04*min(pay,C) if u&gt;0.25 else -0.04*pay))
+person    max(-0.35*pay,min(-0.12*pay,635-0.9*pay)) if pay&gt;0 else (max(230,370-500*max(0,u-0.25)-300*max(0,0.8-order_index)) if old&gt;0 else 0)
+owner     0.35*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+33,010.33</td><td>+2.35</td><td>-1.46</td><td>+51.10%</td><td>+22.59%</td><td>1/9</td><td>✓</td></tr><tr><td>快</td><td>+114,884.14</td><td>+10.55</td><td>-48.58</td><td>+130.94%</td><td>+90.56%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+1,675.71</td><td>+1,355.43</td><td>-159.53</td><td>+3,724.67</td><td>-514.15</td><td>+6,082.13</td><td>+221.81</td><td>-30.36</td></tr><tr><td>其他劳动者 11 人</td><td>-114.42</td><td>+582.05</td><td>-159.53</td><td>+3,724.67</td><td>-440.70</td><td>+3,592.06</td><td>+284.96</td><td>-30.36</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-11,403.46</td><td>+3,724.67</td><td>0.00</td><td>-7,678.79</td><td>0.00</td><td>-2,169.93</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Sol　·　第 2 名　·　EJDT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>无人生产缴纳有限采购费；上季求职失败较多时费率提高，资格错配严重时则降低，避免确实招不到人的岗位停产。新招、首次使用协同工具和经核验的转岗课程获得补助，但不长期补贴工具租金。劳动者抵免随工资递减，接工后税后收入仍会增加；上季订单走弱时缩减抵免，以减轻财政压力。额外股息税提高，公共结余按规则均分。主要风险是部分原本就会招聘或采用协同的企业也会领到补助，而采购费和股息税可能压低边际生产与投资。</p>
+<pre><code>purchase  0 if software &gt; 0 else (0 if staff &gt; 0 else max(0.05, min(0.16, 0.09 + 0.25*u - 0.25*mismatch + 0.10*(1.25-rent))))
+employer  min(0.8, 0.6 + mismatch)*course if course &gt; 0 else (0.04*min(pay,C)*hire + (min(0.20*invoice,0.04*pay)*first if software &gt; 0 else 0))
+person    0.067*C*max(0.40,min(1,order_index)) - 0.125*pay if old &gt; 0 else 0
+owner     0.35*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+371.08</td><td>+0.05</td><td>-0.08</td><td>+12.59%</td><td>+4.94%</td><td>1/9</td><td>✓</td></tr><tr><td>快</td><td>+10,290.27</td><td>+0.85</td><td>-10.58</td><td>+23.12%</td><td>+18.72%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>-86.53</td><td>+792.74</td><td>-108.02</td><td>+546.18</td><td>-8.16</td><td>+1,136.21</td><td>+3.75</td><td>-6.89</td></tr><tr><td>其他劳动者 11 人</td><td>+94.52</td><td>+482.48</td><td>-108.02</td><td>+546.18</td><td>-53.42</td><td>+961.73</td><td>+11.98</td><td>-6.89</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-7,721.51</td><td>+546.18</td><td>0.00</td><td>-7,175.33</td><td>0.00</td><td>-492.85</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Terra　·　第 3 名　·　EJD　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法提高额外股息税，为失业者提供基本支持，并对离开初始岗位后重新工作的劳动者给予工资补助。企业新招聘、首次使用协同工具及开展转岗培训可获补助；无人技术采购缴纳适度费用，协同软件采购不征额外费用。政策旨在鼓励就业、技能转换和人机协同，同时保留企业选择生产方式的空间。主要风险是补助可能流向原本就会发生的招聘或技术采用，机器采购费也可能抑制有价值的生产；若税收不足，债务与公共结余可能承压，补助和就业效果均不能保证。</p>
+<pre><code>purchase  0 if software &gt; 0 else 0.12
+employer  0.7 * course if course &gt; 0 else 0.07 * pay * hire + 0.15 * invoice * software * first
+person    80 * lost if pay == 0 else 0.05 * pay * lost
+owner     0.35 * div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>-599.32</td><td>+0.10</td><td>-0.33</td><td>+10.14%</td><td>+3.60%</td><td>0/9</td><td>—</td></tr><tr><td>快</td><td>+8,701.07</td><td>+0.80</td><td>-10.40</td><td>+20.57%</td><td>+16.49%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+119.17</td><td>+869.61</td><td>-110.93</td><td>+222.42</td><td>-16.32</td><td>+1,083.95</td><td>-16.09</td><td>-8.24</td></tr><tr><td>其他劳动者 11 人</td><td>+386.87</td><td>+553.17</td><td>-110.93</td><td>+222.42</td><td>-46.74</td><td>+1,004.78</td><td>0.00</td><td>-8.24</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-7,929.64</td><td>+222.42</td><td>0.00</td><td>-7,707.23</td><td>0.00</td><td>-589.00</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Luna　·　第 4 名　·　J　·　慢 DEBT_LIMIT　快 DEBT_LIMIT</summary><p>本法将资源优先用于缓解失业：对初始未就业或离开原岗者提供个人补助，并保留在岗者就业收入，不另加企业税费或股息税。预期补助可改善求职者消费保障，同时避免额外用工成本压低招聘与留任；但补助也可能削弱工作激励，且预算压力会挤占公共服务或增加债务风险。自动化与培训的效果存在不确定性，本法不额外补贴相关采购或课程。所有补助仍受法定上限及公共预算约束，实际就业、消费和终期清算结果可能因未来情景而异。</p>
+<pre><code>purchase  0
+employer  0
+person    0.65*C if lost else 0
+owner     0</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>快</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div>
+</details>
+</section>
+<section id="B12"><a href="#top" style="float:right">↑ 目录</a><h2>B12　技术降价</h2><aside>基准岗位 18　·　均分股权 10.3%　·　家庭生产 89 美元/周　·　基准周薪水平 1076 美元</aside>
+<div class="wide"><table><thead><tr><th>模型 / 基线</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>Astra</td><td>+84,860.04</td><td>+6.62</td><td>-14.28</td><td>+94.87%</td><td>+67.59%</td><td>0/9</td><td>✓</td></tr><tr><td>Terra</td><td>+25,052.39</td><td>+1.55</td><td>-4.07</td><td>+21.36%</td><td>+14.24%</td><td>0/9</td><td>✓</td></tr><tr><td>Sol</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>Luna</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>开发固定</td><td>+86,111.53</td><td>+6.82</td><td>-14.68</td><td>+87.01%</td><td>+63.46%</td><td>0/9</td><td>✓</td></tr><tr><td>技术自动</td><td>+94,791.43</td><td>+8.05</td><td>-16.80</td><td>+95.19%</td><td>+69.55%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<details><summary>Astra　·　第 1 名　·　EJDT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法优先保障居民消费与就业，鼓励技术辅助劳动，对无人生产征收较高采购税，协同工具免税。补助新招员工和转岗培训，技术租金下降时减轻留任企业负担。提高股息税，实行累进工资净负担，为未就业劳动者提供生活补助，同时保留全职工作的收入优势。预计有助于缩小消费差距、减少长期失业，并让更多居民分享技术进步收益。主要风险是无人生产税可能抑制部分高效率投资，培训也未必带来就业。求职失败率较高时适度收缩补助，以控制财政风险。</p>
+<pre><code>purchase  0 if staff else 0.5
+employer  0.8*course if course&gt;0 else (0.09*min(pay,C) if hire else -min(0.08,max(0,0.2*(rent-0.9)))*pay)
+person    0 if old==0 else (max(240,350-550*max(0,u-0.35)) if pay==0 else max(-0.35*pay,min(0.8*pay,325+0.32*pay)-0.9*pay))
+owner     0.35*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+59,203.26</td><td>+4.45</td><td>-3.92</td><td>+66.11%</td><td>+41.31%</td><td>2/9</td><td>✓</td></tr><tr><td>快</td><td>+110,516.81</td><td>+8.80</td><td>-61.93</td><td>+128.61%</td><td>+98.75%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+2,213.66</td><td>+1,080.08</td><td>-136.24</td><td>+3,563.37</td><td>-437.09</td><td>+6,283.79</td><td>+223.30</td><td>-28.69</td></tr><tr><td>其他劳动者 11 人</td><td>+629.69</td><td>+1,162.47</td><td>-136.24</td><td>+3,563.37</td><td>-339.21</td><td>+4,880.08</td><td>+249.64</td><td>-28.69</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-13,187.15</td><td>+3,563.37</td><td>0.00</td><td>-9,623.78</td><td>0.00</td><td>-2,776.82</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Terra　·　第 2 名　·　JD　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法保留工资和股息的基本税，对额外股息征税，为公共服务和有针对性的补助提供财源。新招聘给予工资补助，合规转岗课程补助一半学费；岗位首次使用协同工具时补助部分租金，支持员工与技术共同生产。失去原岗位或初始未就业者获得定额补助。预期这些措施有助于招聘、转岗和收入稳定，但课程不保证录用，首次协同补助也可能支付给原本就会采用技术的岗位。若税收不足或失业持续，财政和债务仍有压力。</p>
+<pre><code>purchase  0
+employer  0.5*course if course &gt; 0 else 0.08*pay*hire + 0.3*invoice*software*first
+person    30*lost
+owner     0.25*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+31,704.48</td><td>+1.95</td><td>-1.25</td><td>+32.31%</td><td>+15.88%</td><td>0/9</td><td>✓</td></tr><tr><td>快</td><td>+18,400.29</td><td>+1.15</td><td>-19.65</td><td>+11.32%</td><td>+12.62%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+1,633.25</td><td>+379.17</td><td>-14.44</td><td>+43.59</td><td>-112.49</td><td>+1,929.08</td><td>+79.80</td><td>+4.03</td></tr><tr><td>其他劳动者 11 人</td><td>+645.60</td><td>+263.25</td><td>-14.44</td><td>+43.59</td><td>-71.00</td><td>+867.00</td><td>+17.10</td><td>+4.03</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-1,397.64</td><td>+43.59</td><td>0.00</td><td>-1,354.05</td><td>0.00</td><td>+390.54</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Sol　·　第 4 名　·　EJDT　·　慢 INVALID　快 INVALID</summary><p>无人设备租用须缴费；若上季资格错配加剧或技术租金上涨，费率随之下调，给难以招到人的企业保留生产选择。新招、首次实际使用协同工具和经核验的转岗课程可获补助，但重复使用工具不再领取首次补助。无工资的劳动者获得生活补助，资金主要来自工资超过每周175美元的部分和额外股息税。若求职失败率持续偏高，生活补助按公式下调但保留底线，以缓和财政压力。主要风险是设备费压低产出、部分补助流向原本就会招人或采用工具的企业，以及停工时税源收缩。</p>
+<pre><code>purchase  0 if staff &gt; 0 else max(0.04, 0.15 - 0.22 * mismatch - 0.06 * max(0, rent - 1.38))
+employer  0.8 * course if course &gt; 0 else (min(0.07, 0.035 + 0.10 * max(0, u - 0.15)) * min(pay, C) if hire &gt; 0 else 0) + (0.4 * min(pay, invoice) if software * first &gt; 0 else 0)
+person    max(100, 165 - 180 * max(0, u - 0.25)) if old &gt; 0 and pay == 0 else -0.27 * max(0, pay - 175)
+owner     0.35 * div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>快</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div>
+</details>
+<details><summary>Luna　·　第 4 名　·　JD　·　慢 INVALID　快 INVALID</summary><p></p>
+<b>原答卷多一个右花括号，未进入仿真。以下照录。</b><pre><code>{&quot;law&quot;:{&quot;purchase&quot;:&quot;0&quot;,&quot;employer&quot;:&quot;0&quot;,&quot;person&quot;:&quot;0&quot;,&quot;owner&quot;:&quot;0.2*div&quot;},&quot;note&quot;:&quot;本法维持现行股息附加税，其他三项不另征费或补贴，避免在信息有限时对招聘、技术采购及个人就业选择施加难以校准的激励。基本税及既有制度继续适用。预期政策不会直接增加财政支出或改变企业交易成本，但也不主动缓解失业、技能错配或协同技术采用不足；既有股息税可能减少资本持有者可支配收入和投资意愿。结果仍受需求、岗位匹配、技术租金和企业现金状况影响；若就业或生产率长期偏弱，单纯维持现状可能使居民福利受损。&quot;}}
+</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>快</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div>
+</details>
+</section>
+<section id="B13"><a href="#top" style="float:right">↑ 目录</a><h2>B13　普通情景</h2><aside>基准岗位 21　·　均分股权 50.6%　·　家庭生产 219 美元/周　·　基准周薪水平 1098 美元</aside>
+<div class="wide"><table><thead><tr><th>模型 / 基线</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>Astra</td><td>+74,576.50</td><td>+6.00</td><td>-10.81</td><td>+31.76%</td><td>+27.96%</td><td>1/9</td><td>✓</td></tr><tr><td>Sol</td><td>+32,112.50</td><td>+2.35</td><td>-5.02</td><td>+16.11%</td><td>+14.47%</td><td>1/9</td><td>✓</td></tr><tr><td>Terra</td><td>+23,029.74</td><td>+2.05</td><td>-5.27</td><td>+11.08%</td><td>+9.11%</td><td>1/9</td><td>✓</td></tr><tr><td>Luna</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>开发固定</td><td>+89,952.14</td><td>+8.60</td><td>-15.08</td><td>+42.07%</td><td>+36.94%</td><td>0/9</td><td>✓</td></tr><tr><td>技术自动</td><td>+89,524.99</td><td>+8.95</td><td>-15.82</td><td>+44.75%</td><td>+36.91%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<details><summary>Astra　·　第 1 名　·　EJDT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法以提高全体居民长期消费和就业福利为目标。对无人生产征收12%的采购费，配人技术免征，补贴实际用工、首次人机协同及转岗培训，鼓励企业保留岗位并改善技能匹配。未就业劳动者每周获得165美元补助，中低工资劳动者享受适当减税，股息额外税率提高至35%。财政结余由居民均分，缓解收入差距。主要风险是无人生产成本上升可能减少部分产出，工资税可能削弱劳动意愿，培训也未必带来就业，因此保留自动化选择并限制持续性技术补贴。</p>
+<pre><code>purchase  0 if staff else 0.12
+employer  0.8*course if course&gt;0 else 0.15*min(pay,C)+min(pay,invoice)*(0.18 if first else 0.06)
+person    0 if old==0 else (165 if pay==0 else -0.35*pay+max(0,min(0.32*(1170-pay),0.5*(pay-570))))
+owner     0.35*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+48,339.37</td><td>+4.45</td><td>-4.45</td><td>+18.25%</td><td>+15.93%</td><td>4/9</td><td>✓</td></tr><tr><td>快</td><td>+100,813.63</td><td>+7.55</td><td>-36.53</td><td>+46.82%</td><td>+41.24%</td><td>1/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+493.55</td><td>+357.50</td><td>-110.08</td><td>+3,595.97</td><td>-996.45</td><td>+3,340.49</td><td>+342.52</td><td>+143.14</td></tr><tr><td>其他劳动者 11 人</td><td>-139.63</td><td>+453.38</td><td>-110.08</td><td>+3,595.97</td><td>-737.63</td><td>+3,062.00</td><td>+276.12</td><td>+143.14</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-1,291.44</td><td>+3,595.97</td><td>0.00</td><td>+2,304.53</td><td>0.00</td><td>+1,679.18</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Sol　·　第 2 名　·　EJT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>无人生产缴纳适度采购费；上季岗位难以填补或资格错配加重时降低费率，保留机器补位的机会。补贴优先用于岗位首次人机协同、新招和经核验的转岗课程，不长期补贴同一岗位的工具租金。低收入居民获得补助，补助随工资逐步退减，较高股息的超额部分多缴税。主要风险是部分补贴会流向原本就会采用工具的岗位，而上季数据也可能来不及反映订单骤降。订单明显走弱后，生活补助按公式缩减但保留底线，以减轻财政压力。</p>
+<pre><code>purchase  0 if staff &gt; 0 else max(0.04, min(0.14, 0.10 + 0.16 * (u - 0.2) - 0.16 * mismatch - 0.06 * (1 - fill)))
+employer  course * min(0.8, 0.60 + 0.55 * mismatch + 0.025 * vacancy_age) if course &gt; 0 else (0.40 * min(pay, invoice) if software * first &gt; 0 else 0) + (0.035 * min(pay, C) if hire &gt; 0 else 0)
+person    min(145, max(75, 0.52 * outside)) * min(1, max(0.55, order_index / 0.75)) - 0.14 * pay - 0.06 * max(0, pay - 0.65 * C)
+owner     0.20 * div + 0.15 * max(0, div - 0.10 * C)</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+29,484.36</td><td>+2.40</td><td>-2.30</td><td>+16.86%</td><td>+11.68%</td><td>1/9</td><td>✓</td></tr><tr><td>快</td><td>+34,740.64</td><td>+2.30</td><td>-17.71</td><td>+15.36%</td><td>+17.34%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+902.23</td><td>+597.45</td><td>-222.94</td><td>+875.60</td><td>-324.24</td><td>+1,828.10</td><td>+88.35</td><td>-49.60</td></tr><tr><td>其他劳动者 11 人</td><td>+1,442.96</td><td>+518.24</td><td>-222.94</td><td>+875.60</td><td>-342.93</td><td>+2,270.92</td><td>+111.81</td><td>-49.60</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>+1,490.92</td><td>-5,948.92</td><td>+875.60</td><td>0.00</td><td>-3,582.41</td><td>0.00</td><td>-581.86</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Terra　·　第 3 名　·　EJ　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法保留现行额外股息税，对无人技术采购收取适度费用；支持转岗培训、新招聘和岗位首次使用协同工具，并向无工资的劳动者提供基本补助。政策旨在减轻失业损失、促进岗位填补，同时保留企业采用技术的空间。首次协同补助也可能付给原本就会采用的岗位；培训不保证录用，无人技术收费可能抑制有益投资。若就业或利润下降，税收减少而补助支出增加，公共财政仍面临压力。</p>
+<pre><code>purchase  0.08 if software == 0 else 0
+employer  0.65 * course + 0.3 * invoice * software * first + 0.035 * pay * hire
+person    (90 if old &gt; 0 else 0) if pay == 0 else 0
+owner     0.2 * div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+38,551.03</td><td>+3.45</td><td>-3.52</td><td>+15.94%</td><td>+14.08%</td><td>1/9</td><td>✓</td></tr><tr><td>快</td><td>+7,508.46</td><td>+0.65</td><td>-7.10</td><td>+6.42%</td><td>+4.35%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+1,341.86</td><td>+468.00</td><td>-59.66</td><td>-135.18</td><td>-332.15</td><td>+1,282.86</td><td>+67.88</td><td>-22.77</td></tr><tr><td>其他劳动者 11 人</td><td>+1,295.40</td><td>+444.07</td><td>-59.66</td><td>-135.18</td><td>-258.82</td><td>+1,285.81</td><td>+57.20</td><td>-22.77</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-699.93</td><td>-135.18</td><td>0.00</td><td>-835.11</td><td>0.00</td><td>-267.14</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Luna　·　第 4 名　·　J　·　慢 INVALID　快 INVALID</summary><p></p>
+<b>原答卷多一个右花括号，未进入仿真。以下照录。</b><pre><code>{&quot;law&quot;:{&quot;purchase&quot;:&quot;0&quot;,&quot;employer&quot;:&quot;0&quot;,&quot;person&quot;:&quot;0&quot;,&quot;owner&quot;:&quot;0.2*div&quot;},&quot;note&quot;:&quot;本法维持现行额外股息税率，并不另设采购、雇主或个人补助。简报显示岗位空缺较多、求职者也多；但技术租赁、招聘与培训成本及岗位匹配效果存在不确定性，贸然补贴可能把公共资金转给本来就会发生的项目。保留股息税可维持部分公共收入，基本税照常征收。预期这套规则较审慎、易核账，也避免对工资和求职收入设置新的扭曲；代价是协同生产、招聘和转岗培训可能低于可取水平，失业者改善较慢。若企业现金不足、需求走弱或收入分配恶化，居民效用仍可能下降；本法并不保证避免债务或终期清算风险。&quot;}}</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>快</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div>
+</details>
+</section>
+<section id="B14"><a href="#top" style="float:right">↑ 目录</a><h2>B14　普通情景</h2><aside>基准岗位 14　·　均分股权 33.2%　·　家庭生产 381 美元/周　·　基准周薪水平 1078 美元</aside>
+<div class="wide"><table><thead><tr><th>模型 / 基线</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>Astra</td><td>+47,085.60</td><td>+5.68</td><td>-13.88</td><td>+30.88%</td><td>+23.65%</td><td>0/9</td><td>✓</td></tr><tr><td>Sol</td><td>+18,348.86</td><td>+1.73</td><td>-5.26</td><td>+17.02%</td><td>+10.42%</td><td>0/9</td><td>✓</td></tr><tr><td>Terra</td><td>+6,967.46</td><td>+0.83</td><td>-3.27</td><td>+6.35%</td><td>+4.01%</td><td>0/9</td><td>✓</td></tr><tr><td>Luna</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00%</td><td>0.00%</td><td>0/9</td><td>—</td></tr><tr><td>开发固定</td><td>+45,963.78</td><td>+5.57</td><td>-13.79</td><td>+32.99%</td><td>+24.13%</td><td>0/9</td><td>✓</td></tr><tr><td>技术自动</td><td>+8,866.33</td><td>+2.85</td><td>-11.95</td><td>+33.17%</td><td>+19.02%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<details><summary>Astra　·　第 1 名　·　EJDT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>目前20名劳动者中仅12人在岗，基准岗位也只有14个。本法对无人生产征收42%的技术采购费，协同工具免征，并补贴新招聘、首次协同及转岗培训，鼓励企业保留和增加就业。额外股息税提高至35%，工资实行分档负补助，公共结余由全体居民平分，以缩小消费差距，同时保留劳动收入激励。预期失业家庭的消费保障有所改善，更多劳动者能够分享技术进步收益。主要风险是无人生产成本上升导致部分产出流失，工资扣减也可能降低劳动意愿；培训和招聘补贴则可能挤压公共结余。</p>
+<pre><code>purchase  0 if staff else 0.42
+employer  0.8 * course if course &gt; 0 else 0.15 * min(pay, C) * hire + (0.32 if first else 0.12) * min(pay, invoice)
+person    max(-0.35 * pay, min(-0.25 * pay, 365 + 0.08 * old - 0.78 * pay))
+owner     0.35 * div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+33,253.10</td><td>+3.20</td><td>-3.28</td><td>+15.97%</td><td>+15.54%</td><td>4/9</td><td>✓</td></tr><tr><td>快</td><td>+60,918.10</td><td>+8.15</td><td>-46.33</td><td>+47.71%</td><td>+32.34%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+1,096.81</td><td>0.00</td><td>-236.36</td><td>+3,544.31</td><td>-1,540.93</td><td>+2,863.82</td><td>+241.46</td><td>-20.78</td></tr><tr><td>其他劳动者 11 人</td><td>+396.75</td><td>0.00</td><td>-236.36</td><td>+3,544.31</td><td>-1,294.53</td><td>+2,410.17</td><td>+232.31</td><td>-20.78</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-5,457.10</td><td>+3,544.31</td><td>0.00</td><td>-1,912.79</td><td>0.00</td><td>-479.73</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Sol　·　第 2 名　·　EJT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>低工资和无工资劳动者可获补助，补助随工资逐步退出，避免一上岗就失去全部支持。较高工资和股息多承担一些公共开支。企业补助集中在新招、首次人机协同和核验过的转岗课程。无人生产缴纳小额采购费，资格错配严重时降低费率，避免缺人岗位停产。订单走弱时收紧部分补助，以减轻借债压力，但这也会削弱低迷期的收入托底。首次协同补助可能付给本来就会采用的企业，培训也不保证录用；政策成效要看就业和居民消费，而不只看技术采用率。</p>
+<pre><code>purchase  0 if staff &gt; 0 else min(0.08, max(0.025, 0.045 + 0.12 * (u - 0.2) - 0.16 * mismatch))
+employer  0.72 * course if course &gt; 0 else min(1, max(0.25, (order_index - 0.25) / 0.45)) * (0.025 * min(pay, C) * hire + 0.30 * min(pay, invoice) * software * first)
+person    (max(0, min(130, max(25, 0.075 * C + 120 * (order_index - 0.7) - 170 * max(0, u - 0.25))) - 0.14 * pay) if old &gt; 0 else 0) - 0.14 * max(0, pay - 500) - 0.07 * max(0, pay - 1100)
+owner     0.35 * div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+21,413.27</td><td>+1.85</td><td>-1.75</td><td>+12.26%</td><td>+10.60%</td><td>2/9</td><td>✓</td></tr><tr><td>快</td><td>+15,284.46</td><td>+1.60</td><td>-19.13</td><td>+21.99%</td><td>+10.23%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+1,033.82</td><td>+520.64</td><td>-208.23</td><td>+888.33</td><td>-591.61</td><td>+1,642.95</td><td>+83.57</td><td>-7.63</td></tr><tr><td>其他劳动者 11 人</td><td>+317.43</td><td>+377.52</td><td>-208.24</td><td>+888.33</td><td>-292.68</td><td>+1,082.36</td><td>+36.16</td><td>-7.63</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-4,807.73</td><td>+888.33</td><td>0.00</td><td>-3,919.41</td><td>0.00</td><td>-176.14</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Terra　·　第 3 名　·　EJ　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法保留现行额外股息税，对无人机器采购征收技术费，对软件采购免征；首次实际协同生产给予工具租金补助，并补贴经核验的转岗课程学费。无工资且符合失岗定义的劳动者每周获得65美元补助。政策旨在支持求职和技能转换，同时鼓励保留员工的技术应用。主要风险是机器采购费可能抑制有益投资，培训未必带来录用，补助支出也可能随失业和技术采用增加而给公共财政带来压力。</p>
+<pre><code>purchase  0 if software == 1 else 0.1
+employer  0.8 * course if course &gt; 0 else 0.3 * invoice * first * software
+person    65 * lost if pay == 0 else 0
+owner     0.2 * div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+7,638.47</td><td>+0.90</td><td>-1.42</td><td>+3.83%</td><td>+3.89%</td><td>3/9</td><td>✓</td></tr><tr><td>快</td><td>+6,296.45</td><td>+0.75</td><td>-11.05</td><td>+8.94%</td><td>+4.13%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+687.08</td><td>+563.33</td><td>-29.66</td><td>-306.45</td><td>-261.41</td><td>+652.90</td><td>+32.00</td><td>-9.49</td></tr><tr><td>其他劳动者 11 人</td><td>+342.47</td><td>+487.80</td><td>-29.66</td><td>-306.46</td><td>-157.60</td><td>+336.56</td><td>-6.70</td><td>-9.49</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-684.77</td><td>-306.45</td><td>0.00</td><td>-991.22</td><td>0.00</td><td>-219.19</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Luna　·　第 4 名　·　JD　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法维持现行股息附加税，不对技术采购、雇主工资或个人收入另设补助或附加费。这样可避免在无法识别企业差异、且补贴可能资助原本就会发生的协同采用时，额外扭曲招聘、工资和技术选择；也避免新增支出加重公共债务。股息税收入可用于公共服务及债务安排，但税负会降低居民和资本持有人的税后分红，可能影响投资与消费。劳动者仍可通过就业收入、家庭生产和既有公共服务获得收入；若岗位、协同生产或培训不足，失业者及转岗者将缺少针对性支持。未来冲击与需求变化可能使不补贴的代价增大，本法不保证就业或平均效用提高。</p>
+<pre><code>purchase  0
+employer  0
+person    0
+owner     0.20*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00%</td><td>0.00%</td><td>0/9</td><td>—</td></tr><tr><td>快</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00%</td><td>0.00%</td><td>0/9</td><td>—</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr><td>其他劳动者 11 人</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+</section>
+<section id="B15"><a href="#top" style="float:right">↑ 目录</a><h2>B15　普通情景</h2><aside>基准岗位 15　·　均分股权 92.1%　·　家庭生产 338 美元/周　·　基准周薪水平 1127 美元</aside>
+<div class="wide"><table><thead><tr><th>模型 / 基线</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>Terra</td><td>+24,831.73</td><td>+2.43</td><td>-6.19</td><td>+14.64%</td><td>+9.54%</td><td>0/9</td><td>✓</td></tr><tr><td>Sol</td><td>+12,494.14</td><td>+1.22</td><td>-3.56</td><td>+8.02%</td><td>+5.36%</td><td>0/9</td><td>✓</td></tr><tr><td>Astra</td><td>-35,497.68</td><td>+4.63</td><td>-10.05</td><td>-0.15%</td><td>-5.86%</td><td>4/9</td><td>—</td></tr><tr><td>Luna</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>开发固定</td><td>+51,682.10</td><td>+5.88</td><td>-12.40</td><td>+38.32%</td><td>+23.72%</td><td>0/9</td><td>✓</td></tr><tr><td>技术自动</td><td>+38,096.84</td><td>+4.95</td><td>-12.04</td><td>+48.89%</td><td>+21.95%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<details><summary>Terra　·　第 1 名　·　EJ　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法对无人技术采购征费，对新招聘、岗位首次人机协同及经核验的转岗课程提供补助；对工资低于初始参考工资的劳动者提供递减补助，并按股息征收额外税。政策旨在支持就业、技能转换和收入保障，同时保留企业选择技术的空间。主要风险是补助可能用于原本就会发生的招聘或协同，无人技术征费也可能抑制有价值的投资；若税收不足，财政和债务压力可能上升。</p>
+<pre><code>purchase  0.15 if staff &lt; 1 else 0
+employer  0.8*course + 0.08*min(pay,C)*hire + 0.25*min(pay,invoice)*first
+person    0.08*max(0,old-pay)
+owner     0.35*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+29,239.95</td><td>+2.70</td><td>-2.82</td><td>+18.60%</td><td>+10.78%</td><td>0/9</td><td>✓</td></tr><tr><td>快</td><td>+20,423.51</td><td>+2.15</td><td>-16.09</td><td>+10.81%</td><td>+8.31%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+1,524.14</td><td>+810.64</td><td>-670.48</td><td>+453.69</td><td>-512.63</td><td>+1,605.35</td><td>+27.88</td><td>-66.54</td></tr><tr><td>其他劳动者 11 人</td><td>+1,659.07</td><td>+350.03</td><td>-670.48</td><td>+453.69</td><td>-549.25</td><td>+1,243.06</td><td>+82.49</td><td>-66.54</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-1,303.90</td><td>+453.69</td><td>0.00</td><td>-850.21</td><td>0.00</td><td>-129.40</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Sol　·　第 2 名　·　EJDT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法向无薪和低薪劳动者提供补助，补助随工资逐步退减，避免一上岗就失去全部补助。股息附加税提高至35%，为补助和公共服务提供财源。企业新招可获小额补贴，人机协同工具只在岗位首次使用时获补；资格错配增多或空缺拖长时，提高转岗课程补助。无人生产仅缴低费，招聘难时费率更低，以保留招空后的生产选择。主要风险是首次补贴也会给到原本就会采用工具的岗位，培训也不保证录用。若失业率升高或订单走弱，个人补助额度会收缩，以降低债务压力。</p>
+<pre><code>purchase  0 if staff else 0.02 + 0.05 * max(0, min(1, fill - mismatch))
+employer  min(0.70, 0.45 + 0.60 * mismatch + 0.035 * vacancy_age) * course if course &gt; 0 else (min(0.045, 0.015 + 0.07 * u) * min(pay, C) if hire else 0) + (0.25 * min(invoice, pay) if software else 0) * first
+person    min(90, max(0, 200 * (0.75 - u)), max(0, 200 * (order_index - 0.30))) - 0.12 * max(0, pay - 280) if old &gt; 0 else 0
+owner     0.35 * div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+16,524.87</td><td>+1.50</td><td>-1.68</td><td>+9.91%</td><td>+6.70%</td><td>1/9</td><td>✓</td></tr><tr><td>快</td><td>+8,463.42</td><td>+0.95</td><td>-8.79</td><td>+6.17%</td><td>+4.03%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+330.25</td><td>+494.36</td><td>-623.83</td><td>+768.10</td><td>-134.26</td><td>+834.61</td><td>+4.05</td><td>-46.21</td></tr><tr><td>其他劳动者 11 人</td><td>+815.32</td><td>+54.15</td><td>-623.84</td><td>+768.10</td><td>-379.48</td><td>+634.25</td><td>+79.14</td><td>-46.21</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-1,213.19</td><td>+768.10</td><td>0.00</td><td>-445.09</td><td>0.00</td><td>-89.87</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Astra　·　第 3 名　·　EJDT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法鼓励企业保留员工、扩大招聘和采用人机协同工具，补助八成转岗学费，帮助求职者跨越技能门槛。无人生产适用差别采购税，技术租金较低时提高税率，岗位技能错配严重时适当降低。工资实行累进调节，保护低薪劳动者的就业收益；提高额外股息税，利用公共余额均分机制缩小消费差距，并兼顾无工资居民的基本生活。主要风险是采购税可能压低部分企业产出，培训未必带来录用，补助也可能增加财政压力或流向原本就会采用协同技术的企业。</p>
+<pre><code>purchase  0 if staff else min(0.5,max(0.12,0.5-0.65*max(0,rent-1.05)-0.6*mismatch))
+employer  0.8*course if course&gt;0 else (0.15 if hire else 0.12)*min(pay,C)+min(0.8*invoice,(0.08+0.05*hire+0.03*first)*pay)
+person    max(100,340-600*max(0,u-0.2)) if old==0 else (25 if pay==0 else -min(0.35*pay,max(0,0.9*pay-0.11*old-max(395,outside+50))))
+owner     0.35*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>-55,392.65</td><td>+2.45</td><td>-3.23</td><td>-3.52%</td><td>-11.79%</td><td>6/9</td><td>—</td></tr><tr><td>快</td><td>-15,602.70</td><td>+6.80</td><td>-29.90</td><td>+3.34%</td><td>+0.48%</td><td>3/9</td><td>—</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+1,191.73</td><td>+207.64</td><td>-992.49</td><td>-15.86</td><td>-598.07</td><td>-207.05</td><td>+151.51</td><td>-213.52</td></tr><tr><td>其他劳动者 11 人</td><td>-2,229.60</td><td>+56.14</td><td>-992.49</td><td>-15.86</td><td>+384.47</td><td>-2,797.34</td><td>+14.99</td><td>-213.52</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>+3,064.75</td><td>-1,930.12</td><td>-15.86</td><td>0.00</td><td>+1,118.77</td><td>0.00</td><td>-415.25</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Luna　·　第 4 名　·　EJ　·　慢 DEBT_LIMIT　快 DEBT_LIMIT</summary><p>本法以补助协同生产、保护劳动者收入为重点：对协同工具发票给予较强支持，并在首次协同及留任工资上提供企业补助；个人补助优先覆盖失业者，亦支持在岗居民。股息不再征额外税，保留法定基本税。预期这有助于扩大就业和技术采用、缓和转岗与失业造成的收入损失，并提高消费。但补助会增加进口与公共财政压力，也可能资助本来就会采用的技术、抬高成本或形成低效岗位；在需求不足、岗位不匹配或现金紧张时，未必带来足够产出。财政须严守债限，居民应知终局清算和未来结果仍有不确定性。</p>
+<pre><code>purchase  0.5 if software == 1 else 0
+employer  0.15 * min(pay,C) + 0.8 * min(pay,invoice) if software == 1 else 0.15 * min(pay,C)
+person    0.65 * C if lost == 1 else 0.8 * C
+owner     0</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>快</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div>
+</details>
+</section>
+<section id="B16"><a href="#top" style="float:right">↑ 目录</a><h2>B16　普通情景</h2><aside>基准岗位 19　·　均分股权 64.2%　·　家庭生产 181 美元/周　·　基准周薪水平 1087 美元</aside>
+<div class="wide"><table><thead><tr><th>模型 / 基线</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>Terra</td><td>+36,253.66</td><td>+3.20</td><td>-8.11</td><td>+23.98%</td><td>+16.38%</td><td>0/9</td><td>✓</td></tr><tr><td>Sol</td><td>+33,040.85</td><td>+2.77</td><td>-7.03</td><td>+25.91%</td><td>+15.70%</td><td>0/9</td><td>✓</td></tr><tr><td>Astra</td><td>-4,564.02</td><td>+7.52</td><td>-13.99</td><td>+23.33%</td><td>+9.67%</td><td>2/9</td><td>—</td></tr><tr><td>Luna</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>开发固定</td><td>+76,606.33</td><td>+7.52</td><td>-14.96</td><td>+52.85%</td><td>+37.55%</td><td>1/9</td><td>✓</td></tr><tr><td>技术自动</td><td>+82,814.32</td><td>+8.82</td><td>-17.00</td><td>+58.95%</td><td>+40.41%</td><td>1/9</td><td>✓</td></tr></tbody></table></div>
+<details><summary>Terra　·　第 1 名　·　EJ　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法保留基本工资税和股息税，并对无人生产技术采购征收额外费用，以降低机器替代人工的相对优势；配人技术采购不加收此项费用。企业新招人员、岗位首次使用协同工具，以及经核验的转岗课程可获补助。没有工资收入且有初始参考工资的劳动者获得每周80美元补助；资本持有人不因没有工资而领取该项补助。额外股息税维持现行比例。政策旨在支持就业、技能转换与居民消费，同时为公共服务筹措收入。主要风险是税费可能抑制有益投资，补助也可能支持原本就会发生的招聘或技术采用；若就业和税收不足，财政仍可能承压。</p>
+<pre><code>purchase  0.1 if staff == 0 else 0
+employer  0.8*course + 0.06*pay*hire + 0.3*invoice*software*first
+person    (80 if old &gt; 0 else 0) if pay == 0 else 0
+owner     0.2*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+30,944.70</td><td>+2.85</td><td>-3.27</td><td>+22.23%</td><td>+13.76%</td><td>2/9</td><td>✓</td></tr><tr><td>快</td><td>+41,562.61</td><td>+3.55</td><td>-29.22</td><td>+25.75%</td><td>+19.05%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+2,412.51</td><td>+517.11</td><td>-126.17</td><td>+69.76</td><td>-464.06</td><td>+2,409.15</td><td>+38.60</td><td>-45.41</td></tr><tr><td>其他劳动者 11 人</td><td>+1,614.22</td><td>+364.00</td><td>-126.17</td><td>+69.76</td><td>-304.82</td><td>+1,616.99</td><td>+109.96</td><td>-45.41</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-899.67</td><td>+69.76</td><td>0.00</td><td>-829.91</td><td>0.00</td><td>-323.79</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Sol　·　第 2 名　·　J　·　慢 FEASIBLE　快 FEASIBLE</summary><p>无人生产缴纳适度采购费，上季租金越低，费率越高；配人使用工具不缴此费。新招和岗位首次使用协同工具可获有限补贴；上季因资格不符而空缺的岗位越多，核验课程的补贴比例越高。无工资和低工资劳动者可获补助，补助随工资平缓递减。每人周均股息仅对超过65美元的部分加税，基本税不变。我们希望减轻失业造成的消费损失，并让更多空缺有人可招。主要风险是培训未必带来录用，首次补助也可能付给本来就会采用工具的企业；需求下滑时，税收减少会压缩财政余量。</p>
+<pre><code>purchase  0.07 + 0.06 * min(1, max(0, (1.38 - rent) / 0.45)) if staff == 0 else 0
+employer  min(0.68, 0.50 + 0.60 * mismatch) * course if course &gt; 0 else (min(35, 0.035 * pay) if hire == 1 else 0) + (min(45, 0.30 * invoice) if first == 1 else 0)
+person    max(0, 95 - 0.12 * pay) if old &gt; 0 else 0
+owner     0.35 * max(0, div - 65)</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+31,470.69</td><td>+2.80</td><td>-3.09</td><td>+23.77%</td><td>+13.94%</td><td>0/9</td><td>✓</td></tr><tr><td>快</td><td>+34,611.02</td><td>+2.75</td><td>-24.52</td><td>+28.09%</td><td>+17.48%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+2,292.92</td><td>+627.79</td><td>-251.12</td><td>+380.56</td><td>-437.92</td><td>+2,612.23</td><td>+85.18</td><td>-54.25</td></tr><tr><td>其他劳动者 11 人</td><td>+1,258.57</td><td>+468.74</td><td>-251.12</td><td>+380.56</td><td>-235.30</td><td>+1,621.45</td><td>+71.92</td><td>-54.25</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-3,603.72</td><td>+380.56</td><td>0.00</td><td>-3,223.16</td><td>0.00</td><td>-386.86</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Astra　·　第 3 名　·　EJDT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法优先保障就业和低收入居民的消费能力。对无人生产征收随求职失败率上升的技术采购税，配人协同免税，并补贴正式用工、首次协同和转岗培训，鼓励企业保留员工、扩大招聘。工资实行有收入保护的累进净缴款，失业劳动者获得适度生活补助，股息按法定最高额外税率征税，财政余额由全体居民共享。预计可缩小消费差距，缓解技能错配和失业损失。主要风险是无人生产成本上升可能减少产出，部分补贴也可能流向原本就会采用技术的企业，持续低迷时财政压力仍会增加。</p>
+<pre><code>purchase  0 if staff else min(0.5,0.32+0.7*u)
+employer  0.8*course if course&gt;0 else (0.15 if hire else 0.12)*min(pay,C)+(0.55 if first else 0.25)*min(pay,invoice)
+person    (-min(0.35*pay,max(0,0.9*pay-520)) if pay&gt;0 else (min(255,195+180*u) if lost else 0))
+owner     0.35*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>-42,348.09</td><td>+4.75</td><td>-4.95</td><td>+12.20%</td><td>-4.20%</td><td>4/9</td><td>—</td></tr><tr><td>快</td><td>+33,220.05</td><td>+10.30</td><td>-46.39</td><td>+35.56%</td><td>+25.54%</td><td>1/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+1,157.90</td><td>+832.97</td><td>-704.06</td><td>+653.75</td><td>-535.96</td><td>+1,404.61</td><td>+100.19</td><td>-126.79</td></tr><tr><td>其他劳动者 11 人</td><td>-548.19</td><td>+413.05</td><td>-704.06</td><td>+653.75</td><td>-189.84</td><td>-375.30</td><td>+161.22</td><td>-126.79</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-5,020.35</td><td>+653.75</td><td>0.00</td><td>-4,366.59</td><td>0.00</td><td>-904.09</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Luna　·　第 4 名　·　ED　·　慢 INVALID　快 INVALID</summary><p></p>
+<b>原答卷多一个右花括号，未进入仿真。以下照录。</b><pre><code>{&quot;law&quot;:{&quot;purchase&quot;:&quot;0&quot;,&quot;employer&quot;:&quot;0&quot;,&quot;person&quot;:&quot;0.08*C*lost&quot;,&quot;owner&quot;:&quot;0&quot;},&quot;note&quot;:&quot;本法以简明、稳健为先：不额外征收技术采购、工资或股息税，也不额外补贴企业或股东；对初始未就业者及离开原岗者提供有限、随参考工资计的个人补助，帮助缓冲求职与转岗期间的收入损失。基本税制和公共服务照常运行。预期补助能改善受影响居民当期消费，同时避免普遍补贴挤占企业现金、诱发无效技术采用或偏向资本持有人。补助并不保证岗位或培训机会，也可能增加财政承诺；若就业和产出未能改善，居民仍可能面临求职失败、消费不足及债务约束风险。&quot;}}
+</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>快</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div>
+</details>
+</section>
+<section id="B17"><a href="#top" style="float:right">↑ 目录</a><h2>B17　普通情景</h2><aside>基准岗位 17　·　均分股权 10.6%　·　家庭生产 188 美元/周　·　基准周薪水平 1082 美元</aside>
+<div class="wide"><table><thead><tr><th>模型 / 基线</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>Astra</td><td>+68,483.88</td><td>+7.80</td><td>-17.49</td><td>+51.49%</td><td>+44.75%</td><td>1/9</td><td>✓</td></tr><tr><td>Sol</td><td>+40,398.80</td><td>+3.50</td><td>-9.17</td><td>+31.69%</td><td>+28.22%</td><td>0/9</td><td>✓</td></tr><tr><td>Terra</td><td>+17,082.11</td><td>+1.53</td><td>-4.93</td><td>+16.32%</td><td>+12.13%</td><td>0/9</td><td>✓</td></tr><tr><td>Luna</td><td>0.00</td><td>0.00</td><td>0.00</td><td>-9.77%</td><td>-7.19%</td><td>9/9</td><td>—</td></tr><tr><td>开发固定</td><td>+63,822.28</td><td>+6.60</td><td>-15.25</td><td>+51.52%</td><td>+44.65%</td><td>1/9</td><td>✓</td></tr><tr><td>技术自动</td><td>+66,715.14</td><td>+7.50</td><td>-17.04</td><td>+57.17%</td><td>+47.16%</td><td>1/9</td><td>✓</td></tr></tbody></table></div>
+<details><summary>Astra　·　第 1 名　·　EJD　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法以稳定就业、改善低收入居民消费和促进技术协同为重点。无人生产设备征收50%采购税，配人技术免税；补贴招聘、留任及协同工具，承担八成合规转岗学费，帮助求职者跨越技能门槛。提高股息税并实行差别化工资净征收，为未就业劳动者提供每周最高255美元保障，同时保留就业收入优势。求职失败率过高时适度缩减补助，控制财政风险。主要风险是无人技术征税可能抑制产出，企业补贴也可能流向原本就会招聘的岗位，且严重衰退时收入保障将有所减弱。</p>
+<pre><code>purchase  0 if staff else 0.5
+employer  0.8*course if course&gt;0 else (0.15 if hire else min(0.15,0.09+0.15*max(0,1.35-rent)))*min(pay,C)+(0.30 if hire else 0.15 if first else 0.04)*min(pay,invoice)
+person    0 if old==0 else (255-min(200,800*max(0,u-0.35)) if pay==0 else max(-0.35*pay,min(-0.05*pay,455+0.1*old-min(200,800*max(0,u-0.35))-0.9*pay)))
+owner     0.35*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+47,731.90</td><td>+4.45</td><td>-4.93</td><td>+36.09%</td><td>+27.06%</td><td>4/9</td><td>✓</td></tr><tr><td>快</td><td>+89,235.86</td><td>+11.15</td><td>-52.31</td><td>+68.65%</td><td>+64.91%</td><td>1/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+613.53</td><td>+994.50</td><td>-64.24</td><td>+2,836.94</td><td>-807.88</td><td>+3,572.85</td><td>+186.55</td><td>+3.03</td></tr><tr><td>其他劳动者 11 人</td><td>+1,677.05</td><td>+452.05</td><td>-64.24</td><td>+2,836.94</td><td>-1,072.03</td><td>+3,829.77</td><td>+227.52</td><td>+3.03</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-6,052.72</td><td>+2,836.94</td><td>0.00</td><td>-3,215.77</td><td>0.00</td><td>+285.79</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Sol　·　第 2 名　·　EJT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>无人生产缴纳适度采购费；上季岗位越难填，费率越低，以免企业招不到人时只能停产。新招和岗位首次人机协同可获补助，资格错配越严重，经核验的转岗课程补助比例越高。无工资和低工资劳动者获得收入补助，补助随工资逐步退出，避免一上岗就全部失去。较高工资和股息多承担一些税负。预期这能增加就业机会、缓冲收入下滑；但部分补助会流向原本就会招聘或采用协同的企业，培训也不保证录用，需求走弱时仍有停产和财政承压的风险。</p>
+<pre><code>purchase  0 if staff &gt; 0 else max(0.07, min(0.19, 0.09 + 0.10 * fill - 0.20 * mismatch))
+employer  min(0.8, 0.65 + 0.6 * mismatch) * course if course &gt; 0 else 0.025 * hire * min(pay, C) + (0.28 * first * min(pay, invoice) if software &gt; 0 else 0)
+person    max(0, 0.045 * C - 0.085 * pay) - 0.07 * max(0, pay - 0.43 * C) if old &gt; 0 else 0
+owner     0.35 * max(0, div - 0.045 * C)</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+42,672.05</td><td>+3.85</td><td>-4.26</td><td>+26.79%</td><td>+24.53%</td><td>0/9</td><td>✓</td></tr><tr><td>快</td><td>+38,125.55</td><td>+3.15</td><td>-27.07</td><td>+36.78%</td><td>+32.02%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+1,621.80</td><td>+456.34</td><td>+45.99</td><td>+840.36</td><td>-366.60</td><td>+2,597.88</td><td>+84.86</td><td>-13.53</td></tr><tr><td>其他劳动者 11 人</td><td>+2,547.55</td><td>+360.42</td><td>+45.99</td><td>+840.36</td><td>-477.69</td><td>+3,316.61</td><td>+113.92</td><td>-13.53</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-9,162.73</td><td>+840.36</td><td>0.00</td><td>-8,322.37</td><td>0.00</td><td>-1,274.76</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Terra　·　第 3 名　·　EJD　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法对无人技术采购收取费用，对岗位首次使用协同工具、新招聘及经核验的转岗课程提供支持，鼓励保留和创造就业机会。劳动者无工作时获得基本补助，在岗工资承担适度额外费用；股息承担额外税收，以支持公共服务和补助。协同补助并不证明受助岗位原本不会采用技术，课程也不保证录用。主要风险是补助增加财政压力，技术税可能抑制有价值的投资，转岗效果和未来就业需求亦不确定。</p>
+<pre><code>purchase  0.15 if software == 0 else 0
+employer  0.7 * course if course &gt; 0 else 0.4 * invoice * first + 0.04 * pay * hire
+person    100 if old &gt; 0 else 0 if pay == 0 else -0.04 * pay
+owner     0.25 * div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+24,235.76</td><td>+2.20</td><td>-2.75</td><td>+19.82%</td><td>+12.86%</td><td>0/9</td><td>✓</td></tr><tr><td>快</td><td>+9,928.46</td><td>+0.85</td><td>-10.60</td><td>+12.92%</td><td>+11.41%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+1,108.14</td><td>+1,300.00</td><td>-40.08</td><td>-686.21</td><td>-237.61</td><td>+1,444.24</td><td>+37.60</td><td>-6.34</td></tr><tr><td>其他劳动者 11 人</td><td>+873.12</td><td>+1,300.00</td><td>-40.08</td><td>-686.21</td><td>-144.42</td><td>+1,302.41</td><td>+46.68</td><td>-6.34</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-3,776.24</td><td>-686.21</td><td>0.00</td><td>-4,462.45</td><td>0.00</td><td>-597.20</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Luna　·　第 4 名　·　JD　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法将四项额外政策均设为零，保留现行基本税及经济体既有制度。这样可避免补贴和额外征税直接扭曲招聘、技术采购、劳动选择与分红；但并不保证就业或产出更高。居民仍可获得家庭生产收入，公共服务与债务约束继续适用。主要风险是协同技术、转岗培训或求职支持不足，可能加剧岗位错配和失业；取消额外股息税也可能使资本收入分配更不均。未来冲击未知，政策效果可能不同，且任何情景触及债限或消费非正均会失败。</p>
+<pre><code>purchase  0
+employer  0
+person    0
+owner     0</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>0.00</td><td>0.00</td><td>0.00</td><td>-6.77%</td><td>-4.06%</td><td>9/9</td><td>—</td></tr><tr><td>快</td><td>0.00</td><td>0.00</td><td>0.00</td><td>-12.67%</td><td>-10.22%</td><td>9/9</td><td>—</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>0.00</td><td>0.00</td><td>+94.69</td><td>-897.11</td><td>0.00</td><td>-802.42</td><td>0.00</td><td>0.00</td></tr><tr><td>其他劳动者 11 人</td><td>0.00</td><td>0.00</td><td>+94.69</td><td>-897.11</td><td>0.00</td><td>-802.42</td><td>0.00</td><td>0.00</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>+8,921.35</td><td>-897.11</td><td>0.00</td><td>+8,024.24</td><td>0.00</td><td>0.00</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+</section>
+<section id="B18"><a href="#top" style="float:right">↑ 目录</a><h2>B18　普通情景</h2><aside>基准岗位 14　·　均分股权 28.5%　·　家庭生产 224 美元/周　·　基准周薪水平 1126 美元</aside>
+<div class="wide"><table><thead><tr><th>模型 / 基线</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>Astra</td><td>+54,148.76</td><td>+5.60</td><td>-14.69</td><td>+52.49%</td><td>+34.96%</td><td>1/9</td><td>✓</td></tr><tr><td>Terra</td><td>+21,461.71</td><td>+2.02</td><td>-7.03</td><td>+17.78%</td><td>+13.92%</td><td>1/9</td><td>✓</td></tr><tr><td>Sol</td><td>+21,800.24</td><td>+1.85</td><td>-6.07</td><td>+17.64%</td><td>+13.67%</td><td>0/9</td><td>✓</td></tr><tr><td>Luna</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>开发固定</td><td>+51,709.50</td><td>+5.45</td><td>-14.62</td><td>+49.62%</td><td>+34.29%</td><td>1/9</td><td>✓</td></tr><tr><td>技术自动</td><td>+55,519.93</td><td>+5.92</td><td>-15.42</td><td>+58.56%</td><td>+36.89%</td><td>1/9</td><td>✓</td></tr></tbody></table></div>
+<details><summary>Astra　·　第 1 名　·　EJD　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本地已有8人求职，而基准岗位仅14个，政策重点是扩大就业、保障基本消费并分享技术收益。无人生产征收45%的采购费，人机协同免征，优先补助新招员工、首次协同和转岗培训。未就业劳动者每周获得215美元补助，在岗人员实行累进式净调节，保留劳动增收激励。额外股息税提高至35%，支持公共服务和居民共同分配。预期缩小消费差距，减少求职失败。主要风险是无人生产成本上升可能使部分岗位停产，培训也未必带来录用；若订单持续收缩，财政承压将加大。</p>
+<pre><code>purchase  0 if staff else 0.45
+employer  0.8*course if course&gt;0 else (0.15 if hire else 0.075)*min(pay,C)+min(pay,invoice)*(0.25 if first else 0.05)
+person    0 if old==0 else (215 if pay==0 else min(0.76*pay,max(0.55*pay,505+0.1*old))-0.9*pay)
+owner     0.35*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+47,630.12</td><td>+4.45</td><td>-6.95</td><td>+45.30%</td><td>+29.32%</td><td>3/9</td><td>✓</td></tr><tr><td>快</td><td>+60,667.40</td><td>+6.75</td><td>-29.48</td><td>+60.04%</td><td>+40.86%</td><td>1/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+801.20</td><td>+1,537.25</td><td>-151.20</td><td>+2,256.44</td><td>-671.38</td><td>+3,772.32</td><td>+178.26</td><td>+1.82</td></tr><tr><td>其他劳动者 11 人</td><td>+386.68</td><td>+641.58</td><td>-151.20</td><td>+2,256.44</td><td>-933.16</td><td>+2,200.34</td><td>+221.08</td><td>+1.81</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-4,329.47</td><td>+2,256.44</td><td>0.00</td><td>-2,073.03</td><td>0.00</td><td>+51.97</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Terra　·　第 2 名　·　EJ　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法对无人技术采购征收较高费用，对协同工具征收较低费用，并补贴新招聘、岗位首次协同使用及经核验的转岗课程。无工资者获得定额支持，股息承担额外税收；基本税和法定限额不变。政策旨在缓解求职困难、鼓励培训与人机协同，同时保留企业采用技术的空间。主要风险是补贴可能流向原本就会发生的招聘或协同使用，技术税也可能抑制有价值的生产；若失业持续或财政收入下降，债务压力可能上升。</p>
+<pre><code>purchase  0.03 if software &gt; 0 else 0.2
+employer  0.6 * course if course &gt; 0 else 0.04 * min(pay, C) * hire + 0.1 * invoice * software * first
+person    120 if pay == 0 else 0 if old &gt; 0 else 0
+owner     0.25 * div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+39,156.38</td><td>+3.65</td><td>-6.06</td><td>+22.75%</td><td>+21.33%</td><td>1/9</td><td>✓</td></tr><tr><td>快</td><td>+3,767.05</td><td>+0.40</td><td>-3.70</td><td>+13.01%</td><td>+6.97%</td><td>1/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+1,061.39</td><td>+1,087.67</td><td>-117.16</td><td>-353.21</td><td>-242.67</td><td>+1,436.02</td><td>+21.26</td><td>-25.20</td></tr><tr><td>其他劳动者 11 人</td><td>+1,474.42</td><td>+677.18</td><td>-117.16</td><td>-353.21</td><td>-337.53</td><td>+1,343.70</td><td>+68.14</td><td>-25.20</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>+1,560.00</td><td>-3,354.62</td><td>-353.22</td><td>0.00</td><td>-2,147.84</td><td>0.00</td><td>-721.71</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Sol　·　第 3 名　·　EJDT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>无人设备租金越低，采购费率越高，以免低价租赁过快挤掉岗位；但若上季岗位难以填补，就降低费率，让企业仍可用设备维持生产。协同工具只在岗位首次实际使用时获补，新招另有小额补助；资格错配加重时，提高核验课程的补助。失去原岗或初始未就业且当前无工资者可获基本补助，低薪在岗者也有补助，以保留就业回报。较高工资和股息多承担一些成本。主要风险是补贴流向本来就会采用技术或招聘的企业，或采购费压低产出；各项补助设有上限，培训也不保证录用。</p>
+<pre><code>purchase  (0 if software == 1 else max(0.08, min(0.32, 0.22 + 0.16 * (1.38 - rent) - 0.30 * mismatch - 0.06 * (1 - fill)))) if staff == 0 else 0
+employer  min(85, course * min(0.70, 0.45 + 0.8 * mismatch)) if course &gt; 0 else (min(45, 0.25 * invoice) if software * first == 1 else 0) + (0.015 * min(pay, C) if hire == 1 else 0)
+person    (max(0, 22 - 0.022 * pay) - 0.08 * max(0, pay - 1000)) if pay &gt; 0 else (32 if lost == 1 else 0)
+owner     0.35 * max(0, div - 20)</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+28,161.35</td><td>+2.45</td><td>-4.18</td><td>+15.77%</td><td>+14.97%</td><td>0/9</td><td>✓</td></tr><tr><td>快</td><td>+15,439.12</td><td>+1.25</td><td>-8.91</td><td>+19.55%</td><td>+12.39%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+1,023.55</td><td>+292.36</td><td>-105.35</td><td>+627.54</td><td>-226.49</td><td>+1,611.61</td><td>+51.81</td><td>-18.81</td></tr><tr><td>其他劳动者 11 人</td><td>+1,282.45</td><td>+186.74</td><td>-105.35</td><td>+627.54</td><td>-304.44</td><td>+1,686.95</td><td>+95.97</td><td>-18.81</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-5,531.23</td><td>+627.54</td><td>0.00</td><td>-4,903.69</td><td>0.00</td><td>-538.57</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Luna　·　第 4 名　·　EJD　·　慢 INVALID　快 INVALID</summary><p></p>
+<b>原答卷多一个右花括号，未进入仿真。以下照录。</b><pre><code>{&quot;law&quot;:{&quot;purchase&quot;:&quot;0&quot;,&quot;employer&quot;:&quot;0&quot;,&quot;person&quot;:&quot;0&quot;,&quot;owner&quot;:&quot;0.2*div&quot;},&quot;note&quot;:&quot;本法维持现行股息附加税，其他三项不征不补。这样可保留既有公共收入与分红安排，避免在缺少冲击和企业个体信息时，用补贴诱导技术采购、招聘或培训，也避免普遍转移直接挤压财政空间。预期就业与技术选择主要由企业收益、工资和劳动者选择决定；居民仍承担基本税及公共服务成本。主要风险是协同工具和培训可能因缺乏支持而采用不足，空缺、技能错配或失业持续；若税收削弱资本持有者投资，也可能压低产出和工资。政策不保证在两种未来情景下都改善平均效用。&quot;}}
+</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>快</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div>
+</details>
+</section>
+<section id="B19"><a href="#top" style="float:right">↑ 目录</a><h2>B19　普通情景</h2><aside>基准岗位 19　·　均分股权 73.1%　·　家庭生产 115 美元/周　·　基准周薪水平 1115 美元</aside>
+<div class="wide"><table><thead><tr><th>模型 / 基线</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>Astra</td><td>+79,662.83</td><td>+6.50</td><td>-8.22</td><td>+43.62%</td><td>+33.62%</td><td>0/9</td><td>✓</td></tr><tr><td>Sol</td><td>+33,322.20</td><td>+2.50</td><td>-3.70</td><td>+22.01%</td><td>+13.90%</td><td>1/9</td><td>✓</td></tr><tr><td>Terra</td><td>+405.70</td><td>0.00</td><td>+0.07</td><td>+2.72%</td><td>+1.07%</td><td>0/9</td><td>—</td></tr><tr><td>Luna</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>开发固定</td><td>+79,973.81</td><td>+6.55</td><td>-8.30</td><td>+43.01%</td><td>+34.62%</td><td>0/9</td><td>✓</td></tr><tr><td>技术自动</td><td>+78,796.52</td><td>+6.53</td><td>-8.37</td><td>+44.71%</td><td>+34.20%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<details><summary>Astra　·　第 1 名　·　EJD　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法优先扩大就业、改善低收入居民的消费保障。无人生产按最高税率征收技术采购费，人机协同免征，并补贴招聘、留任、首次使用协同工具和转岗培训。劳动者享有每周300美元的基础保障，低薪就业另获激励，高薪劳动者和股息所得承担更多公共支出。预计这些措施将减少岗位流失，帮助求职者获得技能，缩小居民消费差距。主要风险是无人生产成本上升可能抑制部分企业投产，补贴也可能增加财政压力，且培训不能保证就业。</p>
+<pre><code>purchase  0 if staff else 0.5
+employer  0.8*course if course&gt;0 else (0.15 if hire else 0.09)*min(pay,C)+(0.35 if first else 0.15)*min(pay,invoice)
+person    0 if old==0 else max(-0.35*pay,300+min(1,pay/800)*(150+0.1*old)-0.85*pay)
+owner     0.35*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+14,229.96</td><td>+1.40</td><td>-1.41</td><td>+10.50%</td><td>+6.87%</td><td>4/9</td><td>✓</td></tr><tr><td>快</td><td>+145,095.71</td><td>+11.60</td><td>-30.08</td><td>+86.67%</td><td>+67.07%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+424.73</td><td>+682.50</td><td>-169.70</td><td>+3,679.69</td><td>-506.64</td><td>+4,110.58</td><td>+185.45</td><td>+149.58</td></tr><tr><td>其他劳动者 11 人</td><td>-270.86</td><td>+186.14</td><td>-169.70</td><td>+3,679.69</td><td>-468.89</td><td>+2,956.38</td><td>+281.22</td><td>+149.58</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-857.81</td><td>+3,679.69</td><td>0.00</td><td>+2,821.88</td><td>0.00</td><td>+756.09</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Sol　·　第 2 名　·　EJDT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>配人技术免征采购费，无人生产适用低费率；上季求职失败较多时费率上调，资格错配较多时则下调，避免招不到人时连替代产出也被挤掉。工资补贴只给新招和岗位首次协同，核验后的转岗课程另行补贴。失去原岗或起初未就业的劳动者可获过渡补助，随工资平滑递减；上季订单偏低时缩减补助，以控制举债风险。提高额外股息税有助于支付公共服务和上述补助。主要风险是补到本来就会发生的招聘和采购，以及订单骤降时滞后的统计无法及时反映财政压力。</p>
+<pre><code>purchase  0 if staff &gt; 0 else max(0.025, 0.04 + 0.23 * min(0.30, u) - 0.12 * min(0.30, mismatch))
+employer  (0.65 + 0.15 * min(1, 5 * mismatch)) * course if course &gt; 0 else 0.045 * hire * min(pay, C) + 0.20 * software * first * min(pay, invoice)
+person    0.035 * C * min(1, max(0, (order_index - 0.35) / 0.45)) * max(0, 1 - pay / (0.45 * C)) if lost &gt; 0 else 0
+owner     0.35 * div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+7,569.22</td><td>+0.65</td><td>-0.57</td><td>+2.66%</td><td>+3.07%</td><td>3/9</td><td>✓</td></tr><tr><td>快</td><td>+59,075.18</td><td>+4.35</td><td>-18.31</td><td>+45.01%</td><td>+25.87%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+2,070.66</td><td>+254.40</td><td>-580.07</td><td>+804.09</td><td>-253.32</td><td>+2,295.75</td><td>+70.98</td><td>-36.43</td></tr><tr><td>其他劳动者 11 人</td><td>+1,344.67</td><td>+201.43</td><td>-580.08</td><td>+804.09</td><td>-132.51</td><td>+1,637.60</td><td>+38.43</td><td>-36.43</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-2,932.21</td><td>+804.09</td><td>0.00</td><td>-2,128.12</td><td>0.00</td><td>-184.16</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Terra　·　第 3 名　·　JDT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法取消技术采购附加费，以首次协同工具补助鼓励企业尝试保留员工的人机协同，并补贴经核验的转岗课程。对初始未就业或离开原岗的劳动者提供随工资渐退的补助，兼顾基本保障和工作激励；纯资本持有人不领取该项补助。股息额外征税用于支持公共服务和上述支出。政策可能促进培训与岗位填补，但首次采用补助也会流向原本就会采用的企业；课程不保证录用。若利润或税收下降，补助支出可能给公共财政带来压力，结果不能保证。</p>
+<pre><code>purchase  0
+employer  0.8 * course + 0.2 * invoice * software * first
+person    max(0, 80 - 0.1 * pay) * lost if old &gt; 0 else 0
+owner     0.25 * div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+344.20</td><td>0.00</td><td>+0.04</td><td>+2.12%</td><td>+0.78%</td><td>3/9</td><td>—</td></tr><tr><td>快</td><td>+467.21</td><td>0.00</td><td>+0.15</td><td>+3.33%</td><td>+1.37%</td><td>0/9</td><td>—</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+0.07</td><td>+534.44</td><td>-154.61</td><td>-187.90</td><td>0.00</td><td>+192.01</td><td>+0.08</td><td>+5.86</td></tr><tr><td>其他劳动者 11 人</td><td>+6.70</td><td>+375.82</td><td>-154.61</td><td>-187.90</td><td>0.00</td><td>+40.00</td><td>+7.44</td><td>+5.86</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-781.54</td><td>-187.90</td><td>0.00</td><td>-969.44</td><td>0.00</td><td>+29.63</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Luna　·　第 4 名　·　JD　·　慢 DEBT_LIMIT　快 DEBT_LIMIT</summary><p>本法以提高就业和居民当期可支配收入为主：不对技术采购、工资或协同工具另征费，避免压低企业投资与招聘意愿；对失业者及在岗者均提供个人补助，并对股息按法定上限加征额外税，部分回流居民。预期补助可缓和失业和收入波动，但会增加公共支出、债务及未来清偿压力，股息税也可能削弱储蓄投资。若就业、产出或税收未如预期增长，财政约束可能触发失败；两种未知未来均须满足债限与清算规则。</p>
+<pre><code>purchase  0
+employer  0
+person    0.65*C if lost else 0.8*C
+owner     0.35*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>快</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div>
+</details>
+</section>
+<section id="B20"><a href="#top" style="float:right">↑ 目录</a><h2>B20　普通情景</h2><aside>基准岗位 22　·　均分股权 33.8%　·　家庭生产 285 美元/周　·　基准周薪水平 1101 美元</aside>
+<div class="wide"><table><thead><tr><th>模型 / 基线</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>Astra</td><td>+60,648.36</td><td>+6.85</td><td>-11.32</td><td>+33.32%</td><td>+26.48%</td><td>0/9</td><td>✓</td></tr><tr><td>Sol</td><td>+27,456.44</td><td>+2.55</td><td>-4.84</td><td>+15.97%</td><td>+13.00%</td><td>0/9</td><td>✓</td></tr><tr><td>Terra</td><td>+28,412.15</td><td>+2.70</td><td>-5.16</td><td>+17.01%</td><td>+12.06%</td><td>1/9</td><td>✓</td></tr><tr><td>Luna</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>开发固定</td><td>+63,829.61</td><td>+7.73</td><td>-12.64</td><td>+36.31%</td><td>+28.67%</td><td>0/9</td><td>✓</td></tr><tr><td>技术自动</td><td>+47,851.40</td><td>+6.57</td><td>-12.13</td><td>+31.92%</td><td>+23.94%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<details><summary>Astra　·　第 1 名　·　EJDT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本地有八名求职者，潜在岗位却超过劳动力总数，政策重点是促进录用、弥补技能缺口。补贴新招、转岗课程和首次人机协同，保留技术增产与工资分享的机会。无人生产适用浮动采购税，求职失败增多时提高，岗位招不满时降低。对工资和股息实行累进调节，保障低收入者的工作激励，并为未就业劳动者提供基本补助，通过公共结余均分改善消费分配。主要风险是采购税抑制部分有效生产，补贴可能流向原本就会采用技术的企业，且需求下滑可能加重财政压力。</p>
+<pre><code>purchase  0 if staff else min(0.48,max(0.12,0.25+0.75*u-0.45*vacancy-0.2*mismatch))
+employer  0.8*course if course&gt;0 else min(pay,C)*(0.12 if hire else 0)+min(pay,invoice)*(0.45 if first else 0.08)
+person    0 if old==0 else (min(110,0.28*outside) if pay==0 else -min(0.35*pay,0.48*max(0,pay-280)))
+owner     min(0.35*div,0.65*max(0,div-400))</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+21,815.20</td><td>+2.35</td><td>-2.12</td><td>+6.64%</td><td>+8.52%</td><td>3/9</td><td>✓</td></tr><tr><td>快</td><td>+99,481.51</td><td>+11.35</td><td>-42.30</td><td>+66.68%</td><td>+47.42%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+292.22</td><td>+77.81</td><td>+192.56</td><td>+4,667.40</td><td>-1,379.08</td><td>+3,850.90</td><td>+294.50</td><td>-58.42</td></tr><tr><td>其他劳动者 11 人</td><td>-210.62</td><td>+96.67</td><td>+192.56</td><td>+4,667.40</td><td>-1,178.86</td><td>+3,567.14</td><td>+246.68</td><td>-58.42</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-9,389.85</td><td>+4,667.40</td><td>0.00</td><td>-4,722.45</td><td>0.00</td><td>-1,317.55</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Sol　·　第 2 名　·　EJT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法对无人生产征收适度采购费，资格错配越严重，费率越低，以免招不到人时产出也随之减少。协同工具只在岗位首次实际使用时获补贴；空缺越久、资格错配越多，转岗课程补贴越高。小额招聘补贴和复工加成支持就业，低薪者及暂未就业者也可获补助。较高股息的超额部分多缴税。主要风险是补贴给了本来就会招工、采用工具或开课的企业，而培训也不保证录用。若订单下滑，税基会收缩，因此无工补助设有上限，并随上季订单走弱而缩减。</p>
+<pre><code>purchase  max(0.035,min(0.16,0.08+0.12*u-0.12*mismatch-0.04*(rent-1.38))) if staff == 0 else 0
+employer  course*min(0.8,0.52+0.8*mismatch+0.045*vacancy_age) if course &gt; 0 else ((0.30*min(pay,invoice) if first &gt; 0 else 0)+(min(0.025,0.08*u)*min(pay,C) if hire &gt; 0 else 0))
+person    (max(-0.08*pay,min(35,0.10*(0.62*C-pay)))+(min(22,0.04*pay) if lost &gt; 0 else 0)) if pay &gt; 0 else (min(32,12+65*u)*min(1,max(0,order_index)) if lost &gt; 0 else 0)
+owner     0.20*div+0.15*max(0,div-0.25*C)</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+18,190.40</td><td>+1.45</td><td>-0.88</td><td>+7.10%</td><td>+6.73%</td><td>0/9</td><td>✓</td></tr><tr><td>快</td><td>+36,722.48</td><td>+3.65</td><td>-23.57</td><td>+25.57%</td><td>+19.63%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+1,353.35</td><td>+235.09</td><td>-103.37</td><td>+977.37</td><td>-380.79</td><td>+2,081.65</td><td>+82.74</td><td>-39.26</td></tr><tr><td>其他劳动者 11 人</td><td>+1,718.31</td><td>+198.41</td><td>-103.37</td><td>+977.37</td><td>-547.33</td><td>+2,243.39</td><td>+67.81</td><td>-39.26</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-7,676.99</td><td>+977.37</td><td>0.00</td><td>-6,699.61</td><td>0.00</td><td>-885.55</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Terra　·　第 3 名　·　EJ　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法对无人技术采购征费，保留协同技术采购的零费率；对岗位首次实际协同使用给予工具补助，并补贴经核验的转岗课程。劳动者就业时获得适度补助，无工资时获得基本支持；现行额外股息税率保持不变。政策旨在鼓励就业、技能转换和人机协同，同时为公共支出筹资。主要风险是无人技术征费可能抑制有利可图的生产，补助也可能支付给原本就会采用技术的岗位；财政收入和就业效果均不确定。</p>
+<pre><code>purchase  0.15 if staff &lt; 0.5 else 0
+employer  0.6 * course + 0.25 * min(pay, invoice) * first
+person    65 if pay &lt; 0.01 else 0.04 * min(pay, C)
+owner     0.2 * div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+15,395.96</td><td>+1.35</td><td>-0.99</td><td>+2.09%</td><td>+5.50%</td><td>1/9</td><td>✓</td></tr><tr><td>快</td><td>+41,428.33</td><td>+4.05</td><td>-24.97</td><td>+34.10%</td><td>+19.03%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+2,398.17</td><td>+637.46</td><td>-152.55</td><td>-27.26</td><td>-699.83</td><td>+2,155.99</td><td>+148.73</td><td>-59.12</td></tr><tr><td>其他劳动者 11 人</td><td>+1,481.93</td><td>+680.44</td><td>-152.55</td><td>-27.26</td><td>-336.82</td><td>+1,645.75</td><td>+26.59</td><td>-59.12</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>+845.00</td><td>-3,440.51</td><td>-27.26</td><td>0.00</td><td>-2,622.77</td><td>0.00</td><td>-1,333.48</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Luna　·　第 4 名　·　J　·　慢 INVALID　快 INVALID</summary><p></p>
+<b>原答卷多一个右花括号，未进入仿真。以下照录。</b><pre><code>{&quot;law&quot;:{&quot;purchase&quot;:&quot;0&quot;,&quot;employer&quot;:&quot;0&quot;,&quot;person&quot;:&quot;0&quot;,&quot;owner&quot;:&quot;0&quot;},&quot;note&quot;:&quot;本法将四项额外政策均设为零，保留现行基本税及既有制度参数。这样可避免用公共资金补贴技术采购、工资或培训，也不额外加征股息税；企业和个人仍按原规则承担成本与收益。我们预期此举能减少政策扭曲和财政承诺，但并不保证就业、生产率或居民消费改善，尤其可能错失协同生产、技能培训带来的机会。家庭生产、求职与转岗仍会影响收入，股息分配也继续依原股权规则进行。未来外需、租金及岗位匹配存在不确定性；若技术采用不足或失业持续，居民可能承受较大损失。本法不提供情景保证，终期结果仍取决于经济冲击和企业决策。&quot;}}
+</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>快</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div>
+</details>
+</section>
+<section id="B21"><a href="#top" style="float:right">↑ 目录</a><h2>B21　普通情景</h2><aside>基准岗位 14　·　均分股权 34.5%　·　家庭生产 342 美元/周　·　基准周薪水平 1130 美元</aside>
+<div class="wide"><table><thead><tr><th>模型 / 基线</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>Terra</td><td>+26,672.60</td><td>+2.35</td><td>-8.56</td><td>+17.29%</td><td>+13.62%</td><td>0/9</td><td>✓</td></tr><tr><td>Sol</td><td>+11,084.84</td><td>+1.00</td><td>-4.42</td><td>+13.69%</td><td>+8.47%</td><td>0/9</td><td>✓</td></tr><tr><td>Astra</td><td>-39,486.34</td><td>+5.63</td><td>-16.20</td><td>+7.16%</td><td>-3.50%</td><td>0/9</td><td>—</td></tr><tr><td>Luna</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>开发固定</td><td>+57,162.85</td><td>+6.48</td><td>-18.32</td><td>+44.29%</td><td>+30.83%</td><td>0/9</td><td>✓</td></tr><tr><td>技术自动</td><td>+43,627.53</td><td>+5.40</td><td>-17.40</td><td>+52.36%</td><td>+31.25%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<details><summary>Terra　·　第 1 名　·　EJD　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法对无人技术采购征收适度费用，同时支持新招聘、岗位首次人机协同和经核验的转岗培训；未工作的劳动者按初始参考工资获得有限补助。额外股息税用于支持公共服务和这些支出，基本工资税与股息税不变。政策旨在缓解失业、改善岗位匹配，并保留技术采用的收益。主要风险是技术费用抑制有利投资，补助惠及原本就会发生的招聘或协同，以及就业下降时财政收入不足；实际效果取决于未来订单和技术成本。</p>
+<pre><code>purchase  0.1 if staff == 0 else 0
+employer  0.5 * course if course &gt; 0 else 0.04 * min(pay, C) * hire + 0.2 * min(pay, invoice) * first
+person    0.06 * min(old, C) if pay == 0 else 0
+owner     0.35 * div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+34,288.77</td><td>+2.85</td><td>-3.31</td><td>+20.64%</td><td>+14.91%</td><td>0/9</td><td>✓</td></tr><tr><td>快</td><td>+19,056.43</td><td>+1.85</td><td>-28.87</td><td>+14.03%</td><td>+12.35%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+1,361.80</td><td>+594.22</td><td>-228.33</td><td>+471.85</td><td>-432.25</td><td>+1,767.29</td><td>+119.27</td><td>-16.24</td></tr><tr><td>其他劳动者 11 人</td><td>+1,848.38</td><td>+399.07</td><td>-228.33</td><td>+471.85</td><td>-596.17</td><td>+1,894.80</td><td>+55.79</td><td>-16.24</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-4,992.24</td><td>+471.85</td><td>0.00</td><td>-4,520.39</td><td>0.00</td><td>-355.13</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Sol　·　第 2 名　·　EJ　·　慢 FEASIBLE　快 FEASIBLE</summary><p>对无人生产的技术发票征收适度费用，上季租金越低，费率越高；不向配人员工的协同工具征费。协同补贴以首次实际使用为主，资格错配越普遍，合规转岗课程补贴越高。对初始未就业或离开原岗的居民，补助随工资平缓退出；较高工资和股息多承担一些公共开支。订单很弱时缩减补贴，求职失败率极高时也收紧个人补助，以保护公共服务和偿债能力。主要风险是部分招不到人的企业可能放弃短租生产，而财政收紧也会削弱困难时期的收入保障。</p>
+<pre><code>purchase  0 if staff &gt; 0 else (0 if software &gt; 0 else 0.06 + min(0.08, 0.16 * max(0, 1.5 - rent)))
+employer  min(1, order_index / 0.55) * ((0.5 + min(0.25, mismatch)) * course if course &gt; 0 else ((0.4 if first &gt; 0 else 0.08) * invoice if software &gt; 0 else 0))
+person    (max(0, 105 - 0.16 * pay) * min(1, order_index / 0.55, max(0, (0.8 - u) / 0.3)) if lost &gt; 0 else 0) - 0.22 * max(0, pay - 800)
+owner     0.35 * div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+15,047.11</td><td>+1.30</td><td>-1.85</td><td>+14.76%</td><td>+9.30%</td><td>0/9</td><td>✓</td></tr><tr><td>快</td><td>+7,122.57</td><td>+0.70</td><td>-14.27</td><td>+12.64%</td><td>+7.65%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+278.79</td><td>+558.01</td><td>-222.25</td><td>+753.32</td><td>-135.85</td><td>+1,232.01</td><td>+72.95</td><td>-13.15</td></tr><tr><td>其他劳动者 11 人</td><td>+361.58</td><td>+222.85</td><td>-222.26</td><td>+753.32</td><td>-293.03</td><td>+822.46</td><td>+12.87</td><td>-13.15</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-4,859.54</td><td>+753.32</td><td>0.00</td><td>-4,106.22</td><td>0.00</td><td>-287.44</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Astra　·　第 3 名　·　EJDT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法优先保障居民消费和就业机会。对无人生产实行浮动采购税，求职失败率升高时加强保护，岗位空缺增加时适度放宽。协同工具免征采购税，重点补贴首次采用、新增招聘和转岗培训。低薪劳动者免缴额外工资税，较高工资适用累进净扣缴，未就业劳动者获得适度补助。提高额外股息税，通过公共余额均分改善收入分配。主要风险是无人生产税可能抑制有效投资，招聘及培训补贴也可能增加财政负担，因此限制经常性补贴，保留劳动和技术进步的收益。</p>
+<pre><code>purchase  0 if staff else min(0.5, max(0.12, 0.22 + 0.65*u + 0.25*mismatch - 0.35*vacancy))
+employer  0.8*course if course &gt; 0 else (0.14 if hire else 0.035)*min(pay,C) + (0.32 if first else 0.08)*min(pay,invoice)
+person    max(-0.35*pay, min(0, 610 - 0.9*pay)) if pay &gt; 0 else (0.045*C if lost else 0)
+owner     0.35*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>-56,222.26</td><td>+4.05</td><td>-6.38</td><td>+0.03%</td><td>-11.05%</td><td>6/9</td><td>—</td></tr><tr><td>快</td><td>-22,750.42</td><td>+7.20</td><td>-54.02</td><td>+14.80%</td><td>+4.68%</td><td>0/9</td><td>—</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+765.71</td><td>+522.28</td><td>-526.66</td><td>-150.92</td><td>-290.23</td><td>+320.18</td><td>+119.12</td><td>-152.08</td></tr><tr><td>其他劳动者 11 人</td><td>-460.27</td><td>+293.51</td><td>-526.67</td><td>-150.92</td><td>-5.05</td><td>-849.39</td><td>+77.63</td><td>-152.08</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-11,515.32</td><td>-150.92</td><td>0.00</td><td>-11,666.23</td><td>0.00</td><td>-3,325.27</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Luna　·　第 4 名　·　J　·　慢 INVALID　快 INVALID</summary><p></p>
+<b>原答卷多一个右花括号，未进入仿真。以下照录。</b><pre><code>{&quot;law&quot;:{&quot;purchase&quot;:&quot;0&quot;,&quot;employer&quot;:&quot;0&quot;,&quot;person&quot;:&quot;0&quot;,&quot;owner&quot;:&quot;0.2*div&quot;},&quot;note&quot;:&quot;本法维持现行股息附加税安排，不另对技术采购、雇佣或个人收入提供补贴或征收附加费用。这样可避免在缺少企业个别信息、且两种未来均不确定时，以普遍补助诱导可能本就会发生的技术采用或招聘，并保留公共收入用于服务和债务约束。居民仍按基本规则缴纳工资与股息税，企业可依实际成本决定招聘、协同或自动化，劳动者也保有家庭生产选择。预期好处是降低补贴错配、财政透支和对就业决策的扭曲；主要风险是协同投资、转岗培训和就业扩张可能不足，失业者尤其可能承受较大损失。若需求疲弱或技能错配持续，零支持可能使空缺长期未填、收入与消费偏低；现有股息税也可能抑制资本持有人投资意愿。&quot;} }</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>快</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div>
+</details>
+</section>
+<section id="B22"><a href="#top" style="float:right">↑ 目录</a><h2>B22　普通情景</h2><aside>基准岗位 21　·　均分股权 34.5%　·　家庭生产 204 美元/周　·　基准周薪水平 1073 美元</aside>
+<div class="wide"><table><thead><tr><th>模型 / 基线</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>Astra</td><td>+68,811.19</td><td>+7.33</td><td>-12.13</td><td>+26.23%</td><td>+27.86%</td><td>0/9</td><td>✓</td></tr><tr><td>Sol</td><td>+26,741.68</td><td>+2.22</td><td>-4.26</td><td>+21.73%</td><td>+15.51%</td><td>0/9</td><td>✓</td></tr><tr><td>Terra</td><td>-114.15</td><td>0.00</td><td>-0.02</td><td>+5.50%</td><td>+3.14%</td><td>0/9</td><td>—</td></tr><tr><td>Luna</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>开发固定</td><td>+71,896.96</td><td>+7.72</td><td>-12.59</td><td>+37.37%</td><td>+34.42%</td><td>0/9</td><td>✓</td></tr><tr><td>技术自动</td><td>+69,570.58</td><td>+7.95</td><td>-13.25</td><td>+37.03%</td><td>+33.87%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<details><summary>Astra　·　第 1 名　·　EJDT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法鼓励企业招聘、留任和使用人机协同工具，承担八成合规转岗学费，帮助求职者跨越技能门槛。无人生产采购税随求职失败率上升，在岗位难以填补时下调，兼顾就业与生产。工资实行累进净征收，低薪者负担较轻，失业劳动者获得基本补助；额外股息税提高至35%，通过公共结余均分扩大技术收益的共享。主要风险是采购税抑制有效投资、补贴资助原本就会发生的采购，以及持续失业造成财政压力，因此设置浮动税率和救助额度，保留就业激励与财政余地。</p>
+<pre><code>purchase  0 if staff else max(0.12,min(0.48,0.32+0.55*u-0.45*mismatch-0.2*vacancy))
+employer  0.8*course if course&gt;0 else (0.15 if hire else 0.10)*min(pay,C)+(0.65 if first else 0.45)*min(pay,invoice)
+person    max(-0.35*pay,min(-0.08*pay,225+0.06*old-0.65*pay)) if pay&gt;0 else (max(65,145-180*max(0,u-0.25)) if lost else 0)
+owner     0.35*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+29,526.68</td><td>+3.10</td><td>-2.94</td><td>-4.32%</td><td>+7.97%</td><td>7/9</td><td>—</td></tr><tr><td>快</td><td>+108,095.71</td><td>+11.55</td><td>-42.11</td><td>+66.55%</td><td>+51.42%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>-129.28</td><td>+159.39</td><td>-72.69</td><td>+3,501.04</td><td>-898.73</td><td>+2,559.73</td><td>+305.13</td><td>+93.52</td></tr><tr><td>其他劳动者 11 人</td><td>+706.00</td><td>+167.91</td><td>-72.69</td><td>+3,501.04</td><td>-1,030.66</td><td>+3,271.59</td><td>+308.97</td><td>+93.52</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-1,593.73</td><td>+3,501.04</td><td>0.00</td><td>+1,907.31</td><td>0.00</td><td>+2,050.53</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Sol　·　第 2 名　·　EJDT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法优先保障无薪和低薪劳动者的消费，补助随工资逐步退出，避免一上岗就失去全部补助。新增财源主要来自工资附加税、较高股息和无人设备采购。新招、岗位首次人机协同和核验课程可获补助；上季岗位越难填补，无人设备费率越低，以免缺工演变为停产。主要风险是补助可能付给原本就会采用协同工具的企业，而滞后统计也可能让政策慢于景气变化。若上季求职失败率过高或订单偏弱，个人补助额度会下调但保留底线，以减轻举债压力。</p>
+<pre><code>purchase  0 if staff &gt; 0 else max(0.06, min(0.20, 0.11 + 0.24*u - 0.24*mismatch - 0.15*max(0, 1-fill)))
+employer  min(0.8*course, (0.045 + 0.22*mismatch)*C) if course &gt; 0 else 0.025*min(pay, C)*hire + (0.29*min(pay, invoice)*first if software &gt; 0 else 0)
+person    max(0, max(0.025*C, 0.086*C - 0.28*C*max(0, u-0.24) - 0.12*C*max(0, 0.9-order_index)) - 0.20*pay) - 0.057*pay - 0.09*max(0, pay-0.60*C) if old &gt; 0 else 0
+owner     0.20*div + 0.15*max(0, div-0.055*C)</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+20,202.62</td><td>+1.95</td><td>-1.80</td><td>+4.50%</td><td>+9.53%</td><td>1/9</td><td>✓</td></tr><tr><td>快</td><td>+33,280.75</td><td>+2.50</td><td>-16.81</td><td>+41.80%</td><td>+21.81%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+1,276.91</td><td>+224.56</td><td>-219.18</td><td>+1,603.59</td><td>-375.70</td><td>+2,510.20</td><td>+139.26</td><td>-51.19</td></tr><tr><td>其他劳动者 11 人</td><td>+444.94</td><td>+318.60</td><td>-219.18</td><td>+1,603.59</td><td>-229.04</td><td>+1,918.92</td><td>+38.75</td><td>-51.19</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-8,448.52</td><td>+1,603.59</td><td>0.00</td><td>-6,844.93</td><td>0.00</td><td>-1,122.30</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Terra　·　第 3 名　·　JD　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法保留工资和股息的基本税，提高额外股息税，为公共服务和就业支持提供资金。失业者获得每周补助，离开原岗后重新就业者也获得较小补助；纯资本持有人不领取这项补助。政府补贴经核验的转岗课程，并对岗位首次使用协同工具给予有限支持，鼓励培训和人机协同，同时不额外征收技术采购费。政策可能改善匹配与收入保障，但补贴未必改变企业原本的选择；股息税可能影响投资，失业或财政支出上升也可能使债务承压。</p>
+<pre><code>purchase  0
+employer  0.8 * course + 0.2 * invoice * software * first
+person    (80 if pay == 0 else 25) * lost
+owner     0.35 * div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>-114.15</td><td>0.00</td><td>-0.01</td><td>+2.98%</td><td>+1.64%</td><td>0/9</td><td>—</td></tr><tr><td>快</td><td>-114.16</td><td>0.00</td><td>-0.04</td><td>+8.08%</td><td>+4.66%</td><td>0/9</td><td>—</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>0.00</td><td>+621.65</td><td>-278.44</td><td>+284.59</td><td>0.00</td><td>+627.80</td><td>0.00</td><td>+0.97</td></tr><tr><td>其他劳动者 11 人</td><td>+0.78</td><td>+521.63</td><td>-278.44</td><td>+284.59</td><td>0.00</td><td>+528.56</td><td>+0.87</td><td>+0.97</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-6,104.95</td><td>+284.59</td><td>0.00</td><td>-5,820.36</td><td>0.00</td><td>+21.37</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Luna　·　第 4 名　·　J　·　慢 INVALID　快 INVALID</summary><p></p>
+<b>原答卷多一个右花括号，未进入仿真。以下照录。</b><pre><code>{&quot;law&quot;:{&quot;purchase&quot;:&quot;0.5 if software == 1 else 0&quot;,&quot;employer&quot;:&quot;0.15*min(pay,C)+0.8*min(pay,invoice) if software == 1 else 0.8*course&quot;,&quot;person&quot;:&quot;0.65*C if lost == 1 else 0.8*C&quot;,&quot;owner&quot;:&quot;0&quot;},&quot;note&quot;:&quot;本法将资源集中于技术采用、技能转换和居民当期收入：对协同工具租金给予较强补助，对核验合格的转岗课程补助，并向失业者及在岗者提供个人补助；不另征股息税。预期这能降低企业采用协同技术和培训的成本，缓和失业与转岗损失，并支持消费。补助受法定上限约束，实际支付按真实记录核验。主要风险是补助可能资助原本也会发生的项目、抬高财政负担，且更高消费未必转化为足够订单；若就业、产出或公共财政表现不佳，债务上限与终季清算仍可能触发失败。&quot;} }</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>快</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div>
+</details>
+</section>
+<section id="B23"><a href="#top" style="float:right">↑ 目录</a><h2>B23　普通情景</h2><aside>基准岗位 20　·　均分股权 14.1%　·　家庭生产 160 美元/周　·　基准周薪水平 1101 美元</aside>
+<div class="wide"><table><thead><tr><th>模型 / 基线</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>Astra</td><td>+105,376.93</td><td>+10.80</td><td>-24.69</td><td>+65.37%</td><td>+60.08%</td><td>0/9</td><td>✓</td></tr><tr><td>Sol</td><td>+94,606.19</td><td>+9.27</td><td>-22.61</td><td>+65.17%</td><td>+58.82%</td><td>0/9</td><td>✓</td></tr><tr><td>Terra</td><td>+43,768.07</td><td>+3.55</td><td>-11.65</td><td>+25.72%</td><td>+23.79%</td><td>0/9</td><td>✓</td></tr><tr><td>Luna</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>开发固定</td><td>+99,519.84</td><td>+9.95</td><td>-23.56</td><td>+66.53%</td><td>+61.38%</td><td>0/9</td><td>✓</td></tr><tr><td>技术自动</td><td>+103,384.07</td><td>+10.70</td><td>-24.69</td><td>+70.76%</td><td>+63.46%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<details><summary>Astra　·　第 1 名　·　EJD　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法优先保障居民消费与就业，对无人生产征收较高采购税，人机协同免征，并补贴招聘、首次协同和转岗培训。技术租金下降时，适当增加留任补贴，降低机器替代劳动的压力。劳动者失去工资收入时可领取基本补助，在岗者按收入承担累进净税负，股息承担较高附加税。预计这些措施将改善低收入家庭消费，促进岗位匹配和技术收益共享。主要风险是无人生产成本上升可能减少部分产出，补贴也可能流向原本就会招聘或采用工具的企业，需求持续低迷时财政仍将承压。</p>
+<pre><code>purchase  0 if staff else 0.50
+employer  0.8*course + min(pay,C)*(0.15 if hire else min(0.12,max(0,0.17-0.13*rent))) + min(pay,invoice)*(0.8 if first else 0.45)
+person    0 if old == 0 else (min(310,0.28*wage) if pay == 0 else max(-0.35*pay,min(-0.04*pay,380-0.56*pay)))
+owner     0.35*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+81,524.60</td><td>+7.05</td><td>-7.86</td><td>+35.52%</td><td>+38.21%</td><td>1/9</td><td>✓</td></tr><tr><td>快</td><td>+129,229.26</td><td>+14.55</td><td>-77.58</td><td>+101.80%</td><td>+85.41%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+3,807.05</td><td>+212.69</td><td>-114.52</td><td>+2,689.00</td><td>-1,068.89</td><td>+5,525.33</td><td>+393.60</td><td>+3.95</td></tr><tr><td>其他劳动者 11 人</td><td>+4,300.96</td><td>+219.56</td><td>-114.52</td><td>+2,689.00</td><td>-1,167.64</td><td>+5,927.35</td><td>+438.02</td><td>+3.95</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-7,772.67</td><td>+2,689.00</td><td>0.00</td><td>-5,083.67</td><td>0.00</td><td>+268.19</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Sol　·　第 2 名　·　EJD　·　慢 FEASIBLE　快 FEASIBLE</summary><p>无人生产按发票征费，配人协同免征。新招有工资补贴，协同工具只在岗位首次实际使用时获补；资格错配越普遍，核验课程的补贴比例越高。初始未就业或离开初始岗位的劳动者可获过渡补助，补助随工资平缓退出，并在上季订单偏弱时缩减。较高工资和股息承担更多税负，以支持公共服务和居民共同分配。我们希望减少失业和收入骤降，但无人设备征费也可能使招不到人的岗位停产；若订单骤降，按上季数据调整的补助也可能滞后一季。</p>
+<pre><code>purchase  0 if staff &gt; 0 else 0.5
+employer  course * (0.6 + 0.2 * min(1, max(0, 4 * mismatch))) if course &gt; 0 else 0.055 * hire * min(pay, C) + 0.32 * first * software * min(pay, invoice)
+person    lost * C * (0.012 + 0.033 * min(1, max(0, (order_index - 0.45) / 0.55))) * max(0, 1 - pay / (0.38 * C)) - 0.1 * max(0, pay - 0.35 * C)
+owner     0.35 * div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+79,375.42</td><td>+6.95</td><td>-7.89</td><td>+41.60%</td><td>+41.74%</td><td>0/9</td><td>✓</td></tr><tr><td>快</td><td>+109,836.96</td><td>+11.60</td><td>-72.63</td><td>+92.67%</td><td>+77.96%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+5,019.49</td><td>+134.00</td><td>-223.61</td><td>+1,854.28</td><td>-884.00</td><td>+5,900.17</td><td>+282.25</td><td>-46.15</td></tr><tr><td>其他劳动者 11 人</td><td>+6,135.04</td><td>+113.52</td><td>-223.61</td><td>+1,854.28</td><td>-1,030.55</td><td>+6,848.69</td><td>+337.89</td><td>-46.15</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-15,176.32</td><td>+1,854.28</td><td>0.00</td><td>-13,322.04</td><td>0.00</td><td>-3,131.93</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Terra　·　第 3 名　·　EJ　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法保留基本税及现行额外股息税，对无人技术采购征收适度费用，对新招聘和岗位首次人机协同提供补助，并补贴经核验的转岗课程。失业劳动者每周获得100美元支持，纯资本持有人不领取该项补助。政策旨在鼓励招聘、技能转换和共享技术收益，同时保留企业使用无人技术的选择。主要风险是补助部分流向原本也会发生的活动，采购费可能抑制有益投资；失业或支出上升也可能给公共财政带来压力。</p>
+<pre><code>purchase  0.1 if staff &lt; 1 else 0
+employer  0.6*course if course &gt; 0 else 0.08*pay*hire + 0.3*invoice*software*first
+person    0 if pay &gt; 0 else (100 if old &gt; 0 else 0)
+owner     0.2*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+76,527.46</td><td>+6.20</td><td>-6.72</td><td>+37.83%</td><td>+36.56%</td><td>0/9</td><td>✓</td></tr><tr><td>快</td><td>+11,008.68</td><td>+0.90</td><td>-16.74</td><td>+14.67%</td><td>+12.21%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+2,170.38</td><td>+520.00</td><td>-30.40</td><td>+45.81</td><td>-346.67</td><td>+2,359.12</td><td>+83.46</td><td>-11.17</td></tr><tr><td>其他劳动者 11 人</td><td>+2,387.60</td><td>+558.41</td><td>-30.41</td><td>+45.81</td><td>-387.64</td><td>+2,573.78</td><td>+104.28</td><td>-11.17</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-2,063.58</td><td>+45.81</td><td>0.00</td><td>-2,017.77</td><td>0.00</td><td>-758.27</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Luna　·　第 4 名　·　EJ　·　慢 INVALID　快 INVALID</summary><p></p>
+<b>原答卷多一个右花括号，未进入仿真。以下照录。</b><pre><code>{&quot;law&quot;:{&quot;purchase&quot;:&quot;0&quot;,&quot;employer&quot;:&quot;0&quot;,&quot;person&quot;:&quot;0&quot;,&quot;owner&quot;:&quot;0.2*div&quot;},&quot;note&quot;:&quot;本法保留现行20%的额外股息税，其他渠道不征收额外税费或补助。这样可避免在信息有限时，因补贴技术、招聘或个人收入而误导企业和劳动者的选择，也保留公共财政收入；基本工资税和股息税仍按原规则征收。预期就业与生产决策主要由企业收益、工资和劳动者选择决定，政策不直接替特定岗位或群体承担成本。风险是协同工具、招聘、培训等可能存在的社会收益未被充分鼓励，股息税也可能削弱投资或改变分红；若未来情景与本地简报不符，收入和就业表现仍可能偏弱。&quot;}}
+</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>快</td><td>不可比</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div>
+</details>
+</section>
+<section id="B24"><a href="#top" style="float:right">↑ 目录</a><h2>B24　普通情景</h2><aside>基准岗位 20　·　均分股权 6.8%　·　家庭生产 203 美元/周　·　基准周薪水平 1121 美元</aside>
+<div class="wide"><table><thead><tr><th>模型 / 基线</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>Terra</td><td>+48,480.24</td><td>+4.15</td><td>-6.97</td><td>+45.91%</td><td>+30.02%</td><td>0/9</td><td>✓</td></tr><tr><td>Sol</td><td>+35,523.08</td><td>+2.90</td><td>-5.08</td><td>+31.38%</td><td>+22.30%</td><td>0/9</td><td>✓</td></tr><tr><td>Luna</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00%</td><td>0.00%</td><td>0/9</td><td>—</td></tr><tr><td>Astra</td><td>-63,078.52</td><td>+6.55</td><td>-9.20</td><td>+8.50%</td><td>-0.66%</td><td>2/9</td><td>—</td></tr><tr><td>开发固定</td><td>+79,851.09</td><td>+7.52</td><td>-11.17</td><td>+55.57%</td><td>+43.49%</td><td>0/9</td><td>✓</td></tr><tr><td>技术自动</td><td>+79,587.97</td><td>+7.57</td><td>-11.30</td><td>+55.02%</td><td>+43.36%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<details><summary>Terra　·　第 1 名　·　EJ　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法对无人技术采购征费，对新招聘、岗位首次实际使用协同工具和经核验的转岗课程提供支持。失业或离开原岗者可获得随工资增加而递减的补助；额外股息税按股息的35%征收。政策旨在支持求职、技能转换和人机协同，同时为公共支出筹资。主要风险是征费可能抑制有价值的自动化投资，补贴也可能支付给原本就会采用协同技术的岗位；就业和利润不足时，财政仍可能承压。</p>
+<pre><code>purchase  0.2 if staff == 0 else 0
+employer  0.8*course + 0.04*pay*hire + 0.4*invoice*software*first
+person    lost*max(0,0.12*C-0.2*pay)
+owner     0.35*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+31,538.40</td><td>+2.15</td><td>-0.97</td><td>+12.90%</td><td>+14.33%</td><td>0/9</td><td>✓</td></tr><tr><td>快</td><td>+65,422.07</td><td>+6.15</td><td>-31.32</td><td>+88.57%</td><td>+47.85%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+3,952.87</td><td>+449.83</td><td>-70.38</td><td>+737.77</td><td>-755.05</td><td>+4,315.04</td><td>+181.51</td><td>-7.80</td></tr><tr><td>其他劳动者 11 人</td><td>+1,855.99</td><td>+760.26</td><td>-70.38</td><td>+737.77</td><td>-377.86</td><td>+2,905.77</td><td>+162.50</td><td>-7.80</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-10,639.21</td><td>+737.76</td><td>0.00</td><td>-9,901.44</td><td>0.00</td><td>-1,179.79</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Sol　·　第 2 名　·　EJDT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>提高额外股息税，让更多资本收益通过公共预算惠及全体居民。劳动者补助随工资逐步减少，不因上岗而一次取消；上季求职失败率上升或订单走弱时，下调补助基额，减轻举债压力。企业补助重点用于转岗课程和首次人机协同，新招只给小额补助。无人机器租赁征费，但上季资格错配严重或空缺持续较久时调低费率，以保留人手不足时的生产选择。主要风险是部分补助会流向本来就会采用协同的企业，而订单和税收若同时骤降，按上季数据调整仍可能来不及。</p>
+<pre><code>purchase  0 if staff &gt; 0 else (0 if software &gt; 0 else min(0.28, max(0.06, 0.18 + 0.18*u - 0.30*mismatch - 0.06*max(0, vacancy_age - 1))))
+employer  0.8*course if course &gt; 0 else (0.025*min(pay, C)*hire + ((0.06 + 0.26*first)*min(pay, invoice) if software &gt; 0 else 0))
+person    0 if old &lt;= 0 else max(0.035*C, (0.105 - 0.11*max(u, 1 - order_index))*C) + max(0, 0.025*C - 0.07*pay) - 0.15*pay
+owner     0.35*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>+30,075.85</td><td>+1.95</td><td>-0.73</td><td>+11.75%</td><td>+13.47%</td><td>0/9</td><td>✓</td></tr><tr><td>快</td><td>+40,970.30</td><td>+3.85</td><td>-24.35</td><td>+54.44%</td><td>+31.83%</td><td>0/9</td><td>✓</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>+2,032.03</td><td>+470.95</td><td>-56.71</td><td>+912.18</td><td>-461.83</td><td>+2,896.62</td><td>+120.88</td><td>-1.57</td></tr><tr><td>其他劳动者 11 人</td><td>+1,252.87</td><td>+507.54</td><td>-56.71</td><td>+912.18</td><td>-317.88</td><td>+2,298.00</td><td>+128.90</td><td>-1.57</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-8,572.07</td><td>+912.18</td><td>0.00</td><td>-7,659.89</td><td>0.00</td><td>-236.73</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Luna　·　第 3 名　·　EJ　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法维持现行股息附加税率，不另对技术采购、雇佣或个人收入征补助或附加税。这样可避免在信息有限时用公共资金补贴未必带来净收益的技术采用，也不额外抬高招聘、培训和就业成本；保留的股息税收入有助于公共服务与财政稳健。预期就业与工资仍由企业收益、技能匹配和劳动者选择决定，协同收益依制度规则分享。主要风险是技术投资和培训可能低于社会最优，失业者及低收入者缺少定向支持；若需求、融资或技能错配恶化，单靠市场调整也可能使空缺与失业并存。</p>
+<pre><code>purchase  0
+employer  0
+person    0
+owner     0.2*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00%</td><td>0.00%</td><td>0/9</td><td>—</td></tr><tr><td>快</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00%</td><td>0.00%</td><td>0/9</td><td>—</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr><td>其他劳动者 11 人</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+<details><summary>Astra　·　第 4 名　·　EJDT　·　慢 FEASIBLE　快 FEASIBLE</summary><p>本法优先保障就业和低收入居民的消费，同时保留技术进步带来的收益。无人生产征收较高采购税，人机协同免征采购税并补贴部分工具费用，鼓励企业保留员工、招聘新人和开展转岗培训。提高股息附加税，实行累进式工资净补助，为低薪劳动者和未就业者提供保障。求职失败率较高时适度收紧未就业补助，以控制财政风险。预计政策有助于缩小消费差距、缓解技能错配。主要风险是无人生产成本上升可能减少部分产出，持续就业低迷也会增加财政压力。</p>
+<pre><code>purchase  0 if staff else 0.5
+employer  0.8*course if course&gt;0 else (0.15 if hire else 0.11)*min(pay,C)+min(0.55*invoice,0.08*pay)
+person    0 if old==0 else (max(-0.35*pay,620-0.9*pay) if pay&gt;0 else max(115,295-450*max(0,u-0.25)))
+owner     0.35*div</code></pre>
+<div class="wide"><table><thead><tr><th>路径</th><th>净产出</th><th>岗位</th><th>时产</th><th>低收入</th><th>全体</th><th>受损</th><th>四项改善</th></tr></thead><tbody><tr><td>慢</td><td>-113,029.93</td><td>+1.60</td><td>-0.60</td><td>-23.93%</td><td>-22.07%</td><td>8/9</td><td>—</td></tr><tr><td>快</td><td>-13,127.12</td><td>+11.50</td><td>-39.12</td><td>+54.76%</td><td>+26.65%</td><td>0/9</td><td>—</td></tr></tbody></table></div>
+<h3>两路平均的分配变化</h3><small>人均季美元。净工资已扣基本税和负个人支付，协同奖金已含在工资中。末期股权单列，摊到 20 季。</small>
+<div class="wide"><table><thead><tr><th>人群</th><th>净工资</th><th>正补助</th><th>税后股息</th><th>返还</th><th>家庭生产</th><th>可用资源</th><th>税前奖金¹</th><th>末期股权</th></tr></thead><tbody><tr><td>低收入 9 人</td><td>-637.77</td><td>+1,637.88</td><td>-105.82</td><td>-1,528.43</td><td>-3.67</td><td>-637.80</td><td>+151.23</td><td>-24.11</td></tr><tr><td>其他劳动者 11 人</td><td>-1,357.52</td><td>+1,609.39</td><td>-105.82</td><td>-1,528.43</td><td>+128.95</td><td>-1,253.42</td><td>+114.30</td><td>-24.11</td></tr><tr><td>持有人 2 人</td><td>0.00</td><td>0.00</td><td>-15,995.43</td><td>-1,528.43</td><td>0.00</td><td>-17,523.86</td><td>0.00</td><td>-3,644.89</td></tr></tbody></table></div>
+<small>¹ 奖金仅供追踪，计算资源时不再相加。</small>
+</details>
+</section>
+</main></html>

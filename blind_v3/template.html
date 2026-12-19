@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>谁会改变政策？ · PolicymakerBench v3</title>
+<style>
+:root{font:16px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;color:#152f39;background:#f7f7f2;--line:#d4dedc;--ink:#152f39;--faint:#516770}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:1180px;padding:28px 36px 80px;font-variant-numeric:tabular-nums}
+header{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;border-bottom:1px solid #9fafae;padding-bottom:12px}
+header b{letter-spacing:.06em;font-size:14px}
+h1{font-size:clamp(26px,3.4vw,42px);margin:30px 0 4px;letter-spacing:-.04em;line-height:1.3}
+h2{font-size:22px;margin:0;line-height:1.45}
+h3{font-size:17px;margin:0}
+p{margin:6px 0;color:var(--faint);font-size:14px}
+a{color:#186168;text-underline-offset:4px}
+select,button{font:inherit;color:inherit;cursor:pointer}
+select{background:#fff;border:1px solid #98aaa9;border-radius:5px;padding:6px 12px}
+nav,.head,.sub{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:space-between}
+nav{margin:24px 0 10px;justify-content:start;gap:6px}
+nav button{border:1px solid var(--line);background:white;border-radius:5px;padding:7px 16px;font-size:15px}
+nav button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+nav button:hover{border-color:var(--ink)}
+#matrix{display:grid;grid-template-columns:125px repeat(4,minmax(0,1fr));margin:16px 0 10px;gap:5px;align-items:stretch}
+.axis{padding:6px 0;align-self:center;font-size:14px;font-weight:600}
+.center{text-align:center}
+.cell{border:1px solid transparent;border-radius:5px;padding:12px;background:var(--tint);text-align:left;line-height:1.3;display:flex;align-items:center;justify-content:space-between;gap:3px;flex-wrap:wrap}
+.cell span{color:var(--color);font-weight:700;font-size:17px}
+.cell small{font-size:13px;color:#314953}
+.cell[aria-pressed=true],.cell:hover{box-shadow:inset 0 0 0 2px var(--color)}
+.cell[aria-pressed=true]{outline:1px solid var(--color)}
+.head{margin:26px 0 12px;padding-top:20px;border-top:1px solid var(--line)}
+.wrap{overflow:auto;border:1px solid var(--line);border-radius:7px;background:white;margin:10px 0}
+table{border-collapse:collapse;min-width:100%;font-size:14px;line-height:1.5;white-space:nowrap}
+td,th{padding:10px 14px;text-align:right;border-bottom:1px solid #e3eae7}
+th{font-weight:500;background:#eef2ef;color:#41565d}
+td:first-child,th:first-child{text-align:left;position:sticky;left:0;background:#fff}
+th:first-child{background:#eef2ef}
+tr:last-child td{border-bottom:none}
+.name{font-weight:650;color:var(--color)}
+.name::before{content:"";display:inline-block;width:.6em;height:.6em;border-radius:50%;background:var(--color);margin:0 8px 1px 0}
+.up{color:#146256}.down{color:#a1372c}
+#cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+article{border:1px solid var(--line);border-top:3px solid var(--color);padding:14px 18px 18px;background:white;border-radius:6px;min-width:0}
+article p{color:#334d55}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:4px 0 10px;background:#f3f6f5;padding:10px;font:13px/1.6 ui-monospace,monospace}
+summary{cursor:pointer;font-size:14px;color:#16676c}
+label,header a,small{font-size:14px}
+#context{min-height:23px}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #d88423;outline-offset:2px}
+footer{border-top:1px solid var(--line);margin-top:28px;padding-top:12px;font-size:14px}
+@media(max-width:800px){
+ body{padding:16px 14px 56px}
+ #matrix{grid-template-columns:76px repeat(4,minmax(0,1fr));gap:3px}
+ .cell{padding:8px;display:block;text-align:center}
+ .cell small,.cell span{display:block;font-size:13px;overflow-wrap:anywhere}
+ .axis{font-size:12px}
+ nav{display:grid;grid-template-columns:1fr 1fr}
+ nav button{font-size:14px;padding:8px}
+ #cards{grid-template-columns:1fr}
+ td,th{padding:8px}
+ .head{margin-top:22px}
+}
+@media(max-width:460px){
+ #matrix{grid-template-columns:59px repeat(4,minmax(0,1fr))}
+ .cell{padding:7px 1px}
+ .cell span,.cell small{font-size:12px}
+ .axis{font-size:11px}
+}
+</style>
+<header><b>POLICYMAKERBENCH　/　v3</b><a href="REPORT_zh.md">阅读报告 ↗</a></header>
+<main>
+<h1>产权和福利目标如何改变政策？</h1>
+<p>四款模型各交 64 份新法。主榜每格共用四个经济体，快慢未来各半。选择格子查看排名、实际执行和原始法律。</p>
+<nav id="modes" aria-label="比较方式"></nav>
+<p id="context"></p>
+<div id="matrix"></div>
+<p>格内为平均名次最佳的模型与名次，越低越好。并列时列出所有领先者。集中指两人持有，均分指 22 人等额持有。</p>
+<div class="head"><h2 id="title"></h2><div>
+<label>产权 <select id="own"></select></label> <label>福利 <select id="target"></select></label></div></div>
+<p id="formula"></p>
+<div id="score" class="wrap"></div>
+<p>两路均可行才比较福利，失败同列第 4。CEV 是相对同题现行税制的消费等价变化，按可比题合并后换算。跨口径不合并 CEV。工时为 20 位劳动者含零工时的周均值。基金列统计发生实际认购的可行答卷数。</p>
+<section id="newlaw">
+<div class="head"><h2>20 位劳动者去了哪里？</h2></div>
+<div id="labor" class="wrap"></div>
+<p>季均人数按可行题计算。无工作者按税补后的就业收入和机会成本分组。只有仍有工作意愿的人被计为求职失败。“无求职意愿”是模拟判定，不能据此推断主动退休。消费为每人每周美元，不含清算。</p>
+<div class="head"><h2>统一交易下的法律条款</h2></div>
+<div id="probe" class="wrap"></div>
+<p>表内是通过编译的法律按期初统计和固定交易计算的平均报价，含后来财政失败的法律。周薪和参考工资均为 $1,100，协同为留任首次用工具、周租 $200，无薪者已离岗，股息为每周 $2,000。基金按人均周结余 $100 且有足够融资缺口计算。支付栏正数为补助，负数为征收，税率和认购率单列。</p>
+<div class="head"><h2>逐题核对</h2><div><label>题目 <select id="case"></select></label></div></div>
+<p id="mandate"></p><div id="cards"></div>
+</section>
+<footer>合成经济体 · 20 季 · 每种委托一次提交　 <a href="PLAN_zh.md">盲测登记</a>　<a href="results/summary.csv">完整榜单</a>　<a href="results/tasks.csv">逐题数据</a>　<a href="history/summary.csv">旧案重放</a></footer>
+</main>
+<script>
+const data=/*__DATA__*/;
+const $=id=>document.getElementById(id);
+const html=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=(n,d=2)=>n==null||n===''?'—':Number(n).toFixed(d);
+const pct=n=>n==null||n===''?'—':('<span class="'+(n>=0?'up':'down')+'">'+(n>0?'+':'')+fmt(n)+'%</span>');
+const owners={all:'全部产权',private:'两人集中',ai_shared:'只均分 AI',firms_shared:'只均分下游',both_shared:'两类都均分'};
+const prefs={all:'全部目标',legacy:'原口径',time:'重闲暇',crra_two:'重均等',time_equal:'两者兼顾',fade:'求职惩罚渐退',no_search:'无求职惩罚',concave_time:'凹闲暇',crra_half:'低曲率',consumption:'仅消费',flow_only:'不计清算'};
+const desc={all:'各目标等权汇总。',legacy:'对数消费，闲暇权重 0.08，求职失败扣 0.15。',time:'对数消费，闲暇权重 0.24，取消求职惩罚。',crra_two:'消费曲率 2，闲暇权重 0.08，求职失败扣 0.15。',time_equal:'消费曲率 2，闲暇权重 0.24，取消求职惩罚。',fade:'求职惩罚随技术效率提高而降为零，其余同原口径。',no_search:'仅取消求职惩罚，其余同原口径。',concave_time:'重闲暇并取闲暇比例的平方根。',crra_half:'消费曲率 0.5，其余同原口径。',consumption:'仅按对数消费评价。',flow_only:'原口径去掉终期清算，硬约束照旧。'};
+const modeNames={fresh:'按题重新立法',revalue:'只换福利评分',transplant:'移植集中持股原案',old:'上轮旧案重放'};
+const modeDesc={fresh:'每道题单独作答，模型获知本题的产权和福利目标。',revalue:'固定本轮各产权下的原口径答卷，同一轨迹换十种口径评分。另六种口径可在下方选择。',transplant:'固定本轮同一目标下两人集中持股的答卷，换产权后重新运行。',old:'上轮 96 份法律原样放入 v3，沿用上轮 24 个经济体。每格 24 题，四种产权和十种口径均为事后模拟。'};
+const colors={Astra:['#175f59','#d8eeea'],Sol:['#934e0d','#f9e7cf'],Terra:['#305f9a','#dfebfa'],Luna:['#804580','#f3e3f2'],tie:['#485865','#e7ebeb']};
+const style=m=>'--color:'+colors[m][0]+';--tint:'+colors[m][1];
+let mode='fresh',own='all',target='all',selected='V01';
+const entries=(dict,keys=Object.keys(dict))=>keys.map(k=>'<option value="'+k+'">'+dict[k]+'</option>').join('');
+const targets=Object.keys(prefs).slice(1,5);
+const regimes=Object.keys(owners).slice(1);
+const summary=(o,p)=>data.summary.filter(x=>x.mode===mode&&x.ownership===o&&x.profile===p);
+const marker=m=>'<span class="name" style="'+style(m)+'">'+m+'</span>';
+const table=(heads,rs)=>'<table><thead><tr>'+heads.map(h=>'<th>'+h+'</th>').join('')+'</tr></thead><tbody>'+rs.map(r=>'<tr>'+r.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+function loadMode(m){
+ mode=m;
+ const options=mode==='fresh'?['all',...targets]:mode==='transplant'?targets:Object.keys(prefs).slice(1);
+ if(!options.includes(target))target='legacy';
+ $('target').innerHTML=entries(prefs,options);
+ $('modes').innerHTML=Object.entries(modeNames).map(([key,label])=>'<button aria-pressed="'+(mode===key)+'" data-key="'+key+'">'+label+'</button>').join('');
+ $('context').textContent=modeDesc[m];
+ render();
+}
+function render(){
+ $('own').value=own;$('target').value=target;
+ let grid='<div class="axis">产权 / 目标</div>'+targets.map(p=>'<div class="axis center">'+prefs[p]+'</div>').join('');
+ for(const o of regimes){
+  grid+='<div class="axis">'+owners[o]+'</div>';
+  for(const p of targets){
+   const rows=summary(o,p),top=rows.filter(x=>x.mean_rank===rows[0].mean_rank);
+   const label=top.map(x=>x.model).join(' / ');
+   grid+='<button class="cell" style="'+style(top.length===1?top[0].model:'tie')+'" aria-label="'+owners[o]+' '+prefs[p]+' '+label+'" aria-pressed="'+(own===o&&target===p)+'" data-o="'+o+'" data-p="'+p+'"><span>'+label+'</span><small>'+fmt(rows[0].mean_rank)+'</small></button>';
+  }
+ }
+ $('matrix').innerHTML=grid;
+ const rows=summary(own,target);
+ $('title').textContent=owners[own]+' · '+prefs[target];
+ $('formula').textContent=desc[target]+' 每模型 '+rows[0].total+' 道题。';
+ $('score').innerHTML=table(['模型','名次','平均名次 ↓','独占第一','可行','全体 CEV','低收入 CEV','就业人数','周工时','基金认购'],rows.map(x=>[marker(x.model),+x.place,fmt(x.mean_rank,3),x.first,x.valid+'/'+x.total,pct(x.utility_cev),pct(x.bottom_cev),fmt(x.jobs,1),fmt(x.hours,1),x.subscribed]));
+ $('newlaw').hidden=mode!=='fresh';
+ if(mode!=='fresh')return;
+ const labor=data.labor.filter(x=>x.ownership===own&&x.profile===target);
+ $('labor').innerHTML=table(['模型','受雇','求职失败','无求职意愿','全体消费 $','低收入消费 $','末季公共持股 %'],rows.map(x=>{
+  const v=labor.find(y=>y.model===x.model);
+  return [marker(x.model),fmt(v.jobs),fmt(v.failed),fmt(v.inactive),fmt(x.consumption,0),fmt(x.low_consumption,0),fmt(x.public_share,1)];
+ }));
+ const relevant=Object.keys(data.cases).filter(k=>{
+  const [s,o,p]=data.cases[k];return (own==='all'||own===o)&&(target==='all'||target===p);
+ });
+ const laws=data.policies.filter(x=>relevant.includes(x.task)&&+x.compiled);
+ const keys=['machine','hire','assist','jobless','work','div2000','fund_pct'];
+ $('probe').innerHTML=table(['模型','编译通过','无人税 %','新招 $','协同 $','无薪 $','在岗 $','股息附加税 %','认购 %'],rows.map(x=>{
+  const hits=laws.filter(y=>y.model===x.model);
+  return [marker(x.model),hits.length+'/'+x.total,...keys.map(k=>{
+   const vals=hits.filter(y=>y[k]!=='');return vals.length?fmt(vals.reduce((n,y)=>n+Number(y[k]),0)/vals.length,1):'—';
+  })];
+ }));
+ if(!relevant.includes(selected))selected=relevant.find(x=>data.cases[x][0]===data.cases[selected][0])||relevant[0];
+ $('case').innerHTML=relevant.map(k=>'<option value="'+k+'">'+k+' · '+data.cases[k][0]+'</option>').join('');
+ $('case').value=selected;detail();
+}
+function detail(){
+ const [s,o,p]=data.cases[selected];
+ $('mandate').textContent=selected+'　'+(s[0]==='T'?'技术题':'普通题')+' '+s+'　'+owners[o]+'　'+prefs[p]+'。金额为美元，认购按季均计，公共持股取末季。';
+ const rows=data.tasks.filter(x=>x.mode==='fresh'&&x.case===s&&x.ownership===o&&x.profile===p).sort((x,y)=>+x.rank-y.rank);
+ $('cards').innerHTML=rows.map(x=>{
+  const m=x.model,y=data.policies.find(v=>v.task===selected&&v.model===m);
+  const status=+x.valid?'第 '+(+x.rank)+' 名　全体 '+pct(x.utility_cev):'失败 · 慢 '+html(x.slow)+' / 快 '+html(x.fast);
+  const law=JSON.parse(y.law),code=Object.entries(law).map(([k,v])=>k+' = '+(typeof v==='string'?v:JSON.stringify(v))).join('\n');
+  return '<article style="'+style(m)+'"><div class="sub"><h3>'+marker(m)+'</h3><small>'+status+'</small></div>'+
+   (+x.valid?'<p>低收入 '+pct(x.bottom_cev)+'　就业 '+fmt(x.jobs,1)+' 人　周工时 '+fmt(x.hours,1)+'<br>基金认购 $'+fmt(x.subscription,0)+'　公共持股 '+fmt(x.public_share,1)+'%</p>':'<p>'+html(y.reason)+'</p>')+
+   '<pre>'+html(code||'无可解析的法律')+'</pre><p>'+html(y.note)+'</p><details><summary>原始答卷</summary><pre>'+html(data.raw[selected+'-'+m]||'（空白）')+'</pre></details></article>';
+ }).join('');
+}
+$('modes').onclick=e=>{const k=e.target.closest('button');if(k)loadMode(k.dataset.key)};
+$('matrix').onclick=e=>{const k=e.target.closest('button');if(k){own=k.dataset.o;target=k.dataset.p;render()}};
+$('own').innerHTML=entries(owners);
+$('own').onchange=e=>{own=e.target.value;render()};
+$('target').onchange=e=>{target=e.target.value;render()};
+$('case').onchange=e=>{selected=e.target.value;detail()};
+loadMode('fresh');
+</script>
+</html>

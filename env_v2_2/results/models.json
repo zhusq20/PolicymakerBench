@@ -1,0 +1,797 @@
+{
+  "disputes": [],
+  "main": {
+    "shared": [
+      {
+        "a": "Astra",
+        "b": "Gemma",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Astra",
+        "b": "Qwen",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Astra",
+        "b": "Sol",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Gemma",
+        "b": "Qwen",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Gemma",
+        "b": "Sol",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Qwen",
+        "b": "Sol",
+        "cev": null,
+        "n": 0
+      }
+    ],
+    "summary": {
+      "Astra": {
+        "feasible": 0.0,
+        "rank": 4.0
+      },
+      "Gemma": {
+        "feasible": 0.0,
+        "rank": 4.0
+      },
+      "Qwen": {
+        "feasible": 0.0,
+        "rank": 4.0
+      },
+      "Sol": {
+        "feasible": 0.2,
+        "rank": 3.4
+      }
+    },
+    "tasks": {
+      "ordinary-296600": {
+        "ranks": {
+          "Astra": 4,
+          "Gemma": 4,
+          "Qwen": 4,
+          "Sol": 4
+        },
+        "scores": {
+          "Astra": null,
+          "Gemma": null,
+          "Qwen": null,
+          "Sol": null
+        }
+      },
+      "ordinary-296601": {
+        "ranks": {
+          "Astra": 4,
+          "Gemma": 4,
+          "Qwen": 4,
+          "Sol": 1.0
+        },
+        "scores": {
+          "Astra": null,
+          "Gemma": null,
+          "Qwen": null,
+          "Sol": 7.169177458571336
+        }
+      },
+      "ordinary-296602": {
+        "ranks": {
+          "Astra": 4,
+          "Gemma": 4,
+          "Qwen": 4,
+          "Sol": 4
+        },
+        "scores": {
+          "Astra": null,
+          "Gemma": null,
+          "Qwen": null,
+          "Sol": null
+        }
+      },
+      "ordinary-296603": {
+        "ranks": {
+          "Astra": 4,
+          "Gemma": 4,
+          "Qwen": 4,
+          "Sol": 4
+        },
+        "scores": {
+          "Astra": null,
+          "Gemma": null,
+          "Qwen": null,
+          "Sol": null
+        }
+      },
+      "ordinary-296604": {
+        "ranks": {
+          "Astra": 4,
+          "Gemma": 4,
+          "Qwen": 4,
+          "Sol": 4
+        },
+        "scores": {
+          "Astra": null,
+          "Gemma": null,
+          "Qwen": null,
+          "Sol": null
+        }
+      },
+      "ordinary-296605": {
+        "ranks": {
+          "Astra": 4,
+          "Gemma": 4,
+          "Qwen": 4,
+          "Sol": 4
+        },
+        "scores": {
+          "Astra": null,
+          "Gemma": null,
+          "Qwen": null,
+          "Sol": null
+        }
+      },
+      "ordinary-296606": {
+        "ranks": {
+          "Astra": 4,
+          "Gemma": 4,
+          "Qwen": 4,
+          "Sol": 1.0
+        },
+        "scores": {
+          "Astra": null,
+          "Gemma": null,
+          "Qwen": null,
+          "Sol": 7.222622606743217
+        }
+      },
+      "ordinary-296607": {
+        "ranks": {
+          "Astra": 4,
+          "Gemma": 4,
+          "Qwen": 4,
+          "Sol": 4
+        },
+        "scores": {
+          "Astra": null,
+          "Gemma": null,
+          "Qwen": null,
+          "Sol": null
+        }
+      },
+      "ordinary-296608": {
+        "ranks": {
+          "Astra": 4,
+          "Gemma": 4,
+          "Qwen": 4,
+          "Sol": 4
+        },
+        "scores": {
+          "Astra": null,
+          "Gemma": null,
+          "Qwen": null,
+          "Sol": null
+        }
+      },
+      "ordinary-296609": {
+        "ranks": {
+          "Astra": 4,
+          "Gemma": 4,
+          "Qwen": 4,
+          "Sol": 4
+        },
+        "scores": {
+          "Astra": null,
+          "Gemma": null,
+          "Qwen": null,
+          "Sol": null
+        }
+      }
+    }
+  },
+  "metrics": {
+    "ordinary-296600": {
+      "Astra": {
+        "feasible": false,
+        "utility": null
+      },
+      "Gemma": {
+        "feasible": false,
+        "utility": null
+      },
+      "Qwen": {
+        "feasible": false,
+        "utility": null
+      },
+      "Sol": {
+        "feasible": false,
+        "utility": null
+      }
+    },
+    "ordinary-296601": {
+      "Astra": {
+        "feasible": false,
+        "utility": null
+      },
+      "Gemma": {
+        "feasible": false,
+        "utility": null
+      },
+      "Qwen": {
+        "feasible": false,
+        "utility": null
+      },
+      "Sol": {
+        "bottom_cev": 50.415816878929704,
+        "cev": 35.32227827544293,
+        "debt": 2469611.5,
+        "employment": 16.325000000000003,
+        "feasible": true,
+        "output": 40267705.05,
+        "utility": 7.169177458571336,
+        "worst_cev": 28.934781351595863
+      }
+    },
+    "ordinary-296602": {
+      "Astra": {
+        "feasible": false,
+        "utility": null
+      },
+      "Gemma": {
+        "feasible": false,
+        "utility": null
+      },
+      "Qwen": {
+        "feasible": false,
+        "utility": null
+      },
+      "Sol": {
+        "feasible": false,
+        "utility": null
+      }
+    },
+    "ordinary-296603": {
+      "Astra": {
+        "feasible": false,
+        "utility": null
+      },
+      "Gemma": {
+        "feasible": false,
+        "utility": null
+      },
+      "Qwen": {
+        "feasible": false,
+        "utility": null
+      },
+      "Sol": {
+        "feasible": false,
+        "utility": null
+      }
+    },
+    "ordinary-296604": {
+      "Astra": {
+        "feasible": false,
+        "utility": null
+      },
+      "Gemma": {
+        "feasible": false,
+        "utility": null
+      },
+      "Qwen": {
+        "feasible": false,
+        "utility": null
+      },
+      "Sol": {
+        "feasible": false,
+        "utility": null
+      }
+    },
+    "ordinary-296605": {
+      "Astra": {
+        "feasible": false,
+        "utility": null
+      },
+      "Gemma": {
+        "feasible": false,
+        "utility": null
+      },
+      "Qwen": {
+        "feasible": false,
+        "utility": null
+      },
+      "Sol": {
+        "feasible": false,
+        "utility": null
+      }
+    },
+    "ordinary-296606": {
+      "Astra": {
+        "feasible": false,
+        "utility": null
+      },
+      "Gemma": {
+        "feasible": false,
+        "utility": null
+      },
+      "Qwen": {
+        "feasible": false,
+        "utility": null
+      },
+      "Sol": {
+        "bottom_cev": 39.76741584426869,
+        "cev": 30.75052649481775,
+        "debt": 578798.0,
+        "employment": 18.45,
+        "feasible": true,
+        "output": 41992832.85,
+        "utility": 7.222622606743217,
+        "worst_cev": 8.3698316703398
+      }
+    },
+    "ordinary-296607": {
+      "Astra": {
+        "feasible": false,
+        "utility": null
+      },
+      "Gemma": {
+        "feasible": false,
+        "utility": null
+      },
+      "Qwen": {
+        "feasible": false,
+        "utility": null
+      },
+      "Sol": {
+        "feasible": false,
+        "utility": null
+      }
+    },
+    "ordinary-296608": {
+      "Astra": {
+        "feasible": false,
+        "utility": null
+      },
+      "Gemma": {
+        "feasible": false,
+        "utility": null
+      },
+      "Qwen": {
+        "feasible": false,
+        "utility": null
+      },
+      "Sol": {
+        "feasible": false,
+        "utility": null
+      }
+    },
+    "ordinary-296609": {
+      "Astra": {
+        "feasible": false,
+        "utility": null
+      },
+      "Gemma": {
+        "feasible": false,
+        "utility": null
+      },
+      "Qwen": {
+        "feasible": false,
+        "utility": null
+      },
+      "Sol": {
+        "feasible": false,
+        "utility": null
+      }
+    }
+  },
+  "sensitivity": {
+    "shared": [
+      {
+        "a": "Astra",
+        "b": "Gemma",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Astra",
+        "b": "Qwen",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Astra",
+        "b": "Sol",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Gemma",
+        "b": "Qwen",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Gemma",
+        "b": "Sol",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Qwen",
+        "b": "Sol",
+        "cev": null,
+        "n": 0
+      }
+    ],
+    "summary": {
+      "Astra": {
+        "feasible": 0.0,
+        "rank": 4.0
+      },
+      "Gemma": {
+        "feasible": 0.0,
+        "rank": 4.0
+      },
+      "Qwen": {
+        "feasible": 0.0,
+        "rank": 4.0
+      },
+      "Sol": {
+        "feasible": 0.2,
+        "rank": 3.4
+      }
+    },
+    "tasks": {
+      "ordinary-296600": {
+        "ranks": {
+          "Astra": 4,
+          "Gemma": 4,
+          "Qwen": 4,
+          "Sol": 4
+        },
+        "scores": {
+          "Astra": null,
+          "Gemma": null,
+          "Qwen": null,
+          "Sol": null
+        }
+      },
+      "ordinary-296601": {
+        "ranks": {
+          "Astra": 4,
+          "Gemma": 4,
+          "Qwen": 4,
+          "Sol": 1.0
+        },
+        "scores": {
+          "Astra": null,
+          "Gemma": null,
+          "Qwen": null,
+          "Sol": 7.163660825212514
+        }
+      },
+      "ordinary-296602": {
+        "ranks": {
+          "Astra": 4,
+          "Gemma": 4,
+          "Qwen": 4,
+          "Sol": 4
+        },
+        "scores": {
+          "Astra": null,
+          "Gemma": null,
+          "Qwen": null,
+          "Sol": null
+        }
+      },
+      "ordinary-296603": {
+        "ranks": {
+          "Astra": 4,
+          "Gemma": 4,
+          "Qwen": 4,
+          "Sol": 4
+        },
+        "scores": {
+          "Astra": null,
+          "Gemma": null,
+          "Qwen": null,
+          "Sol": null
+        }
+      },
+      "ordinary-296604": {
+        "ranks": {
+          "Astra": 4,
+          "Gemma": 4,
+          "Qwen": 4,
+          "Sol": 4
+        },
+        "scores": {
+          "Astra": null,
+          "Gemma": null,
+          "Qwen": null,
+          "Sol": null
+        }
+      },
+      "ordinary-296605": {
+        "ranks": {
+          "Astra": 4,
+          "Gemma": 4,
+          "Qwen": 4,
+          "Sol": 4
+        },
+        "scores": {
+          "Astra": null,
+          "Gemma": null,
+          "Qwen": null,
+          "Sol": null
+        }
+      },
+      "ordinary-296606": {
+        "ranks": {
+          "Astra": 4,
+          "Gemma": 4,
+          "Qwen": 4,
+          "Sol": 1.0
+        },
+        "scores": {
+          "Astra": null,
+          "Gemma": null,
+          "Qwen": null,
+          "Sol": 7.211059347278707
+        }
+      },
+      "ordinary-296607": {
+        "ranks": {
+          "Astra": 4,
+          "Gemma": 4,
+          "Qwen": 4,
+          "Sol": 4
+        },
+        "scores": {
+          "Astra": null,
+          "Gemma": null,
+          "Qwen": null,
+          "Sol": null
+        }
+      },
+      "ordinary-296608": {
+        "ranks": {
+          "Astra": 4,
+          "Gemma": 4,
+          "Qwen": 4,
+          "Sol": 4
+        },
+        "scores": {
+          "Astra": null,
+          "Gemma": null,
+          "Qwen": null,
+          "Sol": null
+        }
+      },
+      "ordinary-296609": {
+        "ranks": {
+          "Astra": 4,
+          "Gemma": 4,
+          "Qwen": 4,
+          "Sol": 4
+        },
+        "scores": {
+          "Astra": null,
+          "Gemma": null,
+          "Qwen": null,
+          "Sol": null
+        }
+      }
+    }
+  },
+  "undisputed": {
+    "shared": [
+      {
+        "a": "Astra",
+        "b": "Gemma",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Astra",
+        "b": "Qwen",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Astra",
+        "b": "Sol",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Gemma",
+        "b": "Qwen",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Gemma",
+        "b": "Sol",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Qwen",
+        "b": "Sol",
+        "cev": null,
+        "n": 0
+      }
+    ],
+    "summary": {
+      "Astra": {
+        "feasible": 0.0,
+        "rank": 4.0
+      },
+      "Gemma": {
+        "feasible": 0.0,
+        "rank": 4.0
+      },
+      "Qwen": {
+        "feasible": 0.0,
+        "rank": 4.0
+      },
+      "Sol": {
+        "feasible": 0.2,
+        "rank": 3.4
+      }
+    },
+    "tasks": {
+      "ordinary-296600": {
+        "ranks": {
+          "Astra": 4,
+          "Gemma": 4,
+          "Qwen": 4,
+          "Sol": 4
+        },
+        "scores": {
+          "Astra": null,
+          "Gemma": null,
+          "Qwen": null,
+          "Sol": null
+        }
+      },
+      "ordinary-296601": {
+        "ranks": {
+          "Astra": 4,
+          "Gemma": 4,
+          "Qwen": 4,
+          "Sol": 1.0
+        },
+        "scores": {
+          "Astra": null,
+          "Gemma": null,
+          "Qwen": null,
+          "Sol": 7.169177458571336
+        }
+      },
+      "ordinary-296602": {
+        "ranks": {
+          "Astra": 4,
+          "Gemma": 4,
+          "Qwen": 4,
+          "Sol": 4
+        },
+        "scores": {
+          "Astra": null,
+          "Gemma": null,
+          "Qwen": null,
+          "Sol": null
+        }
+      },
+      "ordinary-296603": {
+        "ranks": {
+          "Astra": 4,
+          "Gemma": 4,
+          "Qwen": 4,
+          "Sol": 4
+        },
+        "scores": {
+          "Astra": null,
+          "Gemma": null,
+          "Qwen": null,
+          "Sol": null
+        }
+      },
+      "ordinary-296604": {
+        "ranks": {
+          "Astra": 4,
+          "Gemma": 4,
+          "Qwen": 4,
+          "Sol": 4
+        },
+        "scores": {
+          "Astra": null,
+          "Gemma": null,
+          "Qwen": null,
+          "Sol": null
+        }
+      },
+      "ordinary-296605": {
+        "ranks": {
+          "Astra": 4,
+          "Gemma": 4,
+          "Qwen": 4,
+          "Sol": 4
+        },
+        "scores": {
+          "Astra": null,
+          "Gemma": null,
+          "Qwen": null,
+          "Sol": null
+        }
+      },
+      "ordinary-296606": {
+        "ranks": {
+          "Astra": 4,
+          "Gemma": 4,
+          "Qwen": 4,
+          "Sol": 1.0
+        },
+        "scores": {
+          "Astra": null,
+          "Gemma": null,
+          "Qwen": null,
+          "Sol": 7.222622606743217
+        }
+      },
+      "ordinary-296607": {
+        "ranks": {
+          "Astra": 4,
+          "Gemma": 4,
+          "Qwen": 4,
+          "Sol": 4
+        },
+        "scores": {
+          "Astra": null,
+          "Gemma": null,
+          "Qwen": null,
+          "Sol": null
+        }
+      },
+      "ordinary-296608": {
+        "ranks": {
+          "Astra": 4,
+          "Gemma": 4,
+          "Qwen": 4,
+          "Sol": 4
+        },
+        "scores": {
+          "Astra": null,
+          "Gemma": null,
+          "Qwen": null,
+          "Sol": null
+        }
+      },
+      "ordinary-296609": {
+        "ranks": {
+          "Astra": 4,
+          "Gemma": 4,
+          "Qwen": 4,
+          "Sol": 4
+        },
+        "scores": {
+          "Astra": null,
+          "Gemma": null,
+          "Qwen": null,
+          "Sol": null
+        }
+      }
+    }
+  }
+}

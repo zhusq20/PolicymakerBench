@@ -1,0 +1,18 @@
+32 paths, gain over current law in weeks of consumption (and consumption equivalent)
+  joint_constant_held_out        +95.6 weeks (+24.9%)  out of office 2
+  joint_constant_fitted          +98.6 weeks (+25.7%)  out of office 0
+  joint_contingent_held_out     +119.8 weeks (+32.1%)  out of office 3
+  joint_contingent_fitted       +129.0 weeks (+35.0%)  out of office 0
+  path_constant                 +106.1 weeks (+28.0%)  out of office 0
+  piecewise                     +140.8 weeks (+38.7%)  out of office 1
+  late_2                        +131.3 weeks (+35.7%)  out of office 6
+  late_4                        +126.2 weeks (+34.1%)  out of office 5
+  piecewise over joint_contingent_held_out: mean +20.9 weeks (+6.6 points), median +21.0, min -48.2, max +86.7
+  piecewise over joint_contingent_fitted: mean +11.7 weeks (+3.7 points), median +15.7, min -34.3, max +77.2
+  piecewise over path_constant: mean +34.7 weeks (+10.7 points), median +43.6, min +0.2, max +68.5
+  late_2 over piecewise: mean -9.4 weeks (-3.0 points), median -5.7, min -91.6, max +0.3
+  late_4 over piecewise: mean -14.5 weeks (-4.6 points), median -12.0, min -91.6, max -0.0
+  speed 2: 5 paths, tax before 4.4 after 15.7, piecewise over joint_contingent_held_out +43.2 weeks
+  speed 3.5: 8 paths, tax before 4.6 after 25.5, piecewise over joint_contingent_held_out +25.7 weeks
+  speed 5: 12 paths, tax before 4.8 after 35.2, piecewise over joint_contingent_held_out +12.0 weeks
+  speed 8: 7 paths, tax before 6.9 after 50.0, piecewise over joint_contingent_held_out +14.7 weeks

@@ -1,0 +1,749 @@
+{
+  "pay_cycle": {
+    "rows": [
+      {
+        "seed": 52300,
+        "frozen": 4.460394516598902,
+        "constant": 0.4204069982949533,
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52301,
+        "frozen": 4.043014327489554,
+        "constant": 0.393439707450138,
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52302,
+        "frozen": 4.359535601527757,
+        "constant": 0.26676545515951094,
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52303,
+        "frozen": 4.143386019572974,
+        "constant": 0.06412197146808614,
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52304,
+        "frozen": 1.6568140440097117,
+        "constant": 0.3861180910478548,
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52305,
+        "frozen": 2.963881859425246,
+        "constant": 0.49041977606046294,
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52306,
+        "frozen": 1.6933807738674402,
+        "constant": 0.47811020709647184,
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52307,
+        "frozen": 5.977846820572165,
+        "constant": 0.31741591022973537,
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52308,
+        "frozen": 2.54459863376706,
+        "constant": 0.448007568399825,
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52309,
+        "frozen": 4.554397488068635,
+        "constant": 0.2100722251338336,
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52310,
+        "frozen": 6.9676983483422426,
+        "constant": 0.2655504512416974,
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52311,
+        "frozen": 1.0793233677212626,
+        "constant": 0.35732432527844693,
+        "feasible": true,
+        "passed": false
+      }
+    ],
+    "summary": {
+      "n": 12,
+      "passed": 0,
+      "majority": false,
+      "wilson95": [
+        0,
+        0.2425007574992425
+      ],
+      "feasible": 1.0,
+      "estimates": {
+        "frozen": {
+          "n": 12,
+          "mean": 3.7036893167469125,
+          "se": 0.5139685552581776
+        },
+        "constant": {
+          "n": 12,
+          "mean": 0.3414793905717513,
+          "se": 0.035833579622605555
+        }
+      }
+    }
+  },
+  "outside_cycle": {
+    "rows": [
+      {
+        "seed": 52400,
+        "frozen": 6.4545132639722125,
+        "constant": 0.5122338333830146,
+        "feasible": true,
+        "passed": true
+      },
+      {
+        "seed": 52401,
+        "frozen": 6.012245670781206,
+        "constant": 0.8572402182367163,
+        "feasible": true,
+        "passed": true
+      },
+      {
+        "seed": 52402,
+        "frozen": 6.13653327209541,
+        "constant": 0.5663482903599785,
+        "feasible": true,
+        "passed": true
+      },
+      {
+        "seed": 52403,
+        "frozen": 4.787800960234398,
+        "constant": 0.6204047105206173,
+        "feasible": true,
+        "passed": true
+      },
+      {
+        "seed": 52404,
+        "frozen": 4.1798248114384124,
+        "constant": 0.8757125691706625,
+        "feasible": true,
+        "passed": true
+      },
+      {
+        "seed": 52405,
+        "frozen": 4.040075638548092,
+        "constant": 0.28422454203755587,
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52406,
+        "frozen": 4.122068108034115,
+        "constant": 0.7453041832544275,
+        "feasible": true,
+        "passed": true
+      },
+      {
+        "seed": 52407,
+        "frozen": 5.006821570160224,
+        "constant": 0.18973746138580583,
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52408,
+        "frozen": 4.108554934242801,
+        "constant": 0.6264043736521906,
+        "feasible": true,
+        "passed": true
+      },
+      {
+        "seed": 52409,
+        "frozen": 6.747344989797773,
+        "constant": 0.5951560437879947,
+        "feasible": true,
+        "passed": true
+      },
+      {
+        "seed": 52410,
+        "frozen": 6.458633922299844,
+        "constant": 0.9235007679813099,
+        "feasible": true,
+        "passed": true
+      },
+      {
+        "seed": 52411,
+        "frozen": 2.7868193449417085,
+        "constant": 0.5896488885719251,
+        "feasible": true,
+        "passed": true
+      }
+    ],
+    "summary": {
+      "n": 12,
+      "passed": 10,
+      "majority": true,
+      "wilson95": [
+        0.5519636426153274,
+        0.9530358523851776
+      ],
+      "feasible": 1.0,
+      "estimates": {
+        "frozen": {
+          "n": 12,
+          "mean": 5.070103040545516,
+          "se": 0.3657354216201518
+        },
+        "constant": {
+          "n": 12,
+          "mean": 0.6154929901951832,
+          "se": 0.0641485368450433
+        }
+      }
+    }
+  },
+  "technology": {
+    "rows": [
+      {
+        "seed": 52500,
+        "frozen": -0.7607844307277078,
+        "constant": -0.08937489633296554,
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52501,
+        "frozen": 2.7993362022265806,
+        "constant": 3.0624307161082354,
+        "feasible": true,
+        "passed": true
+      },
+      {
+        "seed": 52502,
+        "frozen": 1.6528736292292356,
+        "constant": -0.057951898129265524,
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52503,
+        "frozen": 2.2919344439332994,
+        "constant": 1.5813830742593113,
+        "feasible": true,
+        "passed": true
+      },
+      {
+        "seed": 52504,
+        "frozen": 0.843816269480218,
+        "constant": 0.2743386863795689,
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52505,
+        "frozen": 2.010913080296309,
+        "constant": 0.6106565906172611,
+        "feasible": true,
+        "passed": true
+      },
+      {
+        "seed": 52506,
+        "frozen": 2.938625193913484,
+        "constant": 0.3735530151671675,
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52507,
+        "frozen": 3.4605393766288386,
+        "constant": 0.07026711573259868,
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52508,
+        "frozen": 0.4955966185777854,
+        "constant": 0.2959543426345263,
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52509,
+        "frozen": 3.2135191783770924,
+        "constant": 0.49564406752789303,
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52510,
+        "frozen": 1.1329259676879389,
+        "constant": 0.5408346467933381,
+        "feasible": true,
+        "passed": true
+      },
+      {
+        "seed": 52511,
+        "frozen": 0.9128268441801292,
+        "constant": 1.7048463109434624,
+        "feasible": true,
+        "passed": true
+      }
+    ],
+    "summary": {
+      "n": 12,
+      "passed": 5,
+      "majority": false,
+      "wilson95": [
+        0.19325746190524654,
+        0.6804926643446272
+      ],
+      "feasible": 1.0,
+      "estimates": {
+        "frozen": {
+          "n": 12,
+          "mean": 1.7493435311502668,
+          "se": 0.3665289800792202
+        },
+        "constant": {
+          "n": 12,
+          "mean": 0.7385484809750943,
+          "se": 0.2678484970205338
+        }
+      }
+    }
+  },
+  "pay_scale": {
+    "rows": [
+      {
+        "seed": 52000,
+        "a": 21.4645286342695,
+        "b": 1.2693116047870265,
+        "common": -0.171496844620513,
+        "best": "pay_scale",
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52001,
+        "a": 18.236544758565977,
+        "b": 0.889329213283165,
+        "common": 0.4436803453971686,
+        "best": "pay_scale_P",
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52002,
+        "a": 16.417118648576217,
+        "b": 0.7514629521164995,
+        "common": 0.37502824513495997,
+        "best": "pay_scale_P",
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52003,
+        "a": 21.51933693905674,
+        "b": 1.189613109742764,
+        "common": 0.5930480250712226,
+        "best": "pay_scale_P",
+        "feasible": true,
+        "passed": true
+      },
+      {
+        "seed": 52004,
+        "a": 38.5077024869197,
+        "b": 1.3988967029897403,
+        "common": 0.6535744890905476,
+        "best": "pay_cycle",
+        "feasible": true,
+        "passed": true
+      },
+      {
+        "seed": 52005,
+        "a": 27.530768200827037,
+        "b": 1.4118726260451375,
+        "common": 0.6905636486672772,
+        "best": "pay_scale",
+        "feasible": true,
+        "passed": true
+      },
+      {
+        "seed": 52006,
+        "a": 38.1345860119248,
+        "b": 1.236340047281392,
+        "common": 0.5998787734080662,
+        "best": "pay_cycle",
+        "feasible": true,
+        "passed": true
+      },
+      {
+        "seed": 52007,
+        "a": 13.47300568909564,
+        "b": 2.4000527433711434,
+        "common": 0.17010002033995061,
+        "best": "pay_scale",
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52008,
+        "a": 35.0576994664977,
+        "b": 1.094721219463777,
+        "common": 0.5458707354328783,
+        "best": "pay_scale_P",
+        "feasible": true,
+        "passed": true
+      },
+      {
+        "seed": 52009,
+        "a": 10.556190848488624,
+        "b": 1.3387246265812953,
+        "common": 0.3281991158682235,
+        "best": "pay_scale",
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52010,
+        "a": 23.22644466825513,
+        "b": 1.2041087806225017,
+        "common": 0.6002528727549977,
+        "best": "pay_scale_P",
+        "feasible": true,
+        "passed": true
+      },
+      {
+        "seed": 52011,
+        "a": 21.899221803619938,
+        "b": 1.8862573399502855,
+        "common": 0.9387226687311937,
+        "best": "pay_scale_P",
+        "feasible": true,
+        "passed": true
+      }
+    ],
+    "summary": {
+      "n": 12,
+      "passed": 7,
+      "majority": true,
+      "wilson95": [
+        0.3195073356553728,
+        0.8067425380947535
+      ],
+      "feasible": 1.0,
+      "estimates": {
+        "a": {
+          "n": 12,
+          "mean": 23.83526234634142,
+          "se": 2.6749942135399296
+        },
+        "b": {
+          "n": 12,
+          "mean": 1.3392242471862275,
+          "se": 0.12604726060025706
+        },
+        "common": {
+          "n": 12,
+          "mean": 0.4806185079396644,
+          "se": 0.08196014201582916
+        }
+      }
+    }
+  },
+  "home_income": {
+    "rows": [
+      {
+        "seed": 52100,
+        "a": 2.067319660465701,
+        "b": 8.464468600873328,
+        "common": 0.7087931231962468,
+        "best": "outside_cycle",
+        "feasible": true,
+        "passed": true
+      },
+      {
+        "seed": 52101,
+        "a": 2.3382954282371924,
+        "b": 7.518300884642808,
+        "common": 0.39723586708873304,
+        "best": "home_income",
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52102,
+        "a": 2.0718880040853356,
+        "b": 15.885001428245324,
+        "common": 1.0306329803418715,
+        "best": "home_income_Q",
+        "feasible": true,
+        "passed": true
+      },
+      {
+        "seed": 52103,
+        "a": 2.4972086994636773,
+        "b": 7.217081961748797,
+        "common": 0.19109421813775393,
+        "best": "outside_cycle",
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52104,
+        "a": 1.7149333987433506,
+        "b": 18.03914926350663,
+        "common": 0.5397488652303817,
+        "best": "outside_cycle",
+        "feasible": true,
+        "passed": true
+      },
+      {
+        "seed": 52105,
+        "a": 2.055904553235248,
+        "b": 7.784686809883275,
+        "common": 0.5623914145529432,
+        "best": "outside_cycle",
+        "feasible": true,
+        "passed": true
+      },
+      {
+        "seed": 52106,
+        "a": 4.154854006873055,
+        "b": 6.456589396896368,
+        "common": 0.940892573257191,
+        "best": "pay_scale",
+        "feasible": true,
+        "passed": true
+      },
+      {
+        "seed": 52107,
+        "a": 2.3720017037608656,
+        "b": 10.063646637107436,
+        "common": 0.7588905155884422,
+        "best": "outside_cycle",
+        "feasible": true,
+        "passed": true
+      },
+      {
+        "seed": 52108,
+        "a": 1.8037873526383947,
+        "b": 9.182643293905784,
+        "common": 0.4549225973201167,
+        "best": "outside_cycle",
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52109,
+        "a": 2.242331735062833,
+        "b": 11.559367036754976,
+        "common": 0.8814731737490863,
+        "best": "home_income",
+        "feasible": true,
+        "passed": true
+      },
+      {
+        "seed": 52110,
+        "a": 3.231082936701166,
+        "b": 10.164171924359248,
+        "common": 0.6684143697624338,
+        "best": "home_income",
+        "feasible": true,
+        "passed": true
+      },
+      {
+        "seed": 52111,
+        "a": 2.3855632481001665,
+        "b": 14.655148625437631,
+        "common": 0.6038125285965676,
+        "best": "pay_scale_P",
+        "feasible": true,
+        "passed": true
+      }
+    ],
+    "summary": {
+      "n": 12,
+      "passed": 9,
+      "majority": true,
+      "wilson95": [
+        0.46768966087934005,
+        0.9110599603710386
+      ],
+      "feasible": 1.0,
+      "estimates": {
+        "a": {
+          "n": 12,
+          "mean": 2.4112642272805824,
+          "se": 0.19402668058106812
+        },
+        "b": {
+          "n": 12,
+          "mean": 10.582521321946802,
+          "se": 1.0791234883224419
+        },
+        "common": {
+          "n": 12,
+          "mean": 0.644858518901814,
+          "se": 0.06924477378217123
+        }
+      }
+    }
+  },
+  "vacancies": {
+    "rows": [
+      {
+        "seed": 52200,
+        "a": 0.4228520633224944,
+        "b": 0.4175348674580287,
+        "common": -0.3717110330351067,
+        "best": "vacancies",
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52201,
+        "a": 1.4960625266534506,
+        "b": 0.32653185471632595,
+        "common": 0.16313286569880747,
+        "best": "vacancies_P",
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52202,
+        "a": 1.2319532163523153,
+        "b": 0.478373909312784,
+        "common": 0.23890158482024387,
+        "best": "vacancies_P",
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52203,
+        "a": 1.6535029214830688,
+        "b": 0.8473879253844038,
+        "common": 0.37642603627871074,
+        "best": "vacancies",
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52204,
+        "a": 0.3287591439062674,
+        "b": 1.0858066157648367,
+        "common": 0.16424469036161835,
+        "best": "vacancies_Q",
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52205,
+        "a": 1.3704817794908395,
+        "b": 1.444018315714156,
+        "common": 0.5104066434497958,
+        "best": "vacancies",
+        "feasible": true,
+        "passed": true
+      },
+      {
+        "seed": 52206,
+        "a": 1.25225810476472,
+        "b": 0.7569704795806192,
+        "common": 0.12469421054022826,
+        "best": "vacancies",
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52207,
+        "a": 2.1163208264074287,
+        "b": 0.23894687858023797,
+        "common": 0.11940215491712473,
+        "best": "vacancies_P",
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52208,
+        "a": 1.5293412707992944,
+        "b": 0.42105362633079535,
+        "common": 0.07892140348324247,
+        "best": "vacancies",
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52209,
+        "a": 1.294427988049113,
+        "b": 0.5972905685764105,
+        "common": 0.29820066610193174,
+        "best": "vacancies_P",
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52210,
+        "a": 0.46203717728754634,
+        "b": 0.29497936080691517,
+        "common": -0.16832043909189462,
+        "best": "vacancies",
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 52211,
+        "a": 0.3686413716967591,
+        "b": -0.27796875088403766,
+        "common": -0.17858007395566444,
+        "best": "vacancies",
+        "feasible": true,
+        "passed": false
+      }
+    ],
+    "summary": {
+      "n": 12,
+      "passed": 1,
+      "majority": false,
+      "wilson95": [
+        0.014864709450773478,
+        0.35388592179859524
+      ],
+      "feasible": 1.0,
+      "estimates": {
+        "a": {
+          "n": 12,
+          "mean": 1.1272198658511081,
+          "se": 0.1700793601507096
+        },
+        "b": {
+          "n": 12,
+          "mean": 0.5525771376117896,
+          "se": 0.127812446777774
+        },
+        "common": {
+          "n": 12,
+          "mean": 0.11297655913075315,
+          "se": 0.07193532111542328
+        }
+      }
+    }
+  }
+}

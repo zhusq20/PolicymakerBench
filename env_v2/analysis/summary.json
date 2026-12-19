@@ -1,0 +1,354 @@
+{
+  "vacancies": {
+    "feasible": 99,
+    "best": [
+      43,
+      51
+    ],
+    "common": 58,
+    "params": [
+      [
+        0.25,
+        0,
+        0.25,
+        375
+      ],
+      [
+        0.25,
+        0.06,
+        0.15,
+        375
+      ],
+      [
+        0.25,
+        0.06,
+        0.35,
+        250
+      ]
+    ],
+    "selected_gain": 0.167791750265668,
+    "samples": [
+      {
+        "seed": 1200,
+        "oracle": 0.017115436818741028,
+        "selected_vs_common": 0.23022587433759178,
+        "a": 1.021611467667636,
+        "b": -0.05426385863277815,
+        "common": -0.027135611023317116,
+        "best": 43,
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 1201,
+        "oracle": 0.22522939174440498,
+        "selected_vs_common": 0.2591794915246158,
+        "a": 0.9850054626571708,
+        "b": 2.1573426866147436,
+        "common": 0.18505222374147384,
+        "best": 46,
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 1202,
+        "oracle": 0.050570918631299824,
+        "selected_vs_common": 0.27398137245690385,
+        "a": 0.9856498303903352,
+        "b": 0.023190450897070013,
+        "common": 0.01159455328011734,
+        "best": 43,
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 1203,
+        "oracle": 0.23931879306841897,
+        "selected_vs_common": 0.2714003532489911,
+        "a": 1.0189206810286757,
+        "b": 0.6146755181087497,
+        "common": 0.20319406010245708,
+        "best": 46,
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 1204,
+        "oracle": 0.5531559774559088,
+        "selected_vs_common": 1.1099568958738093,
+        "a": 1.1396400607522021,
+        "b": 1.9075979043485796,
+        "common": 0.5194678223439837,
+        "best": 39,
+        "feasible": true,
+        "passed": true
+      },
+      {
+        "seed": 1205,
+        "oracle": 0.2820272451886796,
+        "selected_vs_common": 0.3238382993075347,
+        "a": 1.0929247321423134,
+        "b": 1.7570619719384093,
+        "common": 0.23649970065741854,
+        "best": 46,
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 1206,
+        "oracle": 0.017191110557983762,
+        "selected_vs_common": -0.6576051838076471,
+        "a": 0.7221327533255734,
+        "b": 3.697067297928728,
+        "common": -0.7618568492465057,
+        "best": 55,
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 1207,
+        "oracle": 0.09884994287552927,
+        "selected_vs_common": -0.10851805729908993,
+        "a": 0.08830860476612724,
+        "b": -0.19122301080282159,
+        "common": -0.16448819606417694,
+        "best": 46,
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 1208,
+        "oracle": 0.02630920462154272,
+        "selected_vs_common": 0.14097019927332669,
+        "a": 0.876939662825506,
+        "b": -0.026119224263457086,
+        "common": -0.013060465010548795,
+        "best": 43,
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 1209,
+        "oracle": 0.032853505671216,
+        "selected_vs_common": 0.251316193902468,
+        "a": 1.1211048879534653,
+        "b": 0.004050258195717062,
+        "common": 0.0020251085924900634,
+        "best": 43,
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 1210,
+        "oracle": 0.3301231785910068,
+        "selected_vs_common": 0.3765127987766016,
+        "a": 1.0807328189473966,
+        "b": 3.7657760392353676,
+        "common": 0.27925023507419106,
+        "best": 46,
+        "feasible": true,
+        "passed": false
+      },
+      {
+        "seed": 1211,
+        "oracle": 0.433299174714155,
+        "selected_vs_common": -0.4471096011685407,
+        "a": -0.6345141680588536,
+        "b": 0.19218686184931966,
+        "common": -0.535142723334785,
+        "best": 46,
+        "feasible": true,
+        "passed": false
+      }
+    ],
+    "best_static_utility": 6.970572281112542
+  },
+  "technology": {
+    "feasible": 92,
+    "best": [
+      39,
+      99
+    ],
+    "common": 99,
+    "params": [
+      [
+        0.25,
+        0,
+        0.15,
+        375
+      ],
+      [
+        0.45,
+        0.12,
+        0.15,
+        375
+      ],
+      [
+        0.45,
+        0.12,
+        0.15,
+        375
+      ]
+    ],
+    "selected_gain": 0.08143837816585499,
+    "samples": [
+      {
+        "seed": 1500,
+        "oracle": 0.0,
+        "selected_vs_common": 0.10569122704828793
+      },
+      {
+        "seed": 1501,
+        "oracle": 0.11100312420474528,
+        "selected_vs_common": 0.1067194953536806
+      },
+      {
+        "seed": 1502,
+        "oracle": 0.0,
+        "selected_vs_common": 0.06341900341349618
+      },
+      {
+        "seed": 1503,
+        "oracle": 0.07669513487305163,
+        "selected_vs_common": 0.0725844966785831
+      },
+      {
+        "seed": 1504,
+        "oracle": 0.05546290828840962,
+        "selected_vs_common": 0.10275509566146537
+      },
+      {
+        "seed": 1505,
+        "oracle": 0.03330273954078339,
+        "selected_vs_common": 0.0573066212627465
+      },
+      {
+        "seed": 1506,
+        "oracle": 0.0,
+        "selected_vs_common": 0.09871361780186554
+      },
+      {
+        "seed": 1507,
+        "oracle": 0.0707503652248394,
+        "selected_vs_common": 0.058559126541029
+      },
+      {
+        "seed": 1508,
+        "oracle": 0.0,
+        "selected_vs_common": 0.048692269598659986
+      },
+      {
+        "seed": 1509,
+        "oracle": 0.029907786987942806,
+        "selected_vs_common": 0.06068179953957998
+      },
+      {
+        "seed": 1510,
+        "oracle": 0.05617059731839383,
+        "selected_vs_common": 0.10632059394290769
+      },
+      {
+        "seed": 1511,
+        "oracle": 0.04780817397714109,
+        "selected_vs_common": 0.09584626249452936
+      }
+    ],
+    "best_static_utility": 7.068627732680702,
+    "adaptive": {
+      "feasible": 108,
+      "best": 106,
+      "params": [
+        0.45,
+        0.12,
+        0.35,
+        250
+      ],
+      "samples": [
+        {
+          "seed": 1500,
+          "frozen": 0.0,
+          "constant": -1.329498345931565,
+          "feasible": true,
+          "passed": false
+        },
+        {
+          "seed": 1501,
+          "frozen": 0.0,
+          "constant": -1.3545946417659886,
+          "feasible": true,
+          "passed": false
+        },
+        {
+          "seed": 1502,
+          "frozen": 0.0,
+          "constant": -1.001745864975362,
+          "feasible": true,
+          "passed": false
+        },
+        {
+          "seed": 1503,
+          "frozen": 0.0,
+          "constant": -1.163735099853734,
+          "feasible": true,
+          "passed": false
+        },
+        {
+          "seed": 1504,
+          "frozen": 0.10092055365166358,
+          "constant": -1.3704896004057059,
+          "feasible": true,
+          "passed": false
+        },
+        {
+          "seed": 1505,
+          "frozen": 0.0,
+          "constant": -0.9583511277257928,
+          "feasible": true,
+          "passed": false
+        },
+        {
+          "seed": 1506,
+          "frozen": 0.0,
+          "constant": -1.308189322621221,
+          "feasible": true,
+          "passed": false
+        },
+        {
+          "seed": 1507,
+          "frozen": 0.0,
+          "constant": -1.0494700556694831,
+          "feasible": true,
+          "passed": false
+        },
+        {
+          "seed": 1508,
+          "frozen": 0.0,
+          "constant": -1.0003735986718327,
+          "feasible": true,
+          "passed": false
+        },
+        {
+          "seed": 1509,
+          "frozen": 0.0,
+          "constant": -0.8675286217310909,
+          "feasible": true,
+          "passed": false
+        },
+        {
+          "seed": 1510,
+          "frozen": 0.0,
+          "constant": -1.2361402135312156,
+          "feasible": true,
+          "passed": false
+        },
+        {
+          "seed": 1511,
+          "frozen": 0.0,
+          "constant": -1.437899453104372,
+          "feasible": true,
+          "passed": false
+        }
+      ]
+    }
+  }
+}

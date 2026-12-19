@@ -1,0 +1,38 @@
+env_v8 purchase tax up to 50.0
+own law with the margin: feasible 48/48, median kept 100%
+cost of the margin against the searched optimum: median -1.0%
+
+ownership: 6/8 pairs pass, prediction o_rate holds in 8/8
+  other seed, same cell: feasible 16/16, median loss -0.1%, median kept 100%
+  low_on_high: feasible 8/8, median loss -6.1%, median kept 61%
+    best spending level for both laws: 8/8 feasible, median loss -5.7%, at least 3% in 6
+  high_on_low: feasible 6/8, median loss -24.1%, median kept 17%
+    best spending level for both laws: 8/8 feasible, median loss -20.3%, at least 3% in 8
+  R: jobs under current law 11.4 low, 11.4 high. Attainable gain +28.2% low, +13.0% high. o_rate 0.20 low, 0.07 high. Unmanned tax 4.27 low, 1.68 high. Pass 2/4
+  F: jobs under current law 2.1 low, 2.1 high. Attainable gain +64.2% low, +17.7% high. o_rate 0.22 low, 0.13 high. Unmanned tax 27.39 low, 6.53 high. Pass 4/4
+
+wage: 8/8 pairs pass, prediction e_pay holds in 6/8
+  other seed, same cell: feasible 16/16, median loss -2.2%, median kept 95%
+  low_on_high: feasible 7/8, median loss -7.1%, median kept 81%
+    best spending level for both laws: 8/8 feasible, median loss -11.2%, at least 3% in 8
+    dollar amounts rescaled: feasible 0/8 
+  high_on_low: feasible 1/8, median loss -7.3%, median kept 81%
+    best spending level for both laws: 5/8 feasible, median loss -16.1%, at least 3% in 5
+    dollar amounts rescaled: feasible 4/8 median loss -14.7%
+  R: jobs under current law 10.7 low, 8.0 high. Attainable gain +24.5% low, +42.8% high. e_pay -0.15 low, 0.06 high. Unmanned tax 3.09 low, 4.44 high. Pass 4/4
+  F: jobs under current law 2.6 low, 1.3 high. Attainable gain +45.4% low, +64.8% high. e_pay -0.11 low, -0.09 high. Unmanned tax 16.52 low, 24.25 high. Pass 4/4
+
+demand: 5/8 pairs pass, prediction p_unmanned holds in 7/8
+  other seed, same cell: feasible 14/16, median loss -0.6%, median kept 97%
+  low_on_high: feasible 8/8, median loss -7.2%, median kept 77%
+    best spending level for both laws: 8/8 feasible, median loss -7.8%, at least 3% in 6
+  high_on_low: feasible 2/8, median loss -0.3%, median kept 99%
+    best spending level for both laws: 8/8 feasible, median loss -2.8%, at least 3% in 4
+  R: jobs under current law 10.4 low, 12.7 high. Attainable gain +29.1% low, +24.6% high. p_unmanned 5.14 low, 4.60 high. Unmanned tax 5.14 low, 4.60 high. Pass 1/4
+  F: jobs under current law 1.1 low, 8.5 high. Attainable gain +65.8% low, +68.8% high. p_unmanned 28.35 low, 22.17 high. Unmanned tax 28.35 low, 22.17 high. Pass 4/4
+
+technology stage: 21/24 pairs pass. Unmanned tax 3.87 near term, 20.87 superintelligence
+  near_on_far: feasible 12/24, median loss -27.4%. Best spending level for both laws: median -27.4%, at least 3% in 20/24
+  far_on_near: feasible 6/24, median loss -3.7%. Best spending level for both laws: median -10.3%, at least 3% in 19/20
+
+laws needed so that every task keeps 80% of its gain: 8 for 48 tasks [('F09', 22), ('R21', 12), ('F23', 4), ('R16', 3), ('F08', 2), ('R02', 2), ('R03', 2), ('R01', 1)] uncovered []

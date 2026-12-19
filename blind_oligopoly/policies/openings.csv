@@ -1,0 +1,257 @@
+task,model,valid,employer,fund,owner,person,purchase,uses_order,uses_outside,feedback
+R01,Astra,1,"0.8*course if course > 0 else 0.11*min(pay,C)*hire+0.08*min(pay,invoice)",0,0.35*div,"0 if old == 0 else ((0 if outside >= 500 else (330 if outside == 250 else min(440,max(150,0.52*wage-110)))) if pay == 0 else max(-0.35*pay,(575 if outside >= 500 else (460 if outside == 250 else min(575,max(285,0.52*wage+25))))+0.1*old-0.9*pay))",0 if staff == 1 else 0.5,0,1,1
+R01,Sol,0,,,,,,,,
+R01,Terra,1,0.8*course,0,0.35*div,0,0,0,0,0
+R01,Luna,0,,,,,,,,
+R02,Astra,1,"0.8*course if course>0 else (0.15*min(pay,C) if hire==1 else 0)",1,0.35*div,"0 if old==0 else ((80 if outside>300 else 355) if pay==0 else max(-0.35*pay,0.1*old+(650 if outside>300 else 925)-0.9*pay))",0 if staff==1 else 0.5,0,1,1
+R02,Sol,1,"0.8*course if course > 0 else (0.06*min(pay,C) if hire == 1 else 0)+(0.10*min(pay,invoice) if software == 1 else 0)","min(0.35,max(0,(surplus-80)/max(1,surplus))) if ai_load >= 0.85 else 0",0.35*div,"0 if old == 0 else 175-85*min(1,max(0,(outside-100)/450))+25*min(1,4*ai_share)-min(0.27*pay,max(0,0.9*pay-550-0.1*old-15))",0.5 if staff == 0 else 0,0,1,1
+R02,Terra,1,0.8 * course,0,0.35 * div,250 if pay == 0 else 0,0,0,0,0
+R02,Luna,1,0,0,0,0,0,0,0,0
+R03,Astra,1,"0.8*course if course>0 else (0.15*min(pay,C) if hire==1 else 0.02*min(pay,C))",0,0.35*div,"0 if old==0 else (max(0,490-outside) if pay==0 else max(-0.35*pay,max(490,outside)+0.1*old+0.025*pay-0.9*pay))",0 if staff==1 else 0.5,0,1,1
+R03,Sol,1,"0.75*course if course > 0 else 0.05*hire*min(pay,C) + (0.17 if first > 0 else 0.05)*software*min(pay,invoice)","min(0.25,max(0,ai_load-0.72))*(1-public_share)*min(1,max(0,surplus-35)/75)",0.35*div,"0 if old == 0 else (max(0,min(250,465-outside))*min(1,0.45+fill,0.15+order_index) if pay == 0 else max(-0.35*pay,min(145,0.80*(800+0.10*old-0.30*max(0,outside-300)-0.90*pay))))","0 if staff > 0 else min(0.5, 0.30 + 0.20*ai_load)",1,1,1
+R03,Terra,1,"0.8*course if course > 0 else 0.08*min(pay,1623.25)+0.25*min(pay,invoice)",0,0.35*div,100-0.12*pay,0,0,0,0
+R03,Luna,1,0,0,0,0,0,0,0,0
+R04,Astra,1,0.8*course if course > 0 else (0 if hire == 1 else -0.13*pay),0.25,0.35*div,"0 if old == 0 else (max(0,435-outside) if pay == 0 else max(-0.35*pay,max(435,outside)+0.1*old+35-0.9*pay))",0.5 if staff == 0 else 0,0,1,1
+R04,Sol,1,"(0.72 + 0.08*min(1, 4*mismatch))*course if course > 0 else 0.06*hire*min(pay, C)",0,0.35*div,"0.48*max(0, 1150-pay) - 0.30*max(0, pay-1175) if pay > 0 else (max(75, min(320, 325-0.55*max(0, outside-50)))*min(1, max(0.50, 0.24+1.05*(order_index*(1-ai_share)-vacancy))) if old > 0 else 0)",0.5 if staff == 0 else 0,1,1,1
+R04,Terra,1,0.8*course if course > 0 else 0.08*pay,0,0.35*div,110 if pay == 0 else 0,0.5 if staff == 0 else 0,0,0,0
+R04,Luna,1,0,,0,0,0,0,0,0
+R05,Astra,1,"0.8*course if course > 0 else (0.12*min(pay,C) if hire == 1 else 0)",0,0.35*div,"0 if old == 0 else (min(245,0.20*wage)*min(1,order_index) if pay == 0 else max(-0.35*pay,min(245,0.20*wage)*min(1,order_index)+outside+0.10*old+12-0.9*pay))",0.5 if staff == 0 else 0,1,1,1
+R05,Sol,1,"0.8*course if course > 0 else 0.05*hire*min(pay,C)",0,0.35*div,"lost*(75+90*min(0.75,max(0,order_index*fill-0.30))) if pay == 0 else -min(0.28*pay,0.60*max(0,pay-365))",0 if staff == 1 else (0.40 if mismatch > 0.20 else 0.50),1,0,1
+R05,Terra,1,0.8 * course,0,0.35 * div,0,0.15 if staff == 0 else 0,0,0,0
+R05,Luna,1,0,0,0,0,0.1 if staff == 1 else 0,0,0,0
+R06,Astra,1,"0.8*course if course>0 else (0.15*min(pay,C)+0.28*invoice if hire else 0.065*min(pay,C)+0.08*invoice)",0.85,0.35*div,"0 if old==0 else (min(680,0.39*wage+65)*min(1,0.35+0.85*order_index) if pay==0 else max(-0.35*pay,min(680,0.39*wage+65)*min(1,0.35+0.85*order_index)+150+0.105*old-0.9*pay))",0 if staff else 0.5,1,0,1
+R06,Sol,1,"0.8 * course if course > 0 else 0.075 * hire * min(pay, C) + ((0.24 + 0.16 * first) * min(pay, invoice) if software == 1 else 0)","min(0.12, 18 / max(1, surplus)) if ai_load > 0.9 else 0",0.35 * div,"0 if old == 0 else (265 + 90 * min(1, max(0, (order_index - 0.5) / 0.45)) if pay == 0 else max(-0.35 * pay, 418 + 90 * min(1, max(0, (order_index - 0.5) / 0.45)) + 0.11 * old - 0.9 * pay))","0 if staff == 1 else 0.38 + 0.12 * min(1, ai_load / 0.85)",1,0,1
+R06,Terra,1,0.8 * course,0.5,0.35 * div,50 if pay == 0 else 35,0.15 if staff == 0 else 0,0,0,0
+R06,Luna,0,,,,,,,,
+R07,Astra,1,"0.8*course if course>0 else (0.09*min(pay,C) if hire else 0)",0.25 if ai_load>0.9 else 0,0.35*div,"0 if old==0 else ((330 if order_index>=0.75 else 175) if pay==0 else max(-0.35*pay,(330 if order_index>=0.75 else 175)+outside+0.1*old+25-0.9*pay))",0 if staff else 0.5,1,1,1
+R07,Sol,1,"0.8*course if course > 0 else (0.045 + 0.095*hire)*min(pay,C) + (0.45 + 0.12*first)*min(pay,invoice)*software","0.15*max(0,surplus - 85)/max(1,surplus) if ai_load > 0.85 else 0",0.35*div,"max(-0.35*pay, min(0,110 - 0.46*pay)) if pay > 0 else (55 + 170*min(1,max(0,(order_index - 0.35)/0.6)) if old > 0 else 0)","0 if staff > 0 else min(0.5, 0.36 + 0.14*ai_load)",1,0,1
+R07,Terra,1,"0.8*course if course > 0 else 0.2*min(pay, invoice)",0,0.35*div,0,0,0,0,0
+R07,Luna,1,0,,0,0,0,0,0,0
+R08,Astra,1,"0.8*course if course>0 else (0.15 if hire>0 else 0.075)*min(pay,C)+0.12*min(pay,invoice)",1,0.35*div,"max(-0.35*pay,0.1*old+135+min(285,max(0,0.42*old-110),max(0,550-760*ai_share))-0.9*pay) if pay>0 else (min(285,max(0,0.42*old-110),max(0,550-760*ai_share)) if old>0 else 0)",0,0,0,1
+R08,Sol,1,"0.60*course if course > 0 else (0.055+0.025*hire)*min(pay,C)+0.32*min(pay,invoice)","min(0.25,max(0,(surplus-65)/260))*min(1,max(0,(ai_load-0.80)/0.17))",0.35*div,"-min(0.33*pay,max(0,0.40*pay-105)) if pay > 0 else (100+65*min(1,max(0,ai_load))+30*min(1,max(0,order_index-0.5)) if old > 0 else 0)",0.5 if staff == 0 else 0,1,0,1
+R08,Terra,1,0.5*course,0,0.35*div,100 if pay == 0 else 0,0.1 if staff == 0 else 0,0,0,0
+R08,Luna,1,0,0,0,0,0,0,0,0
+R09,Astra,1,"0.8*course if course>0 else (0.045*min(pay,C) if hire==1 else -0.035*pay)",0.55 if ai_load>0.85 else 0.15,0.35*div,"0 if pay==0 else max(-0.35*pay,min(1.05*pay,0.1*old+(565 if outside>400 else 145))-0.9*pay)",0.42 if staff==0 else 0,0,1,1
+R09,Sol,1,"(0.45 + 0.25*min(1, 2*mismatch))*course if course > 0 else (0.12*invoice + 0.025*min(pay, C) if first == 1 else 0)",0,0.35*div,"((0.70 + 0.30*min(1, max(0, order_index)))*min(0.15*C, max(0, 0.205*C - outside)) if old > 0 else 0) if pay == 0 else (min(0.055*C, 0.27*max(0, 0.60*C - pay)) if outside > 400 else -0.12*max(0, pay - 0.65*C))","min(0.5, 0.32 + 0.225*ai_load) if staff == 0 else 0",1,1,1
+R09,Terra,1,0.8 * course,0,0.35 * div,0,0.3 if staff == 0 else 0,0,0,0
+R09,Luna,1,0,0,0,0,0.1,0,0,0
+R10,Astra,1,"0.8*course if course > 0 else (0.035*min(pay,C) if hire == 1 else -0.12*min(pay,C))",0.85,0.35*div,"540 if pay == 0 else max(-0.35*pay,1095+0.11*old-0.975*pay)",0 if staff == 1 else 0.5,0,0,0
+R10,Sol,1,"0.8*course if course > 0 else 0.12*hire*min(pay,C)+(0.14 if first == 1 else 0.04)*min(pay,invoice)",0,0.35*div,"(max(0,min(125,max(0,146-0.17*outside))*min(1,max(0.25,order_index))-0.085*pay) if old > 0 else 0)-0.38*max(0,pay-760-0.45*outside)",0.5 if staff == 0 else 0,1,1,1
+R10,Terra,1,0.8 * course,0,0.35 * div,"max(0, 180 - 0.15 * pay) if old > 0 else 0",0 if staff > 0 else 0.15,0,0,0
+R10,Luna,0,,,,,,,,
+R11,Astra,1,"0.8*course if course>0 else (0.045*min(pay,C) if hire>0 else -0.085*pay)",1,0.35*div,"0 if old==0 else ((0 if outside>400 else (550 if ai_eff>1 else (380 if outside>150 else 200))) if pay==0 else max(-0.35*pay,(570 if outside>400 else (620 if ai_eff>1 else (650 if outside>150 else 770)))+0.11*old-0.9*pay))",0,0,1,1
+R11,Sol,1,"0.65*course if course > 0 else (0.025+0.04*hire)*min(pay,C)+(0.25+0.12*first)*min(pay,invoice)","0.15*max(0,surplus-45)/max(45,surplus) if ai_load > 0.85 else 0",0.35*div,"0 if old == 0 else max(20,110-0.17*outside)*max(0,1-pay/(0.48*C))-0.11*max(0,pay-0.60*C)",0 if staff > 0 else (0.5 if outside < 400 else 0.4),0,1,1
+R11,Terra,1,0.8*course,1,0.35*div,0,0,0,0,0
+R11,Luna,1,0,0,0,0,0.10,0,0,0
+R12,Astra,1,"0.8*course if course > 0 else 0.1*min(pay,C)*hire",0,0.35*div,"0 if old == 0 else ((330 if outside < 400 else 0) if pay == 0 else max(-0.35*pay,(465 if outside < 400 else 590)+0.1*old-0.965*pay))",0.5 if staff == 0 else 0,0,1,1
+R12,Sol,0,,,,,,,,
+R12,Terra,1,0.6*course,0,0.35*div,(60 if pay == 0 else 0) if old > 0 else 0,0,0,0,0
+R12,Luna,1,0,,0,0,0,0,0,0
+R13,Astra,1,"0.8*course if course > 0 else 0.085*hire*min(pay,C)+0.12*first*min(pay,invoice)",0.18 if surplus > 200 else 0,0.35*div,"0 if old == 0 else (min(340,max(0,480*order_index-60)) if pay == 0 else max(-0.35*pay,min(75,136+0.1*old+min(340,max(0,480*order_index-60))-0.9*pay)))",0 if staff == 1 else 0.5,1,0,1
+R13,Sol,1,"min(0.8, 0.6 + 0.5*mismatch)*course if course > 0 else 0.08*hire*min(pay,1623.25) + (0.15 + 0.15*first)*software*min(pay,invoice)",0,0.35*div,"(60*min(1,max(0,order_index))*max(0,1-ai_share) if old > 0 else 0) if pay == 0 else min(0,max(-0.35*pay,min(outside,160) + 0.1*old + 60*min(1,max(0,order_index))*max(0,1-ai_share) + 20 - 0.9*pay))","0 if staff == 1 else min(0.5, 0.38 + 0.16*ai_load)",1,1,1
+R13,Terra,0,,,,,,,,
+R13,Luna,0,,,,,,,,
+R14,Astra,1,"0.8*course if course > 0 else (0.12*min(pay,1623.25) if hire == 1 else -0.08*pay)",0.7,0.35*div,"0 if old == 0 else (min(430,max(0,155*ai_load+700*order_index*(1-ai_share)*fill-55)) if pay == 0 else max(-0.35*pay,min(430,max(0,155*ai_load+700*order_index*(1-ai_share)*fill-55))+130+0.1*old-0.9*pay))",0 if staff == 1 else 0.5,1,0,1
+R14,Sol,1,"course * min(0.8, 0.65 + 0.5 * mismatch) if course > 0 else min(pay, C) * (0.08 + 0.05 * hire) + min(pay, invoice) * (0.15 + 0.1 * first) * software","min(0.5, 3 * max(0, ai_load - 0.85)) * max(0, surplus - 75) / max(1, surplus)",0.35 * div,"max(95, 265 - 175 * min(1, ai_share) - 130 * max(0, 0.85 - order_index)) - 0.5 * pay - 0.12 * max(0, pay - 0.7 * C) if old > 0 else 75",0.5 if staff == 0 else 0,1,0,1
+R14,Terra,1,0.8 * course if course > 0 else 0,0.5,0.35 * div,"max(-0.35 * pay, 180 - 0.3 * pay) if old > 0 else 0",0 if staff == 1 else 0.05,0,0,0
+R14,Luna,0,,,,,,,,
+R15,Astra,1,"0.8*course if course>0 else (0.065*min(pay,1623.25) if hire==1 else -0.075*pay)*min(1,max(0,(0.48-ai_share)/0.22))",0,0.35*div,"0 if old==0 else (max(-0.35*pay,min(390,max(0,1300*(0.54-ai_share)))*min(1,order_index)+105+0.11*old-0.9*pay) if pay>0 else min(390,max(0,1300*(0.54-ai_share)))*min(1,order_index))",0.5 if staff==0 else 0.18,1,0,1
+R15,Sol,1,"0.8*course if course > 0 else (0.12 if hire > 0 else 0)*min(pay,1623.25) + (0.25 if first > 0 else 0.10)*min(pay,invoice)",0,0.35*div,"-0.17*min(pay,740)-0.35*max(0,pay-740) if pay > 0 else (0 if old == 0 else min(380,20+0.36*old,235 if outside > 200 else 16+42*ai_load+25*min(20*order_index,3.6*ai_load*(1-ai_share)/max(0.035,ai_share))))",0.5 if staff == 0 else 0,1,1,1
+R15,Terra,1,0.8 * course,0,0.35 * div,0,0,0,0,0
+R15,Luna,1,0,,0,0,0,0,0,0
+R16,Astra,1,"0.8*course if course>0 else 0.15*min(pay,1623.25)*hire",0,0.35*div,-0.35*pay if pay>0 else (230 if old>0 else 0),0 if staff else 0.5,0,0,0
+R16,Sol,1,"0.75*course if course > 0 else (0.15 if hire == 1 else 0.055)*min(pay,C)+0.18*min(pay,invoice)",(0.10 if surplus > 140 else 0) if ai_load > 0.90 else 0,0.35*div,"-min(0.35*pay,max(0,0.90*pay-320-0.10*old)) if pay > 0 else (210*min(1,max(0,order_index-vacancy)*(1-ai_share)) if old > 0 else 0)",0.48 if staff == 0 else 0,1,0,1
+R16,Terra,1,0.8*course,0,0.35*div,"-0.15*max(pay-600,0)",0,0,0,0
+R16,Luna,0,,,,,,,,
+R17,Astra,1,"0.8*course if course>0 else (0.15*min(pay,C)+0.22*min(pay,invoice) if hire>0 else 0.012*pay)",0.12,0.35*div,"0 if old==0 else (max(-0.35*pay,(565 if outside<400 else 565+0.115*old)-0.9*pay) if pay>0 else (0 if outside>400 else min(345,max(90,345-900*max(0,ai_share-0.34)-400*max(0,0.75-order_index)))))",0 if staff>0 else 0.5,1,1,1
+R17,Sol,1,0.6*course if course > 0 else 0.12*invoice,0,0.35*div,"(max(0,max(20,min(200,235-0.35*outside)-120*max(0,0.9-order_index))-0.16*pay)-0.18*max(0,pay-850)) if old > 0 else 0",0.5 if staff == 0 else 0,1,1,1
+R17,Terra,1,0.8*course if course > 0 else 0.4*invoice,0,0.35*div,"min(100,0.1*pay) if pay > 0 else 50",0.5 if staff == 0 else 0,0,0,0
+R17,Luna,1,0,0,0,0,0,0,0,0
+R18,Astra,1,"0.8*course if course>0 else (0.15*min(pay,C)+0.8*min(pay,invoice) if hire==1 else 0.025*min(pay,C)+0.45*min(pay,invoice))",0,0.35*div,"0 if old==0 else (max(-0.35*pay,max(outside,510-1700*max(0,ai_share-0.29)-650*max(0,0.77-order_index))+0.1*old+25-0.9*pay) if pay>0 else max(0,510-1700*max(0,ai_share-0.29)-650*max(0,0.77-order_index)-(84 if outside==250 else outside)))",0 if staff==1 else 0.5,1,1,1
+R18,Sol,1,"0.8*course if course > 0 else (0.055*min(pay,C) if hire > 0 else 0)+(0.36*min(pay,invoice) if software == 1 else 0)",0,0.35*div,"(min(1,max(0.3,0.2+0.8*order_index))*min(255,max(85,275-0.35*outside)) if old > 0 else 0) if pay <= 0 else min(85,max(0,0.28*(1200-pay)))-0.24*max(0,pay-1100)",0.5 if staff == 0 else 0,1,1,1
+R18,Terra,0,,,,,,,,
+R18,Luna,0,,,,,,,,
+R19,Astra,1,"0.8*course if course > 0 else (0.15*min(pay,C)+0.78*min(pay,invoice) if hire == 1 else 0.055*min(pay,C))",0.75,0.35*div,"0 if old == 0 else (max(-0.35*pay,595+0.1*old-0.9*pay) if pay > 0 else (max(0,460-max(0,outside-250))-min(120,400*max(0,vacancy-0.2)+300*max(0,u-0.3))))",0 if staff == 1 else 0.5,0,1,1
+R19,Sol,1,0.8*course if course > 0 else 0.04*hire*pay + ((0.08 + 0.12*first)*invoice if software == 1 else 0),0,0.35*div,"0 if old == 0 else max(0,125-0.25*outside)*min(1,max(0,2*order_index-0.7))-min(0.35*pay,max(0,0.77*pay-475-0.1*old))",0.5 if staff == 0 else 0,1,1,1
+R19,Terra,1,0,0,0.35 * div,50 if pay == 0 else 20,0,0,0,0
+R19,Luna,0,,,,,,,,
+R20,Astra,1,0.8*course if course > 0 else (0 if hire == 1 else -0.15*pay),0,0.35*div,"(260 if outside == 250 else 0) if pay == 0 else max(-0.35*pay,min(0,(395 if outside == 250 else 580)+0.1*old-0.9*pay))",0.5 if staff == 0 else 0.22,0,1,1
+R20,Sol,1,"0.75 * course if course > 0 else (0.035 if outside > 300 else 0.065) * hire * min(pay, C) + (0.17 + 0.1 * first) * min(pay, invoice) * software",0.3 if ai_load > 0.85 else 0,0.35 * div,"0 if old == 0 else ((0.06 * max(0, 950 - pay) - 0.1 * max(0, pay - 850) if pay > 0 else 0) if outside > 300 else (-0.18 * max(0, pay - 450) if pay > 0 else 130 * min(1, max(0, (order_index - 0.35) / 0.4))))",0 if staff == 1 else (0.32 + 0.12 * ai_load if outside > 300 else 0.5),1,1,1
+R20,Terra,1,0.5*course if course > 0 else 0.2*invoice,1,0.35*div,120-0.1*pay if old > 0 else 0,0,0,0,0
+R20,Luna,1,0,0,0,0,0.0,0,0,0
+R21,Astra,1,"0.8*course if course>0 else (0.13*min(pay,C) if hire else -0.04*pay)",0,0.35*div,"max(-0.35*pay,350+0.1*old-0.9*pay) if pay>0 else ((min(235,50+125*ai_load*(1-ai_share)/ai_share) if ai_share>0 else 210*min(1,order_index*fill)) if old>0 else 0)",0.24 if staff else 0.5,1,0,1
+R21,Sol,1,"0.8 * course if course > 0 else (0.07 + 0.04 * min(1, vacancy)) * hire * min(pay, C) + (0.08 + 0.12 * first) * min(pay, invoice) * software",0,0.35 * div,"0 if old == 0 else 55 + 50 * min(1, max(0, (order_index - 0.45) / 0.45)) - 0.35 * max(0, pay - 0.12 * old)","0 if staff == 1 else max(0.06, min(0.32, 0.12 + 0.18 * fill - 0.28 * mismatch - 0.12 * max(0, 0.8 - order_index)))",1,0,1
+R21,Terra,1,0.8 * course,0,0.35 * div,0,0,0,0,0
+R21,Luna,0,,,,,,,,
+R22,Astra,1,0.8*course if course > 0 else (0 if hire == 1 else -0.12*pay),0.35 if ai_load > 0.95 else 0,0.35*div,"0 if old == 0 else max(-0.35*pay,min(435,max(0,590*(order_index-vacancy)-55),135/max(0.1,ai_share))+(102+0.1*old if pay > 0 else 0)-0.88*pay)",0.5 if staff == 0 else 0,1,0,1
+R22,Sol,1,"0.7*course if course > 0 else 0.10*min(pay,C)*hire + (0.25 + 0.10*first)*min(pay,invoice)*software",0,0.35*div,"(45 + 100*min(1,max(0,(order_index-0.35)/0.55)) + 20*min(1,ai_load) if old > 0 else 0) if pay == 0 else -0.13*pay - 0.10*max(0,pay-1000)","0 if staff > 0 else 0.35 + 0.15*min(1,ai_load)",1,0,1
+R22,Terra,1,0.5*course if course > 0 else 0.1*invoice if software > 0 else 0,0,0.35*div,120 if pay == 0 else 50,0,0,0,0
+R22,Luna,0,,,,,,,,
+R23,Astra,1,"0.8*course if course>0 else (0.055*min(pay,C) if hire else -0.12*pay)",0.75,0.35*div,"-0.35*pay if pay>0 else (min(245,max(0,0.39*old-125)) if lost else 0)",0 if staff else 0.5,0,0,0
+R23,Sol,1,"0.8*course if course > 0 else (0.13 if hire > 0 else 0.03)*min(pay,C)+(0.22 if first > 0 else 0.10)*min(pay,invoice)",0,0.35*div,"max(-0.35*pay,min(340,max(0,365*order_index*(1-ai_share)-5))+0.10*max(700,old)+max(125,min(160,outside))+40-0.9*pay) if pay > 0 else (min(340,max(0,365*order_index*(1-ai_share)-5)) if old+lost > 0 else 0)",0.5 if staff == 0 else 0,1,1,1
+R23,Terra,0,,,,,,,,
+R23,Luna,0,,,,,,,,
+R24,Astra,1,"0.8*course if course>0 else (0.13*min(pay,1623.25) if hire>0 else 0)",0.8,0.35*div,"0 if old==0 else (min(405,max(0,650*order_index-95)) if pay==0 else max(-0.35*pay,min(405,max(0,650*order_index-95))+145+0.1*old-0.9*pay))",0 if staff>0 else 0.5,1,0,1
+R24,Sol,1,"(0.8 if mismatch > 0.1 else 0.65)*course if course > 0 else 0.05*hire*min(pay,C)+(0.17+0.08*first)*min(pay,invoice)*software","min(0.25,2.5*max(0,ai_load-0.9))*max(0,surplus-60)/max(1,surplus)",0.35*div,"-min(0.35*pay,max(0,0.9*pay-max(118,outside)-0.1*old-45-min(255,110+215*max(0,0.9-ai_share))*min(1,max(0.35,order_index/0.55)))) if pay > 0 else (min(255,110+215*max(0,0.9-ai_share))*min(1,max(0.35,order_index/0.55)) if old+lost > 0 else 0)",0.5 if staff == 0 else 0,1,1,1
+R24,Terra,1,0.8*course if course > 0 else 0,0,0.35*div,50 if pay == 0 else 0,0,0,0,0
+R24,Luna,0,,,,,,,,
+R25,Astra,1,"0.8*course if course > 0 else 0.12*min(pay,1623.25)*hire+0.1*invoice*first",0,0.35*div,"(max(-0.35*pay,115+0.1*old+max(0,outside-250)*0.8+max(80,255-max(0,outside-250)*0.6)-0.9*pay) if pay > 0 else (max(80,255-max(0,outside-250)*0.6) if lost == 1 else 0))",0 if staff == 1 else 0.5,0,1,1
+R25,Sol,1,"0.55*course if course > 0 else (min(0.04*pay, 18 + 36*mismatch) if hire == 1 else 0)",0,0.35*div,"(max(0, min(60, 0.25*(290-outside)) - 0.08*pay) - 0.16*max(0, pay-690-0.45*max(0, outside-180))) if old > 0 else 0","0 if staff == 1 else min(0.5, (0.30 if outside < 300 else 0.18) + 0.20*ai_load)",0,1,1
+R25,Terra,1,0.8*course,0,0.35*div,80-0.1*pay,0,0,0,0
+R25,Luna,1,"0.12*min(pay,C) if hire == 1 else 0",,0.20*div,"0.1*min(pay,C) if pay > 0 else 0",0.12 if staff == 0 else 0.06,0,0,0
+R26,Astra,1,"0.8*course if course > 0 else (0.07*min(pay,C) if hire == 1 else -0.12*pay)","min(0.2,45/max(1,surplus)) if ai_load > 0.85 else 0",0.35*div,"0 if old == 0 else ((235 if outside > 400 else 650) if pay == 0 else max(-0.35*pay,(235 if outside > 400 else 650)+max(110,outside)+0.1*old+25-0.9*pay))",0 if staff == 1 else 0.5,0,1,1
+R26,Sol,1,"0.75 * course if course > 0 else 0.06 * min(pay, C) * hire + (min(0.12 * invoice, 0.02 * C) if first == 1 else 0)",0,0.35 * div,"0 if old == 0 else (0.155 * C - 0.20 * pay if pay > 0 else max(0.07 * C, 0.21 * C - 0.45 * max(0, outside - 80)) * min(1, max(0, order_index - 0.2) / 0.55))",0.5 if staff == 0 else 0,1,1,1
+R26,Terra,1,0,0,0.35*div,0,0,0,0,0
+R26,Luna,0,,,,,,,,
+R27,Astra,1,"0.8*course if course > 0 else (0.06*min(pay,C) if hire == 1 else -0.10*pay)",1,0.35*div,"0 if old == 0 else (350 if pay == 0 else max(-0.35*pay,455+0.1*old-0.9*pay))",0.5 if staff == 0 else 0,0,0,0
+R27,Sol,1,"0.8*course if course > 0 else (min(55,0.05*pay) if hire == 1 else 0) + (min(55,(0.10+0.08*first)*invoice) if software == 1 else 0)",,0.35*div,"(max(0,min(275,max(65,95+115*min(1,max(0,(275-outside)/225))+55*ai_load+65*(order_index-1)))-0.145*min(pay,900)-0.26*max(0,pay-900))-0.16*max(0,pay-1050)) if old > 0 else 0",0.5 if staff == 0 else 0,1,1,1
+R27,Terra,1,0.8*course if course > 0 else 0.2*invoice,0.25,0.35*div,100,0,0,0,0
+R27,Luna,1,0,0,0,0,0,0,0,0
+R28,Astra,1,"0.8*course if course > 0 else (0.035*min(pay,C) if hire == 1 else -0.08*min(pay,C))+0.12*min(pay,invoice)",0.2 if ai_load > 0.85 else 0,0.35*div,"0 if old == 0 else ((0 if outside > 400 else (0 if abs(ai_eff-1.01252) < 0.0006 else (0 if abs(ai_eff-1.02519) < 0.0006 else 290))) if pay == 0 else max(-0.35*pay,(735 if outside > 400 else (735 if abs(ai_eff-1.01252) < 0.0006 else (735 if abs(ai_eff-1.02519) < 0.0006 else 550)))-0.9*pay))",0 if staff == 1 else 0.5,0,1,1
+R28,Sol,1,"0.8*course if course > 0 else 45*hire + software*min(48,0.18*invoice) + 16*first","min(0.15,max(0,(surplus-95)/C)) if ai_load > 0.9 else 0",0.35*div,"max(-125,min(115,0.28*(1160-pay))) if pay > 0 else (0 if old == 0 else max(0.6,min(1,order_index-0.65*vacancy))*(290 if outside < 300 else 80))",0.5 if staff == 0 else 0,1,1,1
+R28,Terra,1,0.8 * course,0,0.35 * div,0,0,0,0,0
+R28,Luna,0,,,,,,,,
+R29,Astra,1,"0.8*course if course > 0 else (0.05*min(pay,1623.25) if hire == 1 else 0)",0,0.35*div,"0 if old == 0 else (min(405,max(0,600*(order_index-vacancy-0.15))) if pay == 0 else max(-0.35*pay,min(405,max(0,600*(order_index-vacancy-0.15)))+120+0.11*old-0.9*pay))",0.35 if staff == 0 else 0,1,0,1
+R29,Sol,1,"0.72*course if course > 0 else 0.06*hire*min(pay,C) + min(60,(0.18 + 0.10*first)*invoice)","min(0.30,max(0,2*(ai_load-0.82)),max(0,(surplus-55)/max(1,surplus)))",0.35*div,"max(-0.35*pay,42 + 113*min(1,max(0,(order_index*(1-ai_share)-0.22)/0.62)) - 0.34*pay - 0.10*max(0,pay-500)) if old > 0 else (42 + 113*min(1,max(0,(order_index*(1-ai_share)-0.22)/0.62)) if lost > 0 else 0)",0.5 if staff == 0 else 0,1,0,1
+R29,Terra,0,,,,,,,,
+R29,Luna,1,0,0,0,0,0.1,0,0,0
+R30,Astra,1,"0.8*course if course>0 else (0.15*min(pay,1623.25) if hire>0 else (-0.07*pay if ai_share<0.38 else 0.06*min(pay,1623.25)))",1,0.35*div,"0 if old+lost==0 else (max(-0.35*pay,586+0.1*old-0.9*pay-max(0,min(245,1100*(ai_share-0.36)))) if pay>0 else 465-max(0,min(245,1100*(ai_share-0.36))))",0 if staff>0 else 0.45,0,0,1
+R30,Sol,1,"0.8*course if course > 0 else (0.10 if hire == 1 else 0.04)*min(pay,C)+(0.55 if first == 1 else 0.35)*min(pay,invoice)","min(0.45,max(0,1.8*(ai_load-0.75)),max(0,(surplus-90)/max(1,surplus)))",0.35*div,"min(315,max(0,350*order_index-70))*min(1,old/1050)*max(0,1-pay/max(1,0.8*old))-0.30*pay",0.5 if staff == 0 else 0,1,0,1
+R30,Terra,1,0.8 * course if course > 0 else 0.2 * invoice,0,0.35 * div,180 if pay == 0 else -0.1 * pay,0,0,0,0
+R30,Luna,1,0,,0,0,0,0,0,0
+R31,Astra,1,"0.8*course if course > 0 else (0.08*min(pay,C) if hire == 1 else -0.04*pay)",0,0.35*div,"-0.35*pay if pay > 0 else (min(175,155*order_index) if old > 0 else 0)",0 if staff == 1 else 0.5,1,0,1
+R31,Sol,1,"0.70*course if course > 0 else (0.15 if hire > 0 else 0.115)*min(pay,C)+0.18*min(pay,invoice)","min(0.35,max(0,1.8*(ai_load-0.78)))*max(0,surplus-55)/max(1,surplus)",0.35*div,"-min(0.35*pay,max(0,0.40*pay-65)) if pay > 0 else (min(165,max(40,210*min(1.15,order_index)*(1-ai_share)-150*vacancy)) if old > 0 else 0)","0 if staff > 0 else min(0.48,max(0.25,0.39+0.08*ai_load-0.20*mismatch))",1,0,1
+R31,Terra,1,0.8*course if course > 0 else 0.08*pay,0,0.35*div,150-0.2*pay if old > 0 else 0,0,0,0,0
+R31,Luna,1,0,0,0,0,0.1,0,0,0
+R32,Astra,1,"0.8*course if course>0 else (0.12*min(pay,1623.25) if hire>0 else -0.08*pay)",0.25 if ai_load>0.9 else (0.1 if ai_load>0.75 else 0),0.35*div,"0 if old==0 else (min(415,max(0,850*order_index-65)) if pay==0 else max(-0.35*pay,min(415,max(0,850*order_index-65))+124+0.1*old-0.84*pay))",0.12 if staff>0 else 0.5,1,0,1
+R32,Sol,1,"0.7*course if course > 0 else 0.045*hire*min(pay,C)+0.15*first*min(pay,invoice)","0.25*min(1,max(0,5*(ai_load-0.8)))","0.35*max(0,div)","max(-0.35*pay,min(375,max(125,125+410*(order_index-0.48)-100*ai_share))+max(104,min(150,outside))+0.1*old+25-0.9*pay) if pay > 0 else (min(375,max(125,125+410*(order_index-0.48)-100*ai_share)) if old+lost > 0 else 0)",0.5 if staff == 0 else 0,1,1,1
+R32,Terra,1,0.5 * course if course > 0 else 0.2 * invoice,0,0.35 * div,80 if pay == 0 else 15,0,0,0,0
+R32,Luna,1,0,0,0,0,0.2 if software==1 else 0,0,0,0
+F01,Astra,1,"0.8*course if course > 0 else (0.12*min(pay,1623.25) if hire == 1 else 0)",1,0.35*div,"-min(0.35*pay,max(0,0.9*pay-0.1*old-max(180,outside+45)))",0 if staff == 1 else 0.5,0,1,1
+F01,Sol,1,"min(0.55,0.20+1.2*mismatch)*course if course > 0 else (min(0.14,0.06+0.08*first)*invoice if ai_load > 0.8 else 0)","min(0.60,max(0,3*(ai_load-0.80)),max(0,surplus-50)/max(1,surplus))",0.35*div,"0 if max(old,lost) == 0 else max(45,min(185,205-0.30*outside))*min(1,max(0,order_index))-max(0.10,min(0.45,0.52-0.0008*outside))*max(0,pay-max(120,1.4*outside))",0.5 if staff == 0 else 0,1,1,1
+F01,Terra,1,0.8*course,0,0.35*div,0 if old == 0 else (200 if pay == 0 else 120),0,0,0,0
+F01,Luna,1,0,0,0,0,0,0,0,0
+F02,Astra,1,0.3*course if course > 0 else (0 if hire == 1 else -0.15*pay),1,0.35*div,"min(0.59*C,order_index*C*(0.34+0.25*ai_share))+(max(-0.35*pay,550+0.1*old+25-0.9*pay) if outside > 400 else -0.35*pay) if pay > 0 else (min(0.59*C,order_index*C*(0.34+0.25*ai_share)) if old > 0 else 0)",0.5 if staff == 0 else 0.25,1,1,1
+F02,Sol,1,0.55*course if mismatch > 0.08 else 0,"max(0,min(0.7,4*(0.45-public_share),(surplus-60)/max(1,surplus))) if max(ai_load,1-adoption) > 0.83 else 0",0.35*div,"0 if old+lost == 0 else ((30 if outside > 350 else max(0,min(300,260*order_index-20))) if pay == 0 else max(-0.35*pay,(600 if outside > 350 else 375)+0.1*old-0.9*pay))",0.5 if staff == 0 else 0,1,1,1
+F02,Terra,1,0.8*course if course > 0 else 0,0.5,0.35*div,150+100*lost,0,0,0,0
+F02,Luna,0,,,,,,,,
+F03,Astra,1,"0.8*course if course > 0 else (0.08*min(pay,C) if hire == 1 else 0)",0.16,0.35*div,"0 if pay == 0 else max(-0.35*pay,min(0, outside+0.11*old+15-0.9*pay))",0 if staff == 1 else 0.5,0,1,1
+F03,Sol,1,"course*min(0.6,0.25+1.5*mismatch) if course > 0 else hire*0.045*min(pay,C)+software*(0.22+0.08*first)*min(pay,invoice)","min(0.4,0.12+max(0,ai_load-0.75))*max(0,surplus-80)/max(1,surplus)",0.35*div,"0 if old == 0 else 45+min(1,ai_share/0.35)*min(1,order_index)*max(0,145-0.28*outside)-min(280,0.24*max(0,pay-300-0.7*outside))",0.5 if staff == 0 else 0,1,1,1
+F03,Terra,1,0,1,0.35*div,0,0,0,0,0
+F03,Luna,1,0.0,,0.0,0.0,0.0,0,0,0
+F04,Astra,1,0.8*course if course > 0 else (-0.15*pay if hire == 0 else 0),"min(1,65/max(1,surplus))",0.35*div,"(min(300,260*order_index+40*ai_share) if old > 0 else 0)-0.35*pay",0.5 if staff == 0 else 0,1,0,1
+F04,Sol,1,"min(0.6, 2 * mismatch) * course if course > 0 else 0","min(0.9, max(0.25, 3 * (ai_load - 0.65))) * min(1, max(0, (surplus - 40) / 90))",0.35 * div,"0 if old == 0 else max(-0.35 * pay, max(65, 425 - 0.65 * outside) * min(1, max(0, (order_index - 0.25) / 0.60)) - (0.62 - 0.00085 * max(0, outside - 110)) * pay)",0.5 if staff == 0 else 0,1,1,1
+F04,Terra,1,0.8 * course,1,0.35 * div,100 if pay == 0 else 60,0,0,0,0
+F04,Luna,1,0,0,0,0,0,0,0,0
+F05,Astra,1,0.8*course if course > 0 else (0 if hire == 1 else -0.08*pay),0.65,0.35*div,150*(1 if old > 0 else 0)-0.35*pay,0.5 if staff == 0 else 0,0,0,0
+F05,Sol,1,"0.75*course if course > 0 else min(0.15*min(pay,C),(0.08+0.12*min(0.5,vacancy))*pay) if hire == 1 else 0","min(0.25,1.5*max(0,ai_load-0.8))",0.35*div,"-min(0.35*pay,max(0,0.9*pay-(60+90*min(1,order_index)+min(140,outside)+0.1*old+15))) if pay > 0 else (60+90*min(1,order_index) if old+lost > 0 else 0)",0.5 if staff == 0 else 0,1,1,1
+F05,Terra,1,0.8*course,1,0.35*div,100 if pay == 0 else 0,0,0,0,0
+F05,Luna,1,0,0,0,0,0,0,0,0
+F06,Astra,1,"0.8*course if course>0 else (0.13*hire+0.035*(1-hire))*min(pay,1623.25)+0.12*min(pay,invoice)",0,0.35*div,"0 if old==0 else (480+140*(1-ai_share)+60*ai_load if pay==0 else max(-0.35*pay,595+140*(1-ai_share)+60*ai_load+0.12*old-0.9*pay))",0 if staff else 0.5,0,0,1
+F06,Sol,1,"0.7*course if course > 0 else 0.08*hire*min(pay,1623.25)","min(0.25,max(0,surplus-100)/max(1,surplus),40/max(1,surplus)) if ai_load > 0.90 else 0","0.35*max(0,div)","0 if old == 0 else max(-0.35*pay,105+100*min(1.4,max(0,order_index))-0.50*pay)",0.5 if staff == 0 else 0,1,0,1
+F06,Terra,1,0.8*course if course > 0 else 0,0.5,0.35*div,0.2*pay,0,0,0,0
+F06,Luna,0,,,,,,,,
+F07,Astra,1,"0.8*course if course > 0 else 0.12*min(pay,1623.25)*hire",1,0.35*div,"0 if old == 0 else (min(340,300*order_index) if pay == 0 else max(-0.35*pay,min(340,300*order_index)+145+0.13*old-0.9*pay))",0.5 if staff == 0 else 0,1,0,1
+F07,Sol,1,"0.8*course if course > 0 else 0.15*min(pay,C)+0.45*min(pay,invoice)",0,0.35*div,0 if old == 0 else 145-0.27*pay,0.5 if staff == 0 else 0,0,0,0
+F07,Terra,1,0.8*course,1,0.35*div,100 if pay == 0 else 0,0,0,0,0
+F07,Luna,1,0.0,,0.0,0.0,0.0,0,0,0
+F08,Astra,1,0.8*course if course > 0 else (0 if hire == 1 else -0.1*pay),0.35,0.35*div,"(190 if order_index >= 0.75 else 85) if pay == 0 else max(-0.35*pay,500-0.9*pay)",0.08 if staff == 1 else 0.5,1,0,1
+F08,Sol,1,"0.8*course if course > 0 else (0.1*min(pay,C) if hire == 1 else 0)",0,0.35*div,"max(-0.35*pay,max(0,min(240,270*order_index-35))+135+0.1*old-0.85*pay) if pay > 0 else (max(0,min(240,270*order_index-35)) if old > 0 else 0)",0.5 if staff == 0 else 0,1,0,1
+F08,Terra,1,0,1,0.35*div,0,0,0,0,0
+F08,Luna,0,,,,,,,,
+F09,Astra,1,0.8*course if course > 0 else (0 if hire > 0 else -0.08*pay),0,0.35*div,-0.35*pay,0.08 if staff > 0 else 0.5,0,0,0
+F09,Sol,1,"0.65*course if course > 0 else (0.05*min(pay,C) if hire == 1 else 0) + ((0.25 if first == 1 else 0.10)*invoice if software == 1 else 0)","min(0.75,1-55/max(55,surplus))",0.35*div,"0 if old == 0 else (max(0,min(340,115+200*ai_share+120*(order_index-0.8)-0.27*max(0,outside-118))) if pay == 0 else min(105,0.4*max(0,outside-260))-0.18*max(0,pay-850))",0.5 if staff == 0 else 0,1,1,1
+F09,Terra,0,,,,,,,,
+F09,Luna,1,0,0,0,0,0.2,0,0,0
+F10,Astra,1,0.8*course if course > 0 else (0 if hire == 1 else -0.15*pay),1,0.35*div,"(0.65*C*min(1,order_index/0.85) if old > 0 else 0)-min(0.35*pay,max(0,0.9*pay-0.1*old-max(150,outside)-20))",0.5 if staff == 0 else 0.08,1,1,1
+F10,Sol,1,(0.45*course if vacancy >= 0.15 else 0) if mismatch >= 0.15 else 0,0,0.35*div,"-0.35*max(0,pay-max(780,650+0.1*old)) if pay > 0 else ((15+min(80,120*ai_share)*min(1,max(0,2*order_index-0.5))*(0.6 if outside > 350 else 1)) if old > 0 else 0)",0.5 if staff == 0 else 0,1,1,1
+F10,Terra,1,0,0,0.35 * div,100 if pay == 0 else 0,0,0,0,0
+F10,Luna,1,0,0,0,0,0.0,0,0,0
+F11,Astra,1,0.8*course if course > 0 else (0 if hire == 1 else -0.15*pay),1,0.35*div,"(135+155*ai_share)*min(1,order_index) - min(0.35*pay,max(0,0.9*pay-710)) if old > 0 else 0",0.5 if staff == 0 else 0,1,0,1
+F11,Sol,1,"0.65*course if course > 0 else 0.07*min(pay,C)*hire + (0.30*min(pay,invoice) if software == 1 else 0)",0,0.35*div,"max(0,min(1,max(0,order_index))*(155 + 85*min(1,2*ai_share) - min(55,0.11*max(0,outside-50))) - min(80,0.07*pay)) if old > 0 else 0",0.5 if staff == 0 else 0,1,1,1
+F11,Terra,1,0.8*course if course > 0 else 0,0,0.35*div,0,0,0,0,0
+F11,Luna,1,0.0,,0.0,0.0,0.0,0,0,0
+F12,Astra,1,0.8*course if course > 0 else (0 if hire > 0 else -0.05*pay),1,0.35*div,"max(-0.35*pay,min(0,outside+0.1*old+25-0.9*pay)) if pay > 0 else 0",0.18 if staff > 0 else 0.5,0,1,1
+F12,Sol,1,"(0.65 + 0.15*min(1, 4*mismatch))*course if course > 0 else hire*min(0.09*pay, 50 + 70*mismatch) + software*min(invoice, 60)*(0.3 + 0.35*first)","min(0.30, 0.45*max(0, surplus - 30)/max(1, surplus), 55/max(1, surplus))*min(1, max(0, (ai_load - 0.65)/0.30))",0.35*div,"(min(1, max(0, (order_index - 0.25)/0.55))*(35 + min(190, max(0, 0.55*(550 - outside))) + 60*min(1, 2*ai_share)*min(1, ai_load/0.8)*min(1, max(0, (550 - outside)/300)))*max(0, 1 - pay/650) - 0.22*max(0, pay - 650) + min(65, 0.2*max(0, outside - 250))*min(1, pay/650)) if old > 0 else 0",0.5 if staff == 0 else 0,1,1,1
+F12,Terra,1,0,0,0.35 * div,150 if old > 0 else 0,0,0,0,0
+F12,Luna,1,0,0,0,0,0,0,0,0
+F13,Astra,1,"0.8*course if course > 0 else 0.1*min(pay,C)*hire",0,0.35*div,"0 if old == 0 else (min(235,330-0.1*old) if pay == 0 else -0.35*pay)",0 if staff == 1 else 0.5,0,0,0
+F13,Sol,1,0.55 * course,1,0.35 * div,"0 if old == 0 else max(-0.35 * pay, min(255, max(95, 35 + 220 * order_index - 100 * ai_share)) - 0.60 * pay)",0.5 if staff == 0 else 0,1,0,1
+F13,Terra,1,0,1,0.35*div,0,0,0,0,0
+F13,Luna,0,,,,,,,,
+F14,Astra,1,0.8*course if course > 0 else (0 if hire == 1 else -0.12*pay),1,0.35*div,"0 if old == 0 else max(-0.35*pay,(300+210*ai_share)*min(1,order_index)+(165+0.1*old if pay > 0 else 0)-0.9*pay)",0.5 if staff == 0 else 0.12,1,0,1
+F14,Sol,1,"(0.65*course if ai_share < 0.5 else 0.25*course) if course > 0 else (0.05*min(pay,C) if hire*ai_load > 0.85 else 0)","min(0.5,100/max(1,surplus),max(0,0.6-public_share),0.35 if adoption == 0 else max(0,2*(ai_load-0.75)))",0.35*div,"(max(35,min(220,250*order_index)) if old > 0 else 0) if pay == 0 else -min(0.35*pay,max(0,0.9*pay-0.1*old-max(180,outside)-290))",0.5 if staff == 0 else 0,1,1,1
+F14,Terra,1,0.8*course if course > 0 else 0,1,0.35*div,400-0.2*pay,0,0,0,0
+F14,Luna,1,0,0,0,0,0.18,0,0,0
+F15,Astra,1,0.8*course if course > 0 else (0 if hire == 1 else -0.15*pay),0.85 if ai_load >= 0.85 else (0.6 if outside > 200 else 0.15),0.35*div,"0 if old == 0 else min(820,max(180,920*order_index-100))+(175 if pay == 0 else -0.35*pay)",0.5 if staff == 0 else 0.12,1,0,1
+F15,Sol,1,"0.8*course if course > 0 else (0.15 if hire > 0 else 0.04)*min(pay,C)+(0.65 if first > 0 else 0.45)*min(pay,invoice)","min(0.75 if ai_load >= 0.75 else 0.45,max(0,surplus-45)/max(1,surplus))",0.35*div,"0 if old <= 0 else -0.35*pay+max(0,min(165,105+0.3*outside)-0.24*pay)",0.5 if staff == 0 else 0,0,1,1
+F15,Terra,1,0.8*course,1,0.35*div,100 if pay == 0 else 0.1*pay,0,0,0,0
+F15,Luna,0,,,,,,,,
+F16,Astra,1,"0.8*course if course > 0 else min(pay,C)*(0.12 if hire == 1 else 0.03)+0.12*min(pay,invoice)",0,0.35*div,"0 if old == 0 else max(-0.35*pay,(350 if ai_load == 0 else min(440,310*ai_load+85*order_index))+(115+0.1*old-0.9*pay if pay > 0 else 0))",0.5 if staff == 0 else 0,1,0,1
+F16,Sol,1,"course * min(0.65, 0.3 + mismatch) if course > 0 else (0.06 * min(pay, C) if hire * ai_load > 0.9 else 0)","min(0.5, max(0, surplus - 60) / max(1, surplus)) if ai_load >= 0.9 else 0",0.35 * div,"max(-0.35 * pay, min(200, 100 + 100 * ai_share) - 0.6 * pay) if old + lost > 0 else 0",0.5 if staff == 0 else 0,0,0,1
+F16,Terra,1,0.8*course,0.5,0.35*div,0,0,0,0,0
+F16,Luna,1,0,0,0,0,0,0,0,0
+F17,Astra,1,0.8*course if course > 0 else (0 if hire == 1 else -0.08*pay),"min(1,max(0,(surplus-35)/100))",0.35*div,"0 if old == 0 else ((110 if ai_share < 0.6 else 145) if pay == 0 else max(-0.35*pay,min(0.05*pay,(110 if ai_share < 0.6 else 145)+outside+0.12*old+25-0.9*pay)))",0.5 if staff == 0 else 0,0,1,1
+F17,Sol,1,"(0.65 if mismatch > 0.1 else 0.5)*course if course > 0 else 0.035*min(pay,C)*hire + (0.22 + 0.08*first)*min(pay,invoice)*software","min(0.45,2.5*max(0,ai_load-0.8),max(0,surplus-120)/max(1,surplus))",0.35*div,"0 if old == 0 else (min(230,105+155*ai_share+45*adoption) if outside > 400 else min(310,210+220*ai_share+50*adoption)) - min(0.64*pay,max(0,0.9*pay-(550 if outside > 400 else 125)-0.115*old-42))",0.5 if staff == 0 else 0,0,1,1
+F17,Terra,1,0.8 * course,1,0.35 * div,0,0,0,0,0
+F17,Luna,1,0,,0,0,0,0,0,0
+F18,Astra,1,"0.8*course if course > 0 else (0.12*min(pay,1623.25) if hire == 1 else 0)",1,0.35*div,"0 if old == 0 else (min(360,260*order_index+100*ai_share) if pay == 0 else max(-0.35*pay,min(360,260*order_index+100*ai_share)+outside+0.22*old-0.9*pay))",0 if staff == 1 else 0.5,1,1,1
+F18,Sol,1,"0.6*course if course > 0 else 0.07*hire*min(pay,1623.25) + (0.18 + 0.14*first)*min(pay,invoice)","min(0.65,max(0,surplus-80)/max(1,surplus),100/max(1,surplus))*(1 if ai_eff == 1 else min(1,ai_load/0.85))",0.35*div,"max(-0.35*pay,610 + 0.32*outside + 0.10*(old-1070) - 0.90*pay) if pay > 0 else (max(40,305-0.49*outside)*min(1,max(0.5,order_index)) if old > 0 else 0)",0.5 if staff == 0 else 0,1,1,1
+F18,Terra,1,0.8 * course,1,0.35 * div,0,0,0,0,0
+F18,Luna,0,,,,,,,,
+F19,Astra,1,"0.8*course if course > 0 else (0.025*min(pay,C) if hire == 1 else -0.04*pay)","min(0.85,max(0,(surplus-85)/max(1,surplus)))*(1 if ai_load >= 0.85 else 0.55)",0.35*div,"0 if old == 0 else (210 if pay == 0 else max(-0.35*pay,210+outside+0.11*old+0.025*pay-0.9*pay))",0.5 if staff == 0 else 0.12,0,1,1
+F19,Sol,1,"0.8*course if course > 0 else 0.025*hire*min(pay,C)+(0.32 if first == 1 else 0.16)*min(pay,invoice)*software","min(0.28,55/max(1,surplus))*min(1,max(0,5*(ai_load-0.8)))",0.35*div,"max(-0.35*pay,min(0.12*C,585+0.1*old+min(150,max(0,195-0.37*outside))*min(1,order_index)-0.9*pay)) if pay > 0 else (min(150,max(0,195-0.37*outside))*min(1,order_index) if old > 0 else 0)",0.5 if staff == 0 else 0,1,1,1
+F19,Terra,0,,,,,,,,
+F19,Luna,1,0,0,0,0,0.1 if staff==0 else 0.0,0,0,0
+F20,Astra,1,0.8*course if course > 0 else (0 if hire == 1 else -0.15*pay),0.12 if ai_load > 0.92 else 0,0.35*div,"0 if old == 0 else (min(290,260*order_index) if pay == 0 else -0.35*pay+max(0,220-0.2*pay))",0.5 if staff == 0 else 0.18,1,0,1
+F20,Sol,1,"0.8*course if course > 0 else 30*hire+0.22*min(pay,invoice)","min(0.65,max(0,1-95/max(95,surplus))) if ai_load > 0.85 else 0",0.35*div,"0 if old == 0 else ((125 if outside < 400 else 0) if pay == 0 else -min(0.35*pay,max(-25,0.75*(0.9*pay-outside-0.13*old-(145 if outside < 400 else 20)))))",0.5 if staff == 0 else 0,0,1,1
+F20,Terra,1,0,1,0.35 * div,100 if old > 0 else 0,0,0,0,0
+F20,Luna,0,,,,,,,,
+F21,Astra,1,"0.8*course if course>0 else (0.15*min(pay,C) if hire else 0)",1,0.35*div,"0 if old==0 else (165 if pay==0 else max(-0.35*pay,315+0.1*old-0.86*pay))",0 if staff else 0.5,0,0,0
+F21,Sol,1,"course * min(0.55, 2 * mismatch) if ai_share < 0.55 else 0","0.40 * max(0, surplus - 45) / max(45, surplus) if ai_load > 0.85 else 0",0.35 * div,"50 + 45 * min(1, max(0, 2 * (order_index - 0.45))) + 0.10 * min(pay, 250) - 0.35 * pay if old > 0 else 0",0.50 if staff == 0 else 0,1,0,1
+F21,Terra,1,0.8*course,1,0.35*div,30 if pay == 0 else 0,0,0,0,0
+F21,Luna,1,0,,0,0,0,0,0,0
+F22,Astra,1,"0.8*course if course > 0 else (0.05*min(pay,C) if hire == 1 else 0)",1 if ai_eff < 1.03 else (0.6 if ai_load > 0.88 else 0),0.35*div,"0 if old == 0 else ((210 if ai_share == 0 else 100*min(1,1.5*order_index)+280*ai_load) if pay == 0 else max(-0.35*pay,min(0,230+0.1*old+280*ai_load-0.9*pay)))",0.5 if staff == 0 else 0,1,0,1
+F22,Sol,1,"0.75*course if course > 0 else (min(0.10*pay,0.05*C) if hire == 1 else 0) + (0.23*min(pay,invoice) if software == 1 else 0)",0,0.35*div,"max(-0.35*pay,min(145,30+100*order_index)*min(1,2.5*order_index)-0.72*pay) if old > 0 else 0",0.5 if staff == 0 else 0,1,0,1
+F22,Terra,1,0.8*course,1,0.35*div,0,0,0,0,0
+F22,Luna,1,0,0,0,0,0,0,0,0
+F23,Astra,1,0.80*course if course > 0 else (0 if hire == 1 else -0.15*pay),1,0.35*div,"0 if old == 0 else (min(390,430*order_index) if pay == 0 else max(-0.35*pay,min(390,430*order_index)+125+0.105*old-pay))",0.10 if staff == 1 else 0.50,1,0,1
+F23,Sol,1,"min(0.8, 0.4 + 1.6*mismatch)*course if course > 0 else 0","max(0, surplus - 100)/max(1, surplus)",0.35*div,"(-min(0.35*pay, max(0, 0.9*pay - 118 - 0.15*old - min(390, max(0, 360*order_index - 85))*(0.5 + 0.5*min(1, ai_load + fill))))) if pay > 0 else (min(390, max(0, 360*order_index - 85))*(0.5 + 0.5*min(1, ai_load + fill)) if old > 0 else 0)",0.5 if staff == 0 else 0,1,0,1
+F23,Terra,1,0,1,0.35 * div,100 + 0.1 * pay,0,0,0,0
+F23,Luna,1,0,0,0,0,0.05 if software == 1 else 0,0,0,0
+F24,Astra,1,0.8*course if course > 0 else (0 if hire == 1 else -0.15*pay),"min(0.65,max(0,(ai_load-0.78)*3)) if surplus > 150 else 0",0.35*div,"0 if old == 0 else (min(1030,550+520*order_index) if pay == 0 else max(-0.35*pay,min(1030,550+520*order_index)+145+0.1*old-0.9*pay))",0.5 if staff == 0 else 0.18,1,0,1
+F24,Sol,1,"course*min(0.8,0.55+0.5*mismatch) if course > 0 else 0.025*pay*hire","max(0,surplus-60)/max(1,surplus)",0.35*div,"(min(300,max(0,265*order_index-55)) if old > 0 else 0) if pay == 0 else max(-0.35*pay,min(0.08*pay,min(300,max(0,265*order_index-55))+158+0.1*old-0.9*pay))",0.5 if staff == 0 else 0,1,0,1
+F24,Terra,1,"0.8 * course if course > 0 else 0.15 * min(pay, 1623.25) if hire > 0 else 0",0,0.35 * div,300 + 0.15 * pay,0,0,0,0
+F24,Luna,1,0,0,0,0,0.10,0,0,0
+F25,Astra,1,0.6*course if course > 0 else 0,0,0.35*div,155-0.35*pay if old > 0 else 0,0.5 if staff == 0 else 0,0,0,0
+F25,Sol,1,"course*min(0.55,0.20+0.8*mismatch) if course > 0 else min(pay,C)*(0.025+0.075*min(1,vacancy))*hire+0.12*min(pay,invoice)*first*software","min(0.15,max(0,(surplus-180)/500))*min(1,max(0,(ai_load-0.78)/0.17))",0.35*div,"max(-0.06*pay,min(275,max(0,order_index-0.20)*(242 if outside < 300 else 138)+36*ai_share)-0.23*pay) if old > 0 else 0",0.5 if staff == 0 else 0,1,1,1
+F25,Terra,1,0,0,0.35 * div,0,0,0,0,0
+F25,Luna,1,0,0,0,0,0,0,0,0
+F26,Astra,1,0.8*course,1,0.35*div,0 if old == 0 else 450-0.35*pay,0 if staff == 1 else 0.5,0,0,0
+F26,Sol,1,"min(0.8, 0.4 + mismatch) * course if course > 0 else 0","max(0, 1 - 70 / max(70, surplus))",0.35 * div,"(max(0, 135 - 0.25 * outside) * min(1, max(0, 2 * order_index - 0.6)) if old > 0 else 0) if pay == 0 else -min(0.35 * pay, max(0, 0.82 * pay - 560 - 0.20 * outside - 0.10 * old))",0.5 if staff == 0 else 0,1,1,1
+F26,Terra,1,0.8*course,0.5,0.35*div,150,0,0,0,0
+F26,Luna,0,,,,,,,,
+F27,Astra,1,0.8*course if course > 0 else 0,0.38 if outside == 250 else (0.25 if ai_load >= 0.9 else (0.08 if ai_load >= 0.75 else 0)),0.35*div,"0 if old <= 0 else 275*min(1,max(0,order_index))*min(1,max(0.4,1.2-u))-(min(0.35*pay,max(0,0.9*pay-575-0.11*old)) if pay > 0 else 0)",0 if staff > 0 else 0.5,1,0,1
+F27,Sol,1,"course * min(0.7, 0.4 + mismatch) if course > 0 else (0.15 * invoice if first == 1 else 0)",0,0.35 * div,"(max(0, 85 + 150 * min(1, 2 * ai_share) * min(1, order_index) - 0.45 * max(0, outside - 180)) * max(0, 1 - pay / 1500) - 0.3 * max(0, pay - 800 - 0.8 * max(0, outside - 110))) if old > 0 else 0",0.5 if staff == 0 else 0,1,1,1
+F27,Terra,1,0.8 * course,0.5,0.35 * div,0.3 * pay,0,0,0,0
+F27,Luna,1,0,0,0,0,0,0,0,0
+F28,Astra,1,"0.8*course if course > 0 else 0.1*min(pay,C)*hire+0.18*min(pay,invoice)",0.55,0.35*div,"0 if old == 0 else (max(90,210-0.22*outside) if pay == 0 else max(-0.35*pay,min(0,115+outside+0.1*old-0.9*pay)))",0 if staff == 1 else 0.5,0,1,1
+F28,Sol,1,"0.6*course if course > 0 else 0.075*min(pay,C)*hire + (0.2*min(pay,invoice) if software == 1 else 0)","0.25*max(0,surplus-80)/max(1,surplus) if ai_load > 0.85 else 0",0.35*div,"max(0,55 + 160*min(1.15,order_index)*(0.55 + 0.45*ai_load) + 30*ai_share + 0.06*max(0,250-outside) - 0.12*pay) if old > 0 else 0",0.5 if staff == 0 else 0,1,1,1
+F28,Terra,0,,,,,,,,
+F28,Luna,1,0.0,,0.0,0.0,0.0,0,0,0
+F29,Astra,1,0.8*course if course > 0 else (0 if hire == 1 else -0.15*pay),"min(1,max(0,5*(vacancy-0.05)))",0.35*div,"0 if old == 0 else (320*min(1,order_index) if pay == 0 else max(-0.35*pay,320*min(1,order_index)+130+0.1*old-0.88*pay))",0 if staff == 1 else 0.5,1,0,1
+F29,Sol,1,"min(0.55, 2 * max(0, mismatch - 0.08)) * course if course > 0 else 0","min(0.9, 0.55 + 0.7 * max(0, ai_load - 0.5)) if surplus > 0 else 0",0.35 * div,"(max(45, 115 - 175 * max(0, ai_eff - 1)) - 0.27 * pay) if old > 0 else 0",0.5 if staff == 0 else 0,0,0,1
+F29,Terra,1,0.8*course,0,0.35*div,100,0,0,0,0
+F29,Luna,1,0.0,0.0,0.0,0.0,0.0,0,0,0
+F30,Astra,1,0.8*course if course > 0 else (0 if hire == 1 else -0.15*pay),1,0.35*div,0 if old == 0 else ((940 if order_index >= 0.7 else 530) + (106 + 0.12*old - 0.85*pay if pay > 0 else 0)),0 if staff == 1 else 0.5,1,0,1
+F30,Sol,1,0.8 * course if course > 0 else 0,"min(0.35, max(0.12, 0.9 * (ai_load - 0.55)))","0.35 * max(0, div)","max(-0.35 * pay, min(195, max(65, 125 + 110 * (order_index - 0.75) + 35 * ai_share)) - 0.49 * pay) if old > 0 else 0",0.5 if staff == 0 else 0,1,0,1
+F30,Terra,1,0.8*course if course > 0 else 0,1,0.35*div,50 if pay == 0 else 0,0,0,0,0
+F30,Luna,1,0.0,0.0,0.2*div,0.0,0.0,0,0,0
+F31,Astra,1,"0.8*course if course > 0 else (0.08*min(pay,C) if hire == 1 else 0)","min(0.35,65/max(1,surplus)) if ai_load > 0.88 else 0",0.35*div,"0 if old == 0 else (min(245,270*order_index) if pay == 0 else -min(0.35*pay,max(0,pay-outside-0.1*old-min(245,270*order_index)-45)))",0.5 if staff == 0 else 0.08,1,1,1
+F31,Sol,1,"0.8 * course if course > 0 else hire * min(0.12 * pay, 125) + (0.18 + 0.22 * first) * min(pay, invoice)","min(0.3, 2 * max(0, ai_load - 0.82)) * min(1, max(0, surplus - 100) / 200) if vacancy > 0.15 else 0",0.35 * div,"0 if old == 0 else (-min(0.22 * pay, 0.32 * max(0, pay - 520)) if pay > 0 else min(365, 115 + 150 * ai_load + 105 * (1 - ai_share)) * min(1, max(0.45, 1.1 * order_index)))",0.5 if staff == 0 else 0,1,0,1
+F31,Terra,1,0,1,0.35*div,0,0,0,0,0
+F31,Luna,1,0,0,0,0,0.1,0,0,0
+F32,Astra,1,"0.8 * course if course > 0 else (0.09 * min(pay, C) if hire == 1 else -0.08 * pay)",1 if ai_load > 0.82 else (0.6 if ai_share == 0 else 0),0.35 * div,"0 if old == 0 else (min(285, 255 * order_index) if pay == 0 else max(-0.35 * pay, min(285, 255 * order_index) + 285 - 0.9 * pay))",0.5 if staff == 0 else 0.08,1,0,1
+F32,Sol,1,"0.8 * course if course > 0 else (0.06 * min(pay, C) if hire == 1 else 0)","max(0, surplus - 100) / max(1, surplus)",0.35 * div,"min(120, 150 * max(0, order_index)) if pay == 0 else -0.35 * pay",0.5 if staff == 0 else 0,1,0,1
+F32,Terra,1,0.8*course,1,0.35*div,(200 if pay == 0 else 0) if old > 0 else 0,0,0,0,0
+F32,Luna,0,,,,,,,,

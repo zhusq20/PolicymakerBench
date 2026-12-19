@@ -1,0 +1,70 @@
+{
+  "net": {
+    "zero": 46025,
+    "positive": 7871,
+    "negative": 469,
+    "missing": 64
+  },
+  "vacancy": {
+    "0": {
+      "quarters": 400,
+      "changed": {
+        "employment": 91,
+        "filled": 43,
+        "net_output": 213,
+        "machines": 72,
+        "assisted": 75,
+        "courses": 2
+      }
+    },
+    "1": {
+      "quarters": 400,
+      "changed": {
+        "employment": 88,
+        "filled": 156,
+        "net_output": 372,
+        "machines": 218,
+        "assisted": 151,
+        "courses": 111
+      }
+    }
+  },
+  "technology": {
+    "0/auto_minus_constant": {
+      "utility": -0.001974311081078613,
+      "bottom": -0.006046737565891804,
+      "leisure_and_unemployment": 0.0,
+      "log_consumption_and_switch": -0.001974311081078613,
+      "employment": 0.0,
+      "output_cents": 178.975,
+      "rentals_cents": 0.0
+    },
+    "0/auto_minus_frozen": {
+      "utility": 0.0,
+      "bottom": 0.0,
+      "leisure_and_unemployment": 0.0,
+      "log_consumption_and_switch": 0.0,
+      "employment": 0.0,
+      "output_cents": 0.0,
+      "rentals_cents": 0.0
+    },
+    "1/auto_minus_constant": {
+      "utility": -0.0025027864194830402,
+      "bottom": -0.013730887775376854,
+      "leisure_and_unemployment": 0.0017501229222180604,
+      "log_consumption_and_switch": -0.004252909341701101,
+      "employment": 0.5700000000000001,
+      "output_cents": 429397.16500000004,
+      "rentals_cents": -419008.6
+    },
+    "1/auto_minus_frozen": {
+      "utility": 0.017856946457364294,
+      "bottom": 0.011724426729570253,
+      "leisure_and_unemployment": 0.004136908906686555,
+      "log_consumption_and_switch": 0.013720037550677739,
+      "employment": 1.35,
+      "output_cents": 934826.625,
+      "rentals_cents": -1192408.715
+    }
+  }
+}

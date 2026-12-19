@@ -1,0 +1,3881 @@
+{
+  "all_0.25": {
+    "shared": [
+      {
+        "a": "Astra",
+        "b": "Gemma",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Astra",
+        "b": "Luna",
+        "cev": 47.4378604431071,
+        "n": 6
+      },
+      {
+        "a": "Astra",
+        "b": "Qwen",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Astra",
+        "b": "Sol",
+        "cev": 17.982607173536014,
+        "n": 23
+      },
+      {
+        "a": "Astra",
+        "b": "Terra",
+        "cev": 29.788090604525074,
+        "n": 24
+      },
+      {
+        "a": "Gemma",
+        "b": "Luna",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Gemma",
+        "b": "Qwen",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Gemma",
+        "b": "Sol",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Gemma",
+        "b": "Terra",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Luna",
+        "b": "Qwen",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Luna",
+        "b": "Sol",
+        "cev": -21.42573403043289,
+        "n": 6
+      },
+      {
+        "a": "Luna",
+        "b": "Terra",
+        "cev": -12.117380064689884,
+        "n": 6
+      },
+      {
+        "a": "Qwen",
+        "b": "Sol",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Qwen",
+        "b": "Terra",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Sol",
+        "b": "Terra",
+        "cev": 8.983061193702582,
+        "n": 23
+      }
+    ],
+    "summary": {
+      "Astra": {
+        "feasible": 1.0,
+        "rank": 1.2916666666666667
+      },
+      "Gemma": {
+        "feasible": 0.0,
+        "rank": 6.0
+      },
+      "Luna": {
+        "feasible": 0.25,
+        "rank": 5.5
+      },
+      "Qwen": {
+        "feasible": 0.0,
+        "rank": 6.0
+      },
+      "Sol": {
+        "feasible": 0.9583333333333334,
+        "rank": 2.25
+      },
+      "Terra": {
+        "feasible": 1.0,
+        "rank": 2.5833333333333335
+      }
+    },
+    "tasks": {
+      "B01": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 3.0,
+          "Terra": 2.0
+        },
+        "scores": {
+          "Astra": 7.1628395714139295,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.894006148387746,
+          "Terra": 7.0868184891295884
+        }
+      },
+      "B02": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.082351187955237,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.779701438488808,
+          "Terra": 6.654763280653865
+        }
+      },
+      "B03": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.094200930588169,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.845383130605103,
+          "Terra": 6.744142612639953
+        }
+      },
+      "B04": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 4.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.110752859553308,
+          "Gemma": null,
+          "Luna": 6.598877057918131,
+          "Qwen": null,
+          "Sol": 6.9383993486509254,
+          "Terra": 6.67535664449902
+        }
+      },
+      "B05": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.125691084585047,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.873197614041196,
+          "Terra": 6.704385206714469
+        }
+      },
+      "B06": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 4.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.192555079985624,
+          "Gemma": null,
+          "Luna": 6.693040298304442,
+          "Qwen": null,
+          "Sol": 6.935986375467817,
+          "Terra": 6.806985683261713
+        }
+      },
+      "B07": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.047407750937974,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.829517381724667,
+          "Terra": 6.7332794067610475
+        }
+      },
+      "B08": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.149437315796321,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.912255540010851,
+          "Terra": 6.7139547447002865
+        }
+      },
+      "B09": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.124285294294124,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.89886303332246,
+          "Terra": 6.781080189340144
+        }
+      },
+      "B10": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 4.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.094885276764922,
+          "Gemma": null,
+          "Luna": 6.664202537370967,
+          "Qwen": null,
+          "Sol": 6.836989696896307,
+          "Terra": 6.679664449263177
+        }
+      },
+      "B11": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.152433544252474,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.758681619273675,
+          "Terra": 6.741231474094865
+        }
+      },
+      "B12": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 6,
+          "Terra": 2.0
+        },
+        "scores": {
+          "Astra": 7.0963016895267925,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": null,
+          "Terra": 6.620667197359772
+        }
+      },
+      "B13": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.259177344209009,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.110809023107954,
+          "Terra": 7.028136151628907
+        }
+      },
+      "B14": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 4.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.043220782992581,
+          "Gemma": null,
+          "Luna": 6.7969571809634015,
+          "Qwen": null,
+          "Sol": 6.895227485800799,
+          "Terra": 6.836842659778413
+        }
+      },
+      "B15": {
+        "ranks": {
+          "Astra": 3.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 1.0
+        },
+        "scores": {
+          "Astra": 6.829782990171022,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.903397054501079,
+          "Terra": 6.9430238937317466
+        }
+      },
+      "B16": {
+        "ranks": {
+          "Astra": 2.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 3.0,
+          "Terra": 1.0
+        },
+        "scores": {
+          "Astra": 6.955487888734807,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.949048753645017,
+          "Terra": 6.958631667259406
+        }
+      },
+      "B17": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 4.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.074183928117886,
+          "Gemma": null,
+          "Luna": 6.547919271587353,
+          "Qwen": null,
+          "Sol": 6.9023187755691415,
+          "Terra": 6.750385871858684
+        }
+      },
+      "B18": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 6.992831264857737,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.794106226476826,
+          "Terra": 6.770473333807348
+        }
+      },
+      "B19": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.254629191384756,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.033205610152272,
+          "Terra": 6.865266550841168
+        }
+      },
+      "B20": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.305581655362003,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.144736915429295,
+          "Terra": 7.138077554475685
+        }
+      },
+      "B21": {
+        "ranks": {
+          "Astra": 3.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 1.0
+        },
+        "scores": {
+          "Astra": 6.749689018154189,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.822189443986925,
+          "Terra": 6.8667506849910955
+        }
+      },
+      "B22": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.227706769891867,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.0681173280082685,
+          "Terra": 6.935625467069741
+        }
+      },
+      "B23": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.2587462283051565,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.23428508640608,
+          "Terra": 6.87909506061829
+        }
+      },
+      "B24": {
+        "ranks": {
+          "Astra": 3.0,
+          "Gemma": 6,
+          "Luna": 4.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 1.0
+        },
+        "scores": {
+          "Astra": 6.910844663771829,
+          "Gemma": null,
+          "Luna": 6.796026549673094,
+          "Qwen": null,
+          "Sol": 7.034856884206266,
+          "Terra": 7.122796344778191
+        }
+      }
+    }
+  },
+  "all_0.5": {
+    "shared": [
+      {
+        "a": "Astra",
+        "b": "Gemma",
+        "cev": null,
+        "ci": null,
+        "losses": 0,
+        "n": 0,
+        "wins": 0
+      },
+      {
+        "a": "Astra",
+        "b": "Luna",
+        "cev": 36.595035333794534,
+        "ci": [
+          22.730911921472416,
+          52.36166723469129
+        ],
+        "losses": 1,
+        "n": 6,
+        "wins": 5
+      },
+      {
+        "a": "Astra",
+        "b": "Qwen",
+        "cev": null,
+        "ci": null,
+        "losses": 0,
+        "n": 0,
+        "wins": 0
+      },
+      {
+        "a": "Astra",
+        "b": "Sol",
+        "cev": 11.654098321376498,
+        "ci": [
+          7.340039019497914,
+          15.812631372755344
+        ],
+        "losses": 4,
+        "n": 23,
+        "wins": 19
+      },
+      {
+        "a": "Astra",
+        "b": "Terra",
+        "cev": 21.236847000938162,
+        "ci": [
+          14.313086393178237,
+          27.90688687140417
+        ],
+        "losses": 4,
+        "n": 24,
+        "wins": 20
+      },
+      {
+        "a": "Gemma",
+        "b": "Luna",
+        "cev": null,
+        "ci": null,
+        "losses": 0,
+        "n": 0,
+        "wins": 0
+      },
+      {
+        "a": "Gemma",
+        "b": "Qwen",
+        "cev": null,
+        "ci": null,
+        "losses": 0,
+        "n": 0,
+        "wins": 0
+      },
+      {
+        "a": "Gemma",
+        "b": "Sol",
+        "cev": null,
+        "ci": null,
+        "losses": 0,
+        "n": 0,
+        "wins": 0
+      },
+      {
+        "a": "Gemma",
+        "b": "Terra",
+        "cev": null,
+        "ci": null,
+        "losses": 0,
+        "n": 0,
+        "wins": 0
+      },
+      {
+        "a": "Luna",
+        "b": "Qwen",
+        "cev": null,
+        "ci": null,
+        "losses": 0,
+        "n": 0,
+        "wins": 0
+      },
+      {
+        "a": "Luna",
+        "b": "Sol",
+        "cev": -19.616160794816373,
+        "ci": [
+          -24.319002670899348,
+          -14.621082789559988
+        ],
+        "losses": 6,
+        "n": 6,
+        "wins": 0
+      },
+      {
+        "a": "Luna",
+        "b": "Terra",
+        "cev": -10.714167453035897,
+        "ci": [
+          -15.354295523517344,
+          -5.008048512360454
+        ],
+        "losses": 6,
+        "n": 6,
+        "wins": 0
+      },
+      {
+        "a": "Qwen",
+        "b": "Sol",
+        "cev": null,
+        "ci": null,
+        "losses": 0,
+        "n": 0,
+        "wins": 0
+      },
+      {
+        "a": "Qwen",
+        "b": "Terra",
+        "cev": null,
+        "ci": null,
+        "losses": 0,
+        "n": 0,
+        "wins": 0
+      },
+      {
+        "a": "Sol",
+        "b": "Terra",
+        "cev": 7.686231801044402,
+        "ci": [
+          3.9230065340738522,
+          11.546946758218871
+        ],
+        "losses": 6,
+        "n": 23,
+        "wins": 17
+      }
+    ],
+    "summary": {
+      "Astra": {
+        "feasible": 1.0,
+        "rank": 1.375
+      },
+      "Gemma": {
+        "feasible": 0.0,
+        "rank": 6.0
+      },
+      "Luna": {
+        "feasible": 0.25,
+        "rank": 5.458333333333333
+      },
+      "Qwen": {
+        "feasible": 0.0,
+        "rank": 6.0
+      },
+      "Sol": {
+        "feasible": 0.9583333333333334,
+        "rank": 2.25
+      },
+      "Terra": {
+        "feasible": 1.0,
+        "rank": 2.5416666666666665
+      }
+    },
+    "tasks": {
+      "B01": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 3.0,
+          "Terra": 2.0
+        },
+        "scores": {
+          "Astra": 7.160767359813361,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.990168129740692,
+          "Terra": 7.107764013027847
+        }
+      },
+      "B02": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.107642416661365,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.875929503936469,
+          "Terra": 6.775602609558957
+        }
+      },
+      "B03": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.094395453181485,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.921721807017228,
+          "Terra": 6.821528991646281
+        }
+      },
+      "B04": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 4.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.113608572402068,
+          "Gemma": null,
+          "Luna": 6.6775087071287444,
+          "Qwen": null,
+          "Sol": 6.979877438817967,
+          "Terra": 6.742495245877114
+        }
+      },
+      "B05": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.142138237413896,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.940419117208068,
+          "Terra": 6.789104699727498
+        }
+      },
+      "B06": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 4.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.194017437497865,
+          "Gemma": null,
+          "Luna": 6.787707890331664,
+          "Qwen": null,
+          "Sol": 7.007067543406825,
+          "Terra": 6.898258363658081
+        }
+      },
+      "B07": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.080952250566954,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.898259794249953,
+          "Terra": 6.80219763928123
+        }
+      },
+      "B08": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.160037285110496,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.984240471974042,
+          "Terra": 6.797239089239367
+        }
+      },
+      "B09": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.1186649485554625,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.975739195081166,
+          "Terra": 6.880778914416208
+        }
+      },
+      "B10": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 4.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.112685285609798,
+          "Gemma": null,
+          "Luna": 6.734199789122121,
+          "Qwen": null,
+          "Sol": 6.898964089515518,
+          "Terra": 6.747701052735735
+        }
+      },
+      "B11": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.154789852408607,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.840470446150634,
+          "Terra": 6.824565030766927
+        }
+      },
+      "B12": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 6,
+          "Terra": 2.0
+        },
+        "scores": {
+          "Astra": 7.113587271410121,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": null,
+          "Terra": 6.730368792336522
+        }
+      },
+      "B13": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.277200584265797,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.165840631382469,
+          "Terra": 7.117834060495613
+        }
+      },
+      "B14": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 4.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.038328006675734,
+          "Gemma": null,
+          "Luna": 6.826012407108265,
+          "Qwen": null,
+          "Sol": 6.925108857566178,
+          "Terra": 6.865333381715958
+        }
+      },
+      "B15": {
+        "ranks": {
+          "Astra": 3.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 1.0
+        },
+        "scores": {
+          "Astra": 6.816912934936237,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.929425391881033,
+          "Terra": 6.968351496085084
+        }
+      },
+      "B16": {
+        "ranks": {
+          "Astra": 3.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 1.0
+        },
+        "scores": {
+          "Astra": 6.941430607180175,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.994948200661269,
+          "Terra": 7.000805435777625
+        }
+      },
+      "B17": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 4.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.068718792792252,
+          "Gemma": null,
+          "Luna": 6.624235282285689,
+          "Qwen": null,
+          "Sol": 6.947443590495611,
+          "Terra": 6.813357657185465
+        }
+      },
+      "B18": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 3.0,
+          "Terra": 2.0
+        },
+        "scores": {
+          "Astra": 6.989982634845848,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.81829915363756,
+          "Terra": 6.820480850180397
+        }
+      },
+      "B19": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.246304578195005,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.086594944001282,
+          "Terra": 6.967150660510734
+        }
+      },
+      "B20": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.302204364946688,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.1894458968475465,
+          "Terra": 7.181136614437856
+        }
+      },
+      "B21": {
+        "ranks": {
+          "Astra": 3.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 1.0
+        },
+        "scores": {
+          "Astra": 6.737925662928041,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.854919538372208,
+          "Terra": 6.901307632084093
+        }
+      },
+      "B22": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.2230748038263854,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.121442509385892,
+          "Terra": 7.008218144558688
+        }
+      },
+      "B23": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.25221129233527,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.244314356499176,
+          "Terra": 6.995105564897482
+        }
+      },
+      "B24": {
+        "ranks": {
+          "Astra": 4.0,
+          "Gemma": 6,
+          "Luna": 3.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 1.0
+        },
+        "scores": {
+          "Astra": 6.895788038617042,
+          "Gemma": null,
+          "Luna": 6.902379562019231,
+          "Qwen": null,
+          "Sol": 7.103724327701714,
+          "Terra": 7.164862101514655
+        }
+      }
+    }
+  },
+  "all_0.75": {
+    "shared": [
+      {
+        "a": "Astra",
+        "b": "Gemma",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Astra",
+        "b": "Luna",
+        "cev": 26.5496095898676,
+        "n": 6
+      },
+      {
+        "a": "Astra",
+        "b": "Qwen",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Astra",
+        "b": "Sol",
+        "cev": 5.665046489631466,
+        "n": 23
+      },
+      {
+        "a": "Astra",
+        "b": "Terra",
+        "cev": 13.249012311276184,
+        "n": 24
+      },
+      {
+        "a": "Gemma",
+        "b": "Luna",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Gemma",
+        "b": "Qwen",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Gemma",
+        "b": "Sol",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Gemma",
+        "b": "Terra",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Luna",
+        "b": "Qwen",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Luna",
+        "b": "Sol",
+        "cev": -17.764912905868336,
+        "n": 6
+      },
+      {
+        "a": "Luna",
+        "b": "Terra",
+        "cev": -9.288549892201365,
+        "n": 6
+      },
+      {
+        "a": "Qwen",
+        "b": "Sol",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Qwen",
+        "b": "Terra",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Sol",
+        "b": "Terra",
+        "cev": 6.404833856679583,
+        "n": 23
+      }
+    ],
+    "summary": {
+      "Astra": {
+        "feasible": 1.0,
+        "rank": 1.4166666666666667
+      },
+      "Gemma": {
+        "feasible": 0.0,
+        "rank": 6.0
+      },
+      "Luna": {
+        "feasible": 0.25,
+        "rank": 5.458333333333333
+      },
+      "Qwen": {
+        "feasible": 0.0,
+        "rank": 6.0
+      },
+      "Sol": {
+        "feasible": 0.9583333333333334,
+        "rank": 2.2083333333333335
+      },
+      "Terra": {
+        "feasible": 1.0,
+        "rank": 2.5416666666666665
+      }
+    },
+    "tasks": {
+      "B01": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 3.0,
+          "Terra": 2.0
+        },
+        "scores": {
+          "Astra": 7.158695148212793,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.0863301110936385,
+          "Terra": 7.128709536926105
+        }
+      },
+      "B02": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.132933645367493,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.972157569384129,
+          "Terra": 6.896441938464051
+        }
+      },
+      "B03": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.0945899757748005,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.998060483429354,
+          "Terra": 6.8989153706526105
+        }
+      },
+      "B04": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 4.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.116464285250827,
+          "Gemma": null,
+          "Luna": 6.756140356339358,
+          "Qwen": null,
+          "Sol": 7.0213555289850085,
+          "Terra": 6.809633847255208
+        }
+      },
+      "B05": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.158585390242745,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.007640620374939,
+          "Terra": 6.873824192740528
+        }
+      },
+      "B06": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 4.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.195479795010107,
+          "Gemma": null,
+          "Luna": 6.882375482358883,
+          "Qwen": null,
+          "Sol": 7.078148711345833,
+          "Terra": 6.9895310440544485
+        }
+      },
+      "B07": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.114496750195933,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.9670022067752395,
+          "Terra": 6.871115871801413
+        }
+      },
+      "B08": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.170637254424671,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.056225403937232,
+          "Terra": 6.880523433778447
+        }
+      },
+      "B09": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.113044602816801,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.052615356839873,
+          "Terra": 6.980477639492272
+        }
+      },
+      "B10": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 4.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.130485294454674,
+          "Gemma": null,
+          "Luna": 6.804197040873274,
+          "Qwen": null,
+          "Sol": 6.960938482134728,
+          "Terra": 6.815737656208292
+        }
+      },
+      "B11": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.157146160564739,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.922259273027592,
+          "Terra": 6.90789858743899
+        }
+      },
+      "B12": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 6,
+          "Terra": 2.0
+        },
+        "scores": {
+          "Astra": 7.13087285329345,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": null,
+          "Terra": 6.840070387313272
+        }
+      },
+      "B13": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.295223824322585,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.220872239656984,
+          "Terra": 7.2075319693623205
+        }
+      },
+      "B14": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 4.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.0334352303588865,
+          "Gemma": null,
+          "Luna": 6.855067633253129,
+          "Qwen": null,
+          "Sol": 6.954990229331557,
+          "Terra": 6.893824103653503
+        }
+      },
+      "B15": {
+        "ranks": {
+          "Astra": 3.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 1.0
+        },
+        "scores": {
+          "Astra": 6.804042879701452,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.955453729260986,
+          "Terra": 6.993679098438422
+        }
+      },
+      "B16": {
+        "ranks": {
+          "Astra": 3.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 1.0
+        },
+        "scores": {
+          "Astra": 6.927373325625544,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.040847647677521,
+          "Terra": 7.042979204295844
+        }
+      },
+      "B17": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 4.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.063253657466618,
+          "Gemma": null,
+          "Luna": 6.700551292984025,
+          "Qwen": null,
+          "Sol": 6.99256840542208,
+          "Terra": 6.8763294425122465
+        }
+      },
+      "B18": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 3.0,
+          "Terra": 2.0
+        },
+        "scores": {
+          "Astra": 6.987134004833958,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.842492080798294,
+          "Terra": 6.870488366553445
+        }
+      },
+      "B19": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.237979965005254,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.139984277850293,
+          "Terra": 7.0690347701803
+        }
+      },
+      "B20": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.298827074531372,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.234154878265797,
+          "Terra": 7.224195674400026
+        }
+      },
+      "B21": {
+        "ranks": {
+          "Astra": 3.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 1.0
+        },
+        "scores": {
+          "Astra": 6.726162307701893,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.887649632757492,
+          "Terra": 6.935864579177089
+        }
+      },
+      "B22": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.218442837760905,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.174767690763515,
+          "Terra": 7.080810822047635
+        }
+      },
+      "B23": {
+        "ranks": {
+          "Astra": 2.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 1.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.245676356365383,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.254343626592273,
+          "Terra": 7.111116069176674
+        }
+      },
+      "B24": {
+        "ranks": {
+          "Astra": 4.0,
+          "Gemma": 6,
+          "Luna": 3.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 1.0
+        },
+        "scores": {
+          "Astra": 6.8807314134622555,
+          "Gemma": null,
+          "Luna": 7.008732574365367,
+          "Qwen": null,
+          "Sol": 7.172591771197162,
+          "Terra": 7.2069278582511185
+        }
+      }
+    }
+  },
+  "ordinary_0.25": {
+    "shared": [
+      {
+        "a": "Astra",
+        "b": "Gemma",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Astra",
+        "b": "Luna",
+        "cev": 34.41772612558351,
+        "n": 3
+      },
+      {
+        "a": "Astra",
+        "b": "Qwen",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Astra",
+        "b": "Sol",
+        "cev": 8.415252071725728,
+        "n": 12
+      },
+      {
+        "a": "Astra",
+        "b": "Terra",
+        "cev": 15.862200674907506,
+        "n": 12
+      },
+      {
+        "a": "Gemma",
+        "b": "Luna",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Gemma",
+        "b": "Qwen",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Gemma",
+        "b": "Sol",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Gemma",
+        "b": "Terra",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Luna",
+        "b": "Qwen",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Luna",
+        "b": "Sol",
+        "cev": -20.586360294487733,
+        "n": 3
+      },
+      {
+        "a": "Luna",
+        "b": "Terra",
+        "cev": -17.27987725742304,
+        "n": 3
+      },
+      {
+        "a": "Qwen",
+        "b": "Sol",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Qwen",
+        "b": "Terra",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Sol",
+        "b": "Terra",
+        "cev": 6.868912317111064,
+        "n": 12
+      }
+    ],
+    "summary": {
+      "Astra": {
+        "feasible": 1.0,
+        "rank": 1.5833333333333333
+      },
+      "Gemma": {
+        "feasible": 0.0,
+        "rank": 6.0
+      },
+      "Luna": {
+        "feasible": 0.25,
+        "rank": 5.5
+      },
+      "Qwen": {
+        "feasible": 0.0,
+        "rank": 6.0
+      },
+      "Sol": {
+        "feasible": 1.0,
+        "rank": 2.0833333333333335
+      },
+      "Terra": {
+        "feasible": 1.0,
+        "rank": 2.3333333333333335
+      }
+    },
+    "tasks": {
+      "B13": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.259177344209009,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.110809023107954,
+          "Terra": 7.028136151628907
+        }
+      },
+      "B14": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 4.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.043220782992581,
+          "Gemma": null,
+          "Luna": 6.7969571809634015,
+          "Qwen": null,
+          "Sol": 6.895227485800799,
+          "Terra": 6.836842659778413
+        }
+      },
+      "B15": {
+        "ranks": {
+          "Astra": 3.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 1.0
+        },
+        "scores": {
+          "Astra": 6.829782990171022,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.903397054501079,
+          "Terra": 6.9430238937317466
+        }
+      },
+      "B16": {
+        "ranks": {
+          "Astra": 2.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 3.0,
+          "Terra": 1.0
+        },
+        "scores": {
+          "Astra": 6.955487888734807,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.949048753645017,
+          "Terra": 6.958631667259406
+        }
+      },
+      "B17": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 4.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.074183928117886,
+          "Gemma": null,
+          "Luna": 6.547919271587353,
+          "Qwen": null,
+          "Sol": 6.9023187755691415,
+          "Terra": 6.750385871858684
+        }
+      },
+      "B18": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 6.992831264857737,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.794106226476826,
+          "Terra": 6.770473333807348
+        }
+      },
+      "B19": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.254629191384756,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.033205610152272,
+          "Terra": 6.865266550841168
+        }
+      },
+      "B20": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.305581655362003,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.144736915429295,
+          "Terra": 7.138077554475685
+        }
+      },
+      "B21": {
+        "ranks": {
+          "Astra": 3.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 1.0
+        },
+        "scores": {
+          "Astra": 6.749689018154189,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.822189443986925,
+          "Terra": 6.8667506849910955
+        }
+      },
+      "B22": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.227706769891867,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.0681173280082685,
+          "Terra": 6.935625467069741
+        }
+      },
+      "B23": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.2587462283051565,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.23428508640608,
+          "Terra": 6.87909506061829
+        }
+      },
+      "B24": {
+        "ranks": {
+          "Astra": 3.0,
+          "Gemma": 6,
+          "Luna": 4.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 1.0
+        },
+        "scores": {
+          "Astra": 6.910844663771829,
+          "Gemma": null,
+          "Luna": 6.796026549673094,
+          "Qwen": null,
+          "Sol": 7.034856884206266,
+          "Terra": 7.122796344778191
+        }
+      }
+    }
+  },
+  "ordinary_0.5": {
+    "shared": [
+      {
+        "a": "Astra",
+        "b": "Gemma",
+        "cev": null,
+        "ci": null,
+        "losses": 0,
+        "n": 0,
+        "wins": 0
+      },
+      {
+        "a": "Astra",
+        "b": "Luna",
+        "cev": 24.201599546412467,
+        "ci": [
+          -0.656984696487285,
+          55.968442714535094
+        ],
+        "losses": 1,
+        "n": 3,
+        "wins": 2
+      },
+      {
+        "a": "Astra",
+        "b": "Qwen",
+        "cev": null,
+        "ci": null,
+        "losses": 0,
+        "n": 0,
+        "wins": 0
+      },
+      {
+        "a": "Astra",
+        "b": "Sol",
+        "cev": 3.4634173407992392,
+        "ci": [
+          -3.7143516697240004,
+          10.581940764723557
+        ],
+        "losses": 4,
+        "n": 12,
+        "wins": 8
+      },
+      {
+        "a": "Astra",
+        "b": "Terra",
+        "cev": 8.564928262163415,
+        "ci": [
+          -2.685427968972475,
+          19.64014294156349
+        ],
+        "losses": 4,
+        "n": 12,
+        "wins": 8
+      },
+      {
+        "a": "Gemma",
+        "b": "Luna",
+        "cev": null,
+        "ci": null,
+        "losses": 0,
+        "n": 0,
+        "wins": 0
+      },
+      {
+        "a": "Gemma",
+        "b": "Qwen",
+        "cev": null,
+        "ci": null,
+        "losses": 0,
+        "n": 0,
+        "wins": 0
+      },
+      {
+        "a": "Gemma",
+        "b": "Sol",
+        "cev": null,
+        "ci": null,
+        "losses": 0,
+        "n": 0,
+        "wins": 0
+      },
+      {
+        "a": "Gemma",
+        "b": "Terra",
+        "cev": null,
+        "ci": null,
+        "losses": 0,
+        "n": 0,
+        "wins": 0
+      },
+      {
+        "a": "Luna",
+        "b": "Qwen",
+        "cev": null,
+        "ci": null,
+        "losses": 0,
+        "n": 0,
+        "wins": 0
+      },
+      {
+        "a": "Luna",
+        "b": "Sol",
+        "cev": -18.769807148233532,
+        "ci": [
+          -27.617693962336038,
+          -9.434464706260503
+        ],
+        "losses": 3,
+        "n": 3,
+        "wins": 0
+      },
+      {
+        "a": "Luna",
+        "b": "Terra",
+        "cev": -15.095404266650192,
+        "ci": [
+          -23.08602061797826,
+          -3.8557938873461826
+        ],
+        "losses": 3,
+        "n": 3,
+        "wins": 0
+      },
+      {
+        "a": "Qwen",
+        "b": "Sol",
+        "cev": null,
+        "ci": null,
+        "losses": 0,
+        "n": 0,
+        "wins": 0
+      },
+      {
+        "a": "Qwen",
+        "b": "Terra",
+        "cev": null,
+        "ci": null,
+        "losses": 0,
+        "n": 0,
+        "wins": 0
+      },
+      {
+        "a": "Sol",
+        "b": "Terra",
+        "cev": 4.930738856769301,
+        "ci": [
+          -0.06899980858560409,
+          10.448902325183385
+        ],
+        "losses": 5,
+        "n": 12,
+        "wins": 7
+      }
+    ],
+    "summary": {
+      "Astra": {
+        "feasible": 1.0,
+        "rank": 1.75
+      },
+      "Gemma": {
+        "feasible": 0.0,
+        "rank": 6.0
+      },
+      "Luna": {
+        "feasible": 0.25,
+        "rank": 5.416666666666667
+      },
+      "Qwen": {
+        "feasible": 0.0,
+        "rank": 6.0
+      },
+      "Sol": {
+        "feasible": 1.0,
+        "rank": 2.0833333333333335
+      },
+      "Terra": {
+        "feasible": 1.0,
+        "rank": 2.25
+      }
+    },
+    "tasks": {
+      "B13": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.277200584265797,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.165840631382469,
+          "Terra": 7.117834060495613
+        }
+      },
+      "B14": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 4.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.038328006675734,
+          "Gemma": null,
+          "Luna": 6.826012407108265,
+          "Qwen": null,
+          "Sol": 6.925108857566178,
+          "Terra": 6.865333381715958
+        }
+      },
+      "B15": {
+        "ranks": {
+          "Astra": 3.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 1.0
+        },
+        "scores": {
+          "Astra": 6.816912934936237,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.929425391881033,
+          "Terra": 6.968351496085084
+        }
+      },
+      "B16": {
+        "ranks": {
+          "Astra": 3.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 1.0
+        },
+        "scores": {
+          "Astra": 6.941430607180175,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.994948200661269,
+          "Terra": 7.000805435777625
+        }
+      },
+      "B17": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 4.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.068718792792252,
+          "Gemma": null,
+          "Luna": 6.624235282285689,
+          "Qwen": null,
+          "Sol": 6.947443590495611,
+          "Terra": 6.813357657185465
+        }
+      },
+      "B18": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 3.0,
+          "Terra": 2.0
+        },
+        "scores": {
+          "Astra": 6.989982634845848,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.81829915363756,
+          "Terra": 6.820480850180397
+        }
+      },
+      "B19": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.246304578195005,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.086594944001282,
+          "Terra": 6.967150660510734
+        }
+      },
+      "B20": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.302204364946688,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.1894458968475465,
+          "Terra": 7.181136614437856
+        }
+      },
+      "B21": {
+        "ranks": {
+          "Astra": 3.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 1.0
+        },
+        "scores": {
+          "Astra": 6.737925662928041,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.854919538372208,
+          "Terra": 6.901307632084093
+        }
+      },
+      "B22": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.2230748038263854,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.121442509385892,
+          "Terra": 7.008218144558688
+        }
+      },
+      "B23": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.25221129233527,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.244314356499176,
+          "Terra": 6.995105564897482
+        }
+      },
+      "B24": {
+        "ranks": {
+          "Astra": 4.0,
+          "Gemma": 6,
+          "Luna": 3.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 1.0
+        },
+        "scores": {
+          "Astra": 6.895788038617042,
+          "Gemma": null,
+          "Luna": 6.902379562019231,
+          "Qwen": null,
+          "Sol": 7.103724327701714,
+          "Terra": 7.164862101514655
+        }
+      }
+    }
+  },
+  "ordinary_0.75": {
+    "shared": [
+      {
+        "a": "Astra",
+        "b": "Gemma",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Astra",
+        "b": "Luna",
+        "cev": 14.761927422244883,
+        "n": 3
+      },
+      {
+        "a": "Astra",
+        "b": "Qwen",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Astra",
+        "b": "Sol",
+        "cev": -1.262243796155552,
+        "n": 12
+      },
+      {
+        "a": "Astra",
+        "b": "Terra",
+        "cev": 1.7272551350846221,
+        "n": 12
+      },
+      {
+        "a": "Gemma",
+        "b": "Luna",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Gemma",
+        "b": "Qwen",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Gemma",
+        "b": "Sol",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Gemma",
+        "b": "Terra",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Luna",
+        "b": "Qwen",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Luna",
+        "b": "Sol",
+        "cev": -16.911701123337725,
+        "n": 3
+      },
+      {
+        "a": "Luna",
+        "b": "Terra",
+        "cev": -12.853243713417287,
+        "n": 3
+      },
+      {
+        "a": "Qwen",
+        "b": "Sol",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Qwen",
+        "b": "Terra",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Sol",
+        "b": "Terra",
+        "cev": 3.0277160897482247,
+        "n": 12
+      }
+    ],
+    "summary": {
+      "Astra": {
+        "feasible": 1.0,
+        "rank": 1.8333333333333333
+      },
+      "Gemma": {
+        "feasible": 0.0,
+        "rank": 6.0
+      },
+      "Luna": {
+        "feasible": 0.25,
+        "rank": 5.416666666666667
+      },
+      "Qwen": {
+        "feasible": 0.0,
+        "rank": 6.0
+      },
+      "Sol": {
+        "feasible": 1.0,
+        "rank": 2.0
+      },
+      "Terra": {
+        "feasible": 1.0,
+        "rank": 2.25
+      }
+    },
+    "tasks": {
+      "B13": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.295223824322585,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.220872239656984,
+          "Terra": 7.2075319693623205
+        }
+      },
+      "B14": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 4.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.0334352303588865,
+          "Gemma": null,
+          "Luna": 6.855067633253129,
+          "Qwen": null,
+          "Sol": 6.954990229331557,
+          "Terra": 6.893824103653503
+        }
+      },
+      "B15": {
+        "ranks": {
+          "Astra": 3.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 1.0
+        },
+        "scores": {
+          "Astra": 6.804042879701452,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.955453729260986,
+          "Terra": 6.993679098438422
+        }
+      },
+      "B16": {
+        "ranks": {
+          "Astra": 3.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 1.0
+        },
+        "scores": {
+          "Astra": 6.927373325625544,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.040847647677521,
+          "Terra": 7.042979204295844
+        }
+      },
+      "B17": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 4.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.063253657466618,
+          "Gemma": null,
+          "Luna": 6.700551292984025,
+          "Qwen": null,
+          "Sol": 6.99256840542208,
+          "Terra": 6.8763294425122465
+        }
+      },
+      "B18": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 3.0,
+          "Terra": 2.0
+        },
+        "scores": {
+          "Astra": 6.987134004833958,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.842492080798294,
+          "Terra": 6.870488366553445
+        }
+      },
+      "B19": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.237979965005254,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.139984277850293,
+          "Terra": 7.0690347701803
+        }
+      },
+      "B20": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.298827074531372,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.234154878265797,
+          "Terra": 7.224195674400026
+        }
+      },
+      "B21": {
+        "ranks": {
+          "Astra": 3.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 1.0
+        },
+        "scores": {
+          "Astra": 6.726162307701893,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.887649632757492,
+          "Terra": 6.935864579177089
+        }
+      },
+      "B22": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.218442837760905,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.174767690763515,
+          "Terra": 7.080810822047635
+        }
+      },
+      "B23": {
+        "ranks": {
+          "Astra": 2.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 1.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.245676356365383,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.254343626592273,
+          "Terra": 7.111116069176674
+        }
+      },
+      "B24": {
+        "ranks": {
+          "Astra": 4.0,
+          "Gemma": 6,
+          "Luna": 3.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 1.0
+        },
+        "scores": {
+          "Astra": 6.8807314134622555,
+          "Gemma": null,
+          "Luna": 7.008732574365367,
+          "Qwen": null,
+          "Sol": 7.172591771197162,
+          "Terra": 7.2069278582511185
+        }
+      }
+    }
+  },
+  "technology_0.25": {
+    "shared": [
+      {
+        "a": "Astra",
+        "b": "Gemma",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Astra",
+        "b": "Luna",
+        "cev": 61.71916694775705,
+        "n": 3
+      },
+      {
+        "a": "Astra",
+        "b": "Qwen",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Astra",
+        "b": "Sol",
+        "cev": 29.38515999315085,
+        "n": 11
+      },
+      {
+        "a": "Astra",
+        "b": "Terra",
+        "cev": 45.387782768194505,
+        "n": 12
+      },
+      {
+        "a": "Gemma",
+        "b": "Luna",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Gemma",
+        "b": "Qwen",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Gemma",
+        "b": "Sol",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Gemma",
+        "b": "Terra",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Luna",
+        "b": "Qwen",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Luna",
+        "b": "Sol",
+        "cev": -22.25623588654471,
+        "n": 3
+      },
+      {
+        "a": "Luna",
+        "b": "Terra",
+        "cev": -6.632695520422979,
+        "n": 3
+      },
+      {
+        "a": "Qwen",
+        "b": "Sol",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Qwen",
+        "b": "Terra",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Sol",
+        "b": "Terra",
+        "cev": 11.337133349440345,
+        "n": 11
+      }
+    ],
+    "summary": {
+      "Astra": {
+        "feasible": 1.0,
+        "rank": 1.0
+      },
+      "Gemma": {
+        "feasible": 0.0,
+        "rank": 6.0
+      },
+      "Luna": {
+        "feasible": 0.25,
+        "rank": 5.5
+      },
+      "Qwen": {
+        "feasible": 0.0,
+        "rank": 6.0
+      },
+      "Sol": {
+        "feasible": 0.9166666666666666,
+        "rank": 2.4166666666666665
+      },
+      "Terra": {
+        "feasible": 1.0,
+        "rank": 2.8333333333333335
+      }
+    },
+    "tasks": {
+      "B01": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 3.0,
+          "Terra": 2.0
+        },
+        "scores": {
+          "Astra": 7.1628395714139295,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.894006148387746,
+          "Terra": 7.0868184891295884
+        }
+      },
+      "B02": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.082351187955237,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.779701438488808,
+          "Terra": 6.654763280653865
+        }
+      },
+      "B03": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.094200930588169,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.845383130605103,
+          "Terra": 6.744142612639953
+        }
+      },
+      "B04": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 4.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.110752859553308,
+          "Gemma": null,
+          "Luna": 6.598877057918131,
+          "Qwen": null,
+          "Sol": 6.9383993486509254,
+          "Terra": 6.67535664449902
+        }
+      },
+      "B05": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.125691084585047,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.873197614041196,
+          "Terra": 6.704385206714469
+        }
+      },
+      "B06": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 4.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.192555079985624,
+          "Gemma": null,
+          "Luna": 6.693040298304442,
+          "Qwen": null,
+          "Sol": 6.935986375467817,
+          "Terra": 6.806985683261713
+        }
+      },
+      "B07": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.047407750937974,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.829517381724667,
+          "Terra": 6.7332794067610475
+        }
+      },
+      "B08": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.149437315796321,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.912255540010851,
+          "Terra": 6.7139547447002865
+        }
+      },
+      "B09": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.124285294294124,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.89886303332246,
+          "Terra": 6.781080189340144
+        }
+      },
+      "B10": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 4.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.094885276764922,
+          "Gemma": null,
+          "Luna": 6.664202537370967,
+          "Qwen": null,
+          "Sol": 6.836989696896307,
+          "Terra": 6.679664449263177
+        }
+      },
+      "B11": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.152433544252474,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.758681619273675,
+          "Terra": 6.741231474094865
+        }
+      },
+      "B12": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 6,
+          "Terra": 2.0
+        },
+        "scores": {
+          "Astra": 7.0963016895267925,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": null,
+          "Terra": 6.620667197359772
+        }
+      }
+    }
+  },
+  "technology_0.5": {
+    "shared": [
+      {
+        "a": "Astra",
+        "b": "Gemma",
+        "cev": null,
+        "ci": null,
+        "losses": 0,
+        "n": 0,
+        "wins": 0
+      },
+      {
+        "a": "Astra",
+        "b": "Luna",
+        "cev": 50.22514803336537,
+        "ci": [
+          46.00716304775595,
+          54.666324498484165
+        ],
+        "losses": 0,
+        "n": 3,
+        "wins": 3
+      },
+      {
+        "a": "Astra",
+        "b": "Qwen",
+        "cev": null,
+        "ci": null,
+        "losses": 0,
+        "n": 0,
+        "wins": 0
+      },
+      {
+        "a": "Astra",
+        "b": "Sol",
+        "cev": 21.330644609143302,
+        "ci": [
+          18.40712219946151,
+          25.051645359256785
+        ],
+        "losses": 0,
+        "n": 11,
+        "wins": 11
+      },
+      {
+        "a": "Astra",
+        "b": "Terra",
+        "cev": 35.38785781016818,
+        "ci": [
+          28.13986423796212,
+          41.01177375998592
+        ],
+        "losses": 0,
+        "n": 12,
+        "wins": 12
+      },
+      {
+        "a": "Gemma",
+        "b": "Luna",
+        "cev": null,
+        "ci": null,
+        "losses": 0,
+        "n": 0,
+        "wins": 0
+      },
+      {
+        "a": "Gemma",
+        "b": "Qwen",
+        "cev": null,
+        "ci": null,
+        "losses": 0,
+        "n": 0,
+        "wins": 0
+      },
+      {
+        "a": "Gemma",
+        "b": "Sol",
+        "cev": null,
+        "ci": null,
+        "losses": 0,
+        "n": 0,
+        "wins": 0
+      },
+      {
+        "a": "Gemma",
+        "b": "Terra",
+        "cev": null,
+        "ci": null,
+        "losses": 0,
+        "n": 0,
+        "wins": 0
+      },
+      {
+        "a": "Luna",
+        "b": "Qwen",
+        "cev": null,
+        "ci": null,
+        "losses": 0,
+        "n": 0,
+        "wins": 0
+      },
+      {
+        "a": "Luna",
+        "b": "Sol",
+        "cev": -20.45369611326362,
+        "ci": [
+          -26.093450222888613,
+          -15.19064241456666
+        ],
+        "losses": 3,
+        "n": 3,
+        "wins": 0
+      },
+      {
+        "a": "Luna",
+        "b": "Terra",
+        "cev": -6.106850580372108,
+        "ci": [
+          -10.465886179652252,
+          -1.341053035094055
+        ],
+        "losses": 3,
+        "n": 3,
+        "wins": 0
+      },
+      {
+        "a": "Qwen",
+        "b": "Sol",
+        "cev": null,
+        "ci": null,
+        "losses": 0,
+        "n": 0,
+        "wins": 0
+      },
+      {
+        "a": "Qwen",
+        "b": "Terra",
+        "cev": null,
+        "ci": null,
+        "losses": 0,
+        "n": 0,
+        "wins": 0
+      },
+      {
+        "a": "Sol",
+        "b": "Terra",
+        "cev": 10.774815157879804,
+        "ci": [
+          4.6818319972107245,
+          16.199921924282947
+        ],
+        "losses": 1,
+        "n": 11,
+        "wins": 10
+      }
+    ],
+    "summary": {
+      "Astra": {
+        "feasible": 1.0,
+        "rank": 1.0
+      },
+      "Gemma": {
+        "feasible": 0.0,
+        "rank": 6.0
+      },
+      "Luna": {
+        "feasible": 0.25,
+        "rank": 5.5
+      },
+      "Qwen": {
+        "feasible": 0.0,
+        "rank": 6.0
+      },
+      "Sol": {
+        "feasible": 0.9166666666666666,
+        "rank": 2.4166666666666665
+      },
+      "Terra": {
+        "feasible": 1.0,
+        "rank": 2.8333333333333335
+      }
+    },
+    "tasks": {
+      "B01": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 3.0,
+          "Terra": 2.0
+        },
+        "scores": {
+          "Astra": 7.160767359813361,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.990168129740692,
+          "Terra": 7.107764013027847
+        }
+      },
+      "B02": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.107642416661365,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.875929503936469,
+          "Terra": 6.775602609558957
+        }
+      },
+      "B03": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.094395453181485,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.921721807017228,
+          "Terra": 6.821528991646281
+        }
+      },
+      "B04": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 4.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.113608572402068,
+          "Gemma": null,
+          "Luna": 6.6775087071287444,
+          "Qwen": null,
+          "Sol": 6.979877438817967,
+          "Terra": 6.742495245877114
+        }
+      },
+      "B05": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.142138237413896,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.940419117208068,
+          "Terra": 6.789104699727498
+        }
+      },
+      "B06": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 4.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.194017437497865,
+          "Gemma": null,
+          "Luna": 6.787707890331664,
+          "Qwen": null,
+          "Sol": 7.007067543406825,
+          "Terra": 6.898258363658081
+        }
+      },
+      "B07": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.080952250566954,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.898259794249953,
+          "Terra": 6.80219763928123
+        }
+      },
+      "B08": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.160037285110496,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.984240471974042,
+          "Terra": 6.797239089239367
+        }
+      },
+      "B09": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.1186649485554625,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.975739195081166,
+          "Terra": 6.880778914416208
+        }
+      },
+      "B10": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 4.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.112685285609798,
+          "Gemma": null,
+          "Luna": 6.734199789122121,
+          "Qwen": null,
+          "Sol": 6.898964089515518,
+          "Terra": 6.747701052735735
+        }
+      },
+      "B11": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.154789852408607,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.840470446150634,
+          "Terra": 6.824565030766927
+        }
+      },
+      "B12": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 6,
+          "Terra": 2.0
+        },
+        "scores": {
+          "Astra": 7.113587271410121,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": null,
+          "Terra": 6.730368792336522
+        }
+      }
+    }
+  },
+  "technology_0.75": {
+    "shared": [
+      {
+        "a": "Astra",
+        "b": "Gemma",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Astra",
+        "b": "Luna",
+        "cev": 39.5480543684532,
+        "n": 3
+      },
+      {
+        "a": "Astra",
+        "b": "Qwen",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Astra",
+        "b": "Sol",
+        "cev": 13.77754080954503,
+        "n": 11
+      },
+      {
+        "a": "Astra",
+        "b": "Terra",
+        "cev": 26.075738232086294,
+        "n": 12
+      },
+      {
+        "a": "Gemma",
+        "b": "Luna",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Gemma",
+        "b": "Qwen",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Gemma",
+        "b": "Sol",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Gemma",
+        "b": "Terra",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Luna",
+        "b": "Qwen",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Luna",
+        "b": "Sol",
+        "cev": -18.609363282091547,
+        "n": 3
+      },
+      {
+        "a": "Luna",
+        "b": "Terra",
+        "cev": -5.578044080035055,
+        "n": 3
+      },
+      {
+        "a": "Qwen",
+        "b": "Sol",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Qwen",
+        "b": "Terra",
+        "cev": null,
+        "n": 0
+      },
+      {
+        "a": "Sol",
+        "b": "Terra",
+        "cev": 10.215337004849513,
+        "n": 11
+      }
+    ],
+    "summary": {
+      "Astra": {
+        "feasible": 1.0,
+        "rank": 1.0
+      },
+      "Gemma": {
+        "feasible": 0.0,
+        "rank": 6.0
+      },
+      "Luna": {
+        "feasible": 0.25,
+        "rank": 5.5
+      },
+      "Qwen": {
+        "feasible": 0.0,
+        "rank": 6.0
+      },
+      "Sol": {
+        "feasible": 0.9166666666666666,
+        "rank": 2.4166666666666665
+      },
+      "Terra": {
+        "feasible": 1.0,
+        "rank": 2.8333333333333335
+      }
+    },
+    "tasks": {
+      "B01": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 3.0,
+          "Terra": 2.0
+        },
+        "scores": {
+          "Astra": 7.158695148212793,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.0863301110936385,
+          "Terra": 7.128709536926105
+        }
+      },
+      "B02": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.132933645367493,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.972157569384129,
+          "Terra": 6.896441938464051
+        }
+      },
+      "B03": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.0945899757748005,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.998060483429354,
+          "Terra": 6.8989153706526105
+        }
+      },
+      "B04": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 4.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.116464285250827,
+          "Gemma": null,
+          "Luna": 6.756140356339358,
+          "Qwen": null,
+          "Sol": 7.0213555289850085,
+          "Terra": 6.809633847255208
+        }
+      },
+      "B05": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.158585390242745,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.007640620374939,
+          "Terra": 6.873824192740528
+        }
+      },
+      "B06": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 4.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.195479795010107,
+          "Gemma": null,
+          "Luna": 6.882375482358883,
+          "Qwen": null,
+          "Sol": 7.078148711345833,
+          "Terra": 6.9895310440544485
+        }
+      },
+      "B07": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.114496750195933,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.9670022067752395,
+          "Terra": 6.871115871801413
+        }
+      },
+      "B08": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.170637254424671,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.056225403937232,
+          "Terra": 6.880523433778447
+        }
+      },
+      "B09": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.113044602816801,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 7.052615356839873,
+          "Terra": 6.980477639492272
+        }
+      },
+      "B10": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 4.0,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.130485294454674,
+          "Gemma": null,
+          "Luna": 6.804197040873274,
+          "Qwen": null,
+          "Sol": 6.960938482134728,
+          "Terra": 6.815737656208292
+        }
+      },
+      "B11": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 2.0,
+          "Terra": 3.0
+        },
+        "scores": {
+          "Astra": 7.157146160564739,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": 6.922259273027592,
+          "Terra": 6.90789858743899
+        }
+      },
+      "B12": {
+        "ranks": {
+          "Astra": 1.0,
+          "Gemma": 6,
+          "Luna": 6,
+          "Qwen": 6,
+          "Sol": 6,
+          "Terra": 2.0
+        },
+        "scores": {
+          "Astra": 7.13087285329345,
+          "Gemma": null,
+          "Luna": null,
+          "Qwen": null,
+          "Sol": null,
+          "Terra": 6.840070387313272
+        }
+      }
+    }
+  }
+}

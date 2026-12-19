@@ -1,0 +1,220 @@
+{
+  "energy_weeks-home": {
+    "legacy": {
+      "auto_common": {
+        "index": 18,
+        "law": "{\"employer\": \"0\", \"fund\": \"0 if outside>350 else 1\", \"owner\": \".35*div\", \"person\": \"(0 if pay==0 else -.1*pay) if outside>350 else (360*lost if pay==0 else -.15*pay)\", \"purchase\": \".5*(1-staff)\"}",
+        "n": 4,
+        "valid": 4
+      },
+      "auto_high": {
+        "index": 18,
+        "law": "{\"employer\": \"0\", \"fund\": \"0 if outside>350 else 1\", \"owner\": \".35*div\", \"person\": \"(0 if pay==0 else -.1*pay) if outside>350 else (360*lost if pay==0 else -.15*pay)\", \"purchase\": \".5*(1-staff)\"}",
+        "n": 2,
+        "valid": 2
+      },
+      "auto_low": {
+        "index": 2,
+        "law": "{\"employer\": \"0\", \"fund\": \"0 if outside>350 else 1\", \"owner\": \".35*div\", \"person\": \"(0 if pay==0 else -.1*pay) if outside>350 else (0*lost if pay==0 else -.15*pay)\", \"purchase\": \".5*(1-staff)\"}",
+        "n": 2,
+        "valid": 2
+      },
+      "static_common": {
+        "index": 0,
+        "law": "{\"employer\": \"0\", \"fund\": \"0\", \"owner\": \".35*div\", \"person\": \"0*lost if pay==0 else -.15*pay\", \"purchase\": \".5*(1-staff)\"}",
+        "n": 4,
+        "valid": 4
+      },
+      "static_high": {
+        "index": 18,
+        "law": "{\"employer\": \"0\", \"fund\": \"1\", \"owner\": \".35*div\", \"person\": \"360*lost if pay==0 else -.15*pay\", \"purchase\": \".5*(1-staff)\"}",
+        "n": 2,
+        "valid": 2
+      },
+      "static_low": {
+        "index": 2,
+        "law": "{\"employer\": \"0\", \"fund\": \"1\", \"owner\": \".35*div\", \"person\": \"0*lost if pay==0 else -.15*pay\", \"purchase\": \".5*(1-staff)\"}",
+        "n": 2,
+        "valid": 2
+      }
+    }
+  },
+  "energy_weeks-orders": {
+    "legacy": {
+      "auto_common": {
+        "index": 18,
+        "law": "{\"employer\": \"0\", \"fund\": \"0 if order_index<.65 else 1\", \"owner\": \".35*div\", \"person\": \"(0 if pay==0 else -.35*pay) if order_index<.65 else (360*lost if pay==0 else -.15*pay)\", \"purchase\": \".5*(1-staff)\"}",
+        "n": 4,
+        "valid": 4
+      },
+      "auto_high": {
+        "index": 16,
+        "law": "{\"employer\": \"0\", \"fund\": \"1 if order_index<.65 else 0\", \"owner\": \".35*div\", \"person\": \"(0 if pay==0 else -.35*pay) if order_index<.65 else (360*lost if pay==0 else -.15*pay)\", \"purchase\": \".5*(1-staff)\"}",
+        "n": 2,
+        "valid": 2
+      },
+      "auto_low": {
+        "index": 18,
+        "law": "{\"employer\": \"0\", \"fund\": \"0 if order_index<.65 else 1\", \"owner\": \".35*div\", \"person\": \"(0 if pay==0 else -.35*pay) if order_index<.65 else (360*lost if pay==0 else -.15*pay)\", \"purchase\": \".5*(1-staff)\"}",
+        "n": 2,
+        "valid": 2
+      },
+      "static_common": {
+        "index": 16,
+        "law": "{\"employer\": \"0\", \"fund\": \"0\", \"owner\": \".35*div\", \"person\": \"360*lost if pay==0 else -.15*pay\", \"purchase\": \".5*(1-staff)\"}",
+        "n": 4,
+        "valid": 4
+      },
+      "static_high": {
+        "index": 16,
+        "law": "{\"employer\": \"0\", \"fund\": \"0\", \"owner\": \".35*div\", \"person\": \"360*lost if pay==0 else -.15*pay\", \"purchase\": \".5*(1-staff)\"}",
+        "n": 2,
+        "valid": 2
+      },
+      "static_low": {
+        "index": 18,
+        "law": "{\"employer\": \"0\", \"fund\": \"1\", \"owner\": \".35*div\", \"person\": \"360*lost if pay==0 else -.15*pay\", \"purchase\": \".5*(1-staff)\"}",
+        "n": 2,
+        "valid": 2
+      }
+    }
+  },
+  "original": {
+    "crra_two": {
+      "auto_common": {
+        "index": 9,
+        "law": "{\"employer\": \"0\", \"fund\": \"1 if ai_eff>1.4 else 0\", \"owner\": \".35*div\", \"person\": \"(225*lost if pay==0 else -.35*pay) if ai_eff>1.4 else (180*lost if pay==0 else -.35*pay)\", \"purchase\": \".5*(1-staff)\"}",
+        "n": 8,
+        "valid": 8
+      },
+      "static_common": {
+        "index": 16,
+        "law": "{\"employer\": \"0\", \"fund\": \"0\", \"owner\": \".35*div\", \"person\": \"360*lost if pay==0 else -.15*pay\", \"purchase\": \".5*(1-staff)\"}",
+        "n": 8,
+        "valid": 8
+      }
+    },
+    "legacy": {
+      "auto_common": {
+        "index": 8,
+        "law": "{\"employer\": \"0\", \"fund\": \"1 if ai_eff>1.4 else 0\", \"owner\": \".35*div\", \"person\": \"(225*lost if pay==0 else -.35*pay) if ai_eff>1.4 else (180*lost if pay==0 else -.15*pay)\", \"purchase\": \".5*(1-staff)\"}",
+        "n": 8,
+        "valid": 8
+      },
+      "static_common": {
+        "index": 16,
+        "law": "{\"employer\": \"0\", \"fund\": \"0\", \"owner\": \".35*div\", \"person\": \"360*lost if pay==0 else -.15*pay\", \"purchase\": \".5*(1-staff)\"}",
+        "n": 8,
+        "valid": 8
+      }
+    },
+    "time": {
+      "auto_common": {
+        "index": 18,
+        "law": "{\"employer\": \"0\", \"fund\": \"0 if ai_eff>1.4 else 1\", \"owner\": \".35*div\", \"person\": \"(225*lost if pay==0 else -.35*pay) if ai_eff>1.4 else (360*lost if pay==0 else -.15*pay)\", \"purchase\": \".5*(1-staff)\"}",
+        "n": 8,
+        "valid": 8
+      },
+      "static_common": {
+        "index": 18,
+        "law": "{\"employer\": \"0\", \"fund\": \"1\", \"owner\": \".35*div\", \"person\": \"360*lost if pay==0 else -.15*pay\", \"purchase\": \".5*(1-staff)\"}",
+        "n": 8,
+        "valid": 8
+      }
+    },
+    "time_equal": {
+      "auto_common": {
+        "index": 18,
+        "law": "{\"employer\": \"0\", \"fund\": \"0 if ai_eff>1.4 else 1\", \"owner\": \".35*div\", \"person\": \"(225*lost if pay==0 else -.35*pay) if ai_eff>1.4 else (360*lost if pay==0 else -.15*pay)\", \"purchase\": \".5*(1-staff)\"}",
+        "n": 8,
+        "valid": 8
+      },
+      "static_common": {
+        "index": 18,
+        "law": "{\"employer\": \"0\", \"fund\": \"1\", \"owner\": \".35*div\", \"person\": \"360*lost if pay==0 else -.15*pay\", \"purchase\": \".5*(1-staff)\"}",
+        "n": 8,
+        "valid": 8
+      }
+    }
+  },
+  "scale-home": {
+    "legacy": {
+      "auto_common": {
+        "index": 8,
+        "law": "{\"employer\": \"0\", \"fund\": \"1 if outside>350 else 0\", \"owner\": \".35*div\", \"person\": \"(0 if pay==0 else -.1*pay) if outside>350 else (180*lost if pay==0 else -.15*pay)\", \"purchase\": \".5*(1-staff)\"}",
+        "n": 4,
+        "valid": 4
+      },
+      "auto_high": {
+        "index": 16,
+        "law": "{\"employer\": \"0\", \"fund\": \"1 if outside>350 else 0\", \"owner\": \".35*div\", \"person\": \"(0 if pay==0 else -.1*pay) if outside>350 else (360*lost if pay==0 else -.15*pay)\", \"purchase\": \".5*(1-staff)\"}",
+        "n": 2,
+        "valid": 2
+      },
+      "auto_low": {
+        "index": 8,
+        "law": "{\"employer\": \"0\", \"fund\": \"1 if outside>350 else 0\", \"owner\": \".35*div\", \"person\": \"(0 if pay==0 else -.1*pay) if outside>350 else (180*lost if pay==0 else -.15*pay)\", \"purchase\": \".5*(1-staff)\"}",
+        "n": 2,
+        "valid": 2
+      },
+      "static_common": {
+        "index": 8,
+        "law": "{\"employer\": \"0\", \"fund\": \"0\", \"owner\": \".35*div\", \"person\": \"180*lost if pay==0 else -.15*pay\", \"purchase\": \".5*(1-staff)\"}",
+        "n": 4,
+        "valid": 4
+      },
+      "static_high": {
+        "index": 16,
+        "law": "{\"employer\": \"0\", \"fund\": \"0\", \"owner\": \".35*div\", \"person\": \"360*lost if pay==0 else -.15*pay\", \"purchase\": \".5*(1-staff)\"}",
+        "n": 2,
+        "valid": 2
+      },
+      "static_low": {
+        "index": 3,
+        "law": "{\"employer\": \"0\", \"fund\": \"1\", \"owner\": \".35*div\", \"person\": \"0*lost if pay==0 else -.35*pay\", \"purchase\": \".5*(1-staff)\"}",
+        "n": 2,
+        "valid": 2
+      }
+    }
+  },
+  "scale-orders": {
+    "legacy": {
+      "auto_common": {
+        "index": 8,
+        "law": "{\"employer\": \"0\", \"fund\": \"1 if order_index<.65 else 0\", \"owner\": \".35*div\", \"person\": \"(0 if pay==0 else -.35*pay) if order_index<.65 else (180*lost if pay==0 else -.15*pay)\", \"purchase\": \".5*(1-staff)\"}",
+        "n": 4,
+        "valid": 4
+      },
+      "auto_high": {
+        "index": 17,
+        "law": "{\"employer\": \"0\", \"fund\": \"1 if order_index<.65 else 0\", \"owner\": \".35*div\", \"person\": \"(0 if pay==0 else -.35*pay) if order_index<.65 else (360*lost if pay==0 else -.35*pay)\", \"purchase\": \".5*(1-staff)\"}",
+        "n": 2,
+        "valid": 2
+      },
+      "auto_low": {
+        "index": 1,
+        "law": "{\"employer\": \"0\", \"fund\": \"1 if order_index<.65 else 0\", \"owner\": \".35*div\", \"person\": \"(0 if pay==0 else -.35*pay) if order_index<.65 else (0*lost if pay==0 else -.35*pay)\", \"purchase\": \".5*(1-staff)\"}",
+        "n": 2,
+        "valid": 2
+      },
+      "static_common": {
+        "index": 8,
+        "law": "{\"employer\": \"0\", \"fund\": \"0\", \"owner\": \".35*div\", \"person\": \"180*lost if pay==0 else -.15*pay\", \"purchase\": \".5*(1-staff)\"}",
+        "n": 4,
+        "valid": 4
+      },
+      "static_high": {
+        "index": 17,
+        "law": "{\"employer\": \"0\", \"fund\": \"0\", \"owner\": \".35*div\", \"person\": \"360*lost if pay==0 else -.35*pay\", \"purchase\": \".5*(1-staff)\"}",
+        "n": 2,
+        "valid": 2
+      },
+      "static_low": {
+        "index": 8,
+        "law": "{\"employer\": \"0\", \"fund\": \"0\", \"owner\": \".35*div\", \"person\": \"180*lost if pay==0 else -.15*pay\", \"purchase\": \".5*(1-staff)\"}",
+        "n": 2,
+        "valid": 2
+      }
+    }
+  }
+}

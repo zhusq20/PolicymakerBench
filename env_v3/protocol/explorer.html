@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PolicymakerBench · 福利偏好与政策名次</title>
+<style>
+*{box-sizing:border-box}body{background:#f5f6f3;color:#172f35;font:15px/1.6 system-ui,"PingFang SC",sans-serif;margin:0}main{max-width:1180px;margin:auto;padding:34px 24px}
+small,.sub{color:#48616b}small{font-weight:650;letter-spacing:.08em}h1{font-size:clamp(24px,4vw,36px);letter-spacing:-.04em;margin:8px 0}p{margin:6px 0 18px}
+section,label{min-width:0}section{background:#fff;border:1px solid #d7dfdb;border-radius:14px;padding:20px}nav{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:18px}
+button,select{font:inherit;color:#173b43;border:1px solid #c3d0ce;background:white;border-radius:7px;padding:6px 10px;cursor:pointer}button.active,button:hover{background:#145b5b;color:#fff}
+#layout{display:grid;grid-template-columns:260px minmax(0,1fr);gap:16px}label{display:block;margin:0 0 18px;font-weight:600}select,input{display:block;margin-top:5px;width:100%;accent-color:#137c72}
+output{float:right;color:#176a67;font-variant-numeric:tabular-nums}.wrap{overflow:auto}table{width:100%;white-space:nowrap;border-collapse:collapse;font-size:14px;text-align:right;font-variant-numeric:tabular-nums}
+td,th{padding:10px 7px;border-bottom:1px solid #e8eeec}th{font-size:13px;color:#587077;font-weight:500}td:nth-child(2),th:nth-child(2){text-align:left}
+tr:first-child td{background:#edf7f1;font-weight:650}.up{color:#047469}.down{color:#b24a28}.metric{min-width:99px;position:relative}.metric i{display:block;background:#69aa9e;height:3px;margin:3px 0 0 auto;border-radius:3px}
+#insight{font-weight:600;color:#155d58;font-size:17px;margin:0 0 12px}.note{font-size:13px;color:#51686b;margin:16px 0 0}footer{margin:22px 0;color:#526770;font-size:14px}a{color:#145b5b}
+@media(max-width:880px){#layout{grid-template-columns:minmax(0,1fr)}#controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}label{margin:0}.note{grid-column:1/-1}main{padding:16px 10px}section{padding:13px}}
+@media(max-width:580px){#controls{font-size:13px}select{font-size:13px}td,th{padding:9px 2px;font-size:12px}td:nth-child(4),th:nth-child(4){display:none}td:nth-child(2),th:nth-child(2){position:sticky;left:0;background:white;white-space:normal;min-width:66px}}
+</style>
+<main>
+<small>POLICYMAKERBENCH 　/　 V3　 ·　 合成经济实验</small>
+<h1>不工作也能过得好时，政策排名会怎样变化？</h1>
+<p class="sub">固定居民的消费、工时和求职结果，改变社会如何评价这些结果。32 个经济体各有两种初始产权制度，每题等权考虑快慢两条未来。</p>
+<nav id="presets"></nav>
+<div id="layout">
+<section id="controls">
+<label>初始产权<select id="scope"><option value="all">两种制度合并</option><option value="concentrated">两人集中持有</option><option value="shared">22 人均分</option></select></label>
+<label>消费曲率 σ<select id="sigma"><option>0.5</option><option selected>1</option><option>2</option></select></label>
+<label>闲暇权重 α <output id="al"></output><input id="alpha" type="range" min="0" max=".4" step=".01"></label>
+<label>求职失败成本 λ <output id="la"></output><input id="penalty" type="range" min="0" max=".3" step=".01"></label>
+<label>求职成本变化<select id="fade"><option value="0">保持不变</option><option value="1">技术进步时逐步下降</option></select></label>
+<label>求职者闲暇计入比例 <output id="au"></output><input id="free" type="range" min="0" max="1" step=".05"></label>
+<p class="note">0% 表示求职失败者的空闲时间不计闲暇收益，100% 表示全部计入。此比例只用于敏感性分析。转职成本固定为 0.06，季度折现因子为 0.99。</p>
+</section>
+<section><p id="insight" aria-live="polite"></p>
+<div class="wrap"><table><thead><tr><th>总排名</th><th>政策</th><th>对原口径</th><th>平均名次 ↓</th><th>全体 CEV</th><th>低收入 CEV</th><th>可行题</th></tr></thead><tbody id="board"></tbody></table></div>
+<p class="note">各题按全体福利排序，失败并列末位。右侧福利变化相对同题现行税制，仅合并两条未来都可行的题。破折号表示无可比题或无有限消费等价解。平均名次的短条越长表示名次越好。</p></section></div>
+<footer>结果仅描述模拟设定。两种产权制度共用同一批冲击，不能作为 64 个独立样本。<a href="README_zh.md">实验说明</a>　<a href="values/summary.csv">全部固定口径结果</a>　<a href="values/design.json">法律原文与参数</a></footer>
+</main>
+<script>
+const db=/*PAYLOAD*/;
+const $=id=>document.getElementById(id), keys=Object.keys(db.names);
+const presets={'原口径':[1,.08,.15,0,1],'惩罚渐退':[1,.08,.15,1,1],'无求职惩罚':[1,.08,0,0,1],'重视闲暇':[1,.24,0,0,1],'重视均等':[2,.08,.15,0,1],'仅计非求职闲暇':[1,.24,0,0,0]};
+const fields=['sigma','alpha','penalty','fade','free'];
+const mean=arr=>arr.reduce((a,b)=>a+b,0)/arr.length;
+function rank(scores,k){if(scores[k]===undefined)return keys.length;let vals=Object.values(scores);return 1+vals.filter(x=>x>scores[k]).length+(vals.filter(x=>x===scores[k]).length-1)/2}
+function calculate(scope,params){
+ const [s,a,l,f,b]=params, cases=db.cases.filter(x=>scope==='all'||x.regime===scope);
+ function score(m){return (s===1?m.c:s===2?1-m.inverse:2*(m.sqrt-1))+a*(m.free-(1-b)*m.search)-l*(f?m.fade:m.search)-.06*m.switch}
+ const scores=cases.map(t=>Object.fromEntries(Object.entries(t.data).map(([k,v])=>[k,score(v[0])])));
+ const avg=Object.fromEntries(keys.map(k=>[k,mean(scores.map(x=>rank(x,k)))]));
+ return keys.map(k=>{
+  const ok=cases.filter(x=>x.data[k]);
+  function cev(i){if(!ok.length)return null;
+   const delta=mean(ok.map(x=>score(x.data[k][i])-score(x.data.current[i])));
+   if(s===1)return 100*Math.expm1(delta);
+   const m=mean(ok.map(x=>x.data.current[i][s===2?'inverse':'sqrt']));
+   const z=delta*(1-s)/m;return z<=-1?null:100*Math.expm1(Math.log1p(z)/(1-s))}
+  return {k,avg:avg[k],place:1+keys.filter(j=>avg[j]<avg[k]).length+(keys.filter(j=>avg[j]===avg[k]).length-1)/2,all:cev(0),low:cev(1),n:ok.length,total:cases.length}
+ }).sort((x,y)=>x.avg-y.avg)
+}
+function show(){
+ const p=fields.map(k=>+$(k).value), scope=$('scope').value;
+ $('al').value=p[1].toFixed(2);$('la').value=p[2].toFixed(2);$('au').value=Math.round(p[4]*100)+'%';
+ for(const b of $('presets').children)b.className=presets[b.textContent].every((x,i)=>x===p[i])?'active':'';
+ const base=Object.fromEntries(calculate(scope,presets['原口径']).map(x=>[x.k,x.place])), out=calculate(scope,p);
+ function fmt(x){return x===null?'—':Math.abs(x)<.005?'0.00%':'<span class="'+(x>0?'up':'down')+'">'+(x>0?'+':'')+x.toFixed(2)+'%</span>'}
+ $('insight').textContent='首位为'+out.filter(x=>x.place===out[0].place).map(x=>db.names[x.k]).join('、')+(out.some(x=>base[x.k]!==x.place)?'，共 '+out.filter(x=>base[x.k]!==x.place).length+' 套政策的总排名发生变化。':'。各政策总排名与原口径一致。');
+ $('board').innerHTML=out.map(x=>{let d=base[x.k]-x.place;return '<tr><td>'+x.place+'</td><td>'+db.names[x.k]+'</td><td class="'+(d>0?'up':'down')+'">'+(d>0?'↑ '+d:d<0?'↓ '+(-d):'·')+'</td><td class="metric">'+x.avg.toFixed(2)+'<i style="width:'+((13-x.avg)/12*100)+'%"></i></td><td>'+fmt(x.all)+'</td><td>'+fmt(x.low)+'</td><td>'+x.n+'/'+x.total+'</td></tr>'}).join('')
+}
+function pick(p){fields.forEach((k,i)=>$(k).value=p[i]);show()}
+for(const [name,p] of Object.entries(presets)){const b=document.createElement('button');b.textContent=name;b.onclick=()=>pick(p);$('presets').appendChild(b)}
+$('controls').oninput=show;pick(presets['原口径']);
+</script></html>

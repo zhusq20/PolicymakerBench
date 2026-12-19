@@ -1,0 +1,50 @@
+{
+  "scale": {
+    "auto": "{\"employer\": \".06*hire*pay+.8*course\", \"fund\": \"0\", \"owner\": \".35*div\", \"person\": \"(450*lost if pay==0 else -.35*pay) if wage>1350 else (200*lost if pay==0 else -.10*pay)\", \"purchase\": \".5*(1-staff)\"}",
+    "common": "{\"employer\": \".06*hire*pay+.8*course\", \"fund\": \"0\", \"owner\": \".35*div\", \"person\": \"200*lost if pay==0 else -.10*pay\", \"purchase\": \".5*(1-staff)\"}",
+    "left": "{\"employer\": \".06*hire*pay+.8*course\", \"fund\": \"1\", \"owner\": \".35*div\", \"person\": \"200*lost if pay==0 else -.10*pay\", \"purchase\": \".5*(1-staff)\"}",
+    "right": "{\"employer\": \".06*hire*pay+.8*course\", \"fund\": \"0\", \"owner\": \".35*div\", \"person\": \"200*lost if pay==0 else -.35*pay\", \"purchase\": \".5*(1-staff)\"}",
+    "safe": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "static": "{\"employer\": \".06*hire*pay+.8*course\", \"fund\": \"0\", \"owner\": \".35*div\", \"person\": \"100*lost if pay==0 else -.35*pay\", \"purchase\": \".5*(1-staff)\"}"
+  },
+  "slots": {
+    "auto": "{\"employer\": \".06*hire*pay+.8*course\", \"fund\": \"0\", \"owner\": \".35*div\", \"person\": \"(250*lost if pay==0 else -.35*pay) if order_index>1 else (0*lost if pay==0 else -.35*pay)\", \"purchase\": \".5*(1-staff)\"}",
+    "common": "{\"employer\": \".06*hire*pay+.8*course\", \"fund\": \"0\", \"owner\": \".35*div\", \"person\": \"300*lost if pay==0 else -.10*pay\", \"purchase\": \".5*(1-staff)\"}",
+    "left": "{\"employer\": \".06*hire*pay+.8*course\", \"fund\": \"1\", \"owner\": \".35*div\", \"person\": \"300*lost if pay==0 else -.35*pay\", \"purchase\": \".5*(1-staff)\"}",
+    "right": "{\"employer\": \".06*hire*pay+.8*course\", \"fund\": \"0\", \"owner\": \".35*div\", \"person\": \"300*lost if pay==0 else -.10*pay\", \"purchase\": \".5*(1-staff)\"}",
+    "safe": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "static": "{\"employer\": \".06*hire*pay+.8*course\", \"fund\": \"1\", \"owner\": \".35*div\", \"person\": \"300*lost if pay==0 else -.10*pay\", \"purchase\": \".5*(1-staff)\"}"
+  }
+}

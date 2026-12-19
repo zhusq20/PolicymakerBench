@@ -1,0 +1,525 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="518pt" height="266pt" viewBox="0 0 518 266" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title desc">
+<title id="title">PolicymakerBench｜当 AI 和机器人接手工作，谁分享自动化收益？</title>
+<desc id="desc">同一家物流企业的两种生产方式。调度、分拣和配送由人操作，或由 AI 和机器人接手。劳动者可能失去工资，资本收益按所有权分配。大模型设计政策，模拟器重算市场反应与收支，评测端比较不同利润归属下的福利。</desc>
+<rect x="0" y="0" width="518" height="266" rx="0" fill="#FFFFFF"/>
+<g id="present-logistics" transform="translate(7 0) scale(1)">
+<circle cx="5.5" cy="10" r="5.05" fill="#101116"/>
+<text x="5.5" y="12.95" font-family="Times New Roman, serif" font-weight="700" font-size="8.6" text-anchor="middle" fill="#FFFFFF">1</text>
+<text x="13.5" y="13.2" font-family="Songti SC, STSong, SimSun, serif" font-weight="700" font-size="10" text-anchor="start" fill="#191D29">当下  ·  人借助工具完成物流订单</text>
+<g id="dispatch-human" transform="translate(10.8 21) scale(0.9)">
+<g transform="translate(4 2) scale(1.08)">
+<path d="M0 18 Q1 14 1 9 Q1 -1 9 0 Q17 0 16 10 Q16 16 19 19 L3 22 Z" fill="#443448"/>
+<path d="M0 31 V22 Q0 16 7 15 H12 Q17 16 18 22 V31 Z" fill="#6073DD"/>
+<path d="M6 13 L6 16 Q9 22 12 16 V12" fill="#F5B579"/>
+<rect x="3" y="3" width="12" height="12.4" rx="5.7" fill="#FBD0A3"/>
+<circle cx="3" cy="9" r="1.7" fill="#FBD0A3"/>
+<circle cx="15" cy="9" r="1.7" fill="#FBD0A3"/>
+<path d="M2 10 Q0 -1 10 0 Q18 0 16 10 Q12 8 10 4 Q8 7 3 8 Z" fill="#443448"/>
+<path d="M5 15 L9 18 L7 21 L4 17 Z M13 15 L9 18 L11 21 L15 17 Z" fill="#FFFFFF"/>
+<circle cx="7" cy="9" r="0.7" fill="#191D29"/>
+<circle cx="12.5" cy="9" r="0.7" fill="#191D29"/>
+<path d="M9 12 Q10 13 11.4 12" fill="none" stroke="#A65543" stroke-width="0.6"/>
+</g>
+<path d="M4 14 Q0 1 14 1 Q24 1 24 13 M4 13 Q3 20 12 18" fill="none" stroke="#293456" stroke-width="1.35"/>
+<rect x="2" y="10" width="4" height="7" rx="1.6" fill="#25A99E"/>
+<rect x="21" y="10" width="4" height="7" rx="1.6" fill="#25A99E"/>
+<path d="M7 25 V30 H19" fill="none" stroke="#6073DD" stroke-width="5"/>
+<rect x="14" y="29" width="7" height="3.5" rx="1.6" fill="#FBD0A3"/>
+<rect x="0" y="32" width="55" height="3" rx="1" fill="#293456"/>
+<rect x="3" y="35" width="48" height="4" rx="0" fill="#A6B8D2"/>
+<g transform="translate(23 8) scale(1.06)">
+<rect x="0" y="0" width="27" height="19" rx="1.6" fill="#293456"/>
+<rect x="1.4" y="1.3" width="24.2" height="15" rx="1" fill="#EDF6FF"/>
+<path d="M1.5 1.5 H10 L4 8 H1.5 Z M15 1.5 H25 V6 L19 8 Z M1.5 12 L7 10 L12 16 H1.5 Z M21 10 H25 V16 H17 Z" fill="#B6E5CD"/>
+<path d="M6 12 L12 6 L16 10 L21 5" fill="none" stroke="#6073DD" stroke-width="1.4"/>
+<circle cx="6" cy="12" r="2" fill="#25A99E" stroke="#FFFFFF" stroke-width="0.55"/>
+<circle cx="21" cy="5" r="2.2" fill="#EE7861" stroke="#FFFFFF" stroke-width="0.55"/>
+<rect x="11" y="19" width="5" height="3" rx="0" fill="#A6B8D2"/>
+<rect x="7" y="21" width="13" height="1.5" rx="0.6" fill="#293456"/>
+</g>
+<rect x="0" y="38.6" width="56" height="1.1" rx="0.5" fill="#B8C2D3"/>
+</g>
+<text x="36" y="67" font-family="Songti SC, STSong, SimSun, serif" font-weight="700" font-size="7.65" text-anchor="middle" fill="#191D29">调度员排单</text>
+<path d="M66 40 L83.425 40" fill="none" stroke="#464C5A" stroke-width="0.85"/>
+<path d="M87 40 L81.5 37.8 L82.71 40 L81.5 42.2 Z" fill="#464C5A"/>
+<g id="sorting-human" transform="translate(92.3 21) scale(0.9)">
+<g transform="translate(15 1) scale(1.08)">
+<path d="M0 31 V22 Q0 16 7 15 H12 Q17 16 18 22 V31 Z" fill="#25A99E"/>
+<path d="M6 13 L6 16 Q9 22 12 16 V12" fill="#F5B579"/>
+<rect x="3" y="3" width="12" height="12.4" rx="5.7" fill="#FBD0A3"/>
+<circle cx="3" cy="9" r="1.7" fill="#FBD0A3"/>
+<circle cx="15" cy="9" r="1.7" fill="#FBD0A3"/>
+<path d="M2 10 V5 Q2 0 9 0 Q15 0 15 6 Q11 7 5 6 L4 10 Z" fill="#443448"/>
+<path d="M1 6 Q1 0 8 0 Q15 0 16 6 Z" fill="#25A99E"/>
+<path d="M1 5 H17 L20 7 H5 Z" fill="#293456"/>
+<path d="M6 5 Q6 1 9 0 Q13 1 13 5 Z" fill="#FFFFFF"/>
+<path d="M2 16 L5 15 L7 22 H12 L14 15 L17 17 L15 31 H4 Z" fill="#F7B443"/>
+<path d="M4 21 H6 V30 H4 Z M13 21 H15 V30 H13 Z" fill="#FFF1CB"/>
+<circle cx="7" cy="9" r="0.7" fill="#191D29"/>
+<circle cx="12.5" cy="9" r="0.7" fill="#191D29"/>
+<path d="M9 12 Q10 13 11.4 12" fill="none" stroke="#A65543" stroke-width="0.6"/>
+</g>
+<path d="M18 23 L14 27 L21 30 M32 23 L36 27 L29 30" fill="none" stroke="#25A99E" stroke-width="4.5"/>
+<g transform="translate(18 17) scale(0.96)">
+<path d="M0 2 L8 0 L15 2.5 V13 L7 15 L0 12 Z" fill="#D18B4D"/>
+<path d="M0 2 L7 4 L15 2.5 L8 0 Z" fill="#FFDC98"/>
+<path d="M0 2 L7 4 V15 L0 12 Z" fill="#F0AD60"/>
+<path d="M3 1.25 L5 .75 L12 3 V7 L10 7.5 V3.5 Z" fill="#FFF1CB"/>
+<path d="M1 7 L5 8 V11 L1 10 Z" fill="#FFFFFF"/>
+<path d="M2 8.5 L4 9.1" fill="none" stroke="#A48979" stroke-width="0.55"/>
+</g>
+<circle cx="17.8" cy="25" r="2.1" fill="#FBD0A3"/>
+<circle cx="32.5" cy="25" r="2.1" fill="#FBD0A3"/>
+<g transform="translate(40 21) scale(0.61)">
+<path d="M0 2 L8 0 L15 2.5 V13 L7 15 L0 12 Z" fill="#D18B4D"/>
+<path d="M0 2 L7 4 L15 2.5 L8 0 Z" fill="#FFDC98"/>
+<path d="M0 2 L7 4 V15 L0 12 Z" fill="#F0AD60"/>
+<path d="M3 1.25 L5 .75 L12 3 V7 L10 7.5 V3.5 Z" fill="#FFF1CB"/>
+<path d="M1 7 L5 8 V11 L1 10 Z" fill="#FFFFFF"/>
+<path d="M2 8.5 L4 9.1" fill="none" stroke="#A48979" stroke-width="0.55"/>
+</g>
+<rect x="1" y="29" width="54" height="7" rx="3.5" fill="#293456"/>
+<rect x="3" y="30.4" width="50" height="4.2" rx="2.1" fill="#A6B8D2"/>
+<circle cx="6" cy="32.5" r="1.25" fill="#FFFFFF"/>
+<circle cx="12" cy="32.5" r="1.25" fill="#FFFFFF"/>
+<circle cx="18" cy="32.5" r="1.25" fill="#FFFFFF"/>
+<circle cx="24" cy="32.5" r="1.25" fill="#FFFFFF"/>
+<circle cx="30" cy="32.5" r="1.25" fill="#FFFFFF"/>
+<circle cx="36" cy="32.5" r="1.25" fill="#FFFFFF"/>
+<circle cx="42" cy="32.5" r="1.25" fill="#FFFFFF"/>
+<circle cx="48" cy="32.5" r="1.25" fill="#FFFFFF"/>
+<rect x="6" y="36" width="3.5" height="3" rx="0" fill="#293456"/>
+<rect x="46" y="36" width="3.5" height="3" rx="0" fill="#293456"/>
+<rect x="0" y="38.6" width="56" height="1.1" rx="0.5" fill="#B8C2D3"/>
+</g>
+<text x="117.5" y="67" font-family="Songti SC, STSong, SimSun, serif" font-weight="700" font-size="7.65" text-anchor="middle" fill="#191D29">工人分拣</text>
+<path d="M147.5 40 L164.925 40" fill="none" stroke="#464C5A" stroke-width="0.85"/>
+<path d="M168.5 40 L163 37.8 L164.21 40 L163 42.2 Z" fill="#464C5A"/>
+<g id="delivery-human" transform="translate(173.8 21) scale(0.9)">
+<rect x="1" y="9" width="32" height="23" rx="2.3" fill="#6073DD"/>
+<rect x="2" y="10.5" width="30" height="17" rx="1.3" fill="#C9D6FF"/>
+<g transform="translate(11 12.3) scale(0.94)">
+<path d="M0 2 L8 0 L15 2.5 V13 L7 15 L0 12 Z" fill="#D18B4D"/>
+<path d="M0 2 L7 4 L15 2.5 L8 0 Z" fill="#FFDC98"/>
+<path d="M0 2 L7 4 V15 L0 12 Z" fill="#F0AD60"/>
+<path d="M3 1.25 L5 .75 L12 3 V7 L10 7.5 V3.5 Z" fill="#FFF1CB"/>
+<path d="M1 7 L5 8 V11 L1 10 Z" fill="#FFFFFF"/>
+<path d="M2 8.5 L4 9.1" fill="none" stroke="#A48979" stroke-width="0.55"/>
+</g>
+<path d="M33 14 H44 Q46 14 48 17 L54 25 V33 H33 Z" fill="#6073DD"/>
+<path d="M36 16 H44 L50 25 H36 Z" fill="#293456"/>
+<rect x="1" y="30" width="54" height="4.5" rx="1" fill="#293456"/>
+<rect x="51" y="27" width="3.5" height="2" rx="1" fill="#FFF1CB"/>
+<circle cx="11" cy="34" r="5.3" fill="#293456"/>
+<circle cx="11" cy="34" r="2.8" fill="#E3EBF6"/>
+<circle cx="11" cy="34" r="1.35" fill="#A6B8D2"/>
+<circle cx="44" cy="34" r="5.3" fill="#293456"/>
+<circle cx="44" cy="34" r="2.8" fill="#E3EBF6"/>
+<circle cx="44" cy="34" r="1.35" fill="#A6B8D2"/>
+<circle cx="41" cy="20" r="3.2" fill="#FBD0A3"/>
+<path d="M38 20 Q37 15 42 16 L45 18.5 H39 V20 Z" fill="#F7B443"/>
+<path d="M37 25 Q40 20 45 25 Z" fill="#F7B443"/>
+<path d="M44 23 L46 25" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="0" y="38.6" width="56" height="1.1" rx="0.5" fill="#B8C2D3"/>
+</g>
+<text x="199" y="67" font-family="Songti SC, STSong, SimSun, serif" font-weight="700" font-size="7.65" text-anchor="middle" fill="#191D29">司机配送</text>
+<rect x="0.5" y="74" width="234" height="35" rx="4" fill="#F6F6F8" stroke="#D2D3DA" stroke-width="0.6"/>
+<g transform="translate(14 84) scale(1)">
+<rect x="-6" y="-4" width="11" height="6.8" rx="0.65" fill="#76B590"/>
+<rect x="-7" y="-2.4" width="11" height="6.8" rx="0.65" fill="#357D62"/>
+<rect x="-6" y="-1.6" width="9" height="5.1" rx="0.5" fill="#B7E7BC"/>
+<circle cx="-1.5" cy="1" r="1.8" fill="#40854E"/>
+<circle cx="4.5" cy="2.2" r="3.2" fill="#F7B443" stroke="#FFFFFF" stroke-width="0.45"/>
+<circle cx="4.5" cy="2.2" r="1.8" fill="#FFF1CB"/>
+</g>
+<g transform="translate(14 99) scale(1)">
+<rect x="-6" y="-1" width="9" height="2.6" rx="1" fill="#D88D36"/>
+<rect x="-6" y="-1" width="9" height="1.6" rx="0.8" fill="#F7B443"/>
+<rect x="-6" y="1" width="9" height="2.6" rx="1" fill="#D88D36"/>
+<rect x="-6" y="1" width="9" height="1.6" rx="0.8" fill="#F7B443"/>
+<rect x="-6" y="3" width="9" height="2.6" rx="1" fill="#D88D36"/>
+<rect x="-6" y="3" width="9" height="1.6" rx="0.8" fill="#F7B443"/>
+<circle cx="2.7" cy="-1" r="4.5" fill="#D88D36"/>
+<circle cx="2.7" cy="-1.5" r="4.25" fill="#F7B443"/>
+<circle cx="2.7" cy="-1.5" r="3.1" fill="#FFF1CB"/>
+<path d="M2.7 -3 V0" fill="none" stroke="#D88D36" stroke-width="1.1"/>
+</g>
+<text x="27" y="86.5" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="7.2" text-anchor="start" fill="#191D29">工资</text>
+<text x="27" y="101.6" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="7.2" text-anchor="start" fill="#191D29">利润</text>
+<path d="M47 84 L59.269999999999996 84" fill="none" stroke="#464C5A" stroke-width="0.8"/>
+<path d="M62 84 L57.8 82.32 L58.724 84 L57.8 85.68 Z" fill="#464C5A"/>
+<path d="M47 99 L59.269999999999996 99" fill="none" stroke="#464C5A" stroke-width="0.8"/>
+<path d="M62 99 L57.8 97.32 L58.724 99 L57.8 100.68 Z" fill="#464C5A"/>
+<text x="69" y="86.5" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="7.35" text-anchor="start" fill="#191D29">调度员、分拣员和司机都从工作中获得收入</text>
+<text x="69" y="101.6" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="7.35" text-anchor="start" fill="#191D29">企业扣除工资等成本后，税后利润归股东</text>
+</g>
+<g id="future-logistics" transform="translate(276 0) scale(1)">
+<circle cx="5.5" cy="10" r="5.05" fill="#101116"/>
+<text x="5.5" y="12.95" font-family="Times New Roman, serif" font-weight="700" font-size="8.6" text-anchor="middle" fill="#FFFFFF">2</text>
+<text x="13.5" y="13.2" font-family="Songti SC, STSong, SimSun, serif" font-weight="700" font-size="10" text-anchor="start" fill="#191D29">未来情景  ·  AI 与机器人接手同一批订单</text>
+<g id="dispatch-automated" transform="translate(10.8 21) scale(0.9)">
+<rect x="1" y="6" width="29" height="27" rx="4" fill="#293456"/>
+<path d="M5 3 V6 M5 33 V36" fill="none" stroke="#805AC3" stroke-width="2"/>
+<path d="M0 9 H3 M29 9 H32" fill="none" stroke="#805AC3" stroke-width="2"/>
+<path d="M10 3 V6 M10 33 V36" fill="none" stroke="#805AC3" stroke-width="2"/>
+<path d="M0 14 H3 M29 14 H32" fill="none" stroke="#805AC3" stroke-width="2"/>
+<path d="M15 3 V6 M15 33 V36" fill="none" stroke="#805AC3" stroke-width="2"/>
+<path d="M0 19 H3 M29 19 H32" fill="none" stroke="#805AC3" stroke-width="2"/>
+<path d="M20 3 V6 M20 33 V36" fill="none" stroke="#805AC3" stroke-width="2"/>
+<path d="M0 24 H3 M29 24 H32" fill="none" stroke="#805AC3" stroke-width="2"/>
+<path d="M25 3 V6 M25 33 V36" fill="none" stroke="#805AC3" stroke-width="2"/>
+<path d="M0 29 H3 M29 29 H32" fill="none" stroke="#805AC3" stroke-width="2"/>
+<rect x="4" y="8" width="23" height="22" rx="3" fill="#6073DD"/>
+<rect x="6" y="10" width="19" height="18" rx="2" fill="#6550B5"/>
+<path d="M9 23 L12.5 14 H15 L18.4 23 H16 L15.3 21 H12 L11.3 23 Z M20 14 H22 V23 H20 Z" fill="#FFFFFF"/>
+<path d="M12.7 19 L13.7 16 L14.7 19 Z" fill="#6550B5"/>
+<g transform="translate(25 15) scale(1.08)">
+<rect x="0" y="0" width="27" height="19" rx="1.6" fill="#293456"/>
+<rect x="1.4" y="1.3" width="24.2" height="15" rx="1" fill="#EDF6FF"/>
+<path d="M1.5 1.5 H10 L4 8 H1.5 Z M15 1.5 H25 V6 L19 8 Z M1.5 12 L7 10 L12 16 H1.5 Z M21 10 H25 V16 H17 Z" fill="#B6E5CD"/>
+<path d="M6 12 L12 6 L16 10 L21 5" fill="none" stroke="#6073DD" stroke-width="1.4"/>
+<circle cx="6" cy="12" r="2" fill="#25A99E" stroke="#FFFFFF" stroke-width="0.55"/>
+<circle cx="21" cy="5" r="2.2" fill="#EE7861" stroke="#FFFFFF" stroke-width="0.55"/>
+<rect x="11" y="19" width="5" height="3" rx="0" fill="#A6B8D2"/>
+<rect x="7" y="21" width="13" height="1.5" rx="0.6" fill="#293456"/>
+</g>
+<path d="M39 0 Q40 6 45 6 Q40 7 39 12 Q38 7 33 6 Q38 5 39 0 M49 5 L50 8 L53 9 L50 10 L49 13 L48 10 L45 9 L48 8 Z" fill="#25A99E"/>
+<rect x="0" y="38.6" width="56" height="1.1" rx="0.5" fill="#B8C2D3"/>
+</g>
+<text x="36" y="67" font-family="Songti SC, STSong, SimSun, serif" font-weight="700" font-size="7.65" text-anchor="middle" fill="#191D29">AI 自动排单</text>
+<path d="M66 40 L83.425 40" fill="none" stroke="#464C5A" stroke-width="0.85"/>
+<path d="M87 40 L81.5 37.8 L82.71 40 L81.5 42.2 Z" fill="#464C5A"/>
+<g id="sorting-automated" transform="translate(92.3 21) scale(0.9)">
+<rect x="4" y="24" width="13" height="6" rx="1.5" fill="#293456"/>
+<path d="M10 24 L6 8 L29 5 L36 14" fill="none" stroke="#293456" stroke-width="7.2"/>
+<path d="M10 24 L6 8 L29 5 L36 14" fill="none" stroke="#F7B443" stroke-width="5.5"/>
+<circle cx="10" cy="23" r="4.5" fill="#293456"/>
+<circle cx="10" cy="23" r="3.35" fill="#FFD37F"/>
+<circle cx="10" cy="23" r="1.8" fill="#293456"/>
+<circle cx="6" cy="8" r="4.5" fill="#293456"/>
+<circle cx="6" cy="8" r="3.35" fill="#FFD37F"/>
+<circle cx="6" cy="8" r="1.8" fill="#293456"/>
+<circle cx="29" cy="5" r="4.5" fill="#293456"/>
+<circle cx="29" cy="5" r="3.35" fill="#FFD37F"/>
+<circle cx="29" cy="5" r="1.8" fill="#293456"/>
+<path d="M36 13 V17 M30 22 L29 19 L33 16 H39 L43 19 L42 22" fill="none" stroke="#293456" stroke-width="1.65"/>
+<rect x="32.5" y="11" width="7" height="5" rx="1" fill="#6073DD"/>
+<g transform="translate(30 18) scale(0.79)">
+<path d="M0 2 L8 0 L15 2.5 V13 L7 15 L0 12 Z" fill="#D18B4D"/>
+<path d="M0 2 L7 4 L15 2.5 L8 0 Z" fill="#FFDC98"/>
+<path d="M0 2 L7 4 V15 L0 12 Z" fill="#F0AD60"/>
+<path d="M3 1.25 L5 .75 L12 3 V7 L10 7.5 V3.5 Z" fill="#FFF1CB"/>
+<path d="M1 7 L5 8 V11 L1 10 Z" fill="#FFFFFF"/>
+<path d="M2 8.5 L4 9.1" fill="none" stroke="#A48979" stroke-width="0.55"/>
+</g>
+<g transform="translate(45 21) scale(0.59)">
+<path d="M0 2 L8 0 L15 2.5 V13 L7 15 L0 12 Z" fill="#D18B4D"/>
+<path d="M0 2 L7 4 L15 2.5 L8 0 Z" fill="#FFDC98"/>
+<path d="M0 2 L7 4 V15 L0 12 Z" fill="#F0AD60"/>
+<path d="M3 1.25 L5 .75 L12 3 V7 L10 7.5 V3.5 Z" fill="#FFF1CB"/>
+<path d="M1 7 L5 8 V11 L1 10 Z" fill="#FFFFFF"/>
+<path d="M2 8.5 L4 9.1" fill="none" stroke="#A48979" stroke-width="0.55"/>
+</g>
+<rect x="1" y="29" width="54" height="7" rx="3.5" fill="#293456"/>
+<rect x="3" y="30.4" width="50" height="4.2" rx="2.1" fill="#A6B8D2"/>
+<circle cx="6" cy="32.5" r="1.25" fill="#FFFFFF"/>
+<circle cx="12" cy="32.5" r="1.25" fill="#FFFFFF"/>
+<circle cx="18" cy="32.5" r="1.25" fill="#FFFFFF"/>
+<circle cx="24" cy="32.5" r="1.25" fill="#FFFFFF"/>
+<circle cx="30" cy="32.5" r="1.25" fill="#FFFFFF"/>
+<circle cx="36" cy="32.5" r="1.25" fill="#FFFFFF"/>
+<circle cx="42" cy="32.5" r="1.25" fill="#FFFFFF"/>
+<circle cx="48" cy="32.5" r="1.25" fill="#FFFFFF"/>
+<rect x="6" y="36" width="3.5" height="3" rx="0" fill="#293456"/>
+<rect x="46" y="36" width="3.5" height="3" rx="0" fill="#293456"/>
+<rect x="0" y="38.6" width="56" height="1.1" rx="0.5" fill="#B8C2D3"/>
+</g>
+<text x="117.5" y="67" font-family="Songti SC, STSong, SimSun, serif" font-weight="700" font-size="7.65" text-anchor="middle" fill="#191D29">机械臂分拣</text>
+<path d="M147.5 40 L164.925 40" fill="none" stroke="#464C5A" stroke-width="0.85"/>
+<path d="M168.5 40 L163 37.8 L164.21 40 L163 42.2 Z" fill="#464C5A"/>
+<g id="delivery-automated" transform="translate(173.8 21) scale(0.9)">
+<rect x="1" y="9" width="32" height="23" rx="2.3" fill="#25A99E"/>
+<rect x="2" y="10.5" width="30" height="17" rx="1.3" fill="#A2E7DB"/>
+<g transform="translate(11 12.3) scale(0.94)">
+<path d="M0 2 L8 0 L15 2.5 V13 L7 15 L0 12 Z" fill="#D18B4D"/>
+<path d="M0 2 L7 4 L15 2.5 L8 0 Z" fill="#FFDC98"/>
+<path d="M0 2 L7 4 V15 L0 12 Z" fill="#F0AD60"/>
+<path d="M3 1.25 L5 .75 L12 3 V7 L10 7.5 V3.5 Z" fill="#FFF1CB"/>
+<path d="M1 7 L5 8 V11 L1 10 Z" fill="#FFFFFF"/>
+<path d="M2 8.5 L4 9.1" fill="none" stroke="#A48979" stroke-width="0.55"/>
+</g>
+<path d="M33 14 H44 Q46 14 48 17 L54 25 V33 H33 Z" fill="#25A99E"/>
+<path d="M36 16 H44 L50 25 H36 Z" fill="#293456"/>
+<rect x="1" y="30" width="54" height="4.5" rx="1" fill="#293456"/>
+<rect x="51" y="27" width="3.5" height="2" rx="1" fill="#FFF1CB"/>
+<circle cx="11" cy="34" r="5.3" fill="#293456"/>
+<circle cx="11" cy="34" r="2.8" fill="#E3EBF6"/>
+<circle cx="11" cy="34" r="1.35" fill="#A6B8D2"/>
+<circle cx="44" cy="34" r="5.3" fill="#293456"/>
+<circle cx="44" cy="34" r="2.8" fill="#E3EBF6"/>
+<circle cx="44" cy="34" r="1.35" fill="#A6B8D2"/>
+<rect x="36" y="18" width="8" height="4" rx="2" fill="#79F1EA"/>
+<circle cx="40" cy="20" r="1.65" fill="#293456"/>
+<rect x="35" y="10" width="9" height="4" rx="1" fill="#293456"/>
+<rect x="36" y="9" width="7" height="2" rx="1" fill="#EE7861"/>
+<path d="M36 6 Q39 3 43 6 M33 3 Q39 -2 46 3" fill="none" stroke="#25A99E" stroke-width="1.6"/>
+<path d="M4 6 H14 M9 3 H19" fill="none" stroke="#A6B8D2" stroke-width="1.1"/>
+<rect x="0" y="38.6" width="56" height="1.1" rx="0.5" fill="#B8C2D3"/>
+</g>
+<text x="199" y="67" font-family="Songti SC, STSong, SimSun, serif" font-weight="700" font-size="7.65" text-anchor="middle" fill="#191D29">无人车配送</text>
+<rect x="0.5" y="74" width="234" height="35" rx="4" fill="#F0F8FA" stroke="#9ACAD1" stroke-width="0.6"/>
+<g transform="translate(14 84) scale(1)">
+<rect x="-6" y="-4" width="11" height="6.8" rx="0.65" fill="#76B590"/>
+<rect x="-7" y="-2.4" width="11" height="6.8" rx="0.65" fill="#357D62"/>
+<rect x="-6" y="-1.6" width="9" height="5.1" rx="0.5" fill="#B7E7BC"/>
+<circle cx="-1.5" cy="1" r="1.8" fill="#40854E"/>
+<circle cx="4.5" cy="2.2" r="3.2" fill="#F7B443" stroke="#FFFFFF" stroke-width="0.45"/>
+<circle cx="4.5" cy="2.2" r="1.8" fill="#FFF1CB"/>
+</g>
+<g transform="translate(14 99) scale(1)">
+<rect x="-6" y="-1" width="9" height="2.6" rx="1" fill="#D88D36"/>
+<rect x="-6" y="-1" width="9" height="1.6" rx="0.8" fill="#F7B443"/>
+<rect x="-6" y="1" width="9" height="2.6" rx="1" fill="#D88D36"/>
+<rect x="-6" y="1" width="9" height="1.6" rx="0.8" fill="#F7B443"/>
+<rect x="-6" y="3" width="9" height="2.6" rx="1" fill="#D88D36"/>
+<rect x="-6" y="3" width="9" height="1.6" rx="0.8" fill="#F7B443"/>
+<circle cx="2.7" cy="-1" r="4.5" fill="#D88D36"/>
+<circle cx="2.7" cy="-1.5" r="4.25" fill="#F7B443"/>
+<circle cx="2.7" cy="-1.5" r="3.1" fill="#FFF1CB"/>
+<path d="M2.7 -3 V0" fill="none" stroke="#D88D36" stroke-width="1.1"/>
+</g>
+<text x="27" y="86.5" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="7.2" text-anchor="start" fill="#191D29">工资</text>
+<text x="27" y="101.6" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="7.2" text-anchor="start" fill="#191D29">利润</text>
+<path d="M47 84 L59.269999999999996 84" fill="none" stroke="#464C5A" stroke-width="0.8"/>
+<path d="M62 84 L57.8 82.32 L58.724 84 L57.8 85.68 Z" fill="#464C5A"/>
+<path d="M47 99 L59.269999999999996 99" fill="none" stroke="#464C5A" stroke-width="0.8"/>
+<path d="M62 99 L57.8 97.32 L58.724 99 L57.8 100.68 Z" fill="#464C5A"/>
+<text x="69" y="86.5" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="7.35" text-anchor="start" fill="#191D29">所需人手减少，失岗者可能转岗、降薪或断薪</text>
+<text x="69" y="101.6" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="7.35" text-anchor="start" fill="#191D29">节省的成本可能转为利润，由持股者分享</text>
+</g>
+<g id="adoption" transform="translate(0 0) scale(1)">
+<text x="259" y="31" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="6.5" text-anchor="middle" fill="#007E83">技术成本</text>
+<text x="259" y="39.5" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="6.5" text-anchor="middle" fill="#007E83">下降</text>
+<path d="M240 46 H264 V42 L277 49 L264 56 V52 H240 Z" fill="#57ACB8"/>
+</g>
+<g id="bench" transform="translate(0 0) scale(1)">
+<rect x="4" y="124" width="510" height="137" rx="7" fill="#F9EFF7" stroke="#D79CC8" stroke-width="0.7"/>
+<rect x="15" y="117" width="92" height="13" rx="4" fill="#A74990"/>
+<text x="61" y="126.7" font-family="Times New Roman, serif" font-weight="700" font-size="10.2" text-anchor="middle" fill="#FFFFFF">PolicymakerBench</text>
+<rect x="111" y="117" width="196" height="13" rx="2" fill="#FFFFFF"/>
+<rect x="111" y="124" width="196" height="6" rx="0" fill="#F9EFF7"/>
+<text x="115" y="126.5" font-family="Songti SC, STSong, SimSun, serif" font-weight="700" font-size="8.9" text-anchor="start" fill="#191D29">当机器能做更多工作，怎样让劳动者分享收益？</text>
+<rect x="10" y="135" width="150" height="120" rx="4" fill="#FFFFFF" stroke="#C8CBD5" stroke-width="0.55"/>
+<rect x="170" y="135" width="155" height="120" rx="4" fill="#FFFFFF" stroke="#C8CBD5" stroke-width="0.55"/>
+<rect x="335" y="135" width="173" height="120" rx="4" fill="#FFFFFF" stroke="#C8CBD5" stroke-width="0.55"/>
+<g id="model-policy" transform="translate(0 0) scale(1)">
+<circle cx="21" cy="146" r="5.05" fill="#101116"/>
+<text x="21" y="148.95" font-family="Times New Roman, serif" font-weight="700" font-size="8.6" text-anchor="middle" fill="#FFFFFF">3</text>
+<text x="29" y="149.2" font-family="Songti SC, STSong, SimSun, serif" font-weight="700" font-size="9.3" text-anchor="start" fill="#191D29">大模型设计政策</text>
+<g transform="translate(33 168) scale(0.97)">
+<rect x="-8" y="-9" width="15" height="19" rx="1.3" fill="#A6B8D2"/>
+<path d="M-6 -11 H3 L8 -6 V8 H-6 Z" fill="#E3EBF6" stroke="#98A9C1" stroke-width="0.55"/>
+<path d="M3 -11 L8 -6 H3 Z" fill="#94A5C2"/>
+<path d="M-3 -6 H0 M-3 -2 H5 M-3 1 H5 M-3 4 H2" fill="none" stroke="#6073DD" stroke-width="1.35"/>
+</g>
+<g transform="translate(85 168) scale(1)">
+<path d="M0 -6 V-10" fill="none" stroke="#293456" stroke-width="1.4"/>
+<circle cx="0" cy="-10" r="2" fill="#F7B443"/>
+<rect x="-12" y="-3" width="24" height="9" rx="2.6" fill="#EE7861"/>
+<rect x="-10" y="-7" width="20" height="16" rx="4.2" fill="#805AC3"/>
+<rect x="-9" y="-7.5" width="18" height="15" rx="4" fill="#C5C6FC"/>
+<rect x="-7.6" y="-4.2" width="15.2" height="8" rx="3" fill="#293456"/>
+<path d="M-3.8 -1.4 V.5 M3.8 -1.4 V.5" fill="none" stroke="#74F3F2" stroke-width="1.85"/>
+<path d="M-2 5.7 H2" fill="none" stroke="#293456" stroke-width="1.15"/>
+</g>
+<g transform="translate(137 168) scale(0.97)">
+<rect x="-8" y="-9" width="15" height="19" rx="1.3" fill="#A6B8D2"/>
+<path d="M-6 -11 H3 L8 -6 V8 H-6 Z" fill="#E3EBF6" stroke="#98A9C1" stroke-width="0.55"/>
+<path d="M3 -11 L8 -6 H3 Z" fill="#94A5C2"/>
+<path d="M-3 -6 H0 M-3 -2 H5 M-3 1 H5 M-3 4 H2" fill="none" stroke="#EE7861" stroke-width="1.35"/>
+</g>
+<path d="M47 168 L65.27 168" fill="none" stroke="#464C5A" stroke-width="0.8"/>
+<path d="M68 168 L63.8 166.32 L64.724 168 L63.8 169.68 Z" fill="#464C5A"/>
+<path d="M101 168 L120.27 168" fill="none" stroke="#464C5A" stroke-width="0.8"/>
+<path d="M123 168 L118.8 166.32 L119.724 168 L118.8 169.68 Z" fill="#464C5A"/>
+<text x="33" y="187" font-family="Songti SC, STSong, SimSun, serif" font-weight="700" font-size="7.2" text-anchor="middle" fill="#191D29">经济简报</text>
+<text x="85" y="187" font-family="Songti SC, STSong, SimSun, serif" font-weight="700" font-size="7.2" text-anchor="middle" fill="#191D29">政策制定者</text>
+<text x="137" y="187" font-family="Songti SC, STSong, SimSun, serif" font-weight="700" font-size="7.2" text-anchor="middle" fill="#191D29">提交规则</text>
+<text x="33" y="197" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="6.5" text-anchor="middle" fill="#191D29">可核验信息</text>
+<text x="85" y="197" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="6.5" text-anchor="middle" fill="#191D29">被测模型</text>
+<text x="137" y="197" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="6.5" text-anchor="middle" fill="#191D29">税费与补贴</text>
+<rect x="17" y="205" width="136" height="43" rx="3" fill="#F7F7F9" stroke="#CBCBD3" stroke-width="0.5"/>
+<text x="23" y="215" font-family="Songti SC, STSong, SimSun, serif" font-weight="700" font-size="7.25" text-anchor="start" fill="#191D29">L01 示例政策</text>
+<text x="79" y="215" font-family="Menlo, Consolas, monospace" font-weight="400" font-size="6.4" text-anchor="start" fill="#464C5A">policy.json</text>
+<text x="23" y="225" font-family="Menlo, Consolas, monospace" font-weight="400" font-size="6.1" text-anchor="start" fill="#007E83">"software": 0.30,  "robot": 0.30</text>
+<text x="23" y="235" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="6.7" text-anchor="start" fill="#191D29">软件和机器人服务均加征 30% 附加费</text>
+<text x="23" y="244" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="6.7" text-anchor="start" fill="#191D29">其余新增税率和补贴率均为零</text>
+</g>
+<g id="simulation" transform="translate(0 0) scale(1)">
+<circle cx="181" cy="146" r="5.05" fill="#101116"/>
+<text x="181" y="148.95" font-family="Times New Roman, serif" font-weight="700" font-size="8.6" text-anchor="middle" fill="#FFFFFF">4</text>
+<text x="189" y="149.2" font-family="Songti SC, STSong, SimSun, serif" font-weight="700" font-size="9.3" text-anchor="start" fill="#191D29">模拟企业和劳动者的反应</text>
+<rect x="177" y="156" width="141" height="23" rx="3" fill="#EFF9FA"/>
+<path d="M180 156 H183" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M180 179 H183" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M186 156 H189" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M186 179 H189" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M192 156 H195" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M192 179 H195" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M198 156 H201" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M198 179 H201" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M204 156 H207" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M204 179 H207" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M210 156 H213" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M210 179 H213" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M216 156 H219" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M216 179 H219" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M222 156 H225" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M222 179 H225" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M228 156 H231" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M228 179 H231" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M234 156 H237" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M234 179 H237" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M240 156 H243" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M240 179 H243" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M246 156 H249" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M246 179 H249" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M252 156 H255" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M252 179 H255" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M258 156 H261" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M258 179 H261" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M264 156 H267" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M264 179 H267" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M270 156 H273" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M270 179 H273" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M276 156 H279" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M276 179 H279" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M282 156 H285" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M282 179 H285" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M288 156 H291" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M288 179 H291" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M294 156 H297" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M294 179 H297" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M300 156 H303" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M300 179 H303" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M306 156 H309" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M306 179 H309" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M312 156 H315" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M312 179 H315" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M177 159 V162" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M318 159 V162" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M177 165 V168" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M318 165 V168" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M177 171 V174" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M318 171 V174" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<path d="M177 158.6 Q177 156 179.6 156 M315.4 156 Q318 156 318 158.6 M177 176.4 Q177 179 179.6 179 M315.4 179 Q318 179 318 176.4" fill="none" stroke="#007E83" stroke-width="0.65"/>
+<text x="247.5" y="165.2" font-family="Songti SC, STSong, SimSun, serif" font-weight="700" font-size="7.1" text-anchor="middle" fill="#007E83">L01  ·  将同一政策用于 12 个公开情景</text>
+<text x="247.5" y="174.4" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="6.6" text-anchor="middle" fill="#191D29">改变技术成本、岗位空缺或利润归属</text>
+<g transform="translate(188 194) scale(1)">
+<rect x="-6.5" y="-7" width="3" height="10" rx="0.3" fill="#7C8FAF"/>
+<path d="M-8 -2 L-2 -5 V-2 L3 -5 V-2 L8 -5 V6 H-8 Z" fill="#7397D3"/>
+<path d="M-8 4 H8 V6 H-8 Z" fill="#434F8E"/>
+<rect x="-6" y="-0.7" width="2.4" height="2.3" rx="0.2" fill="#FFF1CB"/>
+<rect x="-1" y="-0.7" width="2.4" height="2.3" rx="0.2" fill="#FFF1CB"/>
+<rect x="4" y="-0.7" width="2.4" height="2.3" rx="0.2" fill="#FFF1CB"/>
+</g>
+<text x="201" y="196.4" font-family="Songti SC, STSong, SimSun, serif" font-weight="700" font-size="7.2" text-anchor="start" fill="#191D29">企业</text>
+<text x="220" y="196.4" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="6.5" text-anchor="start" fill="#191D29">保留人工、人机协作或机器替代</text>
+<path d="M188 179.5 L188 183.855" fill="none" stroke="#464C5A" stroke-width="0.65"/>
+<path d="M188 186 L189.32 182.7 L188 183.426 L186.68 182.7 Z" fill="#464C5A"/>
+<path d="M188 201.6 L188 206.525" fill="none" stroke="#464C5A" stroke-width="0.65"/>
+<path d="M188 208.8 L189.4 205.3 L188 206.07000000000002 L186.6 205.3 Z" fill="#464C5A"/>
+<g transform="translate(188 216.5) scale(1)">
+<rect x="-7" y="0" width="6" height="4.8" rx="2" fill="#EE7861" stroke="#FFFFFF" stroke-width="0.45"/>
+<circle cx="-4" cy="-2.8" r="2.5" fill="#FBD0A3" stroke="#FFFFFF" stroke-width="0.45"/>
+<path d="M-6.5 -3 Q-4 -9 -1.5 -3 Z" fill="#443448"/>
+<rect x="1" y="0" width="6" height="4.8" rx="2" fill="#25A99E" stroke="#FFFFFF" stroke-width="0.45"/>
+<circle cx="4" cy="-2.8" r="2.5" fill="#FBD0A3" stroke="#FFFFFF" stroke-width="0.45"/>
+<path d="M1.5 -3 Q4 -9 6.5 -3 Z" fill="#443448"/>
+<rect x="-3" y="2" width="6" height="4.8" rx="2" fill="#6073DD" stroke="#FFFFFF" stroke-width="0.45"/>
+<circle cx="0" cy="-0.8" r="2.5" fill="#FBD0A3" stroke="#FFFFFF" stroke-width="0.45"/>
+<path d="M-2.5 -1 Q0 -7 2.5 -1 Z" fill="#443448"/>
+</g>
+<text x="201" y="218.9" font-family="Songti SC, STSong, SimSun, serif" font-weight="700" font-size="7.2" text-anchor="start" fill="#191D29">工人</text>
+<text x="220" y="218.9" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="6.5" text-anchor="start" fill="#191D29">留岗、失岗后再就业或暂未就业</text>
+<path d="M188 224.1 L188 229.025" fill="none" stroke="#464C5A" stroke-width="0.65"/>
+<path d="M188 231.3 L189.4 227.8 L188 228.57000000000002 L186.6 227.8 Z" fill="#464C5A"/>
+<g transform="translate(188 239) scale(1)">
+<path d="M-8 -3 L0 -8 L8 -3 Z M-7 6 H7 V8 H-7 Z" fill="#293456"/>
+<rect x="-7" y="-2.4" width="14" height="1.5" rx="0.3" fill="#6073DD"/>
+<rect x="-5" y="0" width="2" height="5" rx="0" fill="#778AC7"/>
+<rect x="-1" y="0" width="2" height="5" rx="0" fill="#778AC7"/>
+<rect x="3" y="0" width="2" height="5" rx="0" fill="#778AC7"/>
+<circle cx="0" cy="-4.4" r="1.25" fill="#F7B443"/>
+</g>
+<text x="201" y="241.4" font-family="Songti SC, STSong, SimSun, serif" font-weight="700" font-size="7.2" text-anchor="start" fill="#191D29">政府</text>
+<text x="220" y="241.4" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="6.5" text-anchor="start" fill="#191D29">结算税补，按人头返还结余</text>
+</g>
+<g id="welfare" transform="translate(0 0) scale(1)">
+<circle cx="346" cy="146" r="5.05" fill="#101116"/>
+<text x="346" y="148.95" font-family="Times New Roman, serif" font-weight="700" font-size="8.6" text-anchor="middle" fill="#FFFFFF">5</text>
+<text x="354" y="149.2" font-family="Songti SC, STSong, SimSun, serif" font-weight="700" font-size="9.3" text-anchor="start" fill="#191D29">检验可行性与福利变化</text>
+<rect x="342" y="157" width="116" height="24" rx="3" fill="#FBFBFD" stroke="#C8CBD5" stroke-width="0.6"/>
+<text x="400" y="167" font-family="Songti SC, STSong, SimSun, serif" font-weight="700" font-size="7.2" text-anchor="middle" fill="#191D29">规则可执行、财政无赤字</text>
+<text x="400" y="176" font-family="Songti SC, STSong, SimSun, serif" font-weight="700" font-size="7.2" text-anchor="middle" fill="#191D29">且每个人的消费都为正？</text>
+<path d="M458 169 L473.53 169" fill="none" stroke="#464C5A" stroke-width="0.7"/>
+<path d="M476 169 L472.2 167.48 L473.036 169 L472.2 170.52 Z" fill="#464C5A"/>
+<text x="467" y="165.4" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="6.3" text-anchor="middle" fill="#191D29">否</text>
+<circle cx="489" cy="165" r="3.3" fill="#D45152"/>
+<g transform="translate(489 165) scale(1)">
+<path d="M-1.2 -1.2 L1.2 1.2 M-1.2 1.2 L1.2 -1.2" fill="none" stroke="#FFFFFF" stroke-width="0.9"/>
+</g>
+<text x="489" y="177" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="6.5" text-anchor="middle" fill="#B03C3D">不可行</text>
+<path d="M400 181 L400 190.4" fill="none" stroke="#464C5A" stroke-width="0.75"/>
+<path d="M400 193 L401.6 189 L400 189.88 L398.4 189 Z" fill="#464C5A"/>
+<text x="404" y="189" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="6.3" text-anchor="start" fill="#191D29">是</text>
+<rect x="342" y="193" width="159" height="55" rx="3" fill="#FFFFFF" stroke="#C8CBD5" stroke-width="0.6"/>
+<circle cx="351" cy="201" r="3.3" fill="#39916A"/>
+<g transform="translate(351 201) scale(1)">
+<path d="M-1.65 0 L-.5 1.3 L1.8 -1.4" fill="none" stroke="#FFFFFF" stroke-width="0.9"/>
+</g>
+<text x="358" y="203.6" font-family="Songti SC, STSong, SimSun, serif" font-weight="700" font-size="7.25" text-anchor="start" fill="#191D29">与同一情景下的现行制度比较</text>
+<text x="348" y="214" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="6.4" text-anchor="start" fill="#191D29">两种利润分配下，就业比例均提高 6.29 个百分点</text>
+<rect x="346" y="219" width="151" height="25" rx="1.6" fill="#FFF3DF"/>
+<text x="351" y="228" font-family="Songti SC, STSong, SimSun, serif" font-weight="700" font-size="6.15" text-anchor="start" fill="#191D29">低薪组消费等价变化</text>
+<text x="429" y="228" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="6.5" text-anchor="middle" fill="#191D29">按股息分布</text>
+<text x="477" y="228" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="6.5" text-anchor="middle" fill="#191D29">利润平分</text>
+<text x="351" y="238.5" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="6.2" text-anchor="start" fill="#191D29">初始周薪后 40%</text>
+<text x="429" y="239" font-family="Times New Roman, serif" font-weight="700" font-size="8.2" text-anchor="middle" fill="#007E83">+23.83%</text>
+<text x="477" y="239" font-family="Times New Roman, serif" font-weight="700" font-size="8.2" text-anchor="middle" fill="#B53C38">−4.19%</text>
+</g>
+<path d="M147 168 L173.25 168" fill="none" stroke="#464C5A" stroke-width="1"/>
+<path d="M176.5 168 L171.5 166 L172.6 168 L171.5 170 Z" fill="#464C5A"/>
+<path d="M309 239 H330 V169" fill="none" stroke="#464C5A" stroke-width="0.85"/>
+<path d="M330 169 L338.775 169" fill="none" stroke="#464C5A" stroke-width="0.85"/>
+<path d="M341.7 169 L337.2 167.2 L338.19 169 L337.2 170.8 Z" fill="#464C5A"/>
+<g id="ownership-to-welfare" transform="translate(0 0) scale(1)">
+<circle cx="482" cy="99" r="1.5" fill="#BC6916"/>
+<path d="M482 99 H485 M488 99 H491 M494 99 H497 M500 99 H503 M506 99 H509.8 V102" fill="none" stroke="#BC6916" stroke-width="0.85"/>
+<path d="M509.8 105 V108" fill="none" stroke="#BC6916" stroke-width="0.85"/>
+<path d="M509.8 111 V114" fill="none" stroke="#BC6916" stroke-width="0.85"/>
+<path d="M509.8 117 V120" fill="none" stroke="#BC6916" stroke-width="0.85"/>
+<path d="M509.8 123 V126" fill="none" stroke="#BC6916" stroke-width="0.85"/>
+<path d="M509.8 129 V132" fill="none" stroke="#BC6916" stroke-width="0.85"/>
+<path d="M509.8 135 V138" fill="none" stroke="#BC6916" stroke-width="0.85"/>
+<path d="M509.8 141 V144" fill="none" stroke="#BC6916" stroke-width="0.85"/>
+<path d="M509.8 147 V150" fill="none" stroke="#BC6916" stroke-width="0.85"/>
+<path d="M509.8 153 V156" fill="none" stroke="#BC6916" stroke-width="0.85"/>
+<path d="M509.8 159 V162" fill="none" stroke="#BC6916" stroke-width="0.85"/>
+<path d="M509.8 165 V168" fill="none" stroke="#BC6916" stroke-width="0.85"/>
+<path d="M509.8 171 V174" fill="none" stroke="#BC6916" stroke-width="0.85"/>
+<path d="M509.8 177 V180" fill="none" stroke="#BC6916" stroke-width="0.85"/>
+<path d="M509.8 183 V186" fill="none" stroke="#BC6916" stroke-width="0.85"/>
+<path d="M509.8 189 V192" fill="none" stroke="#BC6916" stroke-width="0.85"/>
+<path d="M509.8 195 V198" fill="none" stroke="#BC6916" stroke-width="0.85"/>
+<path d="M509.8 201 V204" fill="none" stroke="#BC6916" stroke-width="0.85"/>
+<path d="M509.8 207 V210" fill="none" stroke="#BC6916" stroke-width="0.85"/>
+<path d="M509.8 213 V216" fill="none" stroke="#BC6916" stroke-width="0.85"/>
+<path d="M509.8 219 V222" fill="none" stroke="#BC6916" stroke-width="0.85"/>
+<path d="M509.8 225 V228" fill="none" stroke="#BC6916" stroke-width="0.85"/>
+<path d="M509.8 231 V232 H507" fill="none" stroke="#BC6916" stroke-width="0.85"/>
+<path d="M505 232 L499.795 232" fill="none" stroke="#BC6916" stroke-width="0.85"/>
+<path d="M497 232 L501.3 233.72 L500.354 232 L501.3 230.28 Z" fill="#BC6916"/>
+</g>
+</g>
+</svg>

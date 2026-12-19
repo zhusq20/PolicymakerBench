@@ -6,6 +6,18 @@
 
 [研究设计与模拟器选型](DESIGN_zh.md) · [第一道公开题](public/TASK_zh.md) · [实测结果、数据口径与局限](EVIDENCE_zh.md) · [模拟器](simulator.py)
 
+**ACL 论文主评测采用 v5.1 三家供应商与退出机制**　按 0.025 周交易，近期与超智能情景各 32 题。[版本选择](paper/SIMULATOR_zh.md) · [机制和校准](env_v5_1/oligopoly/README_zh.md) · [四模型盲测](blind_oligopoly/README_zh.md) · [原版 v4 盲测](blind_v4/README_zh.md)
+
+**[参数化政策函数库](policy_interface/PARAMETRIC_zh.md)**　模型自由组合 25 个政策函数，自定连续参数和生效条件。扩展股息税范围，单独评测。
+
+**补充实验**　[0.025 周版 v4 与 v5.1 对照、规则分解及复现](market_structure/README_zh.md)
+
+**经济模拟器 v5.1 实验版**　[动态报价与投资规则](env_v5_1/README_zh.md) · [三家供应商为什么少投了 30.69%](env_v5_1/REPORT_zh.md)
+
+**经济模拟器 v5**　[三家 AI 供应商与共享电网](env_v5/README_zh.md) · [与 v4 对照、校准复查和旧政策重放](env_v5/REPORT_zh.md)
+
+**经济模拟器 v4**　[资本积累、人工劳动与订单约束](env_v4/README_zh.md) · [配对实验与校准](env_v4/REPORT_zh.md) · [BibTeX](env_v4/sources.bib)
+
 **宏观模拟器调研**　[BeforeIT.jl、美国分支与其他候选](macro_review/README.md) · [意大利历史回测、美国长期压力测试与招聘改造实验](macro_review/LOCAL_TESTS_zh.md)
 
 ## 工业机器人历史回测

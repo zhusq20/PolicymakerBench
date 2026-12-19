@@ -1,0 +1,47 @@
+\section{The Economic Simulator}
+\label{sec:simulator}
+
+\subsection{Quarterly Decisions}
+Our agent-based model \citep{DawidDelliGatti2018} includes 24 firms with one position each, 20 potential workers, two nonworking investors, one AI provider, and a government. The provider sets a weekly fee each quarter using operating costs, replacement costs, and past utilization.
+
+The provider first serves firms with the largest expected profit gains from automation. Workers rank full-time and part-time offers against home production. Qualified workers propose to firms in order of preference under deferred acceptance \citep{GaleShapley1962}. Firms can use spare AI capacity to fill vacancies.
+
+The provider estimates unmet demand given power limits and pending projects. It invests if expected returns exceed a threshold. Expansion takes one quarter in spare space or eight for a new facility by default. Public funds can cover a financing gap in exchange for equity.
+
+\subsection{Policy and Welfare}
+Taxes on AI purchases can fund transfers or hiring subsidies but may deter automation \citep{GuerreiroRebeloTeles2022}. Quarterly audits reconcile payments, equity, and government balances.
+
+Utility equals log consumption plus the value of leisure minus job switching costs. We average utility across residents, discount it over time, and give equal weight to slow and fast technological progress. Following \citet{JonesKlenow2016}, we express each policy's welfare effect as an equivalent percentage change in baseline consumption.
+
+\subsection{Does Demand Matter?}
+\label{sec:checks}
+At fixed prices, we set each order to $k$ times the firm's reference output over 13 weeks. All tasks qualify for automation. At each $k$, we raise AI productivity fivefold in the same 32 economies, holding policy and shocks fixed.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Agent-weeks} & \multicolumn{2}{c}{Paired change} & \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+$k$ & Base & $5\times$ & Mean & SE & Increases \\
+\midrule
+1.25 & 49.80 & 47.03 & $-2.77$ & 0.13 & 0/32 \\
+1.50 & 49.36 & 49.77 & $+0.41$ & 0.17 & 20/32 \\
+2.00 & 49.36 & 52.75 & $+3.40$ & 0.12 & 32/32 \\
+2.50 & 49.36 & 52.42 & $+3.06$ & 0.13 & 32/32 \\
+3.00 & 49.36 & 52.11 & $+2.75$ & 0.12 & 32/32 \\
+\bottomrule
+\end{tabular*}
+\caption{Quintupling AI productivity reduces purchases at $k=1.25$ but raises them on average for larger orders. Order size $k$ is a multiple of quarterly reference output. Purchases are quarterly means over 20 quarters. SE is the standard error of the paired change. The last column counts economies that buy more.}
+\label{tab:productivity}
+\end{table}
+
+At the default $k=1.25$, automation rises from 29.4\% to 92.6\% of initially active positions in year five. Mean employment falls from 12.9 to 1.7 workers. All 32 economies buy fewer agent-weeks, yet all buy more at $k=2$ (Table~\ref{tab:productivity}). Faster agents save time per order, but automating more orders can offset those savings.
+
+Holding technology fixed, we allow investment beyond replacement. Mean quarterly deliveries rise from 36.45 to 37.27 agent-weeks, with gains in 19 economies and no change in 13.
+
+\subsection{Near-Term Calibration}
+We test 15 combinations of initial compute and efficiency growth in six economies. Our targets are 27\% automation of US work hours by 2030 \citep{Yee2025Agents} and 0.85 percentage points of annual labor productivity growth from AI, the midpoint of the projected range \citep{Filippucci2025G7}.
+
+On the fast path, 32 new economies yield 26.8\% automation and 0.93 percentage points of additional annual productivity growth relative to fixed technology. We count positions automated in year five, so we miss partial automation within jobs. Only the near-term scenario uses this calibration.
