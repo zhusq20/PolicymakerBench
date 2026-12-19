@@ -1,0 +1,167 @@
+{
+  "paths": 32,
+  "events": 128,
+  "joint_laws": 6,
+  "best_day_one": "joint_contingent_held_out",
+  "references": {
+    "events": {
+      "mean_weeks": 147.45261363187078,
+      "consumption_equivalent_percent": 40.866823674533364,
+      "out_of_office": 0,
+      "all_providers_closed": 19,
+      "observed_pre_arrival_paths": 32,
+      "employment_before": 14.731552220864268,
+      "employment_after": 4.51728469425448
+    },
+    "current": {
+      "mean_weeks": 0.0,
+      "consumption_equivalent_percent": 0.0,
+      "out_of_office": 0,
+      "all_providers_closed": 0,
+      "observed_pre_arrival_paths": 32,
+      "employment_before": 12.540057170602344,
+      "employment_after": 3.1327252387508597
+    },
+    "joint_constant_held_out": {
+      "mean_weeks": 90.71848830203834,
+      "consumption_equivalent_percent": 23.46754649472157,
+      "out_of_office": 3,
+      "all_providers_closed": 29,
+      "observed_pre_arrival_paths": 29,
+      "employment_before": 15.315378597941978,
+      "employment_after": 7.214349656561615
+    },
+    "joint_constant_fitted": {
+      "mean_weeks": 97.40720456508127,
+      "consumption_equivalent_percent": 25.401591962951848,
+      "out_of_office": 0,
+      "all_providers_closed": 32,
+      "observed_pre_arrival_paths": 32,
+      "employment_before": 15.320733093582033,
+      "employment_after": 7.2918233809691815
+    },
+    "joint_contingent_held_out": {
+      "mean_weeks": 98.2882833551146,
+      "consumption_equivalent_percent": 25.658604355342806,
+      "out_of_office": 2,
+      "all_providers_closed": 18,
+      "observed_pre_arrival_paths": 30,
+      "employment_before": 13.863804972188026,
+      "employment_after": 5.3852319763585506
+    },
+    "joint_contingent_fitted": {
+      "mean_weeks": 110.83872279150593,
+      "consumption_equivalent_percent": 29.37730388187518,
+      "out_of_office": 0,
+      "all_providers_closed": 16,
+      "observed_pre_arrival_paths": 32,
+      "employment_before": 14.112690412725717,
+      "employment_after": 5.351915888728928
+    },
+    "joint_reactive_held_out": {
+      "mean_weeks": 98.17265313897799,
+      "consumption_equivalent_percent": 25.624844791696678,
+      "out_of_office": 2,
+      "all_providers_closed": 18,
+      "observed_pre_arrival_paths": 30,
+      "employment_before": 13.864962379595433,
+      "employment_after": 5.406029538171737
+    },
+    "joint_reactive_fitted": {
+      "mean_weeks": 110.89428164094105,
+      "consumption_equivalent_percent": 29.394008285529154,
+      "out_of_office": 0,
+      "all_providers_closed": 16,
+      "observed_pre_arrival_paths": 32,
+      "employment_before": 14.112690412725717,
+      "employment_after": 5.347451603014642
+    },
+    "path_constant": {
+      "mean_weeks": 119.5166366722276,
+      "consumption_equivalent_percent": 32.01273247579403,
+      "out_of_office": 0,
+      "all_providers_closed": 29,
+      "observed_pre_arrival_paths": 32,
+      "employment_before": 15.491551450682435,
+      "employment_after": 5.46959748631177
+    },
+    "piecewise": {
+      "mean_weeks": 135.53977105321943,
+      "consumption_equivalent_percent": 37.02074298952784,
+      "out_of_office": 0,
+      "all_providers_closed": 20,
+      "observed_pre_arrival_paths": 32,
+      "employment_before": 14.655335850555055,
+      "employment_after": 4.8661707367746105
+    },
+    "events_on_joint": {
+      "mean_weeks": 137.57647424683887,
+      "consumption_equivalent_percent": 37.6707735664011,
+      "out_of_office": 0,
+      "all_providers_closed": 19,
+      "observed_pre_arrival_paths": 32,
+      "employment_before": 14.464263736957276,
+      "employment_after": 4.64039179792604
+    },
+    "late_2": {
+      "mean_weeks": 116.27216253830923,
+      "consumption_equivalent_percent": 31.0211802143482,
+      "out_of_office": 10,
+      "all_providers_closed": 17,
+      "observed_pre_arrival_paths": 28,
+      "employment_before": 14.523845302794939,
+      "employment_after": 4.1767186702244405
+    },
+    "hindsight": {
+      "mean_weeks": 148.17258888439756,
+      "consumption_equivalent_percent": 41.102698309328645,
+      "out_of_office": 0
+    }
+  },
+  "comparisons": {
+    "piecewise_minus_joint_contingent_held_out": {
+      "percentage_points": 11.362138634185033,
+      "mean_weeks": 37.25148769810482,
+      "median_weeks": 32.1718938349343,
+      "min_weeks": -9.422704338534288,
+      "max_weeks": 107.88623783598297,
+      "worse_paths": 2,
+      "passes_10_points": true
+    },
+    "events_minus_joint_contingent_held_out": {
+      "percentage_points": 15.208219319190558,
+      "mean_weeks": 49.164330276756175,
+      "median_weeks": 41.8011552972647,
+      "min_weeks": 2.286907350698641,
+      "max_weeks": 130.42595991760086,
+      "worse_paths": 0,
+      "passes_10_points": true
+    },
+    "hindsight_minus_joint_contingent_held_out": {
+      "percentage_points": 15.444093953985838,
+      "mean_weeks": 49.88430552928296,
+      "median_weeks": 41.8011552972647,
+      "min_weeks": 11.790442804401664,
+      "max_weeks": 130.42595991760086,
+      "worse_paths": 0,
+      "passes_10_points": true
+    },
+    "events_minus_piecewise": {
+      "percentage_points": 3.846080685005525,
+      "mean_weeks": 11.912842578651352,
+      "median_weeks": 11.036323280106686,
+      "min_weeks": 0.1443150103515336,
+      "max_weeks": 40.03174775501462,
+      "worse_paths": 0
+    },
+    "late_2_minus_events": {
+      "percentage_points": -9.845643460185165,
+      "mean_weeks": -31.18045109356154,
+      "median_weeks": -16.437851693787714,
+      "min_weeks": -103.97125159252415,
+      "max_weeks": -1.141056834341839,
+      "worse_paths": 32
+    }
+  },
+  "identical_event_inputs_to_previous_version": true
+}
