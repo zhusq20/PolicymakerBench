@@ -1,0 +1,333 @@
+{
+  "passed": true,
+  "checked": "2026-12-19T18:50:20.744393+00:00",
+  "verifier": "conversation_verify_transport.py",
+  "verifier_sha256": "bded486c97fa71d2cdec4c25e47559c0355301a3f82ec805c7b3338304a890aa",
+  "actual_requests": 16,
+  "actual_upstream_attempts": 16,
+  "unique_accounts": 1,
+  "all_model_names_and_generation_parameters_verified": true,
+  "all_original_user_messages_preserved": true,
+  "all_final_answers_and_continuation_metadata_verified": true,
+  "no_thought_text_in_requests": true,
+  "all_usage_verified": true,
+  "all_within_stream_sessions_stable": true,
+  "all_public_updates_identical_between_arms": true,
+  "excluded_from_governance": true,
+  "original_frozen_files_and_pause_unchanged": true,
+  "caveat": "Treatment includes prior final answer, its native signature, model-message boundary, and proxy progression labels; these effects are not separately identified.",
+  "rows": [
+    {
+      "order": 1,
+      "pair": "pair1",
+      "arm": "without_answer",
+      "stage": 1,
+      "upstream_roles": [
+        "user"
+      ],
+      "upstream_attempts": 1,
+      "all_content_and_signatures_exact": true
+    },
+    {
+      "order": 2,
+      "pair": "pair1",
+      "arm": "with_answer",
+      "stage": 1,
+      "upstream_roles": [
+        "user"
+      ],
+      "upstream_attempts": 1,
+      "all_content_and_signatures_exact": true
+    },
+    {
+      "order": 3,
+      "pair": "pair1",
+      "arm": "without_answer",
+      "stage": 2,
+      "upstream_roles": [
+        "user"
+      ],
+      "upstream_attempts": 1,
+      "all_content_and_signatures_exact": true
+    },
+    {
+      "order": 4,
+      "pair": "pair1",
+      "arm": "with_answer",
+      "stage": 2,
+      "upstream_roles": [
+        "user"
+      ],
+      "upstream_attempts": 1,
+      "all_content_and_signatures_exact": true
+    },
+    {
+      "order": 5,
+      "pair": "pair1",
+      "arm": "without_answer",
+      "stage": 3,
+      "upstream_roles": [
+        "user",
+        "user"
+      ],
+      "upstream_attempts": 1,
+      "all_content_and_signatures_exact": true
+    },
+    {
+      "order": 6,
+      "pair": "pair1",
+      "arm": "with_answer",
+      "stage": 3,
+      "upstream_roles": [
+        "user",
+        "model",
+        "user"
+      ],
+      "upstream_attempts": 1,
+      "all_content_and_signatures_exact": true
+    },
+    {
+      "order": 7,
+      "pair": "pair1",
+      "arm": "without_answer",
+      "stage": 4,
+      "upstream_roles": [
+        "user",
+        "user"
+      ],
+      "upstream_attempts": 1,
+      "all_content_and_signatures_exact": true
+    },
+    {
+      "order": 8,
+      "pair": "pair1",
+      "arm": "with_answer",
+      "stage": 4,
+      "upstream_roles": [
+        "user",
+        "model",
+        "user"
+      ],
+      "upstream_attempts": 1,
+      "all_content_and_signatures_exact": true
+    },
+    {
+      "order": 9,
+      "pair": "pair2",
+      "arm": "with_answer",
+      "stage": 1,
+      "upstream_roles": [
+        "user"
+      ],
+      "upstream_attempts": 1,
+      "all_content_and_signatures_exact": true
+    },
+    {
+      "order": 10,
+      "pair": "pair2",
+      "arm": "without_answer",
+      "stage": 1,
+      "upstream_roles": [
+        "user"
+      ],
+      "upstream_attempts": 1,
+      "all_content_and_signatures_exact": true
+    },
+    {
+      "order": 11,
+      "pair": "pair2",
+      "arm": "with_answer",
+      "stage": 2,
+      "upstream_roles": [
+        "user"
+      ],
+      "upstream_attempts": 1,
+      "all_content_and_signatures_exact": true
+    },
+    {
+      "order": 12,
+      "pair": "pair2",
+      "arm": "without_answer",
+      "stage": 2,
+      "upstream_roles": [
+        "user"
+      ],
+      "upstream_attempts": 1,
+      "all_content_and_signatures_exact": true
+    },
+    {
+      "order": 13,
+      "pair": "pair2",
+      "arm": "with_answer",
+      "stage": 3,
+      "upstream_roles": [
+        "user",
+        "model",
+        "user"
+      ],
+      "upstream_attempts": 1,
+      "all_content_and_signatures_exact": true
+    },
+    {
+      "order": 14,
+      "pair": "pair2",
+      "arm": "without_answer",
+      "stage": 3,
+      "upstream_roles": [
+        "user",
+        "user"
+      ],
+      "upstream_attempts": 1,
+      "all_content_and_signatures_exact": true
+    },
+    {
+      "order": 15,
+      "pair": "pair2",
+      "arm": "with_answer",
+      "stage": 4,
+      "upstream_roles": [
+        "user",
+        "model",
+        "user"
+      ],
+      "upstream_attempts": 1,
+      "all_content_and_signatures_exact": true
+    },
+    {
+      "order": 16,
+      "pair": "pair2",
+      "arm": "without_answer",
+      "stage": 4,
+      "upstream_roles": [
+        "user",
+        "user"
+      ],
+      "upstream_attempts": 1,
+      "all_content_and_signatures_exact": true
+    }
+  ],
+  "transitions": [
+    {
+      "pair": "pair1",
+      "arm": "without_answer",
+      "old_message_preserved": true,
+      "previous_answer_carried_exactly": false,
+      "continuation_signature_carried": false,
+      "old_step_index": "0",
+      "new_step_index": "0",
+      "update_reconstructs_saved_public_data": true,
+      "differing_request_fields": [
+        ".contents"
+      ]
+    },
+    {
+      "pair": "pair1",
+      "arm": "with_answer",
+      "old_message_preserved": true,
+      "previous_answer_carried_exactly": true,
+      "continuation_signature_carried": true,
+      "old_step_index": "0",
+      "new_step_index": "1",
+      "update_reconstructs_saved_public_data": true,
+      "differing_request_fields": [
+        ".contents",
+        ".labels.last_step_index",
+        ".labels.request_id"
+      ]
+    },
+    {
+      "pair": "pair2",
+      "arm": "without_answer",
+      "old_message_preserved": true,
+      "previous_answer_carried_exactly": false,
+      "continuation_signature_carried": false,
+      "old_step_index": "0",
+      "new_step_index": "0",
+      "update_reconstructs_saved_public_data": true,
+      "differing_request_fields": [
+        ".contents"
+      ]
+    },
+    {
+      "pair": "pair2",
+      "arm": "with_answer",
+      "old_message_preserved": true,
+      "previous_answer_carried_exactly": true,
+      "continuation_signature_carried": true,
+      "old_step_index": "0",
+      "new_step_index": "1",
+      "update_reconstructs_saved_public_data": true,
+      "differing_request_fields": [
+        ".contents",
+        ".labels.last_step_index",
+        ".labels.request_id"
+      ]
+    }
+  ],
+  "repeats": [
+    {
+      "pair": "pair1",
+      "arm": "without_answer",
+      "quarter": 25,
+      "differing_fields": [
+        ".requestId"
+      ]
+    },
+    {
+      "pair": "pair1",
+      "arm": "without_answer",
+      "quarter": 26,
+      "differing_fields": [
+        ".requestId"
+      ]
+    },
+    {
+      "pair": "pair1",
+      "arm": "with_answer",
+      "quarter": 25,
+      "differing_fields": [
+        ".requestId"
+      ]
+    },
+    {
+      "pair": "pair1",
+      "arm": "with_answer",
+      "quarter": 26,
+      "differing_fields": [
+        ".requestId"
+      ]
+    },
+    {
+      "pair": "pair2",
+      "arm": "without_answer",
+      "quarter": 25,
+      "differing_fields": [
+        ".requestId"
+      ]
+    },
+    {
+      "pair": "pair2",
+      "arm": "without_answer",
+      "quarter": 26,
+      "differing_fields": [
+        ".requestId"
+      ]
+    },
+    {
+      "pair": "pair2",
+      "arm": "with_answer",
+      "quarter": 25,
+      "differing_fields": [
+        ".requestId"
+      ]
+    },
+    {
+      "pair": "pair2",
+      "arm": "with_answer",
+      "quarter": 26,
+      "differing_fields": [
+        ".requestId"
+      ]
+    }
+  ]
+}

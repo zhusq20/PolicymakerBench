@@ -1,0 +1,94 @@
+{
+  "passed": true,
+  "checked": "2026-12-19T19:02:54.217964+00:00",
+  "actual_requests": 12,
+  "actual_upstream_attempts": 12,
+  "unique_accounts": 1,
+  "all_usage_verified": true,
+  "all_model_parameters_and_sessions_verified": true,
+  "signature_omission_verified_at_upstream": true,
+  "no_thought_text_in_requests": true,
+  "original_frozen_files_and_pause_unchanged": true,
+  "excluded_from_governance": true,
+  "comparisons": [
+    {
+      "pair": "pair1",
+      "first": "removed",
+      "differing_upstream_fields": [
+        ".contents[1].parts[0].thoughtSignature"
+      ],
+      "all_upstream_fields_except_signature_identical": true,
+      "proxy_label_differences": [],
+      "all_visible_text_identical": true,
+      "same_prior_answer": true,
+      "old_message_preserved": true,
+      "public_update_exact": true,
+      "removed_signature_fields": 0,
+      "preserved_signature_fields": 1,
+      "step_index_without": "1",
+      "step_index_with": "1"
+    },
+    {
+      "pair": "pair2",
+      "first": "preserved",
+      "differing_upstream_fields": [
+        ".contents[1].parts[0].thoughtSignature"
+      ],
+      "all_upstream_fields_except_signature_identical": true,
+      "proxy_label_differences": [],
+      "all_visible_text_identical": true,
+      "same_prior_answer": true,
+      "old_message_preserved": true,
+      "public_update_exact": true,
+      "removed_signature_fields": 0,
+      "preserved_signature_fields": 1,
+      "step_index_without": "1",
+      "step_index_with": "1"
+    }
+  ],
+  "repeats": [
+    {
+      "pair": "pair1",
+      "arm": "shared",
+      "differing_fields": [
+        ".requestId"
+      ]
+    },
+    {
+      "pair": "pair1",
+      "arm": "removed",
+      "differing_fields": [
+        ".requestId"
+      ]
+    },
+    {
+      "pair": "pair1",
+      "arm": "preserved",
+      "differing_fields": [
+        ".requestId"
+      ]
+    },
+    {
+      "pair": "pair2",
+      "arm": "shared",
+      "differing_fields": [
+        ".requestId"
+      ]
+    },
+    {
+      "pair": "pair2",
+      "arm": "removed",
+      "differing_fields": [
+        ".requestId"
+      ]
+    },
+    {
+      "pair": "pair2",
+      "arm": "preserved",
+      "differing_fields": [
+        ".requestId"
+      ]
+    }
+  ],
+  "order_caveat": "The two arms share a namespace and cache history intentionally to keep all visible text identical. The second q28 request may benefit from the first. Report first-served and second-served results separately; counterbalancing two paths does not eliminate all carryover."
+}

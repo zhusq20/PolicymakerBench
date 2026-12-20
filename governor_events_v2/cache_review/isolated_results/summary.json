@@ -1,0 +1,486 @@
+{
+  "checked": "2026-12-19T18:10:07.406854+00:00",
+  "complete": true,
+  "completed_calls": 24,
+  "all_calls": {
+    "calls": 24,
+    "input": 355964,
+    "output": 34005,
+    "cached": 0,
+    "total": 389969,
+    "fraction": 0.0
+  },
+  "primary_warm": {
+    "plain": {
+      "calls": 8,
+      "input": 120764,
+      "output": 12375,
+      "cached": 0,
+      "total": 133139,
+      "fraction": 0.0
+    },
+    "fixed": {
+      "calls": 8,
+      "input": 120764,
+      "output": 10448,
+      "cached": 0,
+      "total": 131212,
+      "fraction": 0.0
+    }
+  },
+  "cold": {
+    "plain": {
+      "calls": 4,
+      "input": 57218,
+      "output": 5055,
+      "cached": 0,
+      "total": 62273,
+      "fraction": 0.0
+    },
+    "fixed": {
+      "calls": 4,
+      "input": 57218,
+      "output": 6127,
+      "cached": 0,
+      "total": 63345,
+      "fraction": 0.0
+    }
+  },
+  "pairs": [
+    {
+      "block": "pair1",
+      "source_seed": 6550101,
+      "first": "plain",
+      "arms": {
+        "plain": {
+          "calls": 2,
+          "input": 29071,
+          "output": 3180,
+          "cached": 0,
+          "total": 32251,
+          "fraction": 0.0
+        },
+        "fixed": {
+          "calls": 2,
+          "input": 29039,
+          "output": 2024,
+          "cached": 0,
+          "total": 31063,
+          "fraction": 0.0
+        }
+      },
+      "fixed_minus_plain_percentage_points": 0.0
+    },
+    {
+      "block": "pair2",
+      "source_seed": 6550101,
+      "first": "fixed",
+      "arms": {
+        "plain": {
+          "calls": 2,
+          "input": 29055,
+          "output": 2546,
+          "cached": 0,
+          "total": 31601,
+          "fraction": 0.0
+        },
+        "fixed": {
+          "calls": 2,
+          "input": 29051,
+          "output": 3186,
+          "cached": 0,
+          "total": 32237,
+          "fraction": 0.0
+        }
+      },
+      "fixed_minus_plain_percentage_points": 0.0
+    },
+    {
+      "block": "pair3",
+      "source_seed": 6550100,
+      "first": "fixed",
+      "arms": {
+        "plain": {
+          "calls": 2,
+          "input": 31329,
+          "output": 2980,
+          "cached": 0,
+          "total": 34309,
+          "fraction": 0.0
+        },
+        "fixed": {
+          "calls": 2,
+          "input": 31341,
+          "output": 2840,
+          "cached": 0,
+          "total": 34181,
+          "fraction": 0.0
+        }
+      },
+      "fixed_minus_plain_percentage_points": 0.0
+    },
+    {
+      "block": "pair4",
+      "source_seed": 6550100,
+      "first": "plain",
+      "arms": {
+        "plain": {
+          "calls": 2,
+          "input": 31309,
+          "output": 3669,
+          "cached": 0,
+          "total": 34978,
+          "fraction": 0.0
+        },
+        "fixed": {
+          "calls": 2,
+          "input": 31333,
+          "output": 2398,
+          "cached": 0,
+          "total": 33731,
+          "fraction": 0.0
+        }
+      },
+      "fixed_minus_plain_percentage_points": 0.0
+    }
+  ],
+  "rows": [
+    {
+      "block": "pair1",
+      "source_seed": 6550101,
+      "quarter": 18,
+      "arm": "plain",
+      "namespace": "98d0210b60567df312f76964d33135e1",
+      "source": "governor_events_v2/pilot_results/gemini/6550101/q18/request.json",
+      "order": 1,
+      "input": 13799,
+      "output": 1060,
+      "cached": 0,
+      "fraction": 0.0,
+      "total": 14859
+    },
+    {
+      "block": "pair1",
+      "source_seed": 6550101,
+      "quarter": 18,
+      "arm": "fixed",
+      "namespace": "ced0ec82cebc5f7f4ad94a09aec80920",
+      "source": "governor_events_v2/pilot_results/gemini/6550101/q18/request.json",
+      "order": 2,
+      "input": 13783,
+      "output": 2029,
+      "cached": 0,
+      "fraction": 0.0,
+      "total": 15812
+    },
+    {
+      "block": "pair1",
+      "source_seed": 6550101,
+      "quarter": 19,
+      "arm": "plain",
+      "namespace": "98d0210b60567df312f76964d33135e1",
+      "source": "governor_events_v2/pilot_results/gemini/6550101/q19/request.json",
+      "order": 3,
+      "input": 14282,
+      "output": 1783,
+      "cached": 0,
+      "fraction": 0.0,
+      "total": 16065
+    },
+    {
+      "block": "pair1",
+      "source_seed": 6550101,
+      "quarter": 19,
+      "arm": "fixed",
+      "namespace": "ced0ec82cebc5f7f4ad94a09aec80920",
+      "source": "governor_events_v2/pilot_results/gemini/6550101/q19/request.json",
+      "order": 4,
+      "input": 14266,
+      "output": 921,
+      "cached": 0,
+      "fraction": 0.0,
+      "total": 15187
+    },
+    {
+      "block": "pair1",
+      "source_seed": 6550101,
+      "quarter": 20,
+      "arm": "plain",
+      "namespace": "98d0210b60567df312f76964d33135e1",
+      "source": "governor_events_v2/pilot_results/gemini/6550101/q20/request.json",
+      "order": 5,
+      "input": 14789,
+      "output": 1397,
+      "cached": 0,
+      "fraction": 0.0,
+      "total": 16186
+    },
+    {
+      "block": "pair1",
+      "source_seed": 6550101,
+      "quarter": 20,
+      "arm": "fixed",
+      "namespace": "ced0ec82cebc5f7f4ad94a09aec80920",
+      "source": "governor_events_v2/pilot_results/gemini/6550101/q20/request.json",
+      "order": 6,
+      "input": 14773,
+      "output": 1103,
+      "cached": 0,
+      "fraction": 0.0,
+      "total": 15876
+    },
+    {
+      "block": "pair2",
+      "source_seed": 6550101,
+      "quarter": 18,
+      "arm": "fixed",
+      "namespace": "9656c29d4620ebeba8acfa1e6979e7cc",
+      "source": "governor_events_v2/pilot_results/gemini/6550101/q18/request.json",
+      "order": 7,
+      "input": 13789,
+      "output": 1357,
+      "cached": 0,
+      "fraction": 0.0,
+      "total": 15146
+    },
+    {
+      "block": "pair2",
+      "source_seed": 6550101,
+      "quarter": 18,
+      "arm": "plain",
+      "namespace": "f67271805c659fa8d7fdce37ff1455f4",
+      "source": "governor_events_v2/pilot_results/gemini/6550101/q18/request.json",
+      "order": 8,
+      "input": 13791,
+      "output": 1118,
+      "cached": 0,
+      "fraction": 0.0,
+      "total": 14909
+    },
+    {
+      "block": "pair2",
+      "source_seed": 6550101,
+      "quarter": 19,
+      "arm": "fixed",
+      "namespace": "9656c29d4620ebeba8acfa1e6979e7cc",
+      "source": "governor_events_v2/pilot_results/gemini/6550101/q19/request.json",
+      "order": 9,
+      "input": 14272,
+      "output": 1559,
+      "cached": 0,
+      "fraction": 0.0,
+      "total": 15831
+    },
+    {
+      "block": "pair2",
+      "source_seed": 6550101,
+      "quarter": 19,
+      "arm": "plain",
+      "namespace": "f67271805c659fa8d7fdce37ff1455f4",
+      "source": "governor_events_v2/pilot_results/gemini/6550101/q19/request.json",
+      "order": 10,
+      "input": 14274,
+      "output": 1191,
+      "cached": 0,
+      "fraction": 0.0,
+      "total": 15465
+    },
+    {
+      "block": "pair2",
+      "source_seed": 6550101,
+      "quarter": 20,
+      "arm": "fixed",
+      "namespace": "9656c29d4620ebeba8acfa1e6979e7cc",
+      "source": "governor_events_v2/pilot_results/gemini/6550101/q20/request.json",
+      "order": 11,
+      "input": 14779,
+      "output": 1627,
+      "cached": 0,
+      "fraction": 0.0,
+      "total": 16406
+    },
+    {
+      "block": "pair2",
+      "source_seed": 6550101,
+      "quarter": 20,
+      "arm": "plain",
+      "namespace": "f67271805c659fa8d7fdce37ff1455f4",
+      "source": "governor_events_v2/pilot_results/gemini/6550101/q20/request.json",
+      "order": 12,
+      "input": 14781,
+      "output": 1355,
+      "cached": 0,
+      "fraction": 0.0,
+      "total": 16136
+    },
+    {
+      "block": "pair3",
+      "source_seed": 6550100,
+      "quarter": 18,
+      "arm": "fixed",
+      "namespace": "121bde3295f71a4a29d869295257e51b",
+      "source": "governor_events_v2/pilot_results/gemini/6550100/q18/request.json",
+      "order": 13,
+      "input": 14825,
+      "output": 1660,
+      "cached": 0,
+      "fraction": 0.0,
+      "total": 16485
+    },
+    {
+      "block": "pair3",
+      "source_seed": 6550100,
+      "quarter": 18,
+      "arm": "plain",
+      "namespace": "1bff30645c7784ec059b901193eb9655",
+      "source": "governor_events_v2/pilot_results/gemini/6550100/q18/request.json",
+      "order": 14,
+      "input": 14819,
+      "output": 1637,
+      "cached": 0,
+      "fraction": 0.0,
+      "total": 16456
+    },
+    {
+      "block": "pair3",
+      "source_seed": 6550100,
+      "quarter": 19,
+      "arm": "fixed",
+      "namespace": "121bde3295f71a4a29d869295257e51b",
+      "source": "governor_events_v2/pilot_results/gemini/6550100/q19/request.json",
+      "order": 15,
+      "input": 15372,
+      "output": 1395,
+      "cached": 0,
+      "fraction": 0.0,
+      "total": 16767
+    },
+    {
+      "block": "pair3",
+      "source_seed": 6550100,
+      "quarter": 19,
+      "arm": "plain",
+      "namespace": "1bff30645c7784ec059b901193eb9655",
+      "source": "governor_events_v2/pilot_results/gemini/6550100/q19/request.json",
+      "order": 16,
+      "input": 15366,
+      "output": 1572,
+      "cached": 0,
+      "fraction": 0.0,
+      "total": 16938
+    },
+    {
+      "block": "pair3",
+      "source_seed": 6550100,
+      "quarter": 20,
+      "arm": "fixed",
+      "namespace": "121bde3295f71a4a29d869295257e51b",
+      "source": "governor_events_v2/pilot_results/gemini/6550100/q20/request.json",
+      "order": 17,
+      "input": 15969,
+      "output": 1445,
+      "cached": 0,
+      "fraction": 0.0,
+      "total": 17414
+    },
+    {
+      "block": "pair3",
+      "source_seed": 6550100,
+      "quarter": 20,
+      "arm": "plain",
+      "namespace": "1bff30645c7784ec059b901193eb9655",
+      "source": "governor_events_v2/pilot_results/gemini/6550100/q20/request.json",
+      "order": 18,
+      "input": 15963,
+      "output": 1408,
+      "cached": 0,
+      "fraction": 0.0,
+      "total": 17371
+    },
+    {
+      "block": "pair4",
+      "source_seed": 6550100,
+      "quarter": 18,
+      "arm": "plain",
+      "namespace": "e597ac794ef0bfe293dac102ecadf652",
+      "source": "governor_events_v2/pilot_results/gemini/6550100/q18/request.json",
+      "order": 19,
+      "input": 14809,
+      "output": 1240,
+      "cached": 0,
+      "fraction": 0.0,
+      "total": 16049
+    },
+    {
+      "block": "pair4",
+      "source_seed": 6550100,
+      "quarter": 18,
+      "arm": "fixed",
+      "namespace": "9365ca7a1af868b27f7021784bc2d6e5",
+      "source": "governor_events_v2/pilot_results/gemini/6550100/q18/request.json",
+      "order": 20,
+      "input": 14821,
+      "output": 1081,
+      "cached": 0,
+      "fraction": 0.0,
+      "total": 15902
+    },
+    {
+      "block": "pair4",
+      "source_seed": 6550100,
+      "quarter": 19,
+      "arm": "plain",
+      "namespace": "e597ac794ef0bfe293dac102ecadf652",
+      "source": "governor_events_v2/pilot_results/gemini/6550100/q19/request.json",
+      "order": 21,
+      "input": 15356,
+      "output": 1933,
+      "cached": 0,
+      "fraction": 0.0,
+      "total": 17289
+    },
+    {
+      "block": "pair4",
+      "source_seed": 6550100,
+      "quarter": 19,
+      "arm": "fixed",
+      "namespace": "9365ca7a1af868b27f7021784bc2d6e5",
+      "source": "governor_events_v2/pilot_results/gemini/6550100/q19/request.json",
+      "order": 22,
+      "input": 15368,
+      "output": 1147,
+      "cached": 0,
+      "fraction": 0.0,
+      "total": 16515
+    },
+    {
+      "block": "pair4",
+      "source_seed": 6550100,
+      "quarter": 20,
+      "arm": "plain",
+      "namespace": "e597ac794ef0bfe293dac102ecadf652",
+      "source": "governor_events_v2/pilot_results/gemini/6550100/q20/request.json",
+      "order": 23,
+      "input": 15953,
+      "output": 1736,
+      "cached": 0,
+      "fraction": 0.0,
+      "total": 17689
+    },
+    {
+      "block": "pair4",
+      "source_seed": 6550100,
+      "quarter": 20,
+      "arm": "fixed",
+      "namespace": "9365ca7a1af868b27f7021784bc2d6e5",
+      "source": "governor_events_v2/pilot_results/gemini/6550100/q20/request.json",
+      "order": 24,
+      "input": 15965,
+      "output": 1251,
+      "cached": 0,
+      "fraction": 0.0,
+      "total": 17216
+    }
+  ],
+  "original_experiment_still_paused": true
+}

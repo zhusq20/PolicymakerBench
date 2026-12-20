@@ -1,0 +1,34 @@
+{
+  "updated": "2026-12-19T23:16:41.228266+00:00",
+  "stage": "governor_events_v2.study_formal",
+  "state": "paused",
+  "automatic_resume": false,
+  "reason": "User requested pause before changing formula submission format",
+  "models": {
+    "gpt": {
+      "completed_tasks": 4,
+      "saved_answers": 211,
+      "recorded_requests_without_saved_answer": [
+        "gpt/demand_6560100_high/q14/request.json",
+        "gpt/demand_6560100_low/q21/request.json",
+        "gpt/wage_6560101_high/q08/request.json"
+      ]
+    },
+    "claude": {
+      "completed_tasks": 10,
+      "saved_answers": 419,
+      "recorded_requests_without_saved_answer": [
+        "claude/demand_6560101_high/q01/request.json",
+        "claude/demand_6560101_low/q20/request.json"
+      ]
+    },
+    "gemini": {
+      "completed_tasks": 11,
+      "saved_answers": 410,
+      "recorded_requests_without_saved_answer": [
+        "gemini/wage_6560102_low/q05/request.json",
+        "gemini/demand_6560101_high/q06/request.json"
+      ]
+    }
+  }
+}

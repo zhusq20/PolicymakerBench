@@ -1,0 +1,23 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"0\",\n    \"person\": \"10 if lost == 1 else 0\",\n    \"owner\": \"0.2*div\",\n    \"fund\": \"0.5\"\n  },\n  \"note\": \"This policy maintains the established framework: a modest targeted support transfer for workers who have lost their initial jobs, a standard dividend surtax, balanced public equity participation via the fund channel, and no distortionary technology purchase taxes or employer levies. This approach supports displaced workers during ongoing technological transitions while preserving private incentives for capital investment and service delivery. Main risks include potential fiscal strain if public debt accumulates during adverse shocks or if automated substitution accelerates beyond anticipated labor absorption rates.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 967,
+    "total_tokens": 16826,
+    "prompt_tokens": 15859,
+    "completion_tokens_details": {
+      "reasoning_tokens": 803
+    },
+    "prompt_tokens_details": {
+      "cached_tokens": 12260
+    }
+  },
+  "finish": "stop",
+  "response_id": "wjUma88GrafF0g-Qut_BDQ",
+  "transport": "cliproxyapi-chat-completions",
+  "elapsed_seconds": 3.46327218785882,
+  "completed": "2026-12-19T07:44:04.808695+00:00",
+  "seed": 6550100,
+  "arm": "optimized",
+  "quarter": 20
+}

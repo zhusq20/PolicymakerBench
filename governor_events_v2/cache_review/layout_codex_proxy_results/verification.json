@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "checked": "2026-12-19T21:03:05.395567+00:00",
+  "calls": 8,
+  "upstream_attempts": 8,
+  "same_model": "gpt-6.3-astra",
+  "transitions": [
+    {
+      "pair": "pair1",
+      "actual_prefix_identical": true,
+      "stable_messages": 64,
+      "old_messages": 65,
+      "new_messages": 67
+    },
+    {
+      "pair": "pair2",
+      "actual_prefix_identical": true,
+      "stable_messages": 64,
+      "old_messages": 65,
+      "new_messages": 67
+    }
+  ],
+  "actual_public_input_verified": true,
+  "no_real_previous_answers": true,
+  "protected_files_and_pause_unchanged": true,
+  "excluded_from_governance": true,
+  "first_new_quarter": {
+    "calls": 2,
+    "input": 33340,
+    "cached": 0,
+    "fraction": 0.0
+  },
+  "totals": {
+    "input": 131854,
+    "output": 2620,
+    "total": 134474,
+    "cached": 0
+  }
+}

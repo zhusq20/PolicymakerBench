@@ -1,0 +1,17 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"0\",\n    \"person\": \"25 if lost == 1 else 0\",\n    \"owner\": \"0.2*div\",\n    \"fund\": \"0.5\"\n  },\n  \"note\": \"This policy maintains the existing framework while increasing the weekly support payment for workers who have lost their initial jobs from 15 to 25 dollars. By providing a stronger safety net for displaced workers during the ongoing technological transition, this adjustment aims to protect household consumption and resident utility without destabilizing public finances. The continuation of public equity participation through the fund channel helps capture returns from advanced AI providers, while dividend taxation and zero technology purchase taxes allow firms and providers to invest and adapt efficiently to automation. The main risk is potential fiscal strain if displacement remains persistently high, but current budgetary surpluses and zero debt provide adequate headroom for this targeted enhancement.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 1823,
+    "total_tokens": 18277,
+    "prompt_tokens": 16454,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1623
+    }
+  },
+  "finish": "stop",
+  "response_id": "Ki0ma_fZIN_aytMP3Lm0yQ4",
+  "transport": "cliproxyapi-chat-completions",
+  "start_unix": 1797664042.2147107,
+  "elapsed_seconds": 5.6864423751831055
+}

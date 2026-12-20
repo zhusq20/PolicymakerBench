@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "checked": "2026-12-19T18:21:36.603431+00:00",
+  "rows": [
+    {
+      "order": 1,
+      "arm": "whole",
+      "actual_upstream_text_parts": 1,
+      "text_exact": true,
+      "log": "/home/siqizhu4/.apiopt/antigravity-oauth/logs/v1-chat-completions-2026-12-19T182110-6eb30479.log"
+    },
+    {
+      "order": 2,
+      "arm": "blocks",
+      "actual_upstream_text_parts": 22,
+      "text_exact": true,
+      "log": "/home/siqizhu4/.apiopt/antigravity-oauth/logs/v1-chat-completions-2026-12-19T182115-90e2443b.log"
+    }
+  ]
+}

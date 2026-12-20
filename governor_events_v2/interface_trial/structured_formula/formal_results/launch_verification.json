@@ -1,0 +1,78 @@
+{
+  "checked": "2026-12-19T23:50:56.877196+00:00",
+  "passed": true,
+  "tests": 29,
+  "new_batch": true,
+  "old_results_unchanged": true,
+  "task_plan_and_baselines_exact": true,
+  "source_and_config_frozen": true,
+  "first_requests_have_no_old_responses": true,
+  "rows": [
+    {
+      "model": "gpt",
+      "task": "wage_6560100_high",
+      "requests_verified": 7,
+      "saved_answers": 6,
+      "first_quarter": 1,
+      "own_history_exact": true,
+      "served_model_exact": true,
+      "cache_read_observed": true
+    },
+    {
+      "model": "gpt",
+      "task": "wage_6560100_low",
+      "requests_verified": 7,
+      "saved_answers": 6,
+      "first_quarter": 1,
+      "own_history_exact": true,
+      "served_model_exact": true,
+      "cache_read_observed": true
+    },
+    {
+      "model": "claude",
+      "task": "wage_6560100_high",
+      "requests_verified": 12,
+      "saved_answers": 11,
+      "first_quarter": 1,
+      "own_history_exact": true,
+      "served_model_exact": true,
+      "cache_read_observed": true
+    },
+    {
+      "model": "claude",
+      "task": "wage_6560100_low",
+      "requests_verified": 18,
+      "saved_answers": 17,
+      "first_quarter": 1,
+      "own_history_exact": true,
+      "served_model_exact": true,
+      "cache_read_observed": true
+    },
+    {
+      "model": "gemini",
+      "task": "wage_6560100_high",
+      "requests_verified": 17,
+      "saved_answers": 16,
+      "first_quarter": 1,
+      "own_history_exact": true,
+      "served_model_exact": true,
+      "cache_read_observed": true
+    },
+    {
+      "model": "gemini",
+      "task": "wage_6560100_low",
+      "requests_verified": 16,
+      "saved_answers": 15,
+      "first_quarter": 1,
+      "own_history_exact": true,
+      "served_model_exact": true,
+      "cache_read_observed": true
+    }
+  ],
+  "concurrency": {
+    "gpt": 2,
+    "claude": 2,
+    "gemini": 2
+  },
+  "transport_errors": 0
+}

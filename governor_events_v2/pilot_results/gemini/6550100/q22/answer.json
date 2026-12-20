@@ -1,0 +1,17 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"0\",\n    \"person\": \"40 if lost == 1 else 0\",\n    \"owner\": \"0.2*div\",\n    \"fund\": \"0.5\"\n  },\n  \"note\": \"This policy maintains support for AI provider investment through a balanced public fund subscription rate of 50 percent alongside the existing dividend taxation structure. To effectively buffer against technological displacement, automation shocks, and income volatility following employment transitions, the personal transfer to displaced or unemployed workers is increased to 40 dollars per week. This targeted assistance raises consumption and utility for vulnerable residents without creating disincentives for work. Meanwhile, employer subsidies and technology purchase taxes remain neutral, allowing downstream firms and AI providers to optimize production and adapt smoothly to shifting energy constraints and market demand. Overall, this balanced fiscal stance safeguards household well-being while maintaining strict fiscal discipline below the regional debt limit.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 1848,
+    "total_tokens": 18878,
+    "prompt_tokens": 17030,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1642
+    }
+  },
+  "finish": "stop",
+  "response_id": "MC0ma-uVLZbExdIP-e2QyQw",
+  "transport": "cliproxyapi-chat-completions",
+  "start_unix": 1797664048.2012813,
+  "elapsed_seconds": 6.343460559844971
+}

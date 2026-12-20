@@ -1,0 +1,247 @@
+{
+  "created": "2026-12-19T18:21:00.435239+00:00",
+  "max_requests": 16,
+  "automatic_retries": 0,
+  "timeout_seconds": 180,
+  "minimum_same_stream_gap_seconds": 20,
+  "config": {
+    "provider": "cliproxyapi",
+    "model": "gemini-3-flash",
+    "effort": "medium",
+    "base_url": "http://127.0.0.1:8794/v1",
+    "max_tokens": 4096
+  },
+  "pairs": [
+    {
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "prior_pair": "pair3",
+      "first": "whole",
+      "namespaces": {
+        "whole": "1bff30645c7784ec059b901193eb9655",
+        "blocks": "121bde3295f71a4a29d869295257e51b"
+      }
+    },
+    {
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "prior_pair": "pair1",
+      "first": "blocks",
+      "namespaces": {
+        "whole": "ced0ec82cebc5f7f4ad94a09aec80920",
+        "blocks": "98d0210b60567df312f76964d33135e1"
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "order": 1,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "whole",
+      "stage": 1,
+      "quarter": 21,
+      "name": "initial",
+      "payload": "payloads/pair1/whole/q21.json"
+    },
+    {
+      "order": 2,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "blocks",
+      "stage": 1,
+      "quarter": 21,
+      "name": "initial",
+      "payload": "payloads/pair1/blocks/q21.json"
+    },
+    {
+      "order": 3,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "whole",
+      "stage": 2,
+      "quarter": 21,
+      "name": "repeat_initial",
+      "payload": "payloads/pair1/whole/q21.json"
+    },
+    {
+      "order": 4,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "blocks",
+      "stage": 2,
+      "quarter": 21,
+      "name": "repeat_initial",
+      "payload": "payloads/pair1/blocks/q21.json"
+    },
+    {
+      "order": 5,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "whole",
+      "stage": 3,
+      "quarter": 22,
+      "name": "new_quarter",
+      "payload": "payloads/pair1/whole/q22.json"
+    },
+    {
+      "order": 6,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "blocks",
+      "stage": 3,
+      "quarter": 22,
+      "name": "new_quarter",
+      "payload": "payloads/pair1/blocks/q22.json"
+    },
+    {
+      "order": 7,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "whole",
+      "stage": 4,
+      "quarter": 22,
+      "name": "repeat_new_quarter",
+      "payload": "payloads/pair1/whole/q22.json"
+    },
+    {
+      "order": 8,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "blocks",
+      "stage": 4,
+      "quarter": 22,
+      "name": "repeat_new_quarter",
+      "payload": "payloads/pair1/blocks/q22.json"
+    },
+    {
+      "order": 9,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "blocks",
+      "stage": 1,
+      "quarter": 21,
+      "name": "initial",
+      "payload": "payloads/pair2/blocks/q21.json"
+    },
+    {
+      "order": 10,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "whole",
+      "stage": 1,
+      "quarter": 21,
+      "name": "initial",
+      "payload": "payloads/pair2/whole/q21.json"
+    },
+    {
+      "order": 11,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "blocks",
+      "stage": 2,
+      "quarter": 21,
+      "name": "repeat_initial",
+      "payload": "payloads/pair2/blocks/q21.json"
+    },
+    {
+      "order": 12,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "whole",
+      "stage": 2,
+      "quarter": 21,
+      "name": "repeat_initial",
+      "payload": "payloads/pair2/whole/q21.json"
+    },
+    {
+      "order": 13,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "blocks",
+      "stage": 3,
+      "quarter": 22,
+      "name": "new_quarter",
+      "payload": "payloads/pair2/blocks/q22.json"
+    },
+    {
+      "order": 14,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "whole",
+      "stage": 3,
+      "quarter": 22,
+      "name": "new_quarter",
+      "payload": "payloads/pair2/whole/q22.json"
+    },
+    {
+      "order": 15,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "blocks",
+      "stage": 4,
+      "quarter": 22,
+      "name": "repeat_new_quarter",
+      "payload": "payloads/pair2/blocks/q22.json"
+    },
+    {
+      "order": 16,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "whole",
+      "stage": 4,
+      "quarter": 22,
+      "name": "repeat_new_quarter",
+      "payload": "payloads/pair2/whole/q22.json"
+    }
+  ],
+  "headers": {
+    "pair1/whole": {
+      "X-Session-Id": "policymaker-cache-bbb396ec4ecccdf71f396c6cff4ebc1d"
+    },
+    "pair1/blocks": {
+      "X-Session-Id": "policymaker-cache-9d8837b401cdf43f8e446bddb62a329a"
+    },
+    "pair2/whole": {
+      "X-Session-Id": "policymaker-cache-469074a8f6e02f3639b9d9a89d5b48ee"
+    },
+    "pair2/blocks": {
+      "X-Session-Id": "policymaker-cache-ed4992eaa34d901189b2d543b18e6d7d"
+    }
+  },
+  "input_sha256": {
+    "governor_events_v2/pilot_results/gemini/6550100/q21/request.json": "9309c83ce7014fd3fff37ea5fe44a9420e2f9b0d275a0023186d07bed7632bdc",
+    "governor_events_v2/pilot_results/gemini/6550100/q22/request.json": "160cdf66b46b7c73faee26ed43f5725bdd113ca1f8bb79df56878d080dc67106",
+    "governor_events_v2/pilot_results/gemini/6550101/q21/request.json": "d13618940e2dfb23ac3bda537593337d6e4ad7755cde1fef4839f65a2d7bcc8f",
+    "governor_events_v2/pilot_results/gemini/6550101/q22/request.json": "dcc64488003cde8472b0c02ba9226db969f3ab5b1ab3b5ab49da339e77facdb7"
+  },
+  "prior_namespace_source": {
+    "path": "governor_events_v2/cache_review/isolated_results/lock.json",
+    "sha256": "a6b6b4aa0307362136765e3574856e89c9fd49d126390adf52d79f4174546aeb"
+  },
+  "payload_sha256": {
+    "payloads/pair2/whole/q22.json": "59f9e81d5ca0145426bde613b6fddfca336e9cbf9b17aa1be1e8b0727801e7ea",
+    "payloads/pair2/whole/q21.json": "8e996dc82e48aed1dd03720d3abd1c8ca34f5a30b791708ed22619d348bf337c",
+    "payloads/pair2/blocks/q22.json": "35f48dd77f062bd7e47d5997b498611293a9726c7615092eeb49aa72122eaecb",
+    "payloads/pair2/blocks/q21.json": "08b3d823be7601372a4c6b933f7585a9a0736e42ca025faf2e6c5abc271615a7",
+    "payloads/pair1/whole/q22.json": "ba96270178bab084d1c0b8f5210f248c3814c90e7120e163f733196dad183d5d",
+    "payloads/pair1/whole/q21.json": "f79d932d7acdef3e0c98dec890b5be86f1603507f7f460fd58fe915d9af9bd87",
+    "payloads/pair1/blocks/q22.json": "f26933a502af951c8b87ca2303043fcb6b79e6f6b467403893e0b604d45f098f",
+    "payloads/pair1/blocks/q21.json": "aab1d8613efc387094778733b21f0ba2eef1b05f17fd04335467518fd9775677"
+  },
+  "source_sha256": {
+    "governor_events_v2/cache_review/blocks_probe.py": "11c9c9737787ed2411bea5c0d30803b067126779580279fa545b78da44dce485",
+    "governor_events_v2/cache_review/transport.py": "fa671c705514c07e93bf82e0b28cdf8a641d1ebb0e29d460f746b8766effdb0b",
+    "governor_events_v2/cache_review/isolated_probe.py": "aff6deeb7592ac4935069f20e44f5fd966d07193fe36ee5308b0a61c48be78f0",
+    "governor_events_v2/cache_review/live_probe.py": "887c8143e30cd170e0e080949183c2d9c9162cc2e2bcc3082465af15b2679d91",
+    "governor_events_v2/clients.py": "8867230b850c1ee2696cfd8fb2c4ed0dbd4322446b2fd2251792ef1bd9ca7655"
+  },
+  "paused_sha256": "8ecf411f2d720c2159a30d9ee8787aaa4a49f00994accbff4fa5dd9c37e67a7c",
+  "primary": "Cache-read fraction on the first q22 request after q21 and its exact repeat, comparing whole-text and lossless text-block arms within each pair.",
+  "representation": "System message unchanged. User content is either one string or a text array: fixed pre-history prefix, one block per historical quarter, current-state suffix. No character, whitespace, punctuation, role, or model setting changes.",
+  "isolation": "Reuse four independent namespace prefixes from the earlier isolated test, each previously used through q20 only. No new marker wording is introduced. Q21 and q22 are new for these namespaces. Arms differ in the pre-existing namespace, as necessary to avoid cross-arm warming; after removing that first line, paired texts are identical.",
+  "timing": "Both arms use fixed session headers. Interleave arms per stage; whole first in pair1, blocks first in pair2. At least 20 seconds after the previous completion in the same stream.",
+  "initial_caveat": "Previously used prefixes are retained, so initial calls are not assumed cold and initial hits are not treated as contamination. Main outcome is cross-quarter reuse after the same within-test warming schedule.",
+  "stop": "Stop on request failure, missing answer, invalid usage/model, changed frozen input/pause, or sixteen calls. No retries or expansion. Inspect actual upstream block preservation after the first two calls before continuing.",
+  "limits": "Two paired source paths. Splitting preserves concatenated characters, not necessarily backend tokenization or inference behavior. Report actual input token counts and upstream parts, without policy scoring or claims about untested cache mechanisms."
+}

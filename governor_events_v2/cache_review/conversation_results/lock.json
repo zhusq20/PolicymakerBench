@@ -1,0 +1,244 @@
+{
+  "created": "2026-12-19T18:46:04.246886+00:00",
+  "max_requests": 16,
+  "automatic_retries": 0,
+  "timeout_seconds": 180,
+  "minimum_same_stream_gap_seconds": 20,
+  "pairs": [
+    {
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "first": "without_answer",
+      "namespaces": {
+        "without_answer": "6c6c34e418ca2e1e03f06aa764d9f120",
+        "with_answer": "985bd1f79653deb902f0a9accf4ccf94"
+      }
+    },
+    {
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "first": "with_answer",
+      "namespaces": {
+        "without_answer": "66e331fefc09f84dcc525fe93bd0ab5b",
+        "with_answer": "e8daf260061f4ef8fd581cd7b01a0cad"
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "order": 1,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "without_answer",
+      "stage": 1,
+      "quarter": 25,
+      "name": "initial",
+      "payload": "payloads/pair1/without_answer/q25.json"
+    },
+    {
+      "order": 2,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "with_answer",
+      "stage": 1,
+      "quarter": 25,
+      "name": "initial",
+      "payload": "payloads/pair1/with_answer/q25.json"
+    },
+    {
+      "order": 3,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "without_answer",
+      "stage": 2,
+      "quarter": 25,
+      "name": "repeat_initial",
+      "payload": "payloads/pair1/without_answer/q25.json"
+    },
+    {
+      "order": 4,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "with_answer",
+      "stage": 2,
+      "quarter": 25,
+      "name": "repeat_initial",
+      "payload": "payloads/pair1/with_answer/q25.json"
+    },
+    {
+      "order": 5,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "without_answer",
+      "stage": 3,
+      "quarter": 26,
+      "name": "new_quarter",
+      "payload": "payloads/pair1/without_answer/q26.json"
+    },
+    {
+      "order": 6,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "with_answer",
+      "stage": 3,
+      "quarter": 26,
+      "name": "new_quarter",
+      "payload": "payloads/pair1/with_answer/q26.json"
+    },
+    {
+      "order": 7,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "without_answer",
+      "stage": 4,
+      "quarter": 26,
+      "name": "repeat_new_quarter",
+      "payload": "payloads/pair1/without_answer/q26.json"
+    },
+    {
+      "order": 8,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "with_answer",
+      "stage": 4,
+      "quarter": 26,
+      "name": "repeat_new_quarter",
+      "payload": "payloads/pair1/with_answer/q26.json"
+    },
+    {
+      "order": 9,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "with_answer",
+      "stage": 1,
+      "quarter": 25,
+      "name": "initial",
+      "payload": "payloads/pair2/with_answer/q25.json"
+    },
+    {
+      "order": 10,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "without_answer",
+      "stage": 1,
+      "quarter": 25,
+      "name": "initial",
+      "payload": "payloads/pair2/without_answer/q25.json"
+    },
+    {
+      "order": 11,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "with_answer",
+      "stage": 2,
+      "quarter": 25,
+      "name": "repeat_initial",
+      "payload": "payloads/pair2/with_answer/q25.json"
+    },
+    {
+      "order": 12,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "without_answer",
+      "stage": 2,
+      "quarter": 25,
+      "name": "repeat_initial",
+      "payload": "payloads/pair2/without_answer/q25.json"
+    },
+    {
+      "order": 13,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "with_answer",
+      "stage": 3,
+      "quarter": 26,
+      "name": "new_quarter",
+      "payload": "payloads/pair2/with_answer/q26.json"
+    },
+    {
+      "order": 14,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "without_answer",
+      "stage": 3,
+      "quarter": 26,
+      "name": "new_quarter",
+      "payload": "payloads/pair2/without_answer/q26.json"
+    },
+    {
+      "order": 15,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "with_answer",
+      "stage": 4,
+      "quarter": 26,
+      "name": "repeat_new_quarter",
+      "payload": "payloads/pair2/with_answer/q26.json"
+    },
+    {
+      "order": 16,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "without_answer",
+      "stage": 4,
+      "quarter": 26,
+      "name": "repeat_new_quarter",
+      "payload": "payloads/pair2/without_answer/q26.json"
+    }
+  ],
+  "config": {
+    "provider": "cliproxyapi",
+    "model": "gemini-3-flash",
+    "effort": "medium",
+    "base_url": "http://127.0.0.1:8794/v1",
+    "max_tokens": 4096
+  },
+  "headers": {
+    "pair1/without_answer": {
+      "X-Session-Id": "policymaker-cache-0bf646f1de21db168e83bbcffc6fc33b"
+    },
+    "pair1/with_answer": {
+      "X-Session-Id": "policymaker-cache-7238e7d37a85b59d8442e59abbb04c42"
+    },
+    "pair2/without_answer": {
+      "X-Session-Id": "policymaker-cache-a851db6e279f16ef7246a8c9b95e6660"
+    },
+    "pair2/with_answer": {
+      "X-Session-Id": "policymaker-cache-78197dac991955a94902e40afc6793cf"
+    }
+  },
+  "endpoint": "http://127.0.0.1:8794/v1beta/models/gemini-3-flash:generateContent",
+  "input_sha256": {
+    "governor_events_v2/pilot_results/gemini/6550100/q25/request.json": "b50b5b38dc24a1406bccb44a8c4cb5f5194b5857faf515c1a8604ee881e1b0e9",
+    "governor_events_v2/pilot_results/gemini/6550100/q26/request.json": "389c3e653d929bd7678d0a29e0a13681ead9860d6910cd29cfd107b346ced058",
+    "governor_events_v2/pilot_results/gemini/6550101/q25/request.json": "7ad2faf2f163598f2cd4b87a742eb05bbbb9d69f7f0ba8299446ab3d7bd5535b",
+    "governor_events_v2/pilot_results/gemini/6550101/q26/request.json": "9055a8c3a87f4a275ccf002efd1bd8f6350932e455ac9243f5afe94322b9c7da"
+  },
+  "payload_sha256": {
+    "payloads/pair1/update.json": "a7d077d11e66a3dc3a0056b37bfdf1a2ee8bb929f11fe672ede5db71022e135a",
+    "payloads/pair1/without_answer/q25.json": "3a26046ee5d295b02d3d394c7f74dbde839a38a0cc3a528a1b0bdf406cc63cf9",
+    "payloads/pair1/with_answer/q25.json": "a861100d286b25e490b496f63546bf559978853685a163dc39d83aa599c7a959",
+    "payloads/pair2/update.json": "7a738425ce05727958aff5202bde739594dc6107cfd4ed36166276eed8b75308",
+    "payloads/pair2/without_answer/q25.json": "6002569ab50a5292a976f4239da8b169c25469334bc07a367e8c16dd31a73f22",
+    "payloads/pair2/with_answer/q25.json": "fcee769cb63596709f83911fd9e1c6cfba2b2d7705e872b4033e58d08c6b0d55"
+  },
+  "protected_sha256": {
+    "governor_events_v2/pilot_results/lock.json": "e03ac1c72c4b534bff00996c2d78abbed7515d7d27a8dc932c72df21f1d65966",
+    "governor_events_v2/pilot_results/paused.json": "8ecf411f2d720c2159a30d9ee8787aaa4a49f00994accbff4fa5dd9c37e67a7c",
+    "governor_events_v2/clients.py": "8867230b850c1ee2696cfd8fb2c4ed0dbd4322446b2fd2251792ef1bd9ca7655",
+    "governor_events_v2/protocol.py": "938d7182c2dc5d60c2dc0a61110449f36ff9c9907b9e544b34e6493fd74a2e82",
+    "governor_events_v2/experiment.py": "f5409f1f49f0d11f287c6404362a21cec88be2c9a9d65d1060ea8e124d637280"
+  },
+  "source_sha256": {
+    "governor_events_v2/cache_review/conversation_probe.py": "810aa58f65143d00afdc7b83e351e0bea18a90dc224d5c87a4ba274247531031",
+    "governor_events_v2/cache_review/conversation_verify.py": "3e4b1ffc6b5b2e16acfee0ae0a8f065deef84052c62418b3be2dd72d56600d61",
+    "governor_events_v2/cache_review/append_probe.py": "25f0b602b641450aff7f9d0d0f908799e921fe2810a65bf3ab0d985d57162ed4",
+    "governor_events_v2/cache_review/isolated_probe.py": "aff6deeb7592ac4935069f20e44f5fd966d07193fe36ee5308b0a61c48be78f0",
+    "governor_events_v2/cache_review/transport.py": "fa671c705514c07e93bf82e0b28cdf8a641d1ebb0e29d460f746b8766effdb0b",
+    "governor_events_v2/cache_review/live_probe.py": "887c8143e30cd170e0e080949183c2d9c9162cc2e2bcc3082465af15b2679d91"
+  },
+  "primary": "First q26 cached-input fraction, compared within each saved path; no-answer versus previous final answer with its original continuation metadata.",
+  "construction": "Both arms keep old user contents exactly. with_answer inserts the unedited non-thought model parts from its own q25 repeat response, then the common q26 public update; without_answer appends only that update. Freeze constructed q26 bytes and source-answer fingerprint before sending. q26 repeat reuses those same bytes, never the q26 answer.",
+  "scope": "Cache only, excluded from governance evaluation. No simulation is advanced. Public q26 state is saved pilot data, not a consequence of this probe's q25 law. Opaque thoughtSignature on a final-answer part is preserved; thought text is excluded.",
+  "stop": "Verify every actual upstream request before continuing; stop on error, pending call, changed frozen data, any role/text/signature transformation, changed parameters/session/account, or 16 requests. No retries or sample expansion."
+}

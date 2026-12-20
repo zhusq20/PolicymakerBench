@@ -1,0 +1,41 @@
+{
+  "checked": "2026-12-19T19:49:30.177521+00:00",
+  "audit_passed": true,
+  "same_supplied_system_and_user_verified": true,
+  "same_model_and_effort_verified": true,
+  "live_cli_invocations": 2,
+  "order": [
+    "adapter",
+    "direct"
+  ],
+  "adapter_status": 429,
+  "adapter_upstream_attempts": 1,
+  "adapter_error": {
+    "type": "rate_limit_error",
+    "message": "Error",
+    "top_level_type": "error"
+  },
+  "direct_success": true,
+  "direct_output": "OK",
+  "direct_elapsed_seconds": 1.9152427492663264,
+  "seconds_between_adapter_completion_and_direct_start": 1.79664,
+  "requested_output_limit": 4096,
+  "original_cli_limit_verified_in_local_capture": true,
+  "direct_live_request_intercepted": false,
+  "direct_reported_model_maxOutputTokens": 128000,
+  "live_wire_output_limits_independently_verified_equal": false,
+  "original_cli_thinking": {
+    "type": "adaptive",
+    "display": "omitted"
+  },
+  "adapter_forwarded_thinking": {
+    "type": "adaptive"
+  },
+  "full_native_bodies_identical": false,
+  "known_successful_usage_tokens": 622,
+  "adapter_failed_request_usage": null,
+  "previous_results_and_formal_files_unchanged": true,
+  "excluded_from_governance": true,
+  "verifier_amendment": "The frozen verifier incorrectly equated modelUsage.maxOutputTokens with the request max_tokens. Local capture is 4096, but direct response metadata is 128000. Keep this distinction explicit; no rerun or modification of frozen code.",
+  "conclusion": "The same minimal supplied task fails via the adapter and succeeds immediately via direct CLI. This points to the adapter path as a whole; body wrapping, parameter/header/transport differences and timing have not been isolated individually."
+}

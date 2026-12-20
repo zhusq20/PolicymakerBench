@@ -1,0 +1,26 @@
+{
+  "started": "2026-12-19T23:10:51.044623+00:00",
+  "frozen_lock_sha256": "43e09ebc83c9d818214caa688dd350e528f462fea2ddb287eb8ff284e6bb9bb5",
+  "scheduler_sha256": "a792ab7c0b1d75f21ddfdbc44fa3233ef56741bbfeeb05bf4270270af434bed5",
+  "task_order": "Resume saved partial episodes first; then original frozen order",
+  "change": "Independent episodes run in separate processes. All frozen native requests, scoring and single-sample rules are reused unchanged.",
+  "automatic_retry": false,
+  "concurrency_history": [
+    {
+      "at": "2026-12-19T23:10:52.188047+00:00",
+      "concurrency": {
+        "gpt": 2,
+        "claude": 2,
+        "gemini": 2
+      }
+    },
+    {
+      "at": "2026-12-19T23:12:46.828121+00:00",
+      "concurrency": {
+        "gpt": 4,
+        "claude": 2,
+        "gemini": 2
+      }
+    }
+  ]
+}

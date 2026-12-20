@@ -1,0 +1,23 @@
+{
+  "status": "not_executed",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "medium",
+  "maximum_requests": 2,
+  "original_layout_and_public_data_unchanged": true,
+  "change": "Add a fresh, fixed prompt_cache_key to both identical full-input requests; retain the existing per-path X-Session-Id.",
+  "required_checks": [
+    "actual upstream prompt_cache_key equals requested value",
+    "actual upstream Session-Id equals requested value",
+    "both response cache keys equal requested value",
+    "record cached_tokens and cache_write_tokens without assuming a hit"
+  ],
+  "stop": "No automatic retry; stop on first failed or unexpectedly transformed request; no governance continuation.",
+  "excluded_changes": [
+    "model",
+    "prompt layout",
+    "instructions location",
+    "TTL",
+    "cache breakpoints",
+    "live proxy configuration"
+  ]
+}

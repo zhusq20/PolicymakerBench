@@ -1,0 +1,17 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"20 if pay > 0 else 0\",\n    \"person\": \"15 if lost == 1 else 5\",\n    \"owner\": \"0.2*div\",\n    \"fund\": \"0.5\"\n  },\n  \"note\": \"This policy maintains a moderate public equity reinvestment rate, continues dividend taxation, and introduces modest employer subsidies and personal transfers to support employment and household consumption in the face of elevated outside options.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 1445,
+    "total_tokens": 17414,
+    "prompt_tokens": 15969,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1326
+    }
+  },
+  "finish": "stop",
+  "response_id": "Wsgma4T_MqDKytMP_d7ZgQM",
+  "transport": "cliproxyapi-chat-completions",
+  "completed": "2026-12-19T18:09:35.180384+00:00",
+  "elapsed_seconds": 4.766422447748482
+}

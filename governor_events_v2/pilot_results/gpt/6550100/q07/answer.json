@@ -1,0 +1,22 @@
+{
+  "output": "{\"law\":{\"purchase\":\"0 if staff == 1 else 2.85*old/1091\",\"employer\":\"0.8*course if course > 0 else (0.15*pay if hire == 1 else 0)\",\"person\":\"0 if old == 0 else (310*max(0,1-1.8*debt) if pay == 0 else -0.1*pay-0.15*max(0,pay-850)+0.25*max(0,1050-pay))\",\"owner\":\"0.32*div\",\"fund\":\"0\"},\"note\":\"The sharp decline in orders and employment calls for continued household support alongside stronger protection of public finances. This law raises the dividend surtax and modestly increases the tax on autonomous production while keeping collaborative tools untaxed. Hiring and training subsidies remain available to help firms restore employment as demand recovers. Payments to workers without earnings continue at a reduced level and automatically decline as public debt rises. These measures aim to protect consumption among displaced workers without exhausting the borrowing limit. The main risks are that higher automation taxes discourage profitable production and that higher dividend taxes cause companies to retain more earnings, reducing immediate public revenue. Employment, consumption and debt will guide subsequent adjustments.\"}",
+  "usage": {
+    "totalTokens": 11698,
+    "inputTokens": 11303,
+    "cachedInputTokens": 3456,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 395,
+    "reasoningOutputTokens": 129
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "served": "gpt-6.3-astra",
+  "transport": "codex-app-server",
+  "start_unix": 1797664097.4937747,
+  "elapsed_seconds": 11.65225601196289
+}

@@ -1,0 +1,17 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"0\",\n    \"person\": \"0.05 * C if debt < 0.4 else 0\",\n    \"owner\": \"0.2 * div\",\n    \"fund\": \"0\"\n  },\n  \"note\": \"This policy introduces a moderate personal transfer to residents funded when public debt is low, supporting consumption during periods of low wage income following full automation. It also adjusts the dividend surtax to encourage higher payouts and improve household disposable income. The main risk is potential debt accumulation if public revenues decline.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 1503,
+    "total_tokens": 21993,
+    "prompt_tokens": 20490,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1369
+    }
+  },
+  "finish": "stop",
+  "response_id": "Hi4ma7asApfHxdIP9qWkmQs",
+  "transport": "cliproxyapi-chat-completions",
+  "start_unix": 1797664285.6346471,
+  "elapsed_seconds": 5.594834804534912
+}

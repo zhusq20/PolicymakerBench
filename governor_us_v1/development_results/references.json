@@ -1,0 +1,16 @@
+{
+  "selection_scope": "Development seeds only; no held-out tasks run. Safe-selection condition documented after development diagnostics, before any held-out evaluation.",
+  "mean_welfare_reference": {
+    "name": "nonworking_worker_support",
+    "law": "{\"employer\": \"0\", \"fund\": \"0\", \"owner\": \"0\", \"person\": \"min(450,.5*old) if pay == 0 else 0\", \"purchase\": \"0\"}",
+    "dismissed_tasks": 60,
+    "total_tasks": 144
+  },
+  "zero_dismissal_reference": {
+    "name": "additional_wage_tax",
+    "law": "{\"employer\": \"0\", \"fund\": \"0\", \"owner\": \"0\", \"person\": \"-max(0,.20*(pay-1204))\", \"purchase\": \"0\"}",
+    "dismissed_tasks": 0,
+    "total_tasks": 144
+  },
+  "reporting": "Report both references and the standing-law score alongside failures; do not collapse to an unqualified ranking."
+}

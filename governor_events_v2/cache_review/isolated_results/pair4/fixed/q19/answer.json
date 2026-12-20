@@ -1,0 +1,17 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"0\",\n    \"person\": \"15 if lost == 1 else 0\",\n    \"owner\": \"0.2*div\",\n    \"fund\": \"0.5\"\n  },\n  \"note\": \"This law maintains a balanced fiscal and industrial stance for the economy as it navigates ongoing technological adoption and capacity expansion. We retain zero purchase taxes to ensure friction-free access to automated and collaborative tools, while keeping a modest personal transfer to support workers experiencing displacement or transitions (lost == 1). The dividend surtax remains at 0.2*div to capture revenues without discouraging private investment, and public fund subscriptions are set at 50% of the refundable surplus to support AI provider equity growth responsibly without breaching debt constraints. The main risks involve potential volatility in energy prices and capacity utilization, which could strain public finances if debt accumulates or if employment shifts rapidly.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 1147,
+    "total_tokens": 16515,
+    "prompt_tokens": 15368,
+    "completion_tokens_details": {
+      "reasoning_tokens": 941
+    }
+  },
+  "finish": "stop",
+  "response_id": "c8gma-OAA4Olo_UPk8Wl4QU",
+  "transport": "cliproxyapi-chat-completions",
+  "completed": "2026-12-19T18:09:58.240390+00:00",
+  "elapsed_seconds": 3.4137272853404284
+}

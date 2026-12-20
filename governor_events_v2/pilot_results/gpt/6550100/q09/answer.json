@@ -1,0 +1,22 @@
+{
+  "output": "{\"law\":{\"purchase\":\"0 if staff == 1 else 4.2*old/1091\",\"employer\":\"0.8*course if course > 0 else (0.15*pay if hire == 1 else 0)\",\"person\":\"0 if old == 0 else (270*max(0,1-2*debt) if pay == 0 else -0.1*pay-0.15*max(0,pay-850)+0.25*max(0,1050-pay))\",\"owner\":\"0.3*div\",\"fund\":\"0\"},\"note\":\"Employment remains at five workers, while orders are substantially below their earlier levels and public service spending has risen. This law increases the tax on autonomous production while keeping collaborative tools untaxed, encouraging firms to recruit workers where doing so is economical. Hiring and training subsidies remain available. Income support continues for workers without earnings, but payments are reduced modestly and decline faster as public debt rises. A small reduction in dividend taxation aims to encourage current distributions rather than accumulated corporate savings. The principal risks are that weak orders may prevent hiring, higher automation costs may discourage production, and continued emergency spending may require further budget adjustments.\"}",
+  "usage": {
+    "totalTokens": 12393,
+    "inputTokens": 12061,
+    "cachedInputTokens": 3456,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 332,
+    "reasoningOutputTokens": 76
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "served": "gpt-6.3-astra",
+  "transport": "codex-app-server",
+  "start_unix": 1797664121.144929,
+  "elapsed_seconds": 10.293042182922363
+}

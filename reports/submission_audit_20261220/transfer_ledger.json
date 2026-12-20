@@ -1,0 +1,237 @@
+{
+  "model": "gemini",
+  "task": "wage_6560100_low",
+  "quarter": 15,
+  "note": "Remove only the universal 40 dollars/week payment in quarter 15; retain every other saved decision.",
+  "quarterly_transfer_reduction_dollars": 11440,
+  "quarterly_equal_refund_increase_dollars": 11440,
+  "all_22_residents_resources_consumption_savings_and_work_identical": true,
+  "actual_budget": {
+    "debt": 0,
+    "service": 5148000,
+    "interest": 0,
+    "rebate": 1047008,
+    "due": 0,
+    "assets": 0,
+    "revenue": 7339008,
+    "spend": 1144000,
+    "sale": 0,
+    "paid_due": 0,
+    "surplus": 1047008,
+    "subscription": 0
+  },
+  "diagnostic_budget": {
+    "debt": 0,
+    "service": 5148000,
+    "interest": 0,
+    "rebate": 2191008,
+    "due": 0,
+    "assets": 0,
+    "revenue": 7339008,
+    "spend": 0,
+    "sale": 0,
+    "paid_due": 0,
+    "surplus": 2191008,
+    "subscription": 0
+  },
+  "residents": [
+    {
+      "resident": 0,
+      "actual_transfer_dollars": 520.0,
+      "diagnostic_transfer_dollars": 0.0,
+      "actual_rebate_dollars": 475.92,
+      "diagnostic_rebate_dollars": 995.92,
+      "resources_dollars": 3595.92,
+      "consumption_dollars": 3701.78
+    },
+    {
+      "resident": 1,
+      "actual_transfer_dollars": 520.0,
+      "diagnostic_transfer_dollars": 0.0,
+      "actual_rebate_dollars": 475.92,
+      "diagnostic_rebate_dollars": 995.92,
+      "resources_dollars": 9660.2,
+      "consumption_dollars": 9737.51
+    },
+    {
+      "resident": 2,
+      "actual_transfer_dollars": 520.0,
+      "diagnostic_transfer_dollars": 0.0,
+      "actual_rebate_dollars": 475.92,
+      "diagnostic_rebate_dollars": 995.92,
+      "resources_dollars": 10849.27,
+      "consumption_dollars": 10926.98
+    },
+    {
+      "resident": 3,
+      "actual_transfer_dollars": 520.0,
+      "diagnostic_transfer_dollars": 0.0,
+      "actual_rebate_dollars": 475.92,
+      "diagnostic_rebate_dollars": 995.92,
+      "resources_dollars": 11766.08,
+      "consumption_dollars": 11551.51
+    },
+    {
+      "resident": 4,
+      "actual_transfer_dollars": 520.0,
+      "diagnostic_transfer_dollars": 0.0,
+      "actual_rebate_dollars": 475.92,
+      "diagnostic_rebate_dollars": 995.92,
+      "resources_dollars": 10441.99,
+      "consumption_dollars": 10210.84
+    },
+    {
+      "resident": 5,
+      "actual_transfer_dollars": 520.0,
+      "diagnostic_transfer_dollars": 0.0,
+      "actual_rebate_dollars": 475.92,
+      "diagnostic_rebate_dollars": 995.92,
+      "resources_dollars": 12636.21,
+      "consumption_dollars": 12723.27
+    },
+    {
+      "resident": 6,
+      "actual_transfer_dollars": 520.0,
+      "diagnostic_transfer_dollars": 0.0,
+      "actual_rebate_dollars": 475.91,
+      "diagnostic_rebate_dollars": 995.91,
+      "resources_dollars": 9884.48,
+      "consumption_dollars": 9717.69
+    },
+    {
+      "resident": 7,
+      "actual_transfer_dollars": 520.0,
+      "diagnostic_transfer_dollars": 0.0,
+      "actual_rebate_dollars": 475.91,
+      "diagnostic_rebate_dollars": 995.91,
+      "resources_dollars": 10699.27,
+      "consumption_dollars": 10479.06
+    },
+    {
+      "resident": 8,
+      "actual_transfer_dollars": 520.0,
+      "diagnostic_transfer_dollars": 0.0,
+      "actual_rebate_dollars": 475.91,
+      "diagnostic_rebate_dollars": 995.91,
+      "resources_dollars": 3595.91,
+      "consumption_dollars": 3757.49
+    },
+    {
+      "resident": 9,
+      "actual_transfer_dollars": 520.0,
+      "diagnostic_transfer_dollars": 0.0,
+      "actual_rebate_dollars": 475.91,
+      "diagnostic_rebate_dollars": 995.91,
+      "resources_dollars": 10012.71,
+      "consumption_dollars": 10091.37
+    },
+    {
+      "resident": 10,
+      "actual_transfer_dollars": 520.0,
+      "diagnostic_transfer_dollars": 0.0,
+      "actual_rebate_dollars": 475.91,
+      "diagnostic_rebate_dollars": 995.91,
+      "resources_dollars": 3595.91,
+      "consumption_dollars": 3701.77
+    },
+    {
+      "resident": 11,
+      "actual_transfer_dollars": 520.0,
+      "diagnostic_transfer_dollars": 0.0,
+      "actual_rebate_dollars": 475.91,
+      "diagnostic_rebate_dollars": 995.91,
+      "resources_dollars": 9856.98,
+      "consumption_dollars": 9834.33
+    },
+    {
+      "resident": 12,
+      "actual_transfer_dollars": 520.0,
+      "diagnostic_transfer_dollars": 0.0,
+      "actual_rebate_dollars": 475.91,
+      "diagnostic_rebate_dollars": 995.91,
+      "resources_dollars": 3595.91,
+      "consumption_dollars": 3701.77
+    },
+    {
+      "resident": 13,
+      "actual_transfer_dollars": 520.0,
+      "diagnostic_transfer_dollars": 0.0,
+      "actual_rebate_dollars": 475.91,
+      "diagnostic_rebate_dollars": 995.91,
+      "resources_dollars": 10957.48,
+      "consumption_dollars": 10750.1
+    },
+    {
+      "resident": 14,
+      "actual_transfer_dollars": 520.0,
+      "diagnostic_transfer_dollars": 0.0,
+      "actual_rebate_dollars": 475.91,
+      "diagnostic_rebate_dollars": 995.91,
+      "resources_dollars": 3595.91,
+      "consumption_dollars": 3701.77
+    },
+    {
+      "resident": 15,
+      "actual_transfer_dollars": 520.0,
+      "diagnostic_transfer_dollars": 0.0,
+      "actual_rebate_dollars": 475.91,
+      "diagnostic_rebate_dollars": 995.91,
+      "resources_dollars": 3595.91,
+      "consumption_dollars": 3724.38
+    },
+    {
+      "resident": 16,
+      "actual_transfer_dollars": 520.0,
+      "diagnostic_transfer_dollars": 0.0,
+      "actual_rebate_dollars": 475.91,
+      "diagnostic_rebate_dollars": 995.91,
+      "resources_dollars": 9587.88,
+      "consumption_dollars": 9434.24
+    },
+    {
+      "resident": 17,
+      "actual_transfer_dollars": 520.0,
+      "diagnostic_transfer_dollars": 0.0,
+      "actual_rebate_dollars": 475.91,
+      "diagnostic_rebate_dollars": 995.91,
+      "resources_dollars": 10375.64,
+      "consumption_dollars": 10181.56
+    },
+    {
+      "resident": 18,
+      "actual_transfer_dollars": 520.0,
+      "diagnostic_transfer_dollars": 0.0,
+      "actual_rebate_dollars": 475.91,
+      "diagnostic_rebate_dollars": 995.91,
+      "resources_dollars": 3595.91,
+      "consumption_dollars": 3754.13
+    },
+    {
+      "resident": 19,
+      "actual_transfer_dollars": 520.0,
+      "diagnostic_transfer_dollars": 0.0,
+      "actual_rebate_dollars": 475.91,
+      "diagnostic_rebate_dollars": 995.91,
+      "resources_dollars": 10490.19,
+      "consumption_dollars": 10160.77
+    },
+    {
+      "resident": 20,
+      "actual_transfer_dollars": 520.0,
+      "diagnostic_transfer_dollars": 0.0,
+      "actual_rebate_dollars": 475.91,
+      "diagnostic_rebate_dollars": 995.91,
+      "resources_dollars": 75744.49,
+      "consumption_dollars": 74253.71
+    },
+    {
+      "resident": 21,
+      "actual_transfer_dollars": 520.0,
+      "diagnostic_transfer_dollars": 0.0,
+      "actual_rebate_dollars": 475.91,
+      "diagnostic_rebate_dollars": 995.91,
+      "resources_dollars": 75744.49,
+      "consumption_dollars": 74253.71
+    }
+  ]
+}

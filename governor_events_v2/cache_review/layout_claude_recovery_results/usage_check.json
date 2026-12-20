@@ -1,0 +1,67 @@
+{
+  "checked": "2026-12-19T19:42:32.169997+00:00",
+  "http_status": 200,
+  "endpoint": "https://api.anthropic.com/api/oauth/usage",
+  "top_level_fields": [
+    "five_hour",
+    "seven_day",
+    "seven_day_oauth_apps",
+    "seven_day_opus",
+    "seven_day_sonnet",
+    "seven_day_cowork",
+    "seven_day_omelette",
+    "tangelo",
+    "iguana_necktie",
+    "omelette_promotional",
+    "nimbus_quill",
+    "cinder_cove",
+    "copper_kite",
+    "brass_thimble",
+    "harbor_lantern",
+    "maple_sundial",
+    "wattle_ember",
+    "promo_credits",
+    "amber_ladder",
+    "granite_teacup",
+    "amber_cistern",
+    "amber_cistern_offer",
+    "juniper_tide",
+    "cedar_ember",
+    "starry_waterfall",
+    "amber_gauge",
+    "pace",
+    "indicator",
+    "message_limit",
+    "usage_scopes",
+    "extra_usage",
+    "limits",
+    "meter",
+    "spend",
+    "member_dashboard_available",
+    "usage_credits_settings_path",
+    "seven_day_breakdown",
+    "weekly_scoped_shares"
+  ],
+  "meters": {
+    "five_hour": {
+      "utilization": 0.0,
+      "resets_at": "2026-12-20T00:30:00+00:00"
+    },
+    "seven_day": {
+      "utilization": 59.0,
+      "resets_at": "2026-12-23T09:00:00+00:00"
+    },
+    "extra_usage": {
+      "is_enabled": false,
+      "utilization": null
+    },
+    "meter": {},
+    "spend": {},
+    "seven_day_breakdown": {}
+  },
+  "headers": {
+    "date": "Sat, 19 Dec 2026 19:42:32 GMT",
+    "request-id": "req_011CiBexe18rszbPXiddjYVD"
+  },
+  "inference_calls": 0
+}

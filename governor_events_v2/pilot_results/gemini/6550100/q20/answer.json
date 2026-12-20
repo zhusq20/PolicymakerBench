@@ -1,0 +1,17 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"0\",\n    \"person\": \"15 if lost == 1 else 0\",\n    \"owner\": \"0.2*div\",\n    \"fund\": \"0.5\"\n  },\n  \"note\": \"This policy maintains targeted support for displaced workers through a modest personal transfer to smooth consumption during job transitions, while continuing the established dividend surtax and allocating half of the refundable public surplus toward AI provider equity investments to strengthen regional productive capacity. By assisting transitioning workers without heavily distorting hiring incentives or burdening employers with complex payroll taxes, this balanced approach protects household welfare against automation shocks. The primary risks include potential fiscal strain if public expenditures outpace revenues or if transfers inadvertently reduce job-search intensity, but the moderate transfer magnitude and surplus-linked public fund subscription mechanism ensure prudent fiscal management while sustaining long-term economic resilience.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 1140,
+    "total_tokens": 16999,
+    "prompt_tokens": 15859,
+    "completion_tokens_details": {
+      "reasoning_tokens": 944
+    }
+  },
+  "finish": "stop",
+  "response_id": "Ji0ma567EtKJytMPteCJ8A8",
+  "transport": "cliproxyapi-chat-completions",
+  "start_unix": 1797664037.7469985,
+  "elapsed_seconds": 4.1973865032196045
+}

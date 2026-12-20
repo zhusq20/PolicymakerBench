@@ -1,0 +1,47 @@
+{
+  "body": {
+    "model": "claude-sonnet-5-5",
+    "system": [
+      {
+        "type": "text",
+        "text": "You are a helpful assistant."
+      }
+    ],
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "Reply with exactly OK."
+          }
+        ]
+      }
+    ],
+    "tools": [],
+    "max_tokens": 4096,
+    "thinking": {
+      "type": "adaptive"
+    },
+    "output_config": {
+      "effort": "medium"
+    },
+    "stream": true
+  },
+  "full_body_sha256": "6dc6c723e967a2ed51817621cf521f7c0e19841827011322311dee5d80563311",
+  "metadata_omitted_from_record": true,
+  "fixed_target": "https://api.anthropic.com/v1/messages",
+  "live_forwarding": true,
+  "original_cli_parameters": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 4096,
+    "thinking": {
+      "type": "adaptive",
+      "display": "omitted"
+    },
+    "output_config": {
+      "effort": "medium"
+    },
+    "stream": true
+  }
+}

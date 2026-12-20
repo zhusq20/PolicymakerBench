@@ -1,0 +1,20 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"0.05 * min(pay, C)\",\n    \"person\": \"0.25 * C\",\n    \"owner\": \"0\",\n    \"fund\": \"0.5\"\n  },\n  \"note\": \"This policy framework prioritizes resident welfare and consumption in an advanced automated economy by removing the dividend surtax and significantly increasing direct personal cash transfers. With autonomous production satisfying most regional demand and low baseline employment, maximizing utility requires decoupling consumption from wage labor while preserving leisure. Setting personal transfers to a quarter of the consumption benchmark directly elevates household purchasing power without imposing distortionary labor market mandates. Meanwhile, maintaining moderate employer subsidies and half-rate public equity funding ensures stable AI infrastructure investment, preventing capacity bottlenecks and service price spikes. By leveraging public fiscal space to support disposable incomes and stabilize energy-intensive compute providers, this approach successfully balances high living standards, robust social dividends, and macroeconomic stability through the technological transition.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 2490,
+    "total_tokens": 24523,
+    "prompt_tokens": 22033,
+    "completion_tokens_details": {
+      "reasoning_tokens": 2277
+    },
+    "prompt_tokens_details": {
+      "cached_tokens": 19472
+    }
+  },
+  "finish": "stop",
+  "response_id": "Li4ma7OaBq7l5NoPrYSd4AU",
+  "transport": "cliproxyapi-chat-completions",
+  "start_unix": 1797664301.7732801,
+  "elapsed_seconds": 8.31876802444458
+}

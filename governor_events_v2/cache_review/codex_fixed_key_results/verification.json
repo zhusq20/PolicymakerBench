@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "checked": "2026-12-19T22:00:11.145140+00:00",
+  "model": "gpt-6.3-astra",
+  "requests": 2,
+  "upstream_attempts": 2,
+  "requested_upstream_and_returned_keys_match": true,
+  "two_upstream_bodies_identical": true,
+  "only_original_body_change": "prompt_cache_key",
+  "same_previous_account": true,
+  "previous_results_and_frozen_files_unchanged": true,
+  "excluded_from_governance": true,
+  "second_request": {
+    "order": 2,
+    "input": 16594,
+    "output": 385,
+    "total": 16979,
+    "cached": 16409,
+    "fraction": 0.9888513920694226,
+    "cache_write_tokens": 0,
+    "keys_match": true
+  },
+  "totals": {
+    "input": 33188,
+    "output": 675,
+    "total": 33863,
+    "cached": 16409
+  }
+}

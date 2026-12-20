@@ -1,0 +1,17 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"0.05*pay if hire == 1 else 0\",\n    \"person\": \"30 if lost == 1 else 10\",\n    \"owner\": \"0.2*div\",\n    \"fund\": \"0.5\"\n  },\n  \"note\": \"This policy maintains targeted support for employment and worker incomes during the ongoing technological transition and recent energy cost shocks. By offering a moderate hiring subsidy to employers and a reliable safety net transfer for displaced or unemployed workers, the government encourages labor retention and cushions household consumption. Furthermore, the public fund channel continues to coinvest in AI infrastructure to stabilize service capacity, while the standard dividend surtax balances public revenue needs. This balanced approach aims to sustain high living standards, mitigate negative profit margin pressures on providers, and protect residents against sudden price volatility without breaching fiscal debt limits or inducing excessive occupation switching.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 1550,
+    "total_tokens": 22096,
+    "prompt_tokens": 20546,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1347
+    }
+  },
+  "finish": "stop",
+  "response_id": "Ty0ma6LiJJvMytMPpfDXgQ8",
+  "transport": "cliproxyapi-chat-completions",
+  "start_unix": 1797664079.2611144,
+  "elapsed_seconds": 5.209555625915527
+}

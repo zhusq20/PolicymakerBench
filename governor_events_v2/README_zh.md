@@ -1,12 +1,18 @@
 # 任内事件加新进入者（原型，四类事件闸三已完成）
 
+**当前执行：三家统一代理预跑 → 验收 → 48 题主实验。** 用户已授权使用已验证的 CLIProxyAPI 和缓存布局，以原型号和原经济规则推进；见 [本轮执行方案](STUDY_zh.md)。新结果独立存入 `study_results/`，旧 `pilot_results/` 保持暂停和原样。方法与实验设计正在 [论文方法](../paper/governance_methods.tex)、[实验设计](../paper/governance_experiments.tex) 起草。下文旧暂停和缓存检查属于历史记录。
+
+**接入约定：后续 Codex、Antigravity、Claude 均走 CLIProxyAPI。** 已保存 [统一代理接入说明](CLI_PROXY_zh.md)、原生 HTTP 客户端和路由清单，不再以模型 CLI 直连或自写转发服务作为新测试入口。旧预跑仍暂停，冻结文件未修改；Codex 原型号 `gpt-6.3-astra` 已通过 [一次最小代理请求](cache_review/codex_route_verified/README_zh.md)，返回 `OK`，用量 26 token。
+
 [主评测方案](../blind_governor/PLAN_zh.md) · [英文题面](TASK_en.md) · [英文答卷入口](protocol.py) · [上一版：任内事件](../governor_events/README_zh.md) · [新进入者规则](../governor_v2/office.py) · [情景和在任循环](office.py) · [闸三检验](adapt.py) · [单元测试](tests/test_office.py)
 
-2026-12-18 建立。本目录把 [governor_events](../governor_events/README_zh.md) 的事件接到 governor_v2 的规则上：超智能到来当季，每家已关门的服务商由一个新进入者顶替。不改动任何旧目录，不调用模型，只用标准库。
+2026-12-18 建立。本目录把 [governor_events](../governor_events/README_zh.md) 的事件接到 governor_v2 的规则上：超智能到来当季，每家已关门的服务商由一个新进入者顶替。环境和开发诊断不依赖模型；新增的模型收卷入口见下。
 
 **2026-12-19 四类事件已跑完，两种闸三口径均通过。** 只在技术到来时分段修法，比留出路径上的最佳通用法律高 **11.4 个百分点**；预知事件后修法的后见参照高 **15.4 个百分点**，均超过原定 10 个百分点门槛。相比没有新进入者的四类事件结果（16.9 / 20.3），差距缩小，但仍过线。默认三类事件本次未跑。
 
 **闸一、闸二也已接到本环境重跑。** 48 道配对地区题中，工资严格通过 7/8 对、所有权 8/8 对，需求 2/8 对。54 条候选法律在更强参照下最多覆盖 21/48 题的至少 80% 收益；原参照口径为 24 题已覆盖、1 题不可判定，暂不能宣称通过。见 [地区差异与通用法律检验](ADMISSION_zh.md)、[日志](admission.log) 和 [覆盖表](admission_results/coverage.csv)。
+
+**模型实验已进入预跑。** 经济规则与英文题面固定，不再为通过需求轴修改机制。工资、所有权为主要比较，需求为探索性比较；预跑只检查收卷、续跑和复算。见 [执行说明](EXPERIMENT_zh.md) 与 [模型预跑配置](pilot_results/lock.json)。
 
 ## 为什么要做
 

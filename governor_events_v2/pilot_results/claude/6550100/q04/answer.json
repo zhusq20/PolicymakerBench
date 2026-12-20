@@ -1,0 +1,61 @@
+{
+  "output": "{\"law\":{\"purchase\":\"0\",\"employer\":\"0\",\"person\":\"0\",\"owner\":\"0.1*div\",\"fund\":\"0.3\"},\"note\":\"I am lowering the additional dividend surtax from 20% to 10% of dividends. This should reduce the forced retention of profits and keep household income steadier. Public surplus is unchanged except that 30% of it may now subscribe to AI provider equity where providers have financing gaps. This should support capacity replacement and expansion ahead of the technology shift, and it may restrain compute prices. I am not adding purchase taxes, employer subsidies or personal transfers, because employment is currently healthy and the future shocks are unknown. The main risks are that public equity could lose value if providers exit, that less surtax revenue could reduce the dividends paid out to residents, and that the timing of the technology transition and the later shocks is uncertain. I will review the reports each quarter and adjust.\"}",
+  "served": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 9255,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 689,
+    "output_tokens_details": {
+      "thinking_tokens": 391
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 9255,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 689,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 9255,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 9255
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 689,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 9255,
+      "webSearchRequests": 0,
+      "costUSD": 0.043913999999999995,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 391,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 9255,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "cost_usd": 0.043913999999999995,
+  "turns": 1,
+  "transport": "claude-cli",
+  "start_unix": 1797663956.298941,
+  "elapsed_seconds": 6.395887851715088
+}

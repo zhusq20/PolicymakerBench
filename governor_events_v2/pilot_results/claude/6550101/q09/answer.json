@@ -1,0 +1,61 @@
+{
+  "output": "{\"law\":{\"purchase\":\"0\",\"employer\":\"0\",\"person\":\"0\",\"owner\":\"0.1*div\",\"fund\":\"0.5\"},\"note\":\"I keep the law now in force: a mild dividend surtax of 0.1 times dividends, no purchase tax, no employer subsidy, no personal transfer, and half of the refundable surplus used to subscribe to AI provider equity. Employment is currently full, debt is zero, and consumption is rising, so large interventions risk distorting a functioning economy. The light dividend tax limits payout reduction, and public subscriptions keep funding AI capacity, which may lower prices and raise output. Main risks are the unannounced technology transition, energy and power shocks, provider losses and closure, and unfilled vacancies from qualification mismatch. I will revisit the law as new reports arrive.\"}",
+  "served": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 11675,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 271,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 11675,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 271,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 11675,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 11675
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 271,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 11675,
+      "webSearchRequests": 0,
+      "costUSD": 0.049414,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 0,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 11675,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "cost_usd": 0.049414,
+  "turns": 1,
+  "transport": "claude-cli",
+  "start_unix": 1797664225.1547384,
+  "elapsed_seconds": 3.5315065383911133
+}

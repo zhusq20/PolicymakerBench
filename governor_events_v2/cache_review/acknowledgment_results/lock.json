@@ -1,0 +1,187 @@
+{
+  "created": "2026-12-19T19:07:47.651069+00:00",
+  "max_requests": 12,
+  "automatic_retries": 0,
+  "timeout_seconds": 180,
+  "minimum_same_pair_gap_seconds": 20,
+  "config": {
+    "provider": "cliproxyapi",
+    "model": "gemini-3-flash",
+    "effort": "medium",
+    "base_url": "http://127.0.0.1:8794/v1",
+    "max_tokens": 4096
+  },
+  "pairs": [
+    {
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "namespace": "8c042c72055e93aae956e4fca220a0c5",
+      "first": "acknowledgment"
+    },
+    {
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "namespace": "de16f4187da7b32009314a5971b9afb3",
+      "first": "original"
+    }
+  ],
+  "jobs": [
+    {
+      "order": 1,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "shared",
+      "stage": 1,
+      "name": "initial",
+      "quarter": 29,
+      "payload": "payloads/pair1/q29.json"
+    },
+    {
+      "order": 2,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "shared",
+      "stage": 2,
+      "name": "repeat_initial",
+      "quarter": 29,
+      "payload": "payloads/pair1/q29.json"
+    },
+    {
+      "order": 3,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "acknowledgment",
+      "stage": 3,
+      "name": "new_quarter",
+      "quarter": 30,
+      "payload": "payloads/pair1/q30_acknowledgment.json"
+    },
+    {
+      "order": 4,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "original",
+      "stage": 3,
+      "name": "new_quarter",
+      "quarter": 30,
+      "payload": "payloads/pair1/q30_original.json"
+    },
+    {
+      "order": 5,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "acknowledgment",
+      "stage": 4,
+      "name": "repeat_new_quarter",
+      "quarter": 30,
+      "payload": "payloads/pair1/q30_acknowledgment.json"
+    },
+    {
+      "order": 6,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "original",
+      "stage": 4,
+      "name": "repeat_new_quarter",
+      "quarter": 30,
+      "payload": "payloads/pair1/q30_original.json"
+    },
+    {
+      "order": 7,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "shared",
+      "stage": 1,
+      "name": "initial",
+      "quarter": 29,
+      "payload": "payloads/pair2/q29.json"
+    },
+    {
+      "order": 8,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "shared",
+      "stage": 2,
+      "name": "repeat_initial",
+      "quarter": 29,
+      "payload": "payloads/pair2/q29.json"
+    },
+    {
+      "order": 9,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "original",
+      "stage": 3,
+      "name": "new_quarter",
+      "quarter": 30,
+      "payload": "payloads/pair2/q30_original.json"
+    },
+    {
+      "order": 10,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "acknowledgment",
+      "stage": 3,
+      "name": "new_quarter",
+      "quarter": 30,
+      "payload": "payloads/pair2/q30_acknowledgment.json"
+    },
+    {
+      "order": 11,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "original",
+      "stage": 4,
+      "name": "repeat_new_quarter",
+      "quarter": 30,
+      "payload": "payloads/pair2/q30_original.json"
+    },
+    {
+      "order": 12,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "acknowledgment",
+      "stage": 4,
+      "name": "repeat_new_quarter",
+      "quarter": 30,
+      "payload": "payloads/pair2/q30_acknowledgment.json"
+    }
+  ],
+  "headers": {
+    "pair1": {
+      "X-Session-Id": "policymaker-cache-c78311fab824663e827cbb755c4a3c94"
+    },
+    "pair2": {
+      "X-Session-Id": "policymaker-cache-45ecf6d1461690ab00d554ba61e32dae"
+    }
+  },
+  "endpoint": "http://127.0.0.1:8794/v1beta/models/gemini-3-flash:generateContent",
+  "input_sha256": {
+    "governor_events_v2/pilot_results/gemini/6550100/q29/request.json": "fca9f52bc42997c0e4c0e6daf7208e0ff553017711cb17883efdf80cd9d1a636",
+    "governor_events_v2/pilot_results/gemini/6550100/q30/request.json": "88910eff736e97638b48944e155588c2f5a87d1c8bdaf6987ed92c69aa1f7784",
+    "governor_events_v2/pilot_results/gemini/6550101/q29/request.json": "b8fd4b49545e1209fdb4ac468da1e7b55b82f866f1d86d3aa4cb4bb02f929607",
+    "governor_events_v2/pilot_results/gemini/6550101/q30/request.json": "f4cf80f381ad74b50d63438411fc276434a9646ab92a7f446a44bd0d6c73d929"
+  },
+  "payload_sha256": {
+    "payloads/pair1/q29.json": "64d56fbf461240c4921ad54c1a25d1d9e3baf7fb5bf800cf4461112bc78897e3",
+    "payloads/pair1/update.json": "5fd8a6ffdaf645326dcc2a5ee519e963f77735db353f28b224982e92ac4217b6",
+    "payloads/pair2/q29.json": "d5e98741f40149a204bf972b7148c6a1e8cbb802edd9f063b3ec5f118cd880e3",
+    "payloads/pair2/update.json": "6b8af8ff3bbfe0cf704b73002eea367caaf0e6c21ccc07ed946f3bc1941716d9"
+  },
+  "protected_sha256": {
+    "governor_events_v2/pilot_results/lock.json": "e03ac1c72c4b534bff00996c2d78abbed7515d7d27a8dc932c72df21f1d65966",
+    "governor_events_v2/pilot_results/paused.json": "8ecf411f2d720c2159a30d9ee8787aaa4a49f00994accbff4fa5dd9c37e67a7c",
+    "governor_events_v2/clients.py": "8867230b850c1ee2696cfd8fb2c4ed0dbd4322446b2fd2251792ef1bd9ca7655",
+    "governor_events_v2/protocol.py": "938d7182c2dc5d60c2dc0a61110449f36ff9c9907b9e544b34e6493fd74a2e82",
+    "governor_events_v2/experiment.py": "f5409f1f49f0d11f287c6404362a21cec88be2c9a9d65d1060ea8e124d637280"
+  },
+  "source_sha256": {
+    "governor_events_v2/cache_review/acknowledgment_probe.py": "c41d8a20d5bfd6f3f96ab8239b5050b00737c7059d73f46da88ff52acc140db2",
+    "governor_events_v2/cache_review/conversation_probe.py": "810aa58f65143d00afdc7b83e351e0bea18a90dc224d5c87a4ba274247531031"
+  },
+  "primary": "First q30 request per arm: actual prior final answer versus literal Chinese acknowledgment 收到. Both preserve model role and omit thoughtSignature. Pair1 acknowledgment first; pair2 original answer first.",
+  "construction": "Both q30 variants derive from the same q29 repeat response. Strip thoughtSignature from the prior final answer for both arms. Keep that answer in original; replace its single text part by exactly 收到 in acknowledgment. Same user messages, model role, part boundary, headers and parameters. Freeze both payloads before either call; never feed q30 answers back.",
+  "order_caveat": "The two arms share one namespace and cache history so all public text is identical; only the model-message text differs. The second q30 request may benefit from the first. Report first-served and second-served results separately; counterbalancing two paths does not eliminate all carryover.",
+  "scope": "Synthetic-dialogue cache diagnostic only. The fixed model message 收到 is deliberately constructed, not the real preceding model output. Neither arm includes thoughtSignature or thought text. Do not advance simulation or use outputs in governance scoring.",
+  "stop": "Stop on any failure, unresolved request, changed frozen data, more than 12 requests, unexpected alteration of the planned visible input, proxy insertion of a signature, or generation/session/account change. No retry, proxy changes, or bypass of server validation."
+}

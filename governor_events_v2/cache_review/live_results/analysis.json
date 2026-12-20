@@ -1,0 +1,28 @@
+{
+  "paired_requests_verified": 12,
+  "completed_requests": 24,
+  "total_reported_tokens": 396095,
+  "original_experiment_pause_unchanged": true,
+  "claude": {
+    "cache_hit_equal": true,
+    "input_list_usd_saved": 0.0017279999999999986,
+    "input_cost_saving_fraction": 0.11944094999792627,
+    "total_cost_saving_with_original_output_fixed": 0.04602182840889112,
+    "total_reported_list_usd_before": 0.0375474,
+    "total_reported_list_usd_after": 0.0324894,
+    "observed_total_saving_fraction": 0.13470972690519178,
+    "output_tokens_before": 2308,
+    "output_tokens_after": 1975,
+    "all_twelve_calls_reported_list_usd": 0.07003680000000001,
+    "conclusion": "TTL write-rate reduction confirmed. Equal total input/cache read mix permits isolating input-price effect. Total output differs, so raw total-cost delta is not solely caused by TTL."
+  },
+  "gemini": {
+    "read_fraction_before": 0.36982891282701186,
+    "read_fraction_after": 0.4269145469358197,
+    "extra_cached_tokens": 5045,
+    "uncached_input_tokens_before": 55692,
+    "uncached_input_tokens_after": 50647,
+    "conclusion": "Order-confounded: first arm had zero reads on both seeds, second arm had 76.8%-82.3% reads. Stable-routing benefit not established; no monetary savings estimate."
+  },
+  "extrapolation": "Do not extrapolate the near-99% Claude hit rate on repeated old prompts to a new 40-quarter run. Raw token forecast remains about 100 million for 48 tasks x 3 models, pending fresh-workload cache evidence."
+}

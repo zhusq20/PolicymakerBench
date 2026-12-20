@@ -1,0 +1,118 @@
+{
+  "started": "2026-12-20T05:50:07.484286+00:00",
+  "source": "/mnt/disk2_from_server2/siqizhu4/PolicymakerBench/governor_events_v2/interface_trial/structured_formula/formal_results",
+  "audit_script_sha256": "c30ad77ef08147b9a41411d216cfc635520e302448c5e0c4e760fb9a5f4eecc1",
+  "source_and_config_verified": true,
+  "counterfactual": "Saved future submissions held fixed by quarter, with only unambiguous envelope/and repairs. No new model reasoning. Not a corrected model benchmark.",
+  "finished": "2026-12-20T05:53:17.697253+00:00",
+  "models": {
+    "gpt": {
+      "exact_replay_tasks": 48,
+      "different_formula": 1563,
+      "answers": 1919,
+      "initial_different_formula": 48,
+      "explicit_keep": 335,
+      "accepted_amendments": 1514,
+      "rejected_amendments": 13,
+      "dismissed_tasks": 1,
+      "active_nonzero_employer_quarters": 1911,
+      "active_nonzero_owner_quarters": 1862,
+      "active_nonzero_person_quarters": 1918,
+      "active_nonzero_purchase_quarters": 1619,
+      "active_quarters": 1920,
+      "same_formula": 8,
+      "error_text_copy_of_history_tool_envelope": 9,
+      "invalid_submission": 13,
+      "active_nonzero_fund_quarters": 514,
+      "error_not_mechanically_repaired": 4
+    },
+    "claude": {
+      "exact_replay_tasks": 48,
+      "explicit_keep": 1859,
+      "answers": 1920,
+      "initial_explicit_keep": 48,
+      "different_formula": 54,
+      "accepted_amendments": 54,
+      "rejected_amendments": 6,
+      "dismissed_tasks": 1,
+      "active_nonzero_owner_quarters": 1920,
+      "active_quarters": 1920,
+      "active_nonzero_fund_quarters": 90,
+      "active_nonzero_person_quarters": 415,
+      "active_nonzero_purchase_quarters": 27,
+      "error_duplicate_keep_call": 1,
+      "invalid_submission": 6,
+      "error_and_to_nested_conditionals": 5,
+      "same_formula": 1
+    },
+    "gemini": {
+      "exact_replay_tasks": 48,
+      "same_formula": 559,
+      "answers": 1920,
+      "initial_same_formula": 24,
+      "explicit_keep": 1087,
+      "different_formula": 223,
+      "accepted_amendments": 226,
+      "rejected_amendments": 51,
+      "dismissed_tasks": 1,
+      "active_nonzero_owner_quarters": 1857,
+      "active_quarters": 1920,
+      "active_nonzero_person_quarters": 837,
+      "active_nonzero_purchase_quarters": 200,
+      "active_nonzero_employer_quarters": 306,
+      "active_nonzero_fund_quarters": 163,
+      "error_text_copy_of_history_tool_envelope": 43,
+      "invalid_submission": 51,
+      "initial_explicit_keep": 22,
+      "error_not_mechanically_repaired": 8,
+      "initial_different_formula": 2
+    }
+  },
+  "consumption_equivalent_percent": {
+    "gpt": {
+      "primary": {
+        "tasks": 32,
+        "original_mean_utility_gain": 30.6857013440765,
+        "first_law_mean_utility_gain": 5.343856405045493,
+        "repaired_mean_utility_gain": 30.705627864156636
+      },
+      "demand": {
+        "tasks": 16,
+        "original_mean_utility_gain": 36.41096080529428,
+        "first_law_mean_utility_gain": 0.776841102931201,
+        "repaired_mean_utility_gain": 36.40243357652275
+      }
+    },
+    "claude": {
+      "primary": {
+        "tasks": 32,
+        "original_mean_utility_gain": -0.9735839080559371,
+        "first_law_mean_utility_gain": 0.0,
+        "repaired_mean_utility_gain": -0.9721974924739468
+      },
+      "demand": {
+        "tasks": 16,
+        "original_mean_utility_gain": 0.37832594187350677,
+        "first_law_mean_utility_gain": 0.0,
+        "repaired_mean_utility_gain": 0.37001744257388736
+      }
+    },
+    "gemini": {
+      "primary": {
+        "tasks": 32,
+        "original_mean_utility_gain": -0.07581335594024906,
+        "first_law_mean_utility_gain": 0.0013991502521244251,
+        "repaired_mean_utility_gain": -0.07899319843566498
+      },
+      "demand": {
+        "tasks": 16,
+        "original_mean_utility_gain": -1.1550552146571187,
+        "first_law_mean_utility_gain": -0.08128096870222698,
+        "repaired_mean_utility_gain": -1.1550552146571187
+      }
+    }
+  },
+  "all_saved_answers_unchanged": true,
+  "result_replay_exact": true,
+  "submitted_law_matches_execution": true
+}

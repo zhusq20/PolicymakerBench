@@ -1,0 +1,17 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"0.05*pay if hire == 1 else 0\",\n    \"person\": \"50 if lost == 1 else 15\",\n    \"owner\": \"0.2*div\",\n    \"fund\": \"0.5\"\n  },\n  \"note\": \"This policy increases income support for displaced workers and introduces a modest hiring subsidy for employers to encourage job creation and stabilize employment during technological transitions. Public fund participation is maintained to support resilient infrastructure investment.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 1147,
+    "total_tokens": 20509,
+    "prompt_tokens": 19362,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1022
+    }
+  },
+  "finish": "stop",
+  "response_id": "RS0ma4qqC_TFytMPiIrxoAQ",
+  "transport": "cliproxyapi-chat-completions",
+  "start_unix": 1797664068.8423285,
+  "elapsed_seconds": 4.398850440979004
+}

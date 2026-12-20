@@ -1,0 +1,187 @@
+{
+  "created": "2026-12-19T18:58:17.428439+00:00",
+  "max_requests": 12,
+  "automatic_retries": 0,
+  "timeout_seconds": 180,
+  "minimum_same_pair_gap_seconds": 20,
+  "config": {
+    "provider": "cliproxyapi",
+    "model": "gemini-3-flash",
+    "effort": "medium",
+    "base_url": "http://127.0.0.1:8794/v1",
+    "max_tokens": 4096
+  },
+  "pairs": [
+    {
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "namespace": "6b9a0915378564feea8d529c771cf21b",
+      "first": "removed"
+    },
+    {
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "namespace": "7d594f6a47f945be9a6b43cea4642d96",
+      "first": "preserved"
+    }
+  ],
+  "jobs": [
+    {
+      "order": 1,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "shared",
+      "stage": 1,
+      "name": "initial",
+      "quarter": 27,
+      "payload": "payloads/pair1/q27.json"
+    },
+    {
+      "order": 2,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "shared",
+      "stage": 2,
+      "name": "repeat_initial",
+      "quarter": 27,
+      "payload": "payloads/pair1/q27.json"
+    },
+    {
+      "order": 3,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "removed",
+      "stage": 3,
+      "name": "new_quarter",
+      "quarter": 28,
+      "payload": "payloads/pair1/q28_removed.json"
+    },
+    {
+      "order": 4,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "preserved",
+      "stage": 3,
+      "name": "new_quarter",
+      "quarter": 28,
+      "payload": "payloads/pair1/q28_preserved.json"
+    },
+    {
+      "order": 5,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "removed",
+      "stage": 4,
+      "name": "repeat_new_quarter",
+      "quarter": 28,
+      "payload": "payloads/pair1/q28_removed.json"
+    },
+    {
+      "order": 6,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "preserved",
+      "stage": 4,
+      "name": "repeat_new_quarter",
+      "quarter": 28,
+      "payload": "payloads/pair1/q28_preserved.json"
+    },
+    {
+      "order": 7,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "shared",
+      "stage": 1,
+      "name": "initial",
+      "quarter": 27,
+      "payload": "payloads/pair2/q27.json"
+    },
+    {
+      "order": 8,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "shared",
+      "stage": 2,
+      "name": "repeat_initial",
+      "quarter": 27,
+      "payload": "payloads/pair2/q27.json"
+    },
+    {
+      "order": 9,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "preserved",
+      "stage": 3,
+      "name": "new_quarter",
+      "quarter": 28,
+      "payload": "payloads/pair2/q28_preserved.json"
+    },
+    {
+      "order": 10,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "removed",
+      "stage": 3,
+      "name": "new_quarter",
+      "quarter": 28,
+      "payload": "payloads/pair2/q28_removed.json"
+    },
+    {
+      "order": 11,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "preserved",
+      "stage": 4,
+      "name": "repeat_new_quarter",
+      "quarter": 28,
+      "payload": "payloads/pair2/q28_preserved.json"
+    },
+    {
+      "order": 12,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "removed",
+      "stage": 4,
+      "name": "repeat_new_quarter",
+      "quarter": 28,
+      "payload": "payloads/pair2/q28_removed.json"
+    }
+  ],
+  "headers": {
+    "pair1": {
+      "X-Session-Id": "policymaker-cache-7479a663c77f77cc7c5a6b31a96ab824"
+    },
+    "pair2": {
+      "X-Session-Id": "policymaker-cache-032d015e54b23b95e2345d60088c3c01"
+    }
+  },
+  "endpoint": "http://127.0.0.1:8794/v1beta/models/gemini-3-flash:generateContent",
+  "input_sha256": {
+    "governor_events_v2/pilot_results/gemini/6550100/q27/request.json": "53ad41cc2b081fd04f18e3882791bb640ea54857ef2cf8ee2394557a312e56e8",
+    "governor_events_v2/pilot_results/gemini/6550100/q28/request.json": "d860cb95556803f54846564293b057b20052017078c42e9db91b76768e25c13e",
+    "governor_events_v2/pilot_results/gemini/6550101/q27/request.json": "92858fd9519060b5e51d8e22b13b9af2b99237b4b4415cdc019ef9679e1aa9dc",
+    "governor_events_v2/pilot_results/gemini/6550101/q28/request.json": "5fac21c34d66e98bd4f608bdd3633284c31f27aea3cc762c04930503ed2bd320"
+  },
+  "payload_sha256": {
+    "payloads/pair1/q27.json": "6d5fecf1b5bcbaed6fe18ec554a0ce11492849140b2279124d113caf49828ffa",
+    "payloads/pair1/update.json": "2ba6d55e2f492fe5f13c647dbc033dbb233c87f91a7d1a873962898ea309e126",
+    "payloads/pair2/q27.json": "1f9761f7485e0dda0d65e24eed2d0d8b9966866bb606b0e789bf60bb85b1985e",
+    "payloads/pair2/update.json": "05d31630562893da446742d449878edcd19bfcdc20e09f06be84319954895e9e"
+  },
+  "protected_sha256": {
+    "governor_events_v2/pilot_results/lock.json": "e03ac1c72c4b534bff00996c2d78abbed7515d7d27a8dc932c72df21f1d65966",
+    "governor_events_v2/pilot_results/paused.json": "8ecf411f2d720c2159a30d9ee8787aaa4a49f00994accbff4fa5dd9c37e67a7c",
+    "governor_events_v2/clients.py": "8867230b850c1ee2696cfd8fb2c4ed0dbd4322446b2fd2251792ef1bd9ca7655",
+    "governor_events_v2/protocol.py": "938d7182c2dc5d60c2dc0a61110449f36ff9c9907b9e544b34e6493fd74a2e82",
+    "governor_events_v2/experiment.py": "f5409f1f49f0d11f287c6404362a21cec88be2c9a9d65d1060ea8e124d637280"
+  },
+  "source_sha256": {
+    "governor_events_v2/cache_review/signature_probe.py": "7d739560b600d69df05702024bd6cf6fb32cfecb80c99e95d953dabb3d03bd1a",
+    "governor_events_v2/cache_review/conversation_probe.py": "810aa58f65143d00afdc7b83e351e0bea18a90dc224d5c87a4ba274247531031"
+  },
+  "primary": "First q28 request per arm, with identical public input, prior answer, headers and parameters. Only thoughtSignature fields differ. Pair1 omitted first; pair2 preserved first.",
+  "construction": "Both q28 variants derive from the same most recent q27 repeat response in that pair. Preserve the original model final-answer message, then omit only thoughtSignature fields in the removed variant. Freeze both payloads together before either is sent. Never feed q28 answers back.",
+  "order_caveat": "The two arms share a namespace and cache history intentionally to keep all visible text identical. The second q28 request may benefit from the first. Report first-served and second-served results separately; counterbalancing two paths does not eliminate all carryover.",
+  "scope": "Optional-field omission/cache interoperability only. No decoding, modification or forgery of signature contents. No model thought text in requests. No simulation advancement; exclude all outputs from governance.",
+  "stop": "Stop on any failure, unresolved request, changed frozen data, more than 12 requests, altered visible input, proxy reinsertion of an omitted signature, or generation/session/account change. No retry, proxy changes, or bypass of server validation."
+}

@@ -1,0 +1,23 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"0\",\n    \"person\": \"30 if lost == 1 else 10\",\n    \"owner\": \"0.2*div\",\n    \"fund\": \"0.5\"\n  },\n  \"note\": \"This law maintains the established industrial and investment framework while modestly increasing personal transfers to support worker consumption and overall welfare during economic transitions. The technology purchase tax remains zero to avoid hindering efficient automation adoption, and public equity funding is held at fifty percent to ensure stable capital accumulation and capacity expansion across AI providers. Personal income support is slightly raised for both employed residents and displaced workers to directly enhance utility through higher consumption, while carefully respecting public debt limits and maintaining fiscal sustainability throughout the remainder of the term.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 1518,
+    "total_tokens": 16233,
+    "prompt_tokens": 14715,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1347
+    },
+    "prompt_tokens_details": {
+      "cached_tokens": 12258
+    }
+  },
+  "finish": "stop",
+  "response_id": "tzUma4roK-_7ytMPyLm0qQk",
+  "transport": "cliproxyapi-chat-completions",
+  "elapsed_seconds": 4.922091932035983,
+  "completed": "2026-12-19T07:43:56.048052+00:00",
+  "seed": 6550100,
+  "arm": "optimized",
+  "quarter": 18
+}

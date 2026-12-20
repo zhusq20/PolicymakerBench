@@ -1,0 +1,61 @@
+{
+  "output": "{\"law\":null,\"note\":\"I keep the current additional law. It has a 25% dividend surtax, a 100% tax on autonomous-production invoices, a 15% employer wage subsidy, an $80 weekly payment to residents with no pay, and 30% of the refundable surplus used for AI provider equity. Public debt is zero, so there is no fiscal pressure. Consumption is stable, and dividends and public equity income, now about 49% of provider equity, support nonworking residents. Provider prices spiked recently, which looks like an energy or power shock. I do not want to change tax rules in the middle of that shock. Changing them could add uncertainty for investment and hiring. The main risks are persistently low employment, where only 3 or 4 of 20 workers are employed, and rising provider concentration. I will keep watching prices, employment, and debt, and adjust if conditions change clearly.\"}",
+  "served": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 22033,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 563,
+    "output_tokens_details": {
+      "thinking_tokens": 273
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 22033,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 563,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 22033,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 22033
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 563,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 22033,
+      "webSearchRequests": 0,
+      "costUSD": 0.093766,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 273,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 22033,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "cost_usd": 0.093766,
+  "turns": 1,
+  "transport": "claude-cli",
+  "start_unix": 1797664113.8580906,
+  "elapsed_seconds": 6.048337697982788
+}

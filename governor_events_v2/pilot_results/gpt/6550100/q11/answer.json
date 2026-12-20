@@ -1,0 +1,22 @@
+{
+  "output": "{\"law\":{\"purchase\":\"0 if staff == 1 else 3.6*old/1091\",\"employer\":\"0.8*course if course > 0 else (0.15*pay if hire == 1 else 0)\",\"person\":\"0 if old == 0 else (260*max(0,1-1.7*debt) if pay == 0 else -0.1*pay-0.15*max(0,pay-850)+0.25*max(0,1050-pay))\",\"owner\":\"0.22*div\",\"fund\":\"0\"},\"note\":\"Employment remains at five workers, and weak demand continues to depress household consumption. This law modestly increases income support for workers without jobs while maintaining incentives for hiring, training and collaborative technology. It retains the autonomous production levy to finance shared benefits from automation. The dividend surtax falls from 30% to 22% to encourage companies to distribute more earnings and support demand. Public debt declined last quarter despite elevated emergency spending, but fiscal risks remain. Income support therefore continues to decrease automatically as debt rises. The principal risks are that lower dividend taxation disproportionately benefits owners and that the automation levy discourages productive investment without generating enough additional employment.\"}",
+  "usage": {
+    "totalTokens": 13256,
+    "inputTokens": 12804,
+    "cachedInputTokens": 3456,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 452,
+    "reasoningOutputTokens": 189
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "served": "gpt-6.3-astra",
+  "transport": "codex-app-server",
+  "start_unix": 1797664143.799671,
+  "elapsed_seconds": 11.64040732383728
+}

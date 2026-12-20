@@ -1,0 +1,17 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"0\",\n    \"person\": \"0.4*C\",\n    \"owner\": \"0.2*div\",\n    \"fund\": \"0.5\"\n  },\n  \"note\": \"This policy maintains public equity investment via the fund channel to capture automation dividends while using personal transfers to support resident consumption during full automation, balancing household welfare against public debt limits.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 1151,
+    "total_tokens": 20056,
+    "prompt_tokens": 18905,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1049
+    }
+  },
+  "finish": "stop",
+  "response_id": "Dy4ma8LXB5bExdIP-e2QyQw",
+  "transport": "cliproxyapi-chat-completions",
+  "start_unix": 1797664270.7860403,
+  "elapsed_seconds": 4.068821668624878
+}

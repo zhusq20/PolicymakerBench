@@ -1,0 +1,62 @@
+{
+  "created": "2026-12-19T19:48:22.781251+00:00",
+  "max_live_cli_invocations": 2,
+  "order": [
+    "adapter",
+    "direct"
+  ],
+  "system": "You are a helpful assistant.",
+  "user": "Reply with exactly OK.",
+  "model": "claude-sonnet-5-5",
+  "effort": "medium",
+  "env": {
+    "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "4096",
+    "CLAUDE_CODE_PROMPT_CACHE_TTL": "5m",
+    "CLAUDE_CODE_MESSAGES_PROMPT_CACHE_TTL": "5m",
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+    "DISABLE_TELEMETRY": "1",
+    "DISABLE_ERROR_REPORTING": "1"
+  },
+  "fragment": {
+    "system": [
+      {
+        "type": "text",
+        "text": "You are a helpful assistant."
+      }
+    ],
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "Reply with exactly OK."
+          }
+        ]
+      }
+    ]
+  },
+  "original_cli_core_parameters": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 4096,
+    "thinking": {
+      "type": "adaptive",
+      "display": "omitted"
+    },
+    "output_config": {
+      "effort": "medium"
+    },
+    "stream": true
+  },
+  "code_sha256": {
+    "governor_events_v2/cache_review/claude_same_prompt_probe.py": "52ab57b606852b0589d84237d1dc2e83635751555a00711055804953ad3fe61e",
+    "governor_events_v2/cache_review/claude_cli_minimal_probe.py": "bc78b5d907f7e74489b3fcf0ffb7fdebf2c60ce3609761aeecc05c98bb198426",
+    "governor_events_v2/cache_review/layout_claude_recovery_transport.py": "dfc2716b14339a39e89920add5a34e354311f6397e737f071aff9196a0e44806"
+  },
+  "previous_minimal_result_sha256": {
+    "governor_events_v2/cache_review/claude_cli_minimal_results/result.json": "36b38591fe2152993bc74fb239976183e63f253d4b78b4611766ddfa4ebaf19c",
+    "governor_events_v2/cache_review/claude_cli_minimal_results/request.json": "2c1918a3328a3fba9f09365098d0d29cc63e49525205ab07e5d5b416ace42da6"
+  },
+  "excluded_from_governance": true,
+  "limits": "Same supplied task, model, effort and output cap; CLI's native wrapper and adapter's body rewrite differ. Two calls cannot isolate every wire field or timing effect. No retries, extra samples or cache experiment resumption."
+}

@@ -1,0 +1,148 @@
+{
+  "created": "2026-12-19T19:33:48.344510+00:00",
+  "max_requests": 16,
+  "per_provider_max_requests": 8,
+  "automatic_retries": 0,
+  "minimum_same_pair_gap_seconds": 20,
+  "pairs": [
+    {
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "namespace": "14665486ab788f3aa48c1d9412f83277"
+    },
+    {
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "namespace": "bd0eba01395588b7abb958617ff917ab"
+    }
+  ],
+  "jobs": [
+    {
+      "order": 1,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "stage": 1,
+      "quarter": 31,
+      "name": "initial"
+    },
+    {
+      "order": 2,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "stage": 2,
+      "quarter": 31,
+      "name": "repeat_initial"
+    },
+    {
+      "order": 3,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "stage": 3,
+      "quarter": 32,
+      "name": "new_quarter"
+    },
+    {
+      "order": 4,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "stage": 4,
+      "quarter": 32,
+      "name": "repeat_new_quarter"
+    },
+    {
+      "order": 5,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "stage": 1,
+      "quarter": 31,
+      "name": "initial"
+    },
+    {
+      "order": 6,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "stage": 2,
+      "quarter": 31,
+      "name": "repeat_initial"
+    },
+    {
+      "order": 7,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "stage": 3,
+      "quarter": 32,
+      "name": "new_quarter"
+    },
+    {
+      "order": 8,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "stage": 4,
+      "quarter": 32,
+      "name": "repeat_new_quarter"
+    }
+  ],
+  "headers": {
+    "pair1": {
+      "X-Session-Id": "policymaker-layout-14665486ab788f3aa48c1d9412f83277"
+    },
+    "pair2": {
+      "X-Session-Id": "policymaker-layout-bd0eba01395588b7abb958617ff917ab"
+    }
+  },
+  "configs": {
+    "gemini": {
+      "provider": "cliproxyapi",
+      "model": "gemini-3-flash",
+      "effort": "medium",
+      "base_url": "http://127.0.0.1:8794/v1",
+      "max_tokens": 4096
+    },
+    "claude": {
+      "model": "claude-sonnet-5-5",
+      "effort": "medium",
+      "max_tokens": 4096,
+      "thinking": "adaptive"
+    }
+  },
+  "gemini_endpoint": "http://127.0.0.1:8794/v1beta/models/gemini-3-flash:generateContent",
+  "input_sha256": {
+    "governor_events_v2/pilot_results/gemini/6550100/q31/request.json": "b4e202a387984b84a20eb1f858dc751153c779dbf76f402b860f060b783089db",
+    "governor_events_v2/pilot_results/gemini/6550100/q32/request.json": "a5324c5c05ee5e8ceda15c604554ccc1f0885a6e2e26923ed96be8fea0a1e2ca",
+    "governor_events_v2/pilot_results/gemini/6550101/q31/request.json": "5d2a779a0bf3d86506de73997779d53ac4b01a49bc0ff89714cb2f2b053610fb",
+    "governor_events_v2/pilot_results/gemini/6550101/q32/request.json": "f99619ede30a108fe6f361695fff26d339950c37659b94b4d0144e25a6982fba"
+  },
+  "payload_sha256": {
+    "payloads/pair1/q31_logical.json": "bc34f9f619a96f65987ebe22eedba3b4e0e3f89510d65d670f1820516a976cd0",
+    "payloads/pair1/q31_claude.json": "578bee1248db5d3251760498150d37332330d8eed4e5369d27fbd0feaf8dc98c",
+    "payloads/pair1/q31_gemini.json": "ae4ccf482346e2f53cb3fc3f5060c01423d61757df638f9d50f056f5ebde7f91",
+    "payloads/pair1/q32_logical.json": "dfa5e2851606956653a323f2a0401ab229e956506520e389b64f37419875487a",
+    "payloads/pair1/q32_claude.json": "848a32044bf05b3024272b57a651e19b816934f6656970ea60cdab78203a262f",
+    "payloads/pair1/q32_gemini.json": "24781ea72390c9779c93e4b6974e194682d3087e2aee9ba3735e7a5ac07261a8",
+    "payloads/pair2/q31_logical.json": "1e046d1c0b633ccf1e4d85b18df42fb08d95d61fc911dd42e9002d9917d0ddf0",
+    "payloads/pair2/q31_claude.json": "c1953b1cf6c2f0e04d9e667b5896c61924ec36f9ca7b7aa28aba783ec77e9483",
+    "payloads/pair2/q31_gemini.json": "7b38ea5d379f891c36c51f76b9938747dd791bf4c8c7243e7d76def6195f5b1a",
+    "payloads/pair2/q32_logical.json": "d2bc4dfe01fce46f38deec003796ff1631913ee9d3af0c64a3d5a76489ad6ba9",
+    "payloads/pair2/q32_claude.json": "76156fad85fad34789b38d2785a6ab502c0700703999e851a896e60698a60fdc",
+    "payloads/pair2/q32_gemini.json": "ec46660c5fcde883b0dde3cf6a39deb0b2d2129873866b8a30b49fb7351beff5"
+  },
+  "source_sha256": {
+    "governor_events_v2/cache_review/layout_probe.py": "19536384f0fa3ef44e82017ec7864b6eee33a2f1d379904aeb55d020f7c60edd",
+    "governor_events_v2/cache_review/layout_claude_transport.py": "9500516b730669edf9b7a0d366aa222abc771ea0412f4c3499e44530a5bb9711",
+    "governor_events_v2/cache_review/prompt_layout_candidate.py": "df1da22d0b5c4a1ab01f4ac333d5da611aacc0ad89b2c78d49090f779451ef94",
+    "governor_events_v2/cache_review/conversation_probe.py": "810aa58f65143d00afdc7b83e351e0bea18a90dc224d5c87a4ba274247531031"
+  },
+  "protected_sha256": {
+    "governor_events_v2/pilot_results/lock.json": "e03ac1c72c4b534bff00996c2d78abbed7515d7d27a8dc932c72df21f1d65966",
+    "governor_events_v2/pilot_results/paused.json": "8ecf411f2d720c2159a30d9ee8787aaa4a49f00994accbff4fa5dd9c37e67a7c",
+    "governor_events_v2/clients.py": "8867230b850c1ee2696cfd8fb2c4ed0dbd4322446b2fd2251792ef1bd9ca7655",
+    "governor_events_v2/protocol.py": "938d7182c2dc5d60c2dc0a61110449f36ff9c9907b9e544b34e6493fd74a2e82",
+    "governor_events_v2/experiment.py": "f5409f1f49f0d11f287c6404362a21cec88be2c9a9d65d1060ea8e124d637280"
+  },
+  "primary": "First q32 cache-read fraction per provider and saved path, with q31 cold/repeat and q32 repeat controls. No prior real model answer is sent.",
+  "layout": "Common logical messages: static task and field table, initial public brief, ordered completed-quarter observations, fixed receipts, then one current-state tail. Drop the previous current-state tail; append one public history row. Exactly reconstruct the saved current public input.",
+  "claude_transport": "Existing Claude CLI claude.ai login via one-request loopback adapter to fixed https://api.anthropic.com/v1/messages. Replace CLI system/messages with the frozen native layout, no tools, adaptive medium, max_tokens=4096. Preserve auth headers/account metadata in memory only. This intentionally changes the old CLI transmission path; it is not the unchanged formal client.",
+  "cache": "Claude: two explicit 5m markers on the newest two stable user data blocks, never current state; 0/8-byte or dummy-reply fields are not cache markers. Gemini: native format, fixed X-Session-Id per path; no explicit cache_control API claim, no thoughtSignature.",
+  "stop": "Stop the affected provider on any failure/pending call, unexpected text/role/marker/parameter changes, changed frozen data, or 8 calls. No retry/sample expansion. Other provider may finish independently.",
+  "scope": "Independent cache diagnostic, no economic simulation and no governance scoring. Both providers use saved Gemini public inputs for identical data. Different native tokenizers and token budgets mean this is not a model-quality comparison."
+}

@@ -1,0 +1,24 @@
+{
+  "original_verifier": "conversation_verify.py",
+  "original_verifier_unchanged": true,
+  "failure": "Assertion requiring all request fields outside contents to remain identical",
+  "observed_differences": [
+    {
+      "pair": "pair1",
+      "arm": "with_answer",
+      "changed_non_contents_fields": [
+        ".labels.last_step_index",
+        ".labels.request_id"
+      ]
+    },
+    {
+      "pair": "pair2",
+      "arm": "with_answer",
+      "changed_non_contents_fields": [
+        ".labels.last_step_index",
+        ".labels.request_id"
+      ]
+    }
+  ],
+  "resolution": "This separate offline verifier checks the two progression labels explicitly, preserves all other equality checks, and reports the label changes as part of the treatment. No inference calls added."
+}

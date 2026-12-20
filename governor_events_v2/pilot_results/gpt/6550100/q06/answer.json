@@ -1,0 +1,23 @@
+{
+  "output": "{\"law\":{\"purchase\":\"0 if staff == 1 else 2.65*old/1091\",\"employer\":\"0.8*course if course > 0 else (0.15*pay if hire == 1 else 0)\",\"person\":\"0 if old == 0 else (365*max(0,1-2*debt) if pay == 0 else -0.1*pay-0.15*max(0,pay-850)+0.25*max(0,1050-pay))\",\"owner\":\"0.18*div\",\"fund\":\"0\"},\"note\":\"Employment has remained at 13 workers for four quarters, while autonomous service prices have fallen and public debt remains zero. This law modestly increases the autonomous production tax and raises weekly support for workers without earnings from $330 to $365. Collaborative technologies remain untaxed, and subsidies for hiring and training continue. The aim is to share productivity gains more broadly while preserving opportunities for paid work. Dividend taxation remains unchanged to avoid discouraging distributions. The main risks are that higher automation taxes could reduce productive investment and that increased income support could discourage job acceptance. The support payment automatically declines if public debt rises, providing a safeguard against unexpected fiscal pressures.\"}",
+  "usage": {
+    "totalTokens": 11420,
+    "inputTokens": 10924,
+    "cachedInputTokens": 3456,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 496,
+    "reasoningOutputTokens": 234
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "served": "gpt-6.3-astra",
+  "transport": "codex-app-server",
+  "start_unix": 1797664084.563379,
+  "elapsed_seconds": 12.625989198684692
+}

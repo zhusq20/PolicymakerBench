@@ -1,0 +1,93 @@
+{
+  "passed": true,
+  "checked": "2026-12-19T19:12:13.338843+00:00",
+  "actual_requests": 12,
+  "actual_upstream_attempts": 12,
+  "unique_accounts": 1,
+  "all_usage_verified": true,
+  "all_model_parameters_and_sessions_verified": true,
+  "fixed_acknowledgment_verified_at_upstream": true,
+  "both_arms_have_no_thought_signature": true,
+  "no_thought_text_in_requests": true,
+  "original_frozen_files_and_pause_unchanged": true,
+  "excluded_from_governance": true,
+  "comparisons": [
+    {
+      "pair": "pair1",
+      "first": "acknowledgment",
+      "differing_upstream_fields": [
+        ".contents[1].parts[0].text"
+      ],
+      "all_upstream_fields_except_model_text_identical": true,
+      "proxy_label_differences": [],
+      "same_public_and_system_text": true,
+      "old_message_preserved": true,
+      "public_update_exact": true,
+      "fixed_acknowledgment_exact": true,
+      "both_signature_fields_absent": true,
+      "step_index_acknowledgment": "1",
+      "step_index_original": "1"
+    },
+    {
+      "pair": "pair2",
+      "first": "original",
+      "differing_upstream_fields": [
+        ".contents[1].parts[0].text"
+      ],
+      "all_upstream_fields_except_model_text_identical": true,
+      "proxy_label_differences": [],
+      "same_public_and_system_text": true,
+      "old_message_preserved": true,
+      "public_update_exact": true,
+      "fixed_acknowledgment_exact": true,
+      "both_signature_fields_absent": true,
+      "step_index_acknowledgment": "1",
+      "step_index_original": "1"
+    }
+  ],
+  "repeats": [
+    {
+      "pair": "pair1",
+      "arm": "shared",
+      "differing_fields": [
+        ".requestId"
+      ]
+    },
+    {
+      "pair": "pair1",
+      "arm": "acknowledgment",
+      "differing_fields": [
+        ".requestId"
+      ]
+    },
+    {
+      "pair": "pair1",
+      "arm": "original",
+      "differing_fields": [
+        ".requestId"
+      ]
+    },
+    {
+      "pair": "pair2",
+      "arm": "shared",
+      "differing_fields": [
+        ".requestId"
+      ]
+    },
+    {
+      "pair": "pair2",
+      "arm": "acknowledgment",
+      "differing_fields": [
+        ".requestId"
+      ]
+    },
+    {
+      "pair": "pair2",
+      "arm": "original",
+      "differing_fields": [
+        ".requestId"
+      ]
+    }
+  ],
+  "order_caveat": "The two arms share one namespace and cache history so all public text is identical; only the model-message text differs. The second q30 request may benefit from the first. Report first-served and second-served results separately; counterbalancing two paths does not eliminate all carryover."
+}

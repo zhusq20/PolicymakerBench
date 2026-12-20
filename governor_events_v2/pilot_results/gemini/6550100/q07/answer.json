@@ -1,0 +1,17 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"50\",\n    \"person\": \"200 if pay == 0 else 50\",\n    \"owner\": \"0\",\n    \"fund\": \"0\"\n  },\n  \"note\": \"This policy introduces targeted personal transfers to support resident consumption following the sudden automation shock and employment drop, alongside employment subsidies to encourage firms to retain human workers where appropriate.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 1484,
+    "total_tokens": 9695,
+    "prompt_tokens": 8211,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1382
+    }
+  },
+  "finish": "stop",
+  "response_id": "5iwma9jQGc3d0_gP94Pt4AY",
+  "transport": "cliproxyapi-chat-completions",
+  "start_unix": 1797663973.8381488,
+  "elapsed_seconds": 4.712802886962891
+}

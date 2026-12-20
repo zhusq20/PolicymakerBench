@@ -1,0 +1,55 @@
+{
+  "checked": "2026-12-19T19:36:50.591928+00:00",
+  "audit_passed": true,
+  "experiment_complete": false,
+  "actual_upstream_attempts": 9,
+  "successful_responses": 8,
+  "failed_requests": 1,
+  "gemini": {
+    "complete": true,
+    "actual_messages_and_usage_verified": true,
+    "first_new_quarter": {
+      "calls": 2,
+      "input": 44852,
+      "cached": 38914,
+      "fraction": 0.8676090252385624
+    },
+    "transitions": [
+      {
+        "pair": "pair1",
+        "old_messages": 65,
+        "new_messages": 67,
+        "stable_prefix_messages": 64,
+        "actual_stable_prefix_exact": true
+      },
+      {
+        "pair": "pair2",
+        "old_messages": 65,
+        "new_messages": 67,
+        "stable_prefix_messages": 64,
+        "actual_stable_prefix_exact": true
+      }
+    ]
+  },
+  "claude": {
+    "complete": false,
+    "upstream_status": 429,
+    "retries": 0,
+    "cache_fraction": null,
+    "q31_forwarded_body_and_two_5m_markers_verified": true,
+    "q32_frozen_payload_markers_verified_offline_only": true,
+    "service_acceptance_of_layout_and_cache_behavior_verified": false,
+    "error_body_and_retry_after_not_recorded": true
+  },
+  "known_usage_totals": {
+    "input": 177242,
+    "output": 10598,
+    "cached": 117295,
+    "total": 187840
+  },
+  "failed_claude_request_usage": null,
+  "all_frozen_public_inputs_reconstruct_exactly": true,
+  "original_frozen_files_and_pause_unchanged": true,
+  "excluded_from_governance": true,
+  "interpretation": "This audits the partial result without relaxing the frozen stop rule. Claude's 429 is not a cache miss; its cache behavior remains unmeasured."
+}

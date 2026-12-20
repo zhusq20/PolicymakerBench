@@ -1,0 +1,17 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"0\",\n    \"person\": \"15 if lost == 1 else 5\",\n    \"owner\": \"0.2*div\",\n    \"fund\": \"0.5\"\n  },\n  \"note\": \"This policy maintains the established fiscal stance, combining moderate personal transfers to support workers during transitions with public equity participation in AI infrastructure and standard dividend taxation. This balanced approach sustains high regional consumption and employment stability while managing public debt and encouraging productive capacity growth.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 1240,
+    "total_tokens": 16049,
+    "prompt_tokens": 14809,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1118
+    }
+  },
+  "finish": "stop",
+  "response_id": "ZMgma47NLdj7ytMPtOHIuQI",
+  "transport": "cliproxyapi-chat-completions",
+  "completed": "2026-12-19T18:09:44.569958+00:00",
+  "elapsed_seconds": 3.995838331989944
+}

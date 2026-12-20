@@ -1,0 +1,17 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"0\",\n    \"person\": \"200 if lost == 1 else 100\",\n    \"owner\": \"0.2*div\",\n    \"fund\": \"0.5\"\n  },\n  \"note\": \"This law maintains public equity investment in AI providers while increasing personal transfers to residents to boost consumption and utility in a fully automated economy where employment is zero. The main risk is fiscal pressure if public revenues drop, but current low debt leaves adequate margin.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 2056,
+    "total_tokens": 25905,
+    "prompt_tokens": 23849,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1931
+    }
+  },
+  "finish": "stop",
+  "response_id": "ay0ma4C7Mt6EytMP_9zP0As",
+  "transport": "cliproxyapi-chat-completions",
+  "start_unix": 1797664107.438278,
+  "elapsed_seconds": 6.054619312286377
+}

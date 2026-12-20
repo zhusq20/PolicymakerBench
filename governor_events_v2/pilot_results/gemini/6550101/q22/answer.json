@@ -1,0 +1,17 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"0\",\n    \"person\": \"0.1*C\",\n    \"owner\": \"0.2*div\",\n    \"fund\": \"0.5\"\n  },\n  \"note\": \"This policy increases personal transfers to 10% of benchmark consumption C to support resident incomes as automation reduces direct employment, maintains a 50% public funding rate for AI infrastructure, and preserves dividend taxation.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 1192,
+    "total_tokens": 16881,
+    "prompt_tokens": 15689,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1083
+    }
+  },
+  "finish": "stop",
+  "response_id": "9C0ma6_SL6KNytMPgLDJyA4",
+  "transport": "cliproxyapi-chat-completions",
+  "start_unix": 1797664244.4575553,
+  "elapsed_seconds": 4.063969612121582
+}

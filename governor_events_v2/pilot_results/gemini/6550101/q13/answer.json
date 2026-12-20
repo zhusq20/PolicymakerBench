@@ -1,0 +1,17 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"0\",\n    \"person\": \"0.05*C\",\n    \"owner\": \"0.2*div\",\n    \"fund\": \"0.2\"\n  },\n  \"note\": \"This policy maintains a modest personal transfer (5% of C) to support resident consumption and utility, a 20% dividend surtax, and allocates 20% of public surplus to fund AI provider equity expansion. This encourages productivity growth and stable employment while avoiding debt limits.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 1269,
+    "total_tokens": 12486,
+    "prompt_tokens": 11217,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1143
+    }
+  },
+  "finish": "stop",
+  "response_id": "zC0ma_v1H-HFxdIPyfeG0Q8",
+  "transport": "cliproxyapi-chat-completions",
+  "start_unix": 1797664204.1781068,
+  "elapsed_seconds": 4.481093645095825
+}

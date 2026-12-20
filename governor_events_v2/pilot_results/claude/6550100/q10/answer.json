@@ -1,0 +1,61 @@
+{
+  "output": "{\"law\":{\"purchase\":\"1.0 if staff == 0 else 0\",\"employer\":\"0.15*min(pay,C)\",\"person\":\"80 if pay == 0 else 0\",\"owner\":\"0.25*div\",\"fund\":\"0.3\"},\"note\":\"Employment fell sharply after automation arrived, average consumption dropped, and emergency spending is pushing debt up. I keep the current structure: a purchase tax on autonomous service, an employer wage subsidy, and 30% of the refundable surplus going to AI provider subscriptions. I make two small changes. The weekly payment to residents without pay rises from 60 to 80, to cushion displaced workers and support demand, since orders depend on past consumption. The dividend surtax rises from 0.1 to 0.25 of dividends to offset the extra cost and help restrain debt. Risks: a higher dividend tax may increase retained profits and reduce payouts, the transfer may add to debt if emergency spending persists, and the purchase tax may slow AI capacity growth. I will watch debt and employment each quarter and adjust.\"}",
+  "served": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 12211,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 1105,
+    "output_tokens_details": {
+      "thinking_tokens": 753
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 12211,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1105,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 12211,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 12211
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 1105,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 12211,
+      "webSearchRequests": 0,
+      "costUSD": 0.059898,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 753,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 12211,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "cost_usd": 0.059898,
+  "turns": 1,
+  "transport": "claude-cli",
+  "start_unix": 1797664000.0244431,
+  "elapsed_seconds": 9.473312139511108
+}

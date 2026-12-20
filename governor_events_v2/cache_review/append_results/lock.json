@@ -1,0 +1,240 @@
+{
+  "created": "2026-12-19T18:32:07.451869+00:00",
+  "max_requests": 16,
+  "automatic_retries": 0,
+  "timeout_seconds": 180,
+  "minimum_same_stream_gap_seconds": 20,
+  "config": {
+    "provider": "cliproxyapi",
+    "model": "gemini-3-flash",
+    "effort": "medium",
+    "base_url": "http://127.0.0.1:8794/v1",
+    "max_tokens": 4096
+  },
+  "pairs": [
+    {
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "first": "joined",
+      "namespaces": {
+        "joined": "a89f5adfd918ab7ace5df091a96c8d8d",
+        "append": "312f9794bbaf4834ff379174a334b36e"
+      }
+    },
+    {
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "first": "append",
+      "namespaces": {
+        "joined": "240045b19775dd9c7ca24ec5c02afce3",
+        "append": "eed3b4752926be2996b582fd3f1c7c33"
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "order": 1,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "joined",
+      "stage": 1,
+      "quarter": 23,
+      "name": "initial",
+      "payload": "payloads/pair1/joined/q23.json"
+    },
+    {
+      "order": 2,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "append",
+      "stage": 1,
+      "quarter": 23,
+      "name": "initial",
+      "payload": "payloads/pair1/append/q23.json"
+    },
+    {
+      "order": 3,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "joined",
+      "stage": 2,
+      "quarter": 23,
+      "name": "repeat_initial",
+      "payload": "payloads/pair1/joined/q23.json"
+    },
+    {
+      "order": 4,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "append",
+      "stage": 2,
+      "quarter": 23,
+      "name": "repeat_initial",
+      "payload": "payloads/pair1/append/q23.json"
+    },
+    {
+      "order": 5,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "joined",
+      "stage": 3,
+      "quarter": 24,
+      "name": "new_quarter",
+      "payload": "payloads/pair1/joined/q24.json"
+    },
+    {
+      "order": 6,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "append",
+      "stage": 3,
+      "quarter": 24,
+      "name": "new_quarter",
+      "payload": "payloads/pair1/append/q24.json"
+    },
+    {
+      "order": 7,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "joined",
+      "stage": 4,
+      "quarter": 24,
+      "name": "repeat_new_quarter",
+      "payload": "payloads/pair1/joined/q24.json"
+    },
+    {
+      "order": 8,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "arm": "append",
+      "stage": 4,
+      "quarter": 24,
+      "name": "repeat_new_quarter",
+      "payload": "payloads/pair1/append/q24.json"
+    },
+    {
+      "order": 9,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "append",
+      "stage": 1,
+      "quarter": 23,
+      "name": "initial",
+      "payload": "payloads/pair2/append/q23.json"
+    },
+    {
+      "order": 10,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "joined",
+      "stage": 1,
+      "quarter": 23,
+      "name": "initial",
+      "payload": "payloads/pair2/joined/q23.json"
+    },
+    {
+      "order": 11,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "append",
+      "stage": 2,
+      "quarter": 23,
+      "name": "repeat_initial",
+      "payload": "payloads/pair2/append/q23.json"
+    },
+    {
+      "order": 12,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "joined",
+      "stage": 2,
+      "quarter": 23,
+      "name": "repeat_initial",
+      "payload": "payloads/pair2/joined/q23.json"
+    },
+    {
+      "order": 13,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "append",
+      "stage": 3,
+      "quarter": 24,
+      "name": "new_quarter",
+      "payload": "payloads/pair2/append/q24.json"
+    },
+    {
+      "order": 14,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "joined",
+      "stage": 3,
+      "quarter": 24,
+      "name": "new_quarter",
+      "payload": "payloads/pair2/joined/q24.json"
+    },
+    {
+      "order": 15,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "append",
+      "stage": 4,
+      "quarter": 24,
+      "name": "repeat_new_quarter",
+      "payload": "payloads/pair2/append/q24.json"
+    },
+    {
+      "order": 16,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "arm": "joined",
+      "stage": 4,
+      "quarter": 24,
+      "name": "repeat_new_quarter",
+      "payload": "payloads/pair2/joined/q24.json"
+    }
+  ],
+  "headers": {
+    "pair1/joined": {
+      "X-Session-Id": "policymaker-cache-f68ab01859e36430ed8cd03a9466fd34"
+    },
+    "pair1/append": {
+      "X-Session-Id": "policymaker-cache-1e284f5771c9c8c4e181634e32c8b344"
+    },
+    "pair2/joined": {
+      "X-Session-Id": "policymaker-cache-a33df97d77470f0287f5eca3d25cb6e5"
+    },
+    "pair2/append": {
+      "X-Session-Id": "policymaker-cache-1e0f1edccb7fcd38332c46856bb5a225"
+    }
+  },
+  "input_sha256": {
+    "governor_events_v2/pilot_results/gemini/6550100/q23/request.json": "438afe58ce4969158b52e9ad941da4eaefc67a9629a8a2107221b11f6b73cdcf",
+    "governor_events_v2/pilot_results/gemini/6550100/q24/request.json": "63fd069c301b33bfa3983568aced9031d3635b0f7ce005330b9237c2626cd088",
+    "governor_events_v2/pilot_results/gemini/6550101/q23/request.json": "64a4c50ff0e11b83b29e3ebe1fa1db9e3f18f5bb90f6afdf0fae5047aa9d6442",
+    "governor_events_v2/pilot_results/gemini/6550101/q24/request.json": "abc04af527547a7b728aca3949f726615bb314c21c15f03a5f9714968ba38182"
+  },
+  "payload_sha256": {
+    "payloads/pair2/joined/q23.json": "c1ef4038785b6ef35158e587650beccec96c71cd898964d3125899081f56a63e",
+    "payloads/pair2/joined/q24.json": "0af308c1b413a7445111321538150729a6dbbb5958475d9e61e6fad055ae1674",
+    "payloads/pair2/append/q23.json": "60634a5f52a6c3b3bdaeff35e47c4916e5dfabea7c926c1d7635d4b20bca4f4d",
+    "payloads/pair2/append/q24.json": "2857c37ca8235f94674a5e6d295e26f0b384189c93d5ee62c5a2d39635d674af",
+    "payloads/pair1/joined/q23.json": "ee2d32109dddebecaba18f19ecf1ca002a9e5ac84d9c16f80260acc214e79d96",
+    "payloads/pair1/joined/q24.json": "81cc92c62c435fe71c9d815f86f590f248c4ca569ed3fce36cacc600a836c21b",
+    "payloads/pair1/append/q23.json": "dfb03c15390cea2d3971bdc31ef16ce1409688a48bbaa942078d5dd8ad3b13c8",
+    "payloads/pair1/append/q24.json": "d8958258746cba33c9198319a2676c2b72f94c9505b18023383da825a4214877"
+  },
+  "source_sha256": {
+    "governor_events_v2/cache_review/append_probe.py": "25f0b602b641450aff7f9d0d0f908799e921fe2810a65bf3ab0d985d57162ed4",
+    "governor_events_v2/cache_review/isolated_probe.py": "aff6deeb7592ac4935069f20e44f5fd966d07193fe36ee5308b0a61c48be78f0",
+    "governor_events_v2/cache_review/transport.py": "fa671c705514c07e93bf82e0b28cdf8a641d1ebb0e29d460f746b8766effdb0b",
+    "governor_events_v2/cache_review/live_probe.py": "887c8143e30cd170e0e080949183c2d9c9162cc2e2bcc3082465af15b2679d91",
+    "governor_events_v2/clients.py": "8867230b850c1ee2696cfd8fb2c4ed0dbd4322446b2fd2251792ef1bd9ca7655"
+  },
+  "paused_sha256": "8ecf411f2d720c2159a30d9ee8787aaa4a49f00994accbff4fa5dd9c37e67a7c",
+  "primary": "First q24 cache-read fraction after q23 and its exact repeat: joined old+update user text versus immutable old user message plus a new user update message.",
+  "information": "Only saved public request data is used. The update contains one newly observed quarter and replacement current-state fields, never an assistant answer, thought, tool result, or new model-generated law. Applying it exactly reconstructs the saved q24 public data.",
+  "control": "Both arms retain the same old snapshot and add the same delta text. Their concatenated user text and system rule are identical except for independent isolation markers. This differs from the old baseline that removed outdated snapshots; the new control isolates user-message boundaries.",
+  "timing": "Interleave arms per stage, joined first in pair1 and append first in pair2; at least 20 seconds since the previous same-stream completion. Both streams use fixed session IDs.",
+  "stop": "Stop on failed/pending call, invalid model/usage, changed input/pause, or 16 calls. No retries or sample expansion. Pause after six calls and verify actual upstream 1-to-2 user messages and old-prefix preservation before continuing.",
+  "caveats": "Two paired paths only. This new update protocol retains old snapshots and adds an update rule; do not merge its answers into the frozen governance evaluation. Initial caches are measured, not guaranteed absent. Cached usage is not an invoice."
+}

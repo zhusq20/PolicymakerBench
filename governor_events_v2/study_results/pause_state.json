@@ -1,0 +1,157 @@
+{
+  "paused_at": "2026-12-19T23:16:41.228266+00:00",
+  "reason": "User requested pause before changing formula submission format",
+  "state": "paused",
+  "supervisor_pid": 4081665,
+  "process_group": 4081665,
+  "local_processes": [
+    {
+      "pid": 4081665,
+      "state": "T"
+    },
+    {
+      "pid": 4081885,
+      "state": "T"
+    },
+    {
+      "pid": 4091695,
+      "state": "T"
+    },
+    {
+      "pid": 4091767,
+      "state": "T"
+    },
+    {
+      "pid": 4097122,
+      "state": "T"
+    },
+    {
+      "pid": 4098267,
+      "state": "T"
+    },
+    {
+      "pid": 4103625,
+      "state": "T"
+    },
+    {
+      "pid": 4104434,
+      "state": "T"
+    },
+    {
+      "pid": 4106503,
+      "state": "T"
+    },
+    {
+      "pid": 4106505,
+      "state": "T"
+    },
+    {
+      "pid": 4106534,
+      "state": "T"
+    },
+    {
+      "pid": 4106795,
+      "state": "T"
+    },
+    {
+      "pid": 4107039,
+      "state": "T"
+    }
+  ],
+  "all_local_processes_stopped": true,
+  "watcher_pid": 3775767,
+  "automatic_resume": false,
+  "previous_status": {
+    "updated": "2026-12-19T23:16:06.914261+00:00",
+    "stage": "governor_events_v2.study_formal",
+    "scheduler": "parallel independent episodes",
+    "output": "/mnt/disk2_from_server2/siqizhu4/PolicymakerBench/governor_events_v2/study_results/formal",
+    "concurrency": {
+      "gpt": 4,
+      "claude": 2,
+      "gemini": 2
+    },
+    "state": "running",
+    "failures": {},
+    "processes": {
+      "gpt": [
+        {
+          "task": "demand_6560100_low",
+          "pid": 4081885,
+          "exit_code": null
+        },
+        {
+          "task": "demand_6560100_high",
+          "pid": 4091695,
+          "exit_code": null
+        },
+        {
+          "task": "wage_6560101_low",
+          "pid": 4091767,
+          "exit_code": null
+        },
+        {
+          "task": "wage_6560101_high",
+          "pid": 4098267,
+          "exit_code": null
+        }
+      ],
+      "claude": [
+        {
+          "task": "demand_6560101_low",
+          "pid": 4097122,
+          "exit_code": null
+        },
+        {
+          "task": "demand_6560101_high",
+          "pid": 4106795,
+          "exit_code": null
+        }
+      ],
+      "gemini": [
+        {
+          "task": "demand_6560101_high",
+          "pid": 4103625,
+          "exit_code": null
+        },
+        {
+          "task": "wage_6560102_low",
+          "pid": 4104434,
+          "exit_code": null
+        }
+      ]
+    },
+    "queued": {
+      "gpt": 40,
+      "claude": 36,
+      "gemini": 35
+    }
+  },
+  "models": {
+    "gpt": {
+      "completed_tasks": 4,
+      "saved_answers": 211,
+      "recorded_requests_without_saved_answer": [
+        "gpt/demand_6560100_high/q14/request.json",
+        "gpt/demand_6560100_low/q21/request.json",
+        "gpt/wage_6560101_high/q08/request.json"
+      ]
+    },
+    "claude": {
+      "completed_tasks": 10,
+      "saved_answers": 419,
+      "recorded_requests_without_saved_answer": [
+        "claude/demand_6560101_high/q01/request.json",
+        "claude/demand_6560101_low/q20/request.json"
+      ]
+    },
+    "gemini": {
+      "completed_tasks": 11,
+      "saved_answers": 410,
+      "recorded_requests_without_saved_answer": [
+        "gemini/wage_6560102_low/q05/request.json",
+        "gemini/demand_6560101_high/q06/request.json"
+      ]
+    }
+  }
+}

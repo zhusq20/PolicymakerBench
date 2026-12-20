@@ -1,0 +1,17 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"0\",\n    \"person\": \"10 if lost == 1 else 0\",\n    \"owner\": \"0.2*div\",\n    \"fund\": \"0.5\"\n  },\n  \"note\": \"This policy maintains targeted support for workers and employment by providing a personal transfer to individuals who have lost or changed their initial jobs, helping to cushion income shocks during economic shifts. Meanwhile, purchase taxes on automated and collaborative technology are kept at zero to encourage efficiency gains and productivity growth. The law retains a moderate dividend tax on company payouts and allocates half of the refundable public surplus toward AI provider equity, fostering critical infrastructure investment while strictly avoiding excessive public debt. This balanced fiscal strategy aims to sustain high household consumption, support stable labor market dynamics, and smooth the region's long-term transition through technological change without imposing undue burdens or market distortions.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 1445,
+    "total_tokens": 16160,
+    "prompt_tokens": 14715,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1245
+    }
+  },
+  "finish": "stop",
+  "response_id": "HC0ma__kK-6ko_UP7saZUA",
+  "transport": "cliproxyapi-chat-completions",
+  "start_unix": 1797664028.4108145,
+  "elapsed_seconds": 4.533874988555908
+}

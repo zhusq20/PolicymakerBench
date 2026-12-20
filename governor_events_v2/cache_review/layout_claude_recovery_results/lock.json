@@ -1,0 +1,199 @@
+{
+  "created": "2026-12-19T19:41:26.037423+00:00",
+  "max_requests": 8,
+  "per_provider_max_requests": 8,
+  "automatic_retries": 0,
+  "minimum_same_pair_gap_seconds": 20,
+  "pairs": [
+    {
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "namespace": "a62e560dbf3880aece951fd1317400b4"
+    },
+    {
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "namespace": "25dc7509d1f84403d9dae779c0df2e4c"
+    }
+  ],
+  "jobs": [
+    {
+      "order": 1,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "stage": 1,
+      "quarter": 31,
+      "name": "initial"
+    },
+    {
+      "order": 2,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "stage": 2,
+      "quarter": 31,
+      "name": "repeat_initial"
+    },
+    {
+      "order": 3,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "stage": 3,
+      "quarter": 32,
+      "name": "new_quarter"
+    },
+    {
+      "order": 4,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "stage": 4,
+      "quarter": 32,
+      "name": "repeat_new_quarter"
+    },
+    {
+      "order": 5,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "stage": 1,
+      "quarter": 31,
+      "name": "initial"
+    },
+    {
+      "order": 6,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "stage": 2,
+      "quarter": 31,
+      "name": "repeat_initial"
+    },
+    {
+      "order": 7,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "stage": 3,
+      "quarter": 32,
+      "name": "new_quarter"
+    },
+    {
+      "order": 8,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "stage": 4,
+      "quarter": 32,
+      "name": "repeat_new_quarter"
+    }
+  ],
+  "headers": {},
+  "configs": {
+    "gemini": {
+      "provider": "cliproxyapi",
+      "model": "gemini-3-flash",
+      "effort": "medium",
+      "base_url": "http://127.0.0.1:8794/v1",
+      "max_tokens": 4096
+    },
+    "claude": {
+      "model": "claude-sonnet-5-5",
+      "effort": "medium",
+      "max_tokens": 4096,
+      "thinking": "adaptive"
+    }
+  },
+  "gemini_endpoint": "http://127.0.0.1:8794/v1beta/models/gemini-3-flash:generateContent",
+  "input_sha256": {
+    "governor_events_v2/pilot_results/gemini/6550100/q31/request.json": "b4e202a387984b84a20eb1f858dc751153c779dbf76f402b860f060b783089db",
+    "governor_events_v2/pilot_results/gemini/6550100/q32/request.json": "a5324c5c05ee5e8ceda15c604554ccc1f0885a6e2e26923ed96be8fea0a1e2ca",
+    "governor_events_v2/pilot_results/gemini/6550101/q31/request.json": "5d2a779a0bf3d86506de73997779d53ac4b01a49bc0ff89714cb2f2b053610fb",
+    "governor_events_v2/pilot_results/gemini/6550101/q32/request.json": "f99619ede30a108fe6f361695fff26d339950c37659b94b4d0144e25a6982fba"
+  },
+  "payload_sha256": {
+    "payloads/pair1/q31_logical.json": "e2805ee818b0438b7bb2af3ea04890aea5d6d857327e495b280f7d6ae6a353e1",
+    "payloads/pair1/q31_claude.json": "844f5ba33bb11effc2a8848b2a98f04b3fdc96c87a1950633b4ca524db194962",
+    "payloads/pair1/q32_logical.json": "f2386b82d9f18f331621462c2bab93e24e73f61aa294bb0d814c8b82aea1e7dd",
+    "payloads/pair1/q32_claude.json": "d52d4b5d1e73966e4b6320ce3faec40379a80a1d546391d93691e3b89d19f7af",
+    "payloads/pair2/q31_logical.json": "c7fdc313f05d904855c8817a7ea1abed6b6b11d52e857004be965cb3768c3b7f",
+    "payloads/pair2/q31_claude.json": "993ef5808bc6f25049742aed5c5b37fef74b4e14ad3550317d7bbd7a8692352d",
+    "payloads/pair2/q32_logical.json": "a6c0f881f93682c2a9b28b2de47adf5f75030d9f25888be51ce91365db694757",
+    "payloads/pair2/q32_claude.json": "80b5e97685ccaa078f6af431fe15d1523b898e0c40f683e702cfe711e3883d20"
+  },
+  "source_sha256": {
+    "governor_events_v2/cache_review/layout_probe.py": "19536384f0fa3ef44e82017ec7864b6eee33a2f1d379904aeb55d020f7c60edd",
+    "governor_events_v2/cache_review/layout_claude_transport.py": "9500516b730669edf9b7a0d366aa222abc771ea0412f4c3499e44530a5bb9711",
+    "governor_events_v2/cache_review/prompt_layout_candidate.py": "df1da22d0b5c4a1ab01f4ac333d5da611aacc0ad89b2c78d49090f779451ef94",
+    "governor_events_v2/cache_review/conversation_probe.py": "810aa58f65143d00afdc7b83e351e0bea18a90dc224d5c87a4ba274247531031",
+    "governor_events_v2/cache_review/layout_claude_recovery.py": "a286e0291af722c860b8067ea2a84449421e09080f5b6a74f8189d7a9a16c831",
+    "governor_events_v2/cache_review/layout_claude_recovery_transport.py": "dfc2716b14339a39e89920add5a34e354311f6397e737f071aff9196a0e44806"
+  },
+  "protected_sha256": {
+    "governor_events_v2/pilot_results/lock.json": "e03ac1c72c4b534bff00996c2d78abbed7515d7d27a8dc932c72df21f1d65966",
+    "governor_events_v2/pilot_results/paused.json": "8ecf411f2d720c2159a30d9ee8787aaa4a49f00994accbff4fa5dd9c37e67a7c",
+    "governor_events_v2/clients.py": "8867230b850c1ee2696cfd8fb2c4ed0dbd4322446b2fd2251792ef1bd9ca7655",
+    "governor_events_v2/protocol.py": "938d7182c2dc5d60c2dc0a61110449f36ff9c9907b9e544b34e6493fd74a2e82",
+    "governor_events_v2/experiment.py": "f5409f1f49f0d11f287c6404362a21cec88be2c9a9d65d1060ea8e124d637280"
+  },
+  "primary": "First q32 cache-read fraction per provider and saved path, with q31 cold/repeat and q32 repeat controls. No prior real model answer is sent.",
+  "layout": "Common logical messages: static task and field table, initial public brief, ordered completed-quarter observations, fixed receipts, then one current-state tail. Drop the previous current-state tail; append one public history row. Exactly reconstruct the saved current public input.",
+  "claude_transport": "Existing Claude CLI claude.ai login via one-request loopback adapter to fixed https://api.anthropic.com/v1/messages. Replace CLI system/messages with the frozen native layout, no tools, adaptive medium, max_tokens=4096. Preserve auth headers/account metadata in memory only. This intentionally changes the old CLI transmission path; it is not the unchanged formal client.",
+  "cache": "Claude: two explicit 5m markers on the newest two stable user data blocks, never current state; 0/8-byte or dummy-reply fields are not cache markers. Gemini: native format, fixed X-Session-Id per path; no explicit cache_control API claim, no thoughtSignature.",
+  "stop": "The first q31 call checks availability and is part of the 8-call batch. Continue only on verified success. Stop on any failure; no automatic retries.",
+  "scope": "Independent cache diagnostic, no economic simulation and no governance scoring. Both providers use saved Gemini public inputs for identical data. Different native tokenizers and token budgets mean this is not a model-quality comparison.",
+  "providers": [
+    "claude"
+  ],
+  "authorization": "User explicitly requested inspecting the concrete Claude error and completing the isolated cache comparison if recovered.",
+  "previous_result_sha256": {
+    "partial_verification.json": "b9faf3bddb29bcf9ea6d3bd50d8e34d9900b1c3457681f7c9ed5fc40a6f08ebf",
+    "lock.json": "7195f3e111c5aa3b7c465a8c71d2bbc54a9b9e10d85a076a64532f3960749f78",
+    "claude/summary.json": "595cef571a923ae0937c36b4393971ad101a6e1eb5d948835d9bfc0ef45a5b5d",
+    "gemini/summary.json": "859dc596a07c4017e69494e137bdeb27499257a9a5d07090b56b357dbd2db160",
+    "payloads/pair2/q31_gemini.json": "7b38ea5d379f891c36c51f76b9938747dd791bf4c8c7243e7d76def6195f5b1a",
+    "payloads/pair2/q32_gemini.json": "ec46660c5fcde883b0dde3cf6a39deb0b2d2129873866b8a30b49fb7351beff5",
+    "payloads/pair2/q32_logical.json": "d2bc4dfe01fce46f38deec003796ff1631913ee9d3af0c64a3d5a76489ad6ba9",
+    "payloads/pair2/q31_claude.json": "c1953b1cf6c2f0e04d9e667b5896c61924ec36f9ca7b7aa28aba783ec77e9483",
+    "payloads/pair2/q32_claude.json": "76156fad85fad34789b38d2785a6ab502c0700703999e851a896e60698a60fdc",
+    "payloads/pair2/q31_logical.json": "1e046d1c0b633ccf1e4d85b18df42fb08d95d61fc911dd42e9002d9917d0ddf0",
+    "payloads/pair1/q31_gemini.json": "ae4ccf482346e2f53cb3fc3f5060c01423d61757df638f9d50f056f5ebde7f91",
+    "payloads/pair1/q32_gemini.json": "24781ea72390c9779c93e4b6974e194682d3087e2aee9ba3735e7a5ac07261a8",
+    "payloads/pair1/q32_logical.json": "dfa5e2851606956653a323f2a0401ab229e956506520e389b64f37419875487a",
+    "payloads/pair1/q31_claude.json": "578bee1248db5d3251760498150d37332330d8eed4e5369d27fbd0feaf8dc98c",
+    "payloads/pair1/q32_claude.json": "848a32044bf05b3024272b57a651e19b816934f6656970ea60cdab78203a262f",
+    "payloads/pair1/q31_logical.json": "bc34f9f619a96f65987ebe22eedba3b4e0e3f89510d65d670f1820516a976cd0",
+    "preflight/claude/existing_auth_v3/adapter_status.json": "ec560669944fd2f528699df441ee5b52a08b4c8d63da1599ceca44eb3f4dfc1b",
+    "preflight/claude/existing_auth_v3/actual_request.json": "22c907c745a2b93cedea2ee15fc9505bf693ac5daf612fb4b269733625573275",
+    "preflight/claude/existing_auth/adapter_status.json": "151389b7b9ae6413e12d67e7ea5826537c5f2591c53d310356762b5b7acf4295",
+    "preflight/claude/existing_auth/actual_request.json": "9223019768688083cc9ca40cfdbe5976aa0d5078450a0c541874afe499a5aa9c",
+    "preflight/claude/q31/adapter_status.json": "5cdff9eaafd565ce7266807baef518c973e58d6c2e6ad828732816889eac4ada",
+    "preflight/claude/q31/actual_request.json": "3d8fe1e1a9c7d246eb08ffb54acdde6ceb32f630c447a9fa5252554da7834b72",
+    "preflight/claude/existing_auth_v2/adapter_status.json": "dbc637638832b9f77dc2dea7d02c5d634ff36070f3e1405961391f49cb200e9c",
+    "preflight/claude/existing_auth_v2/actual_request.json": "3da02b365123b761204e4904e2de4eda684664d391c09eba6ef5f6069d5c8be1",
+    "preflight/claude/q32/adapter_status.json": "5cdff9eaafd565ce7266807baef518c973e58d6c2e6ad828732816889eac4ada",
+    "preflight/claude/q32/actual_request.json": "50eb99cbbb2d7484cb3f36e89ea34882b143435cc2b629aaf8ebbc942c852e74",
+    "claude/calls/01/failure.json": "e0cc21be4c587fd2d3bd83de0c9894ecadc7eeaf08d3018aa34e24c2130b1f5b",
+    "claude/calls/01/adapter_status.json": "25264c087c87791ba9fecf823c8bd43d4e9b344e864da9aab74d307e20d39af8",
+    "claude/calls/01/actual_request.json": "4175d6dfd4da502cccd3f7a7ba38413aad701b282efdb3161413c8d646e80569",
+    "claude/calls/01/request.json": "7aeb9648c71b49dc5a57b62f2bc1f8983c556cb407179ae34ef6e025b090ee33",
+    "gemini/calls/05/answer.json": "bd2232e344d848ba2a4168440f89c98d5958b89b4ed5ada20d05a1f56f436986",
+    "gemini/calls/05/verification.json": "14a6dfd17e6a4b2c7c4df43ecf3c65d0cfc32c6e3bbe4deafe29207253c13e40",
+    "gemini/calls/05/request.json": "fad95d534912aa460fb4dba1bc7060dadee305c6e172bdefd6537ebbb73c9531",
+    "gemini/calls/08/answer.json": "30989f3817603179ceebba5dc802a53210c4dffe5b209c052bed6e4dc352eaf9",
+    "gemini/calls/08/verification.json": "a0055a6d7aea3143954cc0f87ef68005b3262a734d8578204a9ab9a1c4152de0",
+    "gemini/calls/08/request.json": "8411f745399080b4ce720ed9de44fa8581a57e3ec44195a60d42d83a34ea7497",
+    "gemini/calls/06/answer.json": "3f01afe49bcb0f404fdb44ce052f967879f01a32c93669ca81a3dcd9ba1324a0",
+    "gemini/calls/06/verification.json": "59b4d59fb3327b2508e3561408d1472f08c0c072fa4c38f525384d3d3f17addf",
+    "gemini/calls/06/request.json": "2c5561af93a03b310ad1d3e96ef2a209fb456f00b0b6f0de0d4a998c3fc2a0e9",
+    "gemini/calls/02/answer.json": "a88155188238741f6bc9cccd56499779c5f6de4d6eaa3a88c30a62f96f6759d2",
+    "gemini/calls/02/verification.json": "e99237466fcc59dcb15cfedb3304dc6fbd10ae730f3298e0b4cd2881b8f36266",
+    "gemini/calls/02/request.json": "0b814375a3cb6650d066a37f146f86016d69e7d92e9d8b5d8fb0c20e41d80fd0",
+    "gemini/calls/07/answer.json": "3c6671587571f4243962c84979144fac5e99dae6346ebbe85140656d7f5a903b",
+    "gemini/calls/07/verification.json": "11983d4ce16464919c6df1ce167967a24132ef7b75ae12b70380b774b993fb96",
+    "gemini/calls/07/request.json": "52b2890be42964ab80f57329b787c9b368c276dee17c5e3bfde103bdaf6ff5a3",
+    "gemini/calls/03/answer.json": "42ef909dfc48aeb073456a2694965b39bb9cce6fb695763efd17be6707dfb10c",
+    "gemini/calls/03/verification.json": "c1c16cf12101b95b5eddad686db056efba6006a4b1a8d43f0ddde47c88c83230",
+    "gemini/calls/03/request.json": "444ef383ffaf55239efdb090e87a6fcddf274392284960c50b26c0a95d12fb5b",
+    "gemini/calls/01/answer.json": "a1cd300b39de4705e2749137fd3d3e0d59bf849a1d122eb3646c2d28b1d279af",
+    "gemini/calls/01/verification.json": "6e8a190fb283ee8488d5db323ea15f0fe4afa2f1f7d0c462896ded5d978373a6",
+    "gemini/calls/01/request.json": "aac14300481a5a5f02b2c7c62f7185b1d2ba3b4a8b1e60b3d7ac472abd1c7fec",
+    "gemini/calls/04/answer.json": "cb90498540fc24c80d833c8dd1be5bc77c230f98590ef098958ae8c652501758",
+    "gemini/calls/04/verification.json": "b59d64b6934367026eb9e6168ffce931ef380cd6d2c4366d67073e3ffdad0c4e",
+    "gemini/calls/04/request.json": "a50dee481c4ab19cabf3d8718ca90f6f73252d2a853663f9c9971f85b39a0268"
+  }
+}

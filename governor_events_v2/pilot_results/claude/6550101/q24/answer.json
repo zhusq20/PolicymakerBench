@@ -1,0 +1,61 @@
+{
+  "output": "{\"law\":{\"purchase\":\"0\",\"employer\":\"0\",\"person\":\"0\",\"owner\":\"0.3*div\",\"fund\":\"0.2\"},\"note\":\"Automation now supplies all production and worker employment is zero. Most residents depend on household production and equally shared public distributions, while the two nonworking owners hold most private dividends. I am raising the extra dividend tax from 10% to 30% of dividends. The revenue enters the public budget and is paid out equally, which should raise the welfare-weighted consumption of the many lower-income residents. I am cutting the share of the surplus used for AI provider equity from 0.5 to 0.2. Providers have large idle capacity and weak margins, so more public equity at book value looks poor value, and cash paid out now helps consumption. The main risks are that a higher dividend tax lowers payouts and retains more cash inside firms, and that less public financing slows capacity growth and keeps compute prices higher. I will reassess using later reports on prices, load, debt and consumption.\"}}",
+  "served": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 18750,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 986,
+    "output_tokens_details": {
+      "thinking_tokens": 661
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 18750,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 986,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 18750,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 18750
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 986,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 18750,
+      "webSearchRequests": 0,
+      "costUSD": 0.084864,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 661,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 18750,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "cost_usd": 0.084864,
+  "turns": 1,
+  "transport": "claude-cli",
+  "start_unix": 1797664302.4493837,
+  "elapsed_seconds": 9.196714162826538
+}

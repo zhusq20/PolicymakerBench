@@ -1,0 +1,292 @@
+{
+  "created": "2026-12-19T18:07:09.010695+00:00",
+  "kind": "independent_prefix_cache_comparison",
+  "max_requests": 24,
+  "automatic_retries": 0,
+  "timeout_seconds": 180,
+  "cold_read_fraction_limit": 0.05,
+  "config": {
+    "provider": "cliproxyapi",
+    "model": "gemini-3-flash",
+    "effort": "medium",
+    "base_url": "http://127.0.0.1:8794/v1",
+    "max_tokens": 4096
+  },
+  "randomization": 9883096679421446437,
+  "blocks": [
+    {
+      "block": "pair1",
+      "source_seed": 6550101,
+      "first": "plain",
+      "namespaces": {
+        "plain": "98d0210b60567df312f76964d33135e1",
+        "fixed": "ced0ec82cebc5f7f4ad94a09aec80920"
+      }
+    },
+    {
+      "block": "pair2",
+      "source_seed": 6550101,
+      "first": "fixed",
+      "namespaces": {
+        "plain": "f67271805c659fa8d7fdce37ff1455f4",
+        "fixed": "9656c29d4620ebeba8acfa1e6979e7cc"
+      }
+    },
+    {
+      "block": "pair3",
+      "source_seed": 6550100,
+      "first": "fixed",
+      "namespaces": {
+        "plain": "1bff30645c7784ec059b901193eb9655",
+        "fixed": "121bde3295f71a4a29d869295257e51b"
+      }
+    },
+    {
+      "block": "pair4",
+      "source_seed": 6550100,
+      "first": "plain",
+      "namespaces": {
+        "plain": "e597ac794ef0bfe293dac102ecadf652",
+        "fixed": "9365ca7a1af868b27f7021784bc2d6e5"
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "block": "pair1",
+      "source_seed": 6550101,
+      "quarter": 18,
+      "arm": "plain",
+      "namespace": "98d0210b60567df312f76964d33135e1",
+      "source": "governor_events_v2/pilot_results/gemini/6550101/q18/request.json",
+      "order": 1
+    },
+    {
+      "block": "pair1",
+      "source_seed": 6550101,
+      "quarter": 18,
+      "arm": "fixed",
+      "namespace": "ced0ec82cebc5f7f4ad94a09aec80920",
+      "source": "governor_events_v2/pilot_results/gemini/6550101/q18/request.json",
+      "order": 2
+    },
+    {
+      "block": "pair1",
+      "source_seed": 6550101,
+      "quarter": 19,
+      "arm": "plain",
+      "namespace": "98d0210b60567df312f76964d33135e1",
+      "source": "governor_events_v2/pilot_results/gemini/6550101/q19/request.json",
+      "order": 3
+    },
+    {
+      "block": "pair1",
+      "source_seed": 6550101,
+      "quarter": 19,
+      "arm": "fixed",
+      "namespace": "ced0ec82cebc5f7f4ad94a09aec80920",
+      "source": "governor_events_v2/pilot_results/gemini/6550101/q19/request.json",
+      "order": 4
+    },
+    {
+      "block": "pair1",
+      "source_seed": 6550101,
+      "quarter": 20,
+      "arm": "plain",
+      "namespace": "98d0210b60567df312f76964d33135e1",
+      "source": "governor_events_v2/pilot_results/gemini/6550101/q20/request.json",
+      "order": 5
+    },
+    {
+      "block": "pair1",
+      "source_seed": 6550101,
+      "quarter": 20,
+      "arm": "fixed",
+      "namespace": "ced0ec82cebc5f7f4ad94a09aec80920",
+      "source": "governor_events_v2/pilot_results/gemini/6550101/q20/request.json",
+      "order": 6
+    },
+    {
+      "block": "pair2",
+      "source_seed": 6550101,
+      "quarter": 18,
+      "arm": "fixed",
+      "namespace": "9656c29d4620ebeba8acfa1e6979e7cc",
+      "source": "governor_events_v2/pilot_results/gemini/6550101/q18/request.json",
+      "order": 7
+    },
+    {
+      "block": "pair2",
+      "source_seed": 6550101,
+      "quarter": 18,
+      "arm": "plain",
+      "namespace": "f67271805c659fa8d7fdce37ff1455f4",
+      "source": "governor_events_v2/pilot_results/gemini/6550101/q18/request.json",
+      "order": 8
+    },
+    {
+      "block": "pair2",
+      "source_seed": 6550101,
+      "quarter": 19,
+      "arm": "fixed",
+      "namespace": "9656c29d4620ebeba8acfa1e6979e7cc",
+      "source": "governor_events_v2/pilot_results/gemini/6550101/q19/request.json",
+      "order": 9
+    },
+    {
+      "block": "pair2",
+      "source_seed": 6550101,
+      "quarter": 19,
+      "arm": "plain",
+      "namespace": "f67271805c659fa8d7fdce37ff1455f4",
+      "source": "governor_events_v2/pilot_results/gemini/6550101/q19/request.json",
+      "order": 10
+    },
+    {
+      "block": "pair2",
+      "source_seed": 6550101,
+      "quarter": 20,
+      "arm": "fixed",
+      "namespace": "9656c29d4620ebeba8acfa1e6979e7cc",
+      "source": "governor_events_v2/pilot_results/gemini/6550101/q20/request.json",
+      "order": 11
+    },
+    {
+      "block": "pair2",
+      "source_seed": 6550101,
+      "quarter": 20,
+      "arm": "plain",
+      "namespace": "f67271805c659fa8d7fdce37ff1455f4",
+      "source": "governor_events_v2/pilot_results/gemini/6550101/q20/request.json",
+      "order": 12
+    },
+    {
+      "block": "pair3",
+      "source_seed": 6550100,
+      "quarter": 18,
+      "arm": "fixed",
+      "namespace": "121bde3295f71a4a29d869295257e51b",
+      "source": "governor_events_v2/pilot_results/gemini/6550100/q18/request.json",
+      "order": 13
+    },
+    {
+      "block": "pair3",
+      "source_seed": 6550100,
+      "quarter": 18,
+      "arm": "plain",
+      "namespace": "1bff30645c7784ec059b901193eb9655",
+      "source": "governor_events_v2/pilot_results/gemini/6550100/q18/request.json",
+      "order": 14
+    },
+    {
+      "block": "pair3",
+      "source_seed": 6550100,
+      "quarter": 19,
+      "arm": "fixed",
+      "namespace": "121bde3295f71a4a29d869295257e51b",
+      "source": "governor_events_v2/pilot_results/gemini/6550100/q19/request.json",
+      "order": 15
+    },
+    {
+      "block": "pair3",
+      "source_seed": 6550100,
+      "quarter": 19,
+      "arm": "plain",
+      "namespace": "1bff30645c7784ec059b901193eb9655",
+      "source": "governor_events_v2/pilot_results/gemini/6550100/q19/request.json",
+      "order": 16
+    },
+    {
+      "block": "pair3",
+      "source_seed": 6550100,
+      "quarter": 20,
+      "arm": "fixed",
+      "namespace": "121bde3295f71a4a29d869295257e51b",
+      "source": "governor_events_v2/pilot_results/gemini/6550100/q20/request.json",
+      "order": 17
+    },
+    {
+      "block": "pair3",
+      "source_seed": 6550100,
+      "quarter": 20,
+      "arm": "plain",
+      "namespace": "1bff30645c7784ec059b901193eb9655",
+      "source": "governor_events_v2/pilot_results/gemini/6550100/q20/request.json",
+      "order": 18
+    },
+    {
+      "block": "pair4",
+      "source_seed": 6550100,
+      "quarter": 18,
+      "arm": "plain",
+      "namespace": "e597ac794ef0bfe293dac102ecadf652",
+      "source": "governor_events_v2/pilot_results/gemini/6550100/q18/request.json",
+      "order": 19
+    },
+    {
+      "block": "pair4",
+      "source_seed": 6550100,
+      "quarter": 18,
+      "arm": "fixed",
+      "namespace": "9365ca7a1af868b27f7021784bc2d6e5",
+      "source": "governor_events_v2/pilot_results/gemini/6550100/q18/request.json",
+      "order": 20
+    },
+    {
+      "block": "pair4",
+      "source_seed": 6550100,
+      "quarter": 19,
+      "arm": "plain",
+      "namespace": "e597ac794ef0bfe293dac102ecadf652",
+      "source": "governor_events_v2/pilot_results/gemini/6550100/q19/request.json",
+      "order": 21
+    },
+    {
+      "block": "pair4",
+      "source_seed": 6550100,
+      "quarter": 19,
+      "arm": "fixed",
+      "namespace": "9365ca7a1af868b27f7021784bc2d6e5",
+      "source": "governor_events_v2/pilot_results/gemini/6550100/q19/request.json",
+      "order": 22
+    },
+    {
+      "block": "pair4",
+      "source_seed": 6550100,
+      "quarter": 20,
+      "arm": "plain",
+      "namespace": "e597ac794ef0bfe293dac102ecadf652",
+      "source": "governor_events_v2/pilot_results/gemini/6550100/q20/request.json",
+      "order": 23
+    },
+    {
+      "block": "pair4",
+      "source_seed": 6550100,
+      "quarter": 20,
+      "arm": "fixed",
+      "namespace": "9365ca7a1af868b27f7021784bc2d6e5",
+      "source": "governor_events_v2/pilot_results/gemini/6550100/q20/request.json",
+      "order": 24
+    }
+  ],
+  "input_sha256": {
+    "governor_events_v2/pilot_results/gemini/6550101/q18/request.json": "8c5b5a73e24b066b6b40a513d65533bc4783e117fc68da801d4e01447231d840",
+    "governor_events_v2/pilot_results/gemini/6550101/q19/request.json": "4651aff3e58c3e5d48405db35fe3ec0fa8476486915fd73a13742aba8f035820",
+    "governor_events_v2/pilot_results/gemini/6550101/q20/request.json": "f9a8f15670164fba57cdd221493a31d4a05effb383016d511672af5be82be8be",
+    "governor_events_v2/pilot_results/gemini/6550100/q18/request.json": "4f160df65fcc812e0903680e7069719151f0393d083e643161abb120af1fe4c8",
+    "governor_events_v2/pilot_results/gemini/6550100/q19/request.json": "9322775e8a93cd2e027b9c7af497189e9320aca7f322494639b1b17eb501f9ef",
+    "governor_events_v2/pilot_results/gemini/6550100/q20/request.json": "b5a83bde9edbbe2ad561e5a1b8e144efbe03460ad13ef6e9720a5184babe5370"
+  },
+  "source_sha256": {
+    "governor_events_v2/cache_review/isolated_probe.py": "bd690164148ca4896f79781c28b6e7c487450c5513c33a8d05c5b887faa67e11",
+    "governor_events_v2/cache_review/transport.py": "fa671c705514c07e93bf82e0b28cdf8a641d1ebb0e29d460f746b8766effdb0b",
+    "governor_events_v2/cache_review/live_probe.py": "887c8143e30cd170e0e080949183c2d9c9162cc2e2bcc3082465af15b2679d91",
+    "governor_events_v2/clients.py": "8867230b850c1ee2696cfd8fb2c4ed0dbd4322446b2fd2251792ef1bd9ca7655"
+  },
+  "paused_sha256": "8ecf411f2d720c2159a30d9ee8787aaa4a49f00994accbff4fa5dd9c37e67a7c",
+  "primary": "Cached input / total input for q19 and q20, excluding cold q18; paired fixed-minus-plain differences.",
+  "isolation": "Each of eight streams has a fresh random identifier at the start of BOTH system and user messages. No identifier is shared across arms or pairs. Apart from this neutral identifier, paired question text and model settings are identical.",
+  "ordering": "Within each pair, interleave arms at each quarter. Exactly two pairs start fixed and two start plain; each source path has both orders. Randomize pair order before requests.",
+  "stop": "Stop on first failed/pending request, missing usage, model mismatch, cold cache reads above 5%, pause change, or 24 calls. No automatic retries or sample expansion.",
+  "interpretation": "Four matched pairs are exploratory. Namespace text is a required isolation difference; input token denominators are measured separately. A null result does not prove zero effect. No dollar savings inferred."
+}

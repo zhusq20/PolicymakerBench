@@ -1,0 +1,17 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"0.05*pay\",\n    \"person\": \"0.05*C\",\n    \"owner\": \"0.2*div\",\n    \"fund\": \"0.5\"\n  },\n  \"note\": \"This law maintains modest personal transfers to support resident consumption, subsidizes employers to encourage hiring and employment stability, continues partial public funding of AI investment to build capacity, and retains the dividend surtax. These measures aim to stabilize employment and consumption following recent economic fluctuations.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 921,
+    "total_tokens": 15187,
+    "prompt_tokens": 14266,
+    "completion_tokens_details": {
+      "reasoning_tokens": 795
+    }
+  },
+  "finish": "stop",
+  "response_id": "H8gma9rwLLWbwbUP4LGAiQE",
+  "transport": "cliproxyapi-chat-completions",
+  "completed": "2026-12-19T18:08:34.243793+00:00",
+  "elapsed_seconds": 2.934287649579346
+}

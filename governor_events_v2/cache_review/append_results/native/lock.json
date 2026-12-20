@@ -1,0 +1,92 @@
+{
+  "created": "2026-12-19T18:37:40.094789+00:00",
+  "source_seed": 6550101,
+  "max_requests": 8,
+  "prior_requests": 6,
+  "total_cap": 16,
+  "automatic_retries": 0,
+  "minimum_same_stream_gap_seconds": 20,
+  "endpoint": "http://127.0.0.1:8794/v1beta/models/gemini-3-flash:generateContent",
+  "headers": {
+    "joined": {
+      "X-Session-Id": "policymaker-cache-5fefc01b17de3f4104fa7580f3827202"
+    },
+    "append": {
+      "X-Session-Id": "policymaker-cache-c350bfa3390713d2e2519f2ae46d513c"
+    }
+  },
+  "jobs": [
+    {
+      "order": 1,
+      "arm": "append",
+      "stage": 1,
+      "quarter": 23,
+      "name": "initial",
+      "payload": "payloads/append/q23.json"
+    },
+    {
+      "order": 2,
+      "arm": "joined",
+      "stage": 1,
+      "quarter": 23,
+      "name": "initial",
+      "payload": "payloads/joined/q23.json"
+    },
+    {
+      "order": 3,
+      "arm": "joined",
+      "stage": 2,
+      "quarter": 23,
+      "name": "repeat_initial",
+      "payload": "payloads/joined/q23.json"
+    },
+    {
+      "order": 4,
+      "arm": "append",
+      "stage": 2,
+      "quarter": 23,
+      "name": "repeat_initial",
+      "payload": "payloads/append/q23.json"
+    },
+    {
+      "order": 5,
+      "arm": "append",
+      "stage": 3,
+      "quarter": 24,
+      "name": "new_quarter",
+      "payload": "payloads/append/q24.json"
+    },
+    {
+      "order": 6,
+      "arm": "joined",
+      "stage": 3,
+      "quarter": 24,
+      "name": "new_quarter",
+      "payload": "payloads/joined/q24.json"
+    },
+    {
+      "order": 7,
+      "arm": "joined",
+      "stage": 4,
+      "quarter": 24,
+      "name": "repeat_new_quarter",
+      "payload": "payloads/joined/q24.json"
+    },
+    {
+      "order": 8,
+      "arm": "append",
+      "stage": 4,
+      "quarter": 24,
+      "name": "repeat_new_quarter",
+      "payload": "payloads/append/q24.json"
+    }
+  ],
+  "payload_sha256": {
+    "payloads/joined/q23.json": "fbf3d0a029382d2fdebe89976bee98001bb6e3bdc7270c4ad4ce5ce62973947b",
+    "payloads/joined/q24.json": "a30432350f887da57f0a2b6f8acb53200a697a8c7c96630acb638cd06ed40fed",
+    "payloads/append/q23.json": "93797eb4807beb1c812e6cc68075367b440730c3a1b205ab3c572b91714dd949",
+    "payloads/append/q24.json": "73ee76c4dcec60f2e3a3e47f7e3f8587afd94ae8076f6ab830ad1afa788e47dd"
+  },
+  "source_sha256": "2d23378f8abd2d5d0e1db266043333e1d8f5fd1a1b534be268df6892b86913ce",
+  "amendment": "Fresh independent namespaces; same public-data update protocol, native Gemini input format for both arms. Eight calls on one saved path, six earlier Chat Completions calls excluded from the boundary comparison. Verify actual contents after every call; stop on any mismatch or error. No model answer is ever fed back."
+}

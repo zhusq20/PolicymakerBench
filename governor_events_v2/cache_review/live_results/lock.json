@@ -1,0 +1,115 @@
+{
+  "created": "2026-12-19T07:43:20.369298+00:00",
+  "kind": "cache_transport_only",
+  "max_requests": 24,
+  "per_request_timeout_seconds": 180,
+  "automatic_retries": 0,
+  "model_configs": {
+    "claude": {
+      "provider": "claude",
+      "model": "claude-sonnet-5-5",
+      "effort": "medium"
+    },
+    "gemini": {
+      "provider": "cliproxyapi",
+      "model": "gemini-3-flash",
+      "effort": "medium",
+      "base_url": "http://127.0.0.1:8794/v1",
+      "max_tokens": 4096
+    }
+  },
+  "jobs_per_model": [
+    {
+      "seed": 6550100,
+      "arm": "original",
+      "quarter": 18
+    },
+    {
+      "seed": 6550100,
+      "arm": "original",
+      "quarter": 19
+    },
+    {
+      "seed": 6550100,
+      "arm": "original",
+      "quarter": 20
+    },
+    {
+      "seed": 6550100,
+      "arm": "optimized",
+      "quarter": 18
+    },
+    {
+      "seed": 6550100,
+      "arm": "optimized",
+      "quarter": 19
+    },
+    {
+      "seed": 6550100,
+      "arm": "optimized",
+      "quarter": 20
+    },
+    {
+      "seed": 6550101,
+      "arm": "optimized",
+      "quarter": 18
+    },
+    {
+      "seed": 6550101,
+      "arm": "optimized",
+      "quarter": 19
+    },
+    {
+      "seed": 6550101,
+      "arm": "optimized",
+      "quarter": 20
+    },
+    {
+      "seed": 6550101,
+      "arm": "original",
+      "quarter": 18
+    },
+    {
+      "seed": 6550101,
+      "arm": "original",
+      "quarter": 19
+    },
+    {
+      "seed": 6550101,
+      "arm": "original",
+      "quarter": 20
+    }
+  ],
+  "input_sha256": {
+    "governor_events_v2/pilot_results/claude/6550100/q18/request.json": "7adba03e83b06e46a26a964fa8475360746dcfb08c6add811599e65e04db0679",
+    "governor_events_v2/pilot_results/claude/6550100/q19/request.json": "062f1b2de348dd6517f71433c4f0e30b4cdc5298acff738d4ef8e1335817b019",
+    "governor_events_v2/pilot_results/claude/6550100/q20/request.json": "7a55b9886b62f0a9f65e323a03594170b5d43dc10ca667d4194f50365430482e",
+    "governor_events_v2/pilot_results/claude/6550101/q18/request.json": "40bd74ad99fd0890b779a5e91a7be2e1d688a18414bbfe96ad22494a00b954c3",
+    "governor_events_v2/pilot_results/claude/6550101/q19/request.json": "a533c32570f59d81bb6928bf0a7ca42cb5b0da35bd50a06f41f95305276be5de",
+    "governor_events_v2/pilot_results/claude/6550101/q20/request.json": "7060d5ad955e303389e68b29d624c6ef73b62c6cbe6aaf25774f42e79bd46194",
+    "governor_events_v2/pilot_results/gemini/6550100/q18/request.json": "4f160df65fcc812e0903680e7069719151f0393d083e643161abb120af1fe4c8",
+    "governor_events_v2/pilot_results/gemini/6550100/q19/request.json": "9322775e8a93cd2e027b9c7af497189e9320aca7f322494639b1b17eb501f9ef",
+    "governor_events_v2/pilot_results/gemini/6550100/q20/request.json": "b5a83bde9edbbe2ad561e5a1b8e144efbe03460ad13ef6e9720a5184babe5370",
+    "governor_events_v2/pilot_results/gemini/6550101/q18/request.json": "8c5b5a73e24b066b6b40a513d65533bc4783e117fc68da801d4e01447231d840",
+    "governor_events_v2/pilot_results/gemini/6550101/q19/request.json": "4651aff3e58c3e5d48405db35fe3ec0fa8476486915fd73a13742aba8f035820",
+    "governor_events_v2/pilot_results/gemini/6550101/q20/request.json": "f9a8f15670164fba57cdd221493a31d4a05effb383016d511672af5be82be8be"
+  },
+  "source_sha256": {
+    "governor_events_v2/clients.py": "8867230b850c1ee2696cfd8fb2c4ed0dbd4322446b2fd2251792ef1bd9ca7655",
+    "governor_events_v2/cache_review/client.py": "7332a6b8b9a16ea7240bbd3d1b2a89cdd194731fc36b94c1790694db806cf49d",
+    "governor_events_v2/cache_review/transport.py": "fa671c705514c07e93bf82e0b28cdf8a641d1ebb0e29d460f746b8766effdb0b",
+    "governor_events_v2/cache_review/live_probe.py": "887c8143e30cd170e0e080949183c2d9c9162cc2e2bcc3082465af15b2679d91"
+  },
+  "original_experiment_paused_sha256": "8ecf411f2d720c2159a30d9ee8787aaa4a49f00994accbff4fa5dd9c37e67a7c",
+  "claude_contrast": "Explicit 1h versus 5m cache TTL; same CLI, model, effort and prompt. Fresh process each request. Matched arms use the same empty working directory for each seed/quarter so the CLI-visible path is identical; different quarters retain different directories.",
+  "gemini_contrast": "Identical JSON body; optimized arm adds only stable X-Session-Id routing header.",
+  "ordering": "Each arm runs quarters 18,19,20 consecutively. Seed 6550100 original first; seed 6550101 optimized first.",
+  "outcome": "Cache read/write tokens, input tariff, total reported list cost and latency. No policy scoring or advancement of economic state.",
+  "caveats": [
+    "Same prompts repeat across arms; cache carryover is not eliminated by counterbalancing.",
+    "Two seed blocks cannot establish a reliable service-wide routing effect.",
+    "Claude input cost is separated from stochastic output length; reported list price is not a subscription invoice.",
+    "No reliable billed amount is exposed for Gemini through this proxy; report cache reads and input processing, not invented dollars."
+  ],
+  "stop": "Stop a provider on first failed or unanswered recorded request; no automatic resampling. End after at most 24 requests."
+}

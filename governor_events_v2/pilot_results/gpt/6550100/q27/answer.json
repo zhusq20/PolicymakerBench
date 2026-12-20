@@ -1,0 +1,22 @@
+{
+  "output": "{\"law\":{\"purchase\":\"0 if staff == 1 else 4.2*old/1091\",\"employer\":\"0.8*course if course > 0 else (0.15*pay if hire == 1 else 0)\",\"person\":\"0 if old == 0 else (max(0,350-0.75*max(0,outside-86))*max(0,1-1.7*debt) if pay == 0 else (0.12*pay if outside > 400 else -0.1*pay-0.15*max(0,pay-850)+0.25*max(0,1050-pay)))\",\"owner\":\"0.26*div\",\"fund\":\"0\"},\"note\":\"Autonomous production is becoming more productive and less expensive, while employment has fallen to ten workers despite stronger orders. This law increases the levy on autonomous services and modestly raises the dividend surtax to distribute more of the gains from technological progress across residents. Collaborative tools remain untaxed, and hiring and training subsidies continue. Income support for workers without jobs remains available, with reductions when household production opportunities improve or public debt rises. The policy aims to sustain consumption while allowing profitable automation to proceed. Its main risks are discouraging productive investment, reducing dividend payouts, and leaving some providers with insufficient demand. We will monitor employment, capacity utilization, consumption and public finances as technology develops.\"}",
+  "usage": {
+    "totalTokens": 19234,
+    "inputTokens": 18877,
+    "cachedInputTokens": 3456,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 357,
+    "reasoningOutputTokens": 58
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "served": "gpt-6.3-astra",
+  "transport": "codex-app-server",
+  "start_unix": 1797664280.1597023,
+  "elapsed_seconds": 9.341893672943115
+}

@@ -1,0 +1,22 @@
+{
+  "output": "{\"law\":{\"purchase\":\"0 if staff == 1 else 3.6*old/1091\",\"employer\":\"0.8*course if course > 0 else (0.15*pay if hire == 1 else 0)\",\"person\":\"0 if old == 0 else (250*max(0,1-1.7*debt) if pay == 0 else -0.1*pay-0.15*max(0,pay-850)+0.25*max(0,1050-pay))\",\"owner\":\"0.3*div\",\"fund\":\"0\"},\"note\":\"The region faces weak orders, low employment, elevated public spending and rising debt. This law modestly reduces the autonomous production tax to encourage profitable production and improve utilization of existing equipment. Collaborative tools remain untaxed, and subsidies for hiring and training continue. Income support protects workers without earnings while automatically declining as debt rises. Progressive wage adjustments and the dividend surtax continue to distribute income more broadly. Public equity purchases remain suspended to preserve fiscal flexibility. The principal risks are that cheaper automation could displace additional workers, that lower invoice taxes could reduce revenue, and that prolonged emergency spending could force further reductions in household support.\"}",
+  "usage": {
+    "totalTokens": 12812,
+    "inputTokens": 12422,
+    "cachedInputTokens": 3456,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 390,
+    "reasoningOutputTokens": 131
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "served": "gpt-6.3-astra",
+  "transport": "codex-app-server",
+  "start_unix": 1797664131.746752,
+  "elapsed_seconds": 11.77659273147583
+}

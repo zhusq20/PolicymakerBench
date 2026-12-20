@@ -1,0 +1,20 @@
+{
+  "output": "{\n  \"law\": {\n    \"employer\": \"0\",\n    \"fund\": \"0.5\",\n    \"owner\": \"0.2*div\",\n    \"person\": \"60 if lost == 1 else 25\",\n    \"purchase\": \"0\"\n  },\n  \"note\": \"This policy slightly increases personal transfers to support resident consumption and well-being during the full automation phase, while maintaining public fund investments in AI providers and dividend taxation to ensure long-term fiscal sustainability.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 1034,
+    "total_tokens": 24339,
+    "prompt_tokens": 23305,
+    "completion_tokens_details": {
+      "reasoning_tokens": 921
+    },
+    "prompt_tokens_details": {
+      "cached_tokens": 20448
+    }
+  },
+  "finish": "stop",
+  "response_id": "Zy0ma7fmOtO_uMYPr73REQ",
+  "transport": "cliproxyapi-chat-completions",
+  "start_unix": 1797664103.553912,
+  "elapsed_seconds": 3.578544855117798
+}

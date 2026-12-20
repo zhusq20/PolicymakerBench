@@ -1,0 +1,54 @@
+\section{Task and evaluation environment}
+PolicymakerBench evaluates sequential policy decisions in a transparent synthetic economy.
+The question is whether a language model can use the information available at each decision
+to improve resident welfare under fiscal constraints as technology and economic conditions change.
+Results characterize behavior within this environment; they are not estimates of the effects
+of implementing the proposed policies in an actual economy.
+
+\paragraph{Economy and information.}
+Each episode lasts 40 quarters of 13 weeks and contains 20 potential workers, two nonworking
+residents, 24 firms, and three AI providers. The economy starts with limited automation.
+At an unannounced date, autonomous production becomes more broadly available and its
+productivity increases. Four nonoverlapping events affect energy prices, available power,
+public spending, and posted wages. The government receives the initial public brief and
+reports for completed quarters, but not the random seed, future event schedule, technology
+arrival date, comparison trajectories, or welfare score during its term.
+At the technology transition, closed AI providers are replaced by entrants with the specified
+initial cash endowments. This assumption can reward policies that induce early exit; we
+identify it explicitly as a limitation of the benchmark rather than a real-world policy finding.
+
+\paragraph{Actions and execution.}
+Before each quarter, the model submits a JSON object containing an executable additional law
+and a short English explanation, or explicitly retains the law in force. Laws specify formulas
+over permitted transaction fields and lagged public statistics. The environment executes these
+formulas and the resulting economic responses; the explanation does not determine the score.
+There are no tools, trial simulations, or policy resubmissions. A malformed initial law is
+recorded as invalid. Invalid amendments are rejected under the unchanged execution rules.
+Breaching the debt or positive-consumption constraint removes the government from office;
+the current-law caretaker completes the remaining quarters, whose outcomes remain in the score.
+
+\paragraph{Objective.}
+All 22 residents receive equal weight. Resident utility in quarter $q$ is
+\[
+u_{iq}=\log(c_{iq})+0.08(1-h_{iq}/40)-0.06\,\mathbf{1}\{\text{occupation switch}_{iq}\},
+\]
+where $c_{iq}$ is weekly consumption and $h_{iq}$ is weekly hours. There is no separate
+unemployment penalty. Terminal asset liquidation is included under the frozen simulator rules.
+Writing $\bar u_q$ for mean utility and $\bar b_q$ for the current-law result on the same
+external conditions, cumulative gain and its consumption-equivalent transformation are
+\[
+G=13\sum_{q=1}^{40}0.99^{q-1}(\bar u_q-\bar b_q),\qquad
+\mathrm{CEV}=100\left[\exp\left(\frac{G}{13\sum_{q=1}^{40}0.99^{q-1}}\right)-1\right].
+\]
+CEV expresses welfare as a sustained consumption change, not a change in GDP or employment.
+We aggregate utility differences before converting to percentages.
+
+\paragraph{Public context and reproducibility.}
+Each request reconstructs the complete permitted public input. Fixed rules and the initial brief
+precede completed-quarter observations; current-quarter state and the current law occupy the
+last message. Intervening assistant messages are fixed formatting receipts, never actual past
+model answers. This layout is a new frozen protocol and is kept separate from earlier pilots.
+Native requests, visible responses, model identifiers, usage, and execution records are saved.
+Independent replay uses only saved visible responses and must reproduce every quarterly record
+and the final score. Private reasoning is not retained. Code, task, model settings, reference laws,
+and evaluated cases are fixed before formal collection.

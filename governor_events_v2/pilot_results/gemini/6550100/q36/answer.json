@@ -1,0 +1,17 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"0\",\n    \"person\": \"200 if lost == 1 else 100\",\n    \"owner\": \"0.2*div\",\n    \"fund\": \"0.5\"\n  },\n  \"note\": \"This policy maintains targeted personal transfers to support displaced workers and residents during high automation, a moderate dividend tax, and public fund investment in AI provider equity to share technological gains broadly. It avoids distortionary purchase or employer taxes to keep production efficient while ensuring baseline consumption stability.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 1078,
+    "total_tokens": 26033,
+    "prompt_tokens": 24955,
+    "completion_tokens_details": {
+      "reasoning_tokens": 949
+    }
+  },
+  "finish": "stop",
+  "response_id": "dy0ma4iVILHviLMPp9-EuQI",
+  "transport": "cliproxyapi-chat-completions",
+  "start_unix": 1797664119.1587062,
+  "elapsed_seconds": 3.4596333503723145
+}

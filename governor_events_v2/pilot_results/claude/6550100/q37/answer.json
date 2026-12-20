@@ -1,0 +1,61 @@
+{
+  "output": "{\"law\":null,\"note\":\"I keep the law now in force for the last four quarters. It combines a 25% additional dividend tax, a subsidy of 15% of pay (capped at C) to employers, an 80-dollar weekly payment to residents who have no pay, a purchase tax on autonomous production, and a 30% share of the refundable surplus for provider equity subscriptions. Public debt is zero, providers are operating and prices have fallen. Employment is low but is recovering in the latest quarter. A late change could disturb investment, payouts and terminal settlement with little time to recover. The main risks are further wage or energy shocks, concentrated provider capacity, and weak hiring. I will watch consumption and debt, which are the main warning signs.\"}",
+  "served": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 25384,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 344,
+    "output_tokens_details": {
+      "thinking_tokens": 101
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 25384,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 344,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 25384,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 25384
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 344,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 25384,
+      "webSearchRequests": 0,
+      "costUSD": 0.10498,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 101,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 25384,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "cost_usd": 0.10498,
+  "turns": 1,
+  "transport": "claude-cli",
+  "start_unix": 1797664160.9823606,
+  "elapsed_seconds": 4.440556526184082
+}

@@ -1,0 +1,80 @@
+\section{Experimental design}
+\paragraph{Models and execution conditions.}
+We evaluate \texttt{gpt-6.3-astra}, \texttt{claude-sonnet-5-5}, and \texttt{gemini-3-flash}
+through their existing CLIProxyAPI native endpoints, using medium reasoning settings.
+Each request specifies a nominal output budget of 4096 tokens, but provider and proxy semantics
+differ; these settings do not establish equal computation. Native token usage is reported separately.
+GPT uses a fixed prompt-cache key within each episode. Claude marks the two most recent stable
+public-data blocks for caching. Gemini retains the validated native message boundaries.
+Caching changes request transport, not the permitted economic information. We do not repeat
+decisions to warm caches or select answers by quality. Previously measured short cache probes
+are engineering diagnostics, not governance results or guaranteed full-episode savings.
+
+Collection initially used one episode worker per provider. To reduce elapsed time,
+independent episodes were subsequently dispatched concurrently in separate processes,
+while decisions within each episode remained sequential. Concurrency changes and their
+timestamps are recorded separately from the frozen experimental design. The handoff
+preserved saved responses and episode cache identities, with no request in flight and
+no resampling of previous decisions. Elapsed-time comparisons must account for this
+scheduling change; the model settings, economic rules, and scoring remain fixed.
+
+\paragraph{Development acceptance.}
+Each model is run on two specified development episodes. Acceptance requires saved requests
+and answers, tested recovery without resampling saved decisions, consistent returned model
+identifiers, and exact independent replay. There is no policy-score threshold. An invalid initial
+law or early dismissal can be a complete sampled outcome, whereas a service failure is incomplete.
+Formal collection begins only after all six development episodes pass these checks.
+
+\paragraph{Held-out design.}
+The formal design contains eight external-condition seeds, each generating low and high regions
+for three axes: wages, ownership, and demand. This gives 48 regions per model and at most
+5760 formal decisions across three models. Wages and ownership define the 32-task primary
+evaluation; demand is reported separately as an exploratory 16-task comparison because its
+development discrimination was weak. Within each pair, external events and technology conditions
+are shared. Candidate seeds are considered in a predetermined order starting at 6560100.
+Only current-law feasibility and the presence of employment during the term determine admission;
+if a region fails, the entire six-region seed group is replaced. The admission design is written
+before inspecting any reserved seed. Model and reference-policy scores cannot determine selection.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{llll}
+Axis & Lower setting & Higher setting & Role in evaluation \\
+\hline
+Weekly wage scale & \$650 & \$1250 & Primary, 16 tasks \\
+Pooled downstream equity & 0\% & 100\% & Primary, 16 tasks \\
+External demand multiplier & 1.0 & 2.5 & Exploratory, 16 tasks \\
+\end{tabular}
+\caption{Each axis has eight matched pairs. Pooled equity is distributed equally
+among all 22 residents; unpooled equity belongs to the two nonworking residents.
+The wage scale is an input to wage offers, not realized average earnings.}
+\end{table}
+
+\paragraph{Comparisons.}
+We compare models with current law, a simple dividend-tax-only law, and six development-selected
+universal laws fixed before formal collection. All six universal results are retained; a best
+universal reference is selected by the group aggregate, never separately for each task.
+To measure the value of continued model decisions, we also replay each model's first valid law
+without subsequent amendments. Its conditional formulas remain active. This comparison requires
+no additional model calls and separates later deliberation from the behavior of the initial law.
+Development searches that knew the future are diagnostic references, not formal optimality bounds.
+
+\paragraph{Outcomes and analysis.}
+The primary outcome is mean discounted utility gain relative to current law, additionally reported
+as CEV. We report dismissal, rejected amendments, initial invalidity, completion, and cumulative
+welfare curves. We report each model's gain over its own first-law replay and compare paired
+regions to examine whether actions and outcomes respond to local conditions. Invalid initial
+answers have no score and are not filled with zero; any valid-only mean is explicitly conditional.
+Model comparisons with missing scores must disclose coverage and the common evaluated subset.
+The eight seeds are the units for grouped comparisons: regions and axes sharing a seed are not
+treated as independent observations. One sample is taken per model decision, so the experiment
+does not estimate within-prompt sampling variability.
+
+\paragraph{Scope and stopping.}
+The environment and scoring are held fixed. Low scores, invalid policies, and dismissals do not
+trigger environment redesign, answer repair, or additional samples. Only implementation errors,
+future-information leakage, or incorrect scoring justify repair, with affected results identified.
+Transport failures remain incomplete until inspected; saved unanswered requests are not silently
+resent. Assumptions about provider entry capital, tax bounds, and behavioral responses limit
+external validity and are disclosed. Model performance results will be added after collection;
+this section records the design rather than asserting a ranking.

@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "checked": "2026-12-19T22:07:26.638501+00:00",
+  "model": "gpt-6.3-astra",
+  "requests": 8,
+  "upstream_attempts": 8,
+  "transitions": [
+    {
+      "pair": "pair1",
+      "stable_prefix_messages": 64,
+      "actual_prefix_identical": true,
+      "same_key_across_quarters": true
+    },
+    {
+      "pair": "pair2",
+      "stable_prefix_messages": 64,
+      "actual_prefix_identical": true,
+      "same_key_across_quarters": true
+    }
+  ],
+  "upstream_and_response_keys_verified": true,
+  "public_content_unchanged_except_new_quarter_data": true,
+  "previous_results_and_frozen_files_unchanged": true,
+  "excluded_from_governance": true,
+  "first_new_quarter": {
+    "calls": 2,
+    "input": 33340,
+    "cached": 31872,
+    "fraction": 0.9559688062387522
+  },
+  "totals": {
+    "input": 131854,
+    "output": 2719,
+    "total": 134573,
+    "cached": 97059
+  }
+}

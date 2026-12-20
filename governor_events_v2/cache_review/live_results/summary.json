@@ -1,0 +1,472 @@
+{
+  "checked": "2026-12-19T07:45:09.518692+00:00",
+  "completed_calls": 24,
+  "maximum_calls": 24,
+  "experiment_still_paused": true,
+  "groups": {
+    "claude": {
+      "original": {
+        "input": 99518,
+        "output": 2308,
+        "cached": 98354,
+        "write_5m": 0,
+        "write_1h": 1152,
+        "input_list_usd": 0.0144674,
+        "output_list_usd": 0.02308,
+        "reported_list_usd": 0.0375474,
+        "seconds": 28.509907875210047,
+        "calls": 6,
+        "read_fraction": 0.9883036234651018,
+        "total_tokens": 101826
+      },
+      "optimized": {
+        "input": 99518,
+        "output": 1975,
+        "cached": 98354,
+        "write_5m": 1152,
+        "write_1h": 0,
+        "input_list_usd": 0.012739400000000001,
+        "output_list_usd": 0.01975,
+        "reported_list_usd": 0.0324894,
+        "seconds": 25.405785460956395,
+        "calls": 6,
+        "read_fraction": 0.9883036234651018,
+        "total_tokens": 101493
+      }
+    },
+    "gemini": {
+      "original": {
+        "input": 88376,
+        "output": 9134,
+        "cached": 32684,
+        "seconds": 30.410741516388953,
+        "calls": 6,
+        "read_fraction": 0.36982891282701186,
+        "total_tokens": 97510
+      },
+      "optimized": {
+        "input": 88376,
+        "output": 6890,
+        "cached": 37729,
+        "seconds": 24.480709673836827,
+        "calls": 6,
+        "read_fraction": 0.4269145469358197,
+        "total_tokens": 95266
+      }
+    }
+  },
+  "seed_blocks": {
+    "claude": {
+      "6550100": {
+        "original": {
+          "input": 50115,
+          "output": 1251,
+          "cached": 48957,
+          "write_5m": 0,
+          "write_1h": 1152,
+          "input_list_usd": 0.0095157,
+          "output_list_usd": 0.01251,
+          "reported_list_usd": 0.0220257,
+          "seconds": 15.05771994870156,
+          "calls": 3,
+          "read_fraction": 0.9768931457647411,
+          "total_tokens": 51366
+        },
+        "optimized": {
+          "input": 50115,
+          "output": 1201,
+          "cached": 50109,
+          "write_5m": 0,
+          "write_1h": 0,
+          "input_list_usd": 0.0050229,
+          "output_list_usd": 0.01201,
+          "reported_list_usd": 0.0170329,
+          "seconds": 13.515976687893271,
+          "calls": 3,
+          "read_fraction": 0.9998802753666567,
+          "total_tokens": 51316
+        }
+      },
+      "6550101": {
+        "original": {
+          "input": 49403,
+          "output": 1057,
+          "cached": 49397,
+          "write_5m": 0,
+          "write_1h": 0,
+          "input_list_usd": 0.0049517,
+          "output_list_usd": 0.01057,
+          "reported_list_usd": 0.015521700000000001,
+          "seconds": 13.452187926508486,
+          "calls": 3,
+          "read_fraction": 0.9998785498856345,
+          "total_tokens": 50460
+        },
+        "optimized": {
+          "input": 49403,
+          "output": 774,
+          "cached": 48245,
+          "write_5m": 1152,
+          "write_1h": 0,
+          "input_list_usd": 0.0077165,
+          "output_list_usd": 0.00774,
+          "reported_list_usd": 0.0154565,
+          "seconds": 11.889808773063123,
+          "calls": 3,
+          "read_fraction": 0.9765601279274538,
+          "total_tokens": 50177
+        }
+      }
+    },
+    "gemini": {
+      "6550100": {
+        "original": {
+          "input": 45836,
+          "output": 4618,
+          "cached": 0,
+          "seconds": 15.775502484291792,
+          "calls": 3,
+          "read_fraction": 0.0,
+          "total_tokens": 50454
+        },
+        "optimized": {
+          "input": 45836,
+          "output": 3630,
+          "cached": 37729,
+          "seconds": 12.95619666390121,
+          "calls": 3,
+          "read_fraction": 0.8231302906012741,
+          "total_tokens": 49466
+        }
+      },
+      "6550101": {
+        "original": {
+          "input": 42540,
+          "output": 4516,
+          "cached": 32684,
+          "seconds": 14.63523903209716,
+          "calls": 3,
+          "read_fraction": 0.7683121767748002,
+          "total_tokens": 47056
+        },
+        "optimized": {
+          "input": 42540,
+          "output": 3260,
+          "cached": 0,
+          "seconds": 11.524513009935617,
+          "calls": 3,
+          "read_fraction": 0.0,
+          "total_tokens": 45800
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "arm": "original",
+      "quarter": 18,
+      "input": 16211,
+      "output": 504,
+      "cached": 15825,
+      "write_5m": 0,
+      "write_1h": 384,
+      "input_list_usd": 0.0031225,
+      "output_list_usd": 0.00504,
+      "reported_list_usd": 0.0081625,
+      "seconds": 5.742045332677662
+    },
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "arm": "original",
+      "quarter": 19,
+      "input": 16703,
+      "output": 336,
+      "cached": 16317,
+      "write_5m": 0,
+      "write_1h": 384,
+      "input_list_usd": 0.0031717,
+      "output_list_usd": 0.00336,
+      "reported_list_usd": 0.0065317000000000005,
+      "seconds": 4.33879965916276
+    },
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "arm": "original",
+      "quarter": 20,
+      "input": 17201,
+      "output": 411,
+      "cached": 16815,
+      "write_5m": 0,
+      "write_1h": 384,
+      "input_list_usd": 0.0032215,
+      "output_list_usd": 0.00411,
+      "reported_list_usd": 0.0073314999999999995,
+      "seconds": 4.976874956861138
+    },
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "arm": "optimized",
+      "quarter": 18,
+      "input": 16211,
+      "output": 456,
+      "cached": 16209,
+      "write_5m": 0,
+      "write_1h": 0,
+      "input_list_usd": 0.0016249,
+      "output_list_usd": 0.00456,
+      "reported_list_usd": 0.0061849,
+      "seconds": 4.80130108166486
+    },
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "arm": "optimized",
+      "quarter": 19,
+      "input": 16703,
+      "output": 309,
+      "cached": 16701,
+      "write_5m": 0,
+      "write_1h": 0,
+      "input_list_usd": 0.0016741000000000002,
+      "output_list_usd": 0.00309,
+      "reported_list_usd": 0.0047641,
+      "seconds": 4.293650785461068
+    },
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "arm": "optimized",
+      "quarter": 20,
+      "input": 17201,
+      "output": 436,
+      "cached": 17199,
+      "write_5m": 0,
+      "write_1h": 0,
+      "input_list_usd": 0.0017239,
+      "output_list_usd": 0.00436,
+      "reported_list_usd": 0.0060839,
+      "seconds": 4.421024820767343
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "arm": "optimized",
+      "quarter": 18,
+      "input": 15993,
+      "output": 257,
+      "cached": 15607,
+      "write_5m": 384,
+      "write_1h": 0,
+      "input_list_usd": 0.0025247,
+      "output_list_usd": 0.00257,
+      "reported_list_usd": 0.0050947,
+      "seconds": 4.483353626914322
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "arm": "optimized",
+      "quarter": 19,
+      "input": 16468,
+      "output": 269,
+      "cached": 16082,
+      "write_5m": 384,
+      "write_1h": 0,
+      "input_list_usd": 0.0025721999999999997,
+      "output_list_usd": 0.00269,
+      "reported_list_usd": 0.0052622,
+      "seconds": 3.4094105269759893
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "arm": "optimized",
+      "quarter": 20,
+      "input": 16942,
+      "output": 248,
+      "cached": 16556,
+      "write_5m": 384,
+      "write_1h": 0,
+      "input_list_usd": 0.0026196000000000006,
+      "output_list_usd": 0.00248,
+      "reported_list_usd": 0.0050996,
+      "seconds": 3.9970446191728115
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "arm": "original",
+      "quarter": 18,
+      "input": 15993,
+      "output": 281,
+      "cached": 15991,
+      "write_5m": 0,
+      "write_1h": 0,
+      "input_list_usd": 0.0016031,
+      "output_list_usd": 0.00281,
+      "reported_list_usd": 0.0044131,
+      "seconds": 3.7556846691295505
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "arm": "original",
+      "quarter": 19,
+      "input": 16468,
+      "output": 518,
+      "cached": 16466,
+      "write_5m": 0,
+      "write_1h": 0,
+      "input_list_usd": 0.0016506000000000001,
+      "output_list_usd": 0.00518,
+      "reported_list_usd": 0.006830600000000001,
+      "seconds": 6.191715577617288
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "arm": "original",
+      "quarter": 20,
+      "input": 16942,
+      "output": 258,
+      "cached": 16940,
+      "write_5m": 0,
+      "write_1h": 0,
+      "input_list_usd": 0.001698,
+      "output_list_usd": 0.00258,
+      "reported_list_usd": 0.0042780000000000006,
+      "seconds": 3.504787679761648
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "arm": "original",
+      "quarter": 18,
+      "input": 14715,
+      "output": 1206,
+      "cached": 0,
+      "seconds": 4.420169780030847
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "arm": "original",
+      "quarter": 19,
+      "input": 15262,
+      "output": 1329,
+      "cached": 0,
+      "seconds": 4.8681644117459655
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "arm": "original",
+      "quarter": 20,
+      "input": 15859,
+      "output": 2083,
+      "cached": 0,
+      "seconds": 6.48716829251498
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "arm": "optimized",
+      "quarter": 18,
+      "input": 14715,
+      "output": 1518,
+      "cached": 12258,
+      "seconds": 4.922091932035983
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "arm": "optimized",
+      "quarter": 19,
+      "input": 15262,
+      "output": 1145,
+      "cached": 13211,
+      "seconds": 4.570832544006407
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "arm": "optimized",
+      "quarter": 20,
+      "input": 15859,
+      "output": 967,
+      "cached": 12260,
+      "seconds": 3.46327218785882
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "arm": "optimized",
+      "quarter": 18,
+      "input": 13689,
+      "output": 1099,
+      "cached": 0,
+      "seconds": 3.993600965477526
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "arm": "optimized",
+      "quarter": 19,
+      "input": 14172,
+      "output": 719,
+      "cached": 0,
+      "seconds": 2.87196705583483
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "arm": "optimized",
+      "quarter": 20,
+      "input": 14679,
+      "output": 1442,
+      "cached": 0,
+      "seconds": 4.6589449886232615
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "arm": "original",
+      "quarter": 18,
+      "input": 13689,
+      "output": 1320,
+      "cached": 10213,
+      "seconds": 4.352481864392757
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "arm": "original",
+      "quarter": 19,
+      "input": 14172,
+      "output": 1468,
+      "cached": 10214,
+      "seconds": 4.733461329713464
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "arm": "original",
+      "quarter": 20,
+      "input": 14679,
+      "output": 1728,
+      "cached": 12257,
+      "seconds": 5.54929583799094
+    }
+  ],
+  "caveats": [
+    "Same prompts repeat across arms; cache carryover is not eliminated by counterbalancing.",
+    "Two seed blocks cannot establish a reliable service-wide routing effect.",
+    "Claude input cost is separated from stochastic output length; reported list price is not a subscription invoice.",
+    "No reliable billed amount is exposed for Gemini through this proxy; report cache reads and input processing, not invented dollars."
+  ]
+}

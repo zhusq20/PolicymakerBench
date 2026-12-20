@@ -1,0 +1,17 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"0\",\n    \"person\": \"50 if lost == 1 else 20\",\n    \"owner\": \"0.2*div\",\n    \"fund\": \"0.5\"\n  },\n  \"note\": \"This policy sustains public investment in AI infrastructure through the fund channel while increasing personal transfers for displaced residents. With full automation achieved and zero employment, supporting non-working residents via higher transfers boosts consumption utility alongside maximum leisure benefits. Dividend taxation and zero purchase taxes are maintained to preserve capital returns and avoid operational friction.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 1428,
+    "total_tokens": 23665,
+    "prompt_tokens": 22237,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1293
+    }
+  },
+  "finish": "stop",
+  "response_id": "Xi0ma4aaM_qsuMYP6oehmQ4",
+  "transport": "cliproxyapi-chat-completions",
+  "start_unix": 1797664094.457958,
+  "elapsed_seconds": 4.858207941055298
+}

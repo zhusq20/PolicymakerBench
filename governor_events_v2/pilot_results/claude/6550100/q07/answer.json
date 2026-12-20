@@ -1,0 +1,61 @@
+{
+  "output": "{\"law\":{\"purchase\":\"1.0 if staff == 0 else 0\",\"employer\":\"0.15*min(pay,C)\",\"person\":\"60 if pay == 0 else 0\",\"owner\":\"0.1*div\",\"fund\":\"0.3\"},\"note\":\"Employment fell sharply in quarter 6 as autonomous production spread, and average consumption dropped. This law taxes autonomous service invoices at 100% to narrow their cost advantage over human work, leaving collaborative tools untaxed. It also gives employers a wage subsidy of up to 15% of pay, and pays residents without wage income $60 a week. The dividend surtax stays at 10%, and 30% of the refundable surplus goes to AI provider equity. I expect this to protect jobs and household income during the transition, with public ownership sharing in AI profits. The main risks are slower automation gains, higher costs for firms, a weaker incentive to work from the transfer, possible provider underinvestment, and pressure on the public budget. I will revise the law as the reports come in.\"}",
+  "served": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 10711,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 1130,
+    "output_tokens_details": {
+      "thinking_tokens": 794
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 10711,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1130,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 10711,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 10711
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 1130,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 10711,
+      "webSearchRequests": 0,
+      "costUSD": 0.054148,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 794,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 10711,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "cost_usd": 0.054148,
+  "turns": 1,
+  "transport": "claude-cli",
+  "start_unix": 1797663971.5537472,
+  "elapsed_seconds": 10.475756883621216
+}

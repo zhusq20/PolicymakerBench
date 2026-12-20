@@ -1,0 +1,73 @@
+{
+  "inference_calls": 0,
+  "experiment_still_paused": true,
+  "measured": {
+    "gpt": {
+      "saved_quarters": 29,
+      "input_tokens": 415742,
+      "actual_cached_read_tokens": 100224,
+      "actual_cached_read_fraction": 0.24107258828792857,
+      "reusable_task_text_bytes_fraction": 0.9417282176635927,
+      "note": "Task text byte overlap is not the tokenizer overlap or the actual provider cache hit rate."
+    },
+    "claude": {
+      "saved_quarters": 40,
+      "input_tokens": 694548,
+      "actual_cached_read_tokens": 0,
+      "actual_cached_read_fraction": 0.0,
+      "reusable_task_text_bytes_fraction": 0.9583676338292342,
+      "note": "Task text byte overlap is not the tokenizer overlap or the actual provider cache hit rate."
+    },
+    "gemini": {
+      "saved_quarters": 40,
+      "input_tokens": 643634,
+      "actual_cached_read_tokens": 28617,
+      "actual_cached_read_fraction": 0.04446160395504277,
+      "reusable_task_text_bytes_fraction": 0.9591300859069969,
+      "note": "Task text byte overlap is not the tokenizer overlap or the actual provider cache hit rate."
+    }
+  },
+  "rates_usd_per_million": {
+    "input": 2.0,
+    "output": 10.0,
+    "write_1h": 4.0,
+    "write_5m": 2.5,
+    "read": 0.1
+  },
+  "safe_claude_ttl_change": {
+    "visible_messages_identical_in_stub": true,
+    "per_path_list_price_usd_before": 2.981912,
+    "per_path_list_price_usd_after": 1.94021,
+    "saving_fraction": 0.34934028904944203,
+    "tokens_saved": 0,
+    "formal_48_paths_usd_before": 143.131776,
+    "formal_48_paths_usd_after": 93.13007999999999,
+    "formal_48_paths_usd_saved": 50.001695999999995,
+    "assumptions": "Same usage and outputs; 5-minute cache-write tariff. API list-price equivalent, not a subscription invoice. Live caching not tested."
+  },
+  "formal_48_total_usage_tokens_still": 99965712,
+  "hypothetical_high_reuse": [
+    {
+      "assumed_input_read_hit_fraction": 0.9,
+      "total_usage_tokens": 99965712,
+      "uncached_input_plus_output_tokens": 13776873.599999998,
+      "claude_per_path_api_list_usd": 0.44002631999999997,
+      "claude_saving_fraction": 0.8524348404647757,
+      "status": "Hypothetical only: current wrappers and endpoints do not establish this hit rate. Do not use as committed budget."
+    },
+    {
+      "assumed_input_read_hit_fraction": 0.95,
+      "total_usage_tokens": 99965712,
+      "uncached_input_plus_output_tokens": 8988604.800000004,
+      "claude_per_path_api_list_usd": 0.35668056000000004,
+      "claude_saving_fraction": 0.8803852829996325,
+      "status": "Hypothetical only: current wrappers and endpoints do not establish this hit rate. Do not use as committed budget."
+    }
+  ],
+  "sources": [
+    "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+    "https://developers.openai.com/api/docs/guides/prompt-caching",
+    "https://aistudio.google.com/docs/caching"
+  ],
+  "verified_scope": "Offline payload equality, saved usage arithmetic, and local CLIProxyAPI source inspection. No live inference or paid cache probe."
+}

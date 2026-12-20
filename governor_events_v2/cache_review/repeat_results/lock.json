@@ -1,0 +1,114 @@
+{
+  "created": "2026-12-19T18:13:44.853243+00:00",
+  "max_requests": 8,
+  "automatic_retries": 0,
+  "timeout_seconds": 180,
+  "minimum_same_stream_gap_seconds": 20,
+  "cold_read_fraction_limit": 0.05,
+  "config": {
+    "provider": "cliproxyapi",
+    "model": "gemini-3-flash",
+    "effort": "medium",
+    "base_url": "http://127.0.0.1:8794/v1",
+    "max_tokens": 4096
+  },
+  "namespaces": {
+    "fixed": "15175ee66e848be569e1c8bbb4f0af0f",
+    "plain": "0534414390463305165d07cf83f6feb5"
+  },
+  "headers": {
+    "fixed": {
+      "X-Session-Id": "policymaker-cache-d04dee5aacd527823fee6d82dfeea569"
+    },
+    "plain": {}
+  },
+  "jobs": [
+    {
+      "order": 1,
+      "arm": "fixed",
+      "stage": 1,
+      "name": "initial",
+      "quarter": 18,
+      "payload": "payloads/fixed/q18.json"
+    },
+    {
+      "order": 2,
+      "arm": "plain",
+      "stage": 1,
+      "name": "initial",
+      "quarter": 18,
+      "payload": "payloads/plain/q18.json"
+    },
+    {
+      "order": 3,
+      "arm": "fixed",
+      "stage": 2,
+      "name": "exact_repeat",
+      "quarter": 18,
+      "payload": "payloads/fixed/q18.json"
+    },
+    {
+      "order": 4,
+      "arm": "plain",
+      "stage": 2,
+      "name": "exact_repeat",
+      "quarter": 18,
+      "payload": "payloads/plain/q18.json"
+    },
+    {
+      "order": 5,
+      "arm": "fixed",
+      "stage": 3,
+      "name": "new_quarter",
+      "quarter": 19,
+      "payload": "payloads/fixed/q19.json"
+    },
+    {
+      "order": 6,
+      "arm": "plain",
+      "stage": 3,
+      "name": "new_quarter",
+      "quarter": 19,
+      "payload": "payloads/plain/q19.json"
+    },
+    {
+      "order": 7,
+      "arm": "fixed",
+      "stage": 4,
+      "name": "exact_repeat_new_quarter",
+      "quarter": 19,
+      "payload": "payloads/fixed/q19.json"
+    },
+    {
+      "order": 8,
+      "arm": "plain",
+      "stage": 4,
+      "name": "exact_repeat_new_quarter",
+      "quarter": 19,
+      "payload": "payloads/plain/q19.json"
+    }
+  ],
+  "input_sha256": {
+    "governor_events_v2/pilot_results/gemini/6550100/q18/request.json": "4f160df65fcc812e0903680e7069719151f0393d083e643161abb120af1fe4c8",
+    "governor_events_v2/pilot_results/gemini/6550100/q19/request.json": "9322775e8a93cd2e027b9c7af497189e9320aca7f322494639b1b17eb501f9ef"
+  },
+  "payload_sha256": {
+    "payloads/fixed/q19.json": "fa0cb2384c90dc1878dd21edbc88b9cbfd098fc16951309a381763c77afc685c",
+    "payloads/fixed/q18.json": "067f4fd262f9874598fc1fad05825ef5922882805263653340e2f50be06303c2",
+    "payloads/plain/q19.json": "7063884b4de610c37cbd6234e4a67f1c70127fb04e21f1173c45d0beab8b9b52",
+    "payloads/plain/q18.json": "8fa98bc8176fc5709d4c929273e8d504dbc72bbac1101c564a9fa089bdcf08fa"
+  },
+  "source_sha256": {
+    "governor_events_v2/cache_review/repeat_probe.py": "59d5f89d73928fa18d610e32b4cf2af3b4bf7b0498c32cb3b84102ac36222cbf",
+    "governor_events_v2/cache_review/isolated_probe.py": "aff6deeb7592ac4935069f20e44f5fd966d07193fe36ee5308b0a61c48be78f0",
+    "governor_events_v2/cache_review/transport.py": "fa671c705514c07e93bf82e0b28cdf8a641d1ebb0e29d460f746b8766effdb0b",
+    "governor_events_v2/cache_review/live_probe.py": "887c8143e30cd170e0e080949183c2d9c9162cc2e2bcc3082465af15b2679d91",
+    "governor_events_v2/clients.py": "8867230b850c1ee2696cfd8fb2c4ed0dbd4322446b2fd2251792ef1bd9ca7655"
+  },
+  "paused_sha256": "8ecf411f2d720c2159a30d9ee8787aaa4a49f00994accbff4fa5dd9c37e67a7c",
+  "primary": "For each stream compare cold q18, byte-identical q18 repeat, new q19, and byte-identical q19 repeat. Report cache-read tokens and fraction per call.",
+  "isolation": "Two fresh independent prefixes, each unchanged throughout its stream. Fixed-header and no-header streams use different prefixes. Exact repeats reuse identical saved payload bytes and client headers; prior answers are never sent.",
+  "timing": "Interleave fixed then plain for each of four stages, with at least 20 seconds after the previous completed request in the same stream before sending its next request.",
+  "stop": "Stop on failure, unanswered request, invalid usage/model, pause change, initial cached fraction above 5%, or eight requests. No retries or expansion.",
+  "limitations": "One source path, two streams, no estimate of population-level effects. Proxy-generated request identifiers can change; inspect upstream contents, session IDs, and usage. A hit on identical requests does not prove all partial-prefix reuse is impossible."
+}

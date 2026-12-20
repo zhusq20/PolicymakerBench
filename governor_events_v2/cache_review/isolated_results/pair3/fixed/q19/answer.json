@@ -1,0 +1,17 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"0\",\n    \"person\": \"10 if lost == 1 else 0\",\n    \"owner\": \"0.2*div\",\n    \"fund\": \"0.5\"\n  },\n  \"note\": \"This law maintains the current policy framework, combining a moderate dividend tax with targeted support for workers who have lost their initial jobs, helping cushion income shocks during economic transitions. Additionally, the government allocates 50% of its refundable surplus to equity subscriptions in AI providers, building public wealth and aligning regional development with technological change. The purchase tax and employer subsidies remain neutral to avoid distorting firm production choices while automation and energy dynamics evolve. This balanced approach aims to sustain high average consumption, protect vulnerable workers against displacement, and secure long-term public dividends without breaching fiscal debt limits.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 1395,
+    "total_tokens": 16767,
+    "prompt_tokens": 15372,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1207
+    }
+  },
+  "finish": "stop",
+  "response_id": "Ucgma57PFquuytMPz86jiQU",
+  "transport": "cliproxyapi-chat-completions",
+  "completed": "2026-12-19T18:09:25.275820+00:00",
+  "elapsed_seconds": 4.078705622814596
+}

@@ -1,0 +1,125 @@
+{
+  "checked": "2026-12-19T21:03:03.168307+00:00",
+  "model": "gpt-6.3-astra",
+  "complete": true,
+  "rows": [
+    {
+      "order": 1,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "stage": 1,
+      "quarter": 31,
+      "name": "initial",
+      "input": 16594,
+      "output": 382,
+      "total": 16976,
+      "cached": 0,
+      "fraction": 0.0
+    },
+    {
+      "order": 2,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "stage": 2,
+      "quarter": 31,
+      "name": "repeat_initial",
+      "input": 16594,
+      "output": 329,
+      "total": 16923,
+      "cached": 0,
+      "fraction": 0.0
+    },
+    {
+      "order": 3,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "stage": 3,
+      "quarter": 32,
+      "name": "new_quarter",
+      "input": 16968,
+      "output": 352,
+      "total": 17320,
+      "cached": 0,
+      "fraction": 0.0
+    },
+    {
+      "order": 4,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "stage": 4,
+      "quarter": 32,
+      "name": "repeat_new_quarter",
+      "input": 16968,
+      "output": 255,
+      "total": 17223,
+      "cached": 0,
+      "fraction": 0.0
+    },
+    {
+      "order": 5,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "stage": 1,
+      "quarter": 31,
+      "name": "initial",
+      "input": 15993,
+      "output": 255,
+      "total": 16248,
+      "cached": 0,
+      "fraction": 0.0
+    },
+    {
+      "order": 6,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "stage": 2,
+      "quarter": 31,
+      "name": "repeat_initial",
+      "input": 15993,
+      "output": 396,
+      "total": 16389,
+      "cached": 0,
+      "fraction": 0.0
+    },
+    {
+      "order": 7,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "stage": 3,
+      "quarter": 32,
+      "name": "new_quarter",
+      "input": 16372,
+      "output": 340,
+      "total": 16712,
+      "cached": 0,
+      "fraction": 0.0
+    },
+    {
+      "order": 8,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "stage": 4,
+      "quarter": 32,
+      "name": "repeat_new_quarter",
+      "input": 16372,
+      "output": 311,
+      "total": 16683,
+      "cached": 0,
+      "fraction": 0.0
+    }
+  ],
+  "first_new_quarter": {
+    "calls": 2,
+    "input": 33340,
+    "cached": 0,
+    "fraction": 0.0
+  },
+  "totals": {
+    "input": 131854,
+    "output": 2620,
+    "total": 134474,
+    "cached": 0
+  },
+  "excluded_from_governance": true,
+  "original_experiment_still_paused": true
+}

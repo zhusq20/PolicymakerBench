@@ -1,0 +1,180 @@
+{
+  "checked": "2026-12-19T18:10:33.283847+00:00",
+  "actual_requests": 24,
+  "actual_upstream_attempts": 24,
+  "unique_upstream_accounts": 1,
+  "all_incoming_headers_match": true,
+  "upstream_session_pattern_confirmed": true,
+  "all_24_upstream_usage_matches": true,
+  "all_24_saved_final_answers_match": true,
+  "original_frozen_jobs_unchanged": true,
+  "original_pause_unchanged": true,
+  "input": 355964,
+  "output": 34005,
+  "cached": 0,
+  "total": 389969,
+  "gaps": [
+    {
+      "block": "pair1",
+      "arm": "plain",
+      "seconds_from_first_completion_to_second_start": 49.389
+    },
+    {
+      "block": "pair1",
+      "arm": "fixed",
+      "seconds_from_first_completion_to_second_start": 5.428
+    },
+    {
+      "block": "pair2",
+      "arm": "plain",
+      "seconds_from_first_completion_to_second_start": 5.579
+    },
+    {
+      "block": "pair2",
+      "arm": "fixed",
+      "seconds_from_first_completion_to_second_start": 4.086
+    },
+    {
+      "block": "pair3",
+      "arm": "plain",
+      "seconds_from_first_completion_to_second_start": 4.77
+    },
+    {
+      "block": "pair3",
+      "arm": "fixed",
+      "seconds_from_first_completion_to_second_start": 5.655
+    },
+    {
+      "block": "pair4",
+      "arm": "plain",
+      "seconds_from_first_completion_to_second_start": 4.263
+    },
+    {
+      "block": "pair4",
+      "arm": "fixed",
+      "seconds_from_first_completion_to_second_start": 6.276
+    }
+  ],
+  "requests": [
+    {
+      "order": 20,
+      "upstream_usage_matches": true,
+      "saved_final_answer_matches": true
+    },
+    {
+      "order": 22,
+      "upstream_usage_matches": true,
+      "saved_final_answer_matches": true
+    },
+    {
+      "order": 3,
+      "upstream_usage_matches": true,
+      "saved_final_answer_matches": true
+    },
+    {
+      "order": 10,
+      "upstream_usage_matches": true,
+      "saved_final_answer_matches": true
+    },
+    {
+      "order": 8,
+      "upstream_usage_matches": true,
+      "saved_final_answer_matches": true
+    },
+    {
+      "order": 6,
+      "upstream_usage_matches": true,
+      "saved_final_answer_matches": true
+    },
+    {
+      "order": 24,
+      "upstream_usage_matches": true,
+      "saved_final_answer_matches": true
+    },
+    {
+      "order": 16,
+      "upstream_usage_matches": true,
+      "saved_final_answer_matches": true
+    },
+    {
+      "order": 9,
+      "upstream_usage_matches": true,
+      "saved_final_answer_matches": true
+    },
+    {
+      "order": 15,
+      "upstream_usage_matches": true,
+      "saved_final_answer_matches": true
+    },
+    {
+      "order": 14,
+      "upstream_usage_matches": true,
+      "saved_final_answer_matches": true
+    },
+    {
+      "order": 23,
+      "upstream_usage_matches": true,
+      "saved_final_answer_matches": true
+    },
+    {
+      "order": 11,
+      "upstream_usage_matches": true,
+      "saved_final_answer_matches": true
+    },
+    {
+      "order": 21,
+      "upstream_usage_matches": true,
+      "saved_final_answer_matches": true
+    },
+    {
+      "order": 4,
+      "upstream_usage_matches": true,
+      "saved_final_answer_matches": true
+    },
+    {
+      "order": 12,
+      "upstream_usage_matches": true,
+      "saved_final_answer_matches": true
+    },
+    {
+      "order": 17,
+      "upstream_usage_matches": true,
+      "saved_final_answer_matches": true
+    },
+    {
+      "order": 7,
+      "upstream_usage_matches": true,
+      "saved_final_answer_matches": true
+    },
+    {
+      "order": 5,
+      "upstream_usage_matches": true,
+      "saved_final_answer_matches": true
+    },
+    {
+      "order": 2,
+      "upstream_usage_matches": true,
+      "saved_final_answer_matches": true
+    },
+    {
+      "order": 19,
+      "upstream_usage_matches": true,
+      "saved_final_answer_matches": true
+    },
+    {
+      "order": 1,
+      "upstream_usage_matches": true,
+      "saved_final_answer_matches": true
+    },
+    {
+      "order": 13,
+      "upstream_usage_matches": true,
+      "saved_final_answer_matches": true
+    },
+    {
+      "order": 18,
+      "upstream_usage_matches": true,
+      "saved_final_answer_matches": true
+    }
+  ]
+}

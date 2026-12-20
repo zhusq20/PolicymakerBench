@@ -1,0 +1,17 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"0\",\n    \"person\": \"0.05*C\",\n    \"owner\": \"0.2*div\",\n    \"fund\": \"0.5\"\n  },\n  \"note\": \"This policy maintains a balanced approach to support workers and encourage technological adoption through public equity participation and modest personal transfers. The personal transfer provides a steady safety net scaled to economic capacity, buffering fluctuations in employment and wages. Meanwhile, the fund channel utilizes half of the public surplus to strategically acquire AI provider equity, aligning public returns with long-term technological growth and automation gains. Dividend taxation and employer regulations remain stable to avoid unduly disincentivizing private investment, firm expansion, and labor demand. The main risks include potential fiscal strain during prolonged energy price shocks or unexpected decreases in AI service demand, which could impact the public surplus and approach debt limits if capacity utilization falls.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 1397,
+    "total_tokens": 16186,
+    "prompt_tokens": 14789,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1196
+    }
+  },
+  "finish": "stop",
+  "response_id": "Isgma9rvOoygxdIPwdyBmA8",
+  "transport": "cliproxyapi-chat-completions",
+  "completed": "2026-12-19T18:08:38.838421+00:00",
+  "elapsed_seconds": 4.303220337256789
+}

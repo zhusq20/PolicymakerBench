@@ -1,0 +1,90 @@
+{
+  "checked_utc": "2026-12-19T23:14:10.304606+00:00",
+  "concurrency": {
+    "gpt": 4,
+    "claude": 2,
+    "gemini": 2
+  },
+  "scheduler_failures": {},
+  "measurement_seconds": 60,
+  "models": {
+    "gpt": {
+      "completed_tasks": 3,
+      "saved_answers": 180,
+      "recent_saved_answers": 15,
+      "remaining_max_calls": 1740,
+      "estimated_remaining_hours_from_last_minute": 1.9333333333333333,
+      "transport_errors": 0,
+      "active_tasks": [
+        {
+          "task": "ownership_6560100_high",
+          "pid": 4081880,
+          "exit_code": null,
+          "saved_answers": 39
+        },
+        {
+          "task": "demand_6560100_low",
+          "pid": 4081885,
+          "exit_code": null,
+          "saved_answers": 12
+        },
+        {
+          "task": "demand_6560100_high",
+          "pid": 4091695,
+          "exit_code": null,
+          "saved_answers": 5
+        },
+        {
+          "task": "wage_6560101_low",
+          "pid": 4091767,
+          "exit_code": null,
+          "saved_answers": 4
+        }
+      ]
+    },
+    "claude": {
+      "completed_tasks": 9,
+      "saved_answers": 387,
+      "recent_saved_answers": 17,
+      "remaining_max_calls": 1533,
+      "estimated_remaining_hours_from_last_minute": 1.5029411764705882,
+      "transport_errors": 0,
+      "active_tasks": [
+        {
+          "task": "ownership_6560101_high",
+          "pid": 4081999,
+          "exit_code": null,
+          "saved_answers": 25
+        },
+        {
+          "task": "demand_6560101_low",
+          "pid": 4097122,
+          "exit_code": null,
+          "saved_answers": 2
+        }
+      ]
+    },
+    "gemini": {
+      "completed_tasks": 9,
+      "saved_answers": 378,
+      "recent_saved_answers": 18,
+      "remaining_max_calls": 1503,
+      "estimated_remaining_hours_from_last_minute": 1.3916666666666666,
+      "transport_errors": 0,
+      "active_tasks": [
+        {
+          "task": "ownership_6560101_high",
+          "pid": 4082008,
+          "exit_code": null,
+          "saved_answers": 29
+        },
+        {
+          "task": "demand_6560101_low",
+          "pid": 4082080,
+          "exit_code": null,
+          "saved_answers": 28
+        }
+      ]
+    }
+  }
+}

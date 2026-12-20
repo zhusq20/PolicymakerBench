@@ -1,0 +1,17 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"0\",\n    \"person\": \"15 if lost == 1 else 5\",\n    \"owner\": \"0.2*div\",\n    \"fund\": \"0.5\"\n  },\n  \"note\": \"This policy provides a moderate personal transfer to support workers who have lost their initial jobs and a small baseline transfer for all residents, while maintaining the dividend surtax and allocating half of the public surplus to AI infrastructure investment to support productivity growth and long-term consumption.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 745,
+    "total_tokens": 13055,
+    "prompt_tokens": 12310,
+    "completion_tokens_details": {
+      "reasoning_tokens": 620
+    }
+  },
+  "finish": "stop",
+  "response_id": "DC0ma7PyCMmF1sgP_Km56QM",
+  "transport": "cliproxyapi-chat-completions",
+  "start_unix": 1797664011.8214743,
+  "elapsed_seconds": 2.5798161029815674
+}

@@ -1,0 +1,23 @@
+{
+  "output": "{\"law\":{\"purchase\":\"0 if staff == 1 else 0.85\",\"employer\":\"0.8*course if course > 0 else (0.1*pay if hire == 1 else 0)\",\"person\":\"0 if old == 0 else (230*max(0,1-2*debt) if pay == 0 else -0.09*pay-0.13*max(0,pay-850))\",\"owner\":\"0.08*div\",\"fund\":\"0\"},\"note\":\"This law aims to spread the benefits of technological change while preserving incentives to work and invest. It provides weekly income support to workers without jobs, subsidizes recruitment and training, and applies a progressive levy to wages. Autonomous production faces an 85 percent invoice tax, while collaborative tools remain untaxed. The lower dividend surtax encourages firms to distribute earnings rather than retain them. Public surpluses will be returned equally to residents rather than invested in providers. The principal risks are weaker demand for automation, reduced willingness to work, and insufficient revenue if employment falls sharply. Income support automatically declines as public debt rises. Employment, technology utilization, consumption and fiscal conditions will guide subsequent adjustments.\"}",
+  "usage": {
+    "totalTokens": 9448,
+    "inputTokens": 8990,
+    "cachedInputTokens": 3456,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 458,
+    "reasoningOutputTokens": 205
+  },
+  "items": [
+    "userMessage",
+    "reasoning",
+    "reasoning",
+    "agentMessage"
+  ],
+  "turns": 1,
+  "final_messages": 1,
+  "served": "gpt-6.3-astra",
+  "transport": "codex-app-server",
+  "start_unix": 1797664020.156986,
+  "elapsed_seconds": 13.036513328552246
+}

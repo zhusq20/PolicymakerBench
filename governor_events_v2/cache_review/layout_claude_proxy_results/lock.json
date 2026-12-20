@@ -1,0 +1,276 @@
+{
+  "created": "2026-12-19T19:56:59.960590+00:00",
+  "max_requests": 8,
+  "per_provider_max_requests": 8,
+  "automatic_retries": 0,
+  "minimum_same_pair_gap_seconds": 20,
+  "pairs": [
+    {
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "namespace": "07a2fff42eee2cc98ef06f90b2714d1d"
+    },
+    {
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "namespace": "7db36017b1c18de9984efe93b239732a"
+    }
+  ],
+  "jobs": [
+    {
+      "order": 1,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "stage": 1,
+      "quarter": 31,
+      "name": "initial"
+    },
+    {
+      "order": 2,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "stage": 2,
+      "quarter": 31,
+      "name": "repeat_initial"
+    },
+    {
+      "order": 3,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "stage": 3,
+      "quarter": 32,
+      "name": "new_quarter"
+    },
+    {
+      "order": 4,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "stage": 4,
+      "quarter": 32,
+      "name": "repeat_new_quarter"
+    },
+    {
+      "order": 5,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "stage": 1,
+      "quarter": 31,
+      "name": "initial"
+    },
+    {
+      "order": 6,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "stage": 2,
+      "quarter": 31,
+      "name": "repeat_initial"
+    },
+    {
+      "order": 7,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "stage": 3,
+      "quarter": 32,
+      "name": "new_quarter"
+    },
+    {
+      "order": 8,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "stage": 4,
+      "quarter": 32,
+      "name": "repeat_new_quarter"
+    }
+  ],
+  "headers": {
+    "pair1": {
+      "X-Session-Id": "policymaker-cpa-layout-07a2fff42eee2cc98ef06f90b2714d1d"
+    },
+    "pair2": {
+      "X-Session-Id": "policymaker-cpa-layout-7db36017b1c18de9984efe93b239732a"
+    }
+  },
+  "configs": {
+    "gemini": {
+      "provider": "cliproxyapi",
+      "model": "gemini-3-flash",
+      "effort": "medium",
+      "base_url": "http://127.0.0.1:8794/v1",
+      "max_tokens": 4096
+    },
+    "claude": {
+      "model": "claude-sonnet-5-5",
+      "effort": "medium",
+      "max_tokens": 4096,
+      "thinking": "adaptive"
+    }
+  },
+  "gemini_endpoint": "http://127.0.0.1:8794/v1beta/models/gemini-3-flash:generateContent",
+  "input_sha256": {
+    "governor_events_v2/pilot_results/gemini/6550100/q31/request.json": "b4e202a387984b84a20eb1f858dc751153c779dbf76f402b860f060b783089db",
+    "governor_events_v2/pilot_results/gemini/6550100/q32/request.json": "a5324c5c05ee5e8ceda15c604554ccc1f0885a6e2e26923ed96be8fea0a1e2ca",
+    "governor_events_v2/pilot_results/gemini/6550101/q31/request.json": "5d2a779a0bf3d86506de73997779d53ac4b01a49bc0ff89714cb2f2b053610fb",
+    "governor_events_v2/pilot_results/gemini/6550101/q32/request.json": "f99619ede30a108fe6f361695fff26d339950c37659b94b4d0144e25a6982fba"
+  },
+  "payload_sha256": {
+    "payloads/pair1/q31_logical.json": "343bb18a7a029e827943196baa147a5abc80a7fd27109ccf013a06efc75d489f",
+    "payloads/pair1/q31_claude.json": "a71f364e608e12160735eedcdfad3d6fe836c439b9d68461530747b626517abf",
+    "payloads/pair1/q32_logical.json": "0b7aceef7177c798cd8c957c405063e7656f45e368b61fc8c570a8c754919aa5",
+    "payloads/pair1/q32_claude.json": "0a40ff550353950c89cc571574b079d4ca96658137b4be2078f41c3d45e7f896",
+    "payloads/pair2/q31_logical.json": "1d124d859972da91c456068bb3d98230ff4fa4e84a81f7dc853b4b59cbceadae",
+    "payloads/pair2/q31_claude.json": "108a865ec02bb673d327becb2e2b41d2d5652de02c1f518f9f3e8b7fe21e3fe2",
+    "payloads/pair2/q32_logical.json": "147a8af01541f9d3891b9e2b5167eb8de28393776ecdf40170e7cc565f3f4791",
+    "payloads/pair2/q32_claude.json": "ddf0bfd3e3d0c3017c5cdae3d3ac7e4d1f3bdf55dfa8896b7114ab1376c56f5f"
+  },
+  "source_sha256": {
+    "governor_events_v2/cache_review/layout_probe.py": "19536384f0fa3ef44e82017ec7864b6eee33a2f1d379904aeb55d020f7c60edd",
+    "governor_events_v2/cache_review/layout_claude_transport.py": "9500516b730669edf9b7a0d366aa222abc771ea0412f4c3499e44530a5bb9711",
+    "governor_events_v2/cache_review/prompt_layout_candidate.py": "df1da22d0b5c4a1ab01f4ac333d5da611aacc0ad89b2c78d49090f779451ef94",
+    "governor_events_v2/cache_review/conversation_probe.py": "810aa58f65143d00afdc7b83e351e0bea18a90dc224d5c87a4ba274247531031",
+    "governor_events_v2/cache_review/claude_proxy_layout_probe.py": "e0b9a8449c5e2f953e22248bf4cb42050afa0d8a4dc99d984d81df4fc0198f45",
+    "governor_events_v2/cli_proxy_client.py": "063511481c07e3f207ac2b817697986147749090498ffca3829bfeb5c135b9f4",
+    "governor_events_v2/cli_proxy_routes.json": "8e8039d4e6b53994335ad14778a5dc5f9118eba0cb95d4d37dd9fef57ff235bf"
+  },
+  "protected_sha256": {
+    "governor_events_v2/pilot_results/lock.json": "e03ac1c72c4b534bff00996c2d78abbed7515d7d27a8dc932c72df21f1d65966",
+    "governor_events_v2/pilot_results/paused.json": "8ecf411f2d720c2159a30d9ee8787aaa4a49f00994accbff4fa5dd9c37e67a7c",
+    "governor_events_v2/clients.py": "8867230b850c1ee2696cfd8fb2c4ed0dbd4322446b2fd2251792ef1bd9ca7655",
+    "governor_events_v2/protocol.py": "938d7182c2dc5d60c2dc0a61110449f36ff9c9907b9e544b34e6493fd74a2e82",
+    "governor_events_v2/experiment.py": "f5409f1f49f0d11f287c6404362a21cec88be2c9a9d65d1060ea8e124d637280"
+  },
+  "primary": "First q32 cache-read fraction per provider and saved path, with q31 cold/repeat and q32 repeat controls. No prior real model answer is sent.",
+  "layout": "Common logical messages: static task and field table, initial public brief, ordered completed-quarter observations, fixed receipts, then one current-state tail. Drop the previous current-state tail; append one public history row. Exactly reconstruct the saved current public input.",
+  "claude_transport": "Existing Claude CLI claude.ai login via one-request loopback adapter to fixed https://api.anthropic.com/v1/messages. Replace CLI system/messages with the frozen native layout, no tools, adaptive medium, max_tokens=4096. Preserve auth headers/account metadata in memory only. This intentionally changes the old CLI transmission path; it is not the unchanged formal client.",
+  "cache": "Claude: two explicit 5m markers on the newest two stable user data blocks, never current state; 0/8-byte or dummy-reply fields are not cache markers. Gemini: native format, fixed X-Session-Id per path; no explicit cache_control API claim, no thoughtSignature.",
+  "stop": "At most 8 calls; first call also verifies transport. Stop on HTTP failure, changed public content, lost/added cache markers, or pending call. No automatic retry or direct CLI fallback.",
+  "scope": "Independent cache diagnostic, no economic simulation and no governance scoring. Both providers use saved Gemini public inputs for identical data. Different native tokenizers and token budgets mean this is not a model-quality comparison.",
+  "provider": "claude",
+  "transport": "existing CLIProxyAPI /v1/messages",
+  "routes": {
+    "claude": {
+      "config": "/mnt/disk2_from_server2/siqizhu4/offpolicy-exp/config/claude-cpa.yaml",
+      "port": 8792,
+      "endpoint": "/v1/messages",
+      "model": "claude-sonnet-5-5",
+      "advertised_models": [
+        "claude-haiku-4-5-20251001",
+        "claude-sonnet-4-5-20250929",
+        "claude-sonnet-4-6",
+        "claude-opus-4-7",
+        "claude-opus-4-8",
+        "claude-opus-5",
+        "claude-fable-5-1",
+        "claude-fable-5-2",
+        "claude-opus-4-6",
+        "claude-fable-5",
+        "claude-sonnet-5-5",
+        "claude-haiku-5-5",
+        "claude-opus-4-5-20251101",
+        "claude-opus-5-5",
+        "claude-opus-4-20250514",
+        "claude-sonnet-4-20250514",
+        "claude-sonnet-5",
+        "claude-opus-4-1-20250805",
+        "claude-3-7-sonnet-20250219",
+        "claude-3-5-haiku-20241022"
+      ],
+      "requested_model_advertised": true,
+      "config_sha256": "a1d760a8bfa4b5c4683d65301696ce00fc2c9a885b601db288cd903824bee4cc",
+      "routing": {
+        "session-affinity": true,
+        "retry": {
+          "request-retry": 0,
+          "max-retry-credentials": 1
+        },
+        "cooldown": {
+          "disable-cooling": true
+        }
+      }
+    },
+    "codex": {
+      "config": "/mnt/disk2_from_server2/siqizhu4/offpolicy-exp/config/codex-cpa.yaml",
+      "port": 8793,
+      "endpoint": "/v1/responses",
+      "model": "gpt-6.3-astra",
+      "advertised_models": [
+        "gpt-6-chat-thinking",
+        "gpt-5.6-sol",
+        "gpt-image-2.5",
+        "gpt-image-2.6-flare",
+        "gpt-image-2.6",
+        "gpt-6.2-astra",
+        "gpt-6.2-sol",
+        "gpt-6-astra",
+        "gpt-6-sol",
+        "gpt-6-luna",
+        "gpt-image-1.5",
+        "gpt-6.1-sol",
+        "gpt-5.6-terra",
+        "gpt-5.6-luna",
+        "gpt-image-2",
+        "gpt-image-2.5-sunburst",
+        "gpt-6.1-terra",
+        "codex-auto-review",
+        "gpt-image-2.5-flare",
+        "gpt-image-2.6-sunburst"
+      ],
+      "requested_model_advertised": false,
+      "config_sha256": "84b8b0a756378b336468e4d3f03f65a75708963e344da014e48825fdb886a078",
+      "routing": {
+        "session-affinity": true,
+        "retry": {
+          "request-retry": 0,
+          "max-retry-credentials": 1
+        },
+        "cooldown": {
+          "disable-cooling": true
+        }
+      }
+    },
+    "antigravity": {
+      "config": "/home/siqizhu4/.apiopt/rsi-verification/antigravity-cpa.yaml",
+      "port": 8794,
+      "endpoint": "/v1beta/models/gemini-3-flash:generateContent",
+      "model": "gemini-3-flash",
+      "advertised_models": [
+        "gemini-helium-tiered-high",
+        "gemini-4-hydrogen-sonar",
+        "gemini-4-hydrogen-xhigh",
+        "gemini-3.1-flash-image",
+        "gemini-2.5-flash-lite",
+        "tab_flash_lite_preview",
+        "gemini-4-hydrogen-medium",
+        "paper-volcano-eap",
+        "gemini-helium-high",
+        "gemini-helium-low",
+        "gemini-4-hydrogen-low",
+        "gemini-3-flash",
+        "gemini-3.1-flash-lite",
+        "gemini-3.5-flash-lite",
+        "gemini-2.5-flash-thinking",
+        "gemini-4-hydrogen-high",
+        "gemini-helium-tiered-xhigh",
+        "gemini-helium-xhigh",
+        "gemini-3.8-flash-tiered",
+        "gemini-2.5-flash",
+        "gemini-4-hydrogen-tiered-high",
+        "gemini-4-hydrogen-tiered-xhigh",
+        "tab_jump_flash_lite_preview",
+        "gemini-nano-banana-3",
+        "gemini-helium-medium"
+      ],
+      "requested_model_advertised": true,
+      "config_sha256": "633316de231bba9b568df0e0ee054de11c0efbddce1fce9a5b5ee855a262ef1a",
+      "routing": {
+        "session-affinity": true,
+        "retry": {
+          "request-retry": 0,
+          "max-retry-credentials": 1
+        },
+        "cooldown": {
+          "disable-cooling": true
+        }
+      }
+    }
+  }
+}

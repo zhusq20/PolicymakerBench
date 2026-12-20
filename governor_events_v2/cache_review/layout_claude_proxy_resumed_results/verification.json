@@ -1,0 +1,48 @@
+{
+  "checked": "2026-12-19T20:05:16.771138+00:00",
+  "passed": true,
+  "successful_upstream_calls": 8,
+  "local_auth_setup_failures": 1,
+  "first_new_quarter": {
+    "calls": 2,
+    "input": 46589,
+    "cached": 45345,
+    "fraction": 0.9732984180815214
+  },
+  "totals": {
+    "input": 184372,
+    "output": 4118,
+    "cached": 137024,
+    "total": 188490
+  },
+  "transitions": [
+    {
+      "pair": "pair1",
+      "old_actual_messages": 66,
+      "new_actual_messages": 68,
+      "stable_actual_message_prefix": 65,
+      "stable_prefix_exact": true,
+      "proxy_top_level_system_identical": false
+    },
+    {
+      "pair": "pair2",
+      "old_actual_messages": 66,
+      "new_actual_messages": 68,
+      "stable_actual_message_prefix": 65,
+      "stable_prefix_exact": true,
+      "proxy_top_level_system_identical": false
+    }
+  ],
+  "business_text_roles_blocks_and_two_5m_markers_verified": true,
+  "proxy_date_block_identical_across_calls": true,
+  "original_system_relocated_verbatim": true,
+  "current_tail_has_no_cache_marker": true,
+  "one_upstream_account": true,
+  "supplied_session_header_verified": true,
+  "no_real_prior_answers_or_thought_signatures": true,
+  "native_usage_matches": true,
+  "minimum_same_pair_gap_seconds_verified": 20,
+  "original_formal_files_and_pause_unchanged": true,
+  "excluded_from_governance": true,
+  "verification_note": "Original code is preserved. The final audit normalizes Python tuples to JSON arrays before comparing saved marker paths; every field then matches. No network calls or sample retries during verification."
+}

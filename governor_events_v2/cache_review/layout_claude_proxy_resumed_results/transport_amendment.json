@@ -1,0 +1,9 @@
+{
+  "created": "2026-12-19T20:00:36.468856+00:00",
+  "audit_code_sha256": "ceea066cf247941ac14601f1241df6d03ce9e0e618d0ce91cba4692c370f75f4",
+  "original_lock_sha256": "faebc83d46c7f6d983cfe3f68a20ee9b46a6db826b52019eab55eb062ffeb761",
+  "first_successful_response_reused": true,
+  "original_failure_record_retained": true,
+  "maximum_total_upstream_inference_calls": 8,
+  "accepted_change": "CPA inserts the original system blocks as an exact role=system message at index 1 and a date context block in the first user message. Original user/assistant block boundaries, texts and cache markers remain exact. No call replay or sample expansion."
+}

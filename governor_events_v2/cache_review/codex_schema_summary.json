@@ -1,0 +1,93 @@
+{
+  "cli_version": "codex-cli 0.178.0",
+  "schema_sha256": "2ea5b778092b6e31c42ff5edb3a7fc2190cfedf88c7e1028f53d0d7c5d20dd8d",
+  "text_input_schema": {
+    "properties": {
+      "text": {
+        "type": "string"
+      },
+      "text_elements": {
+        "default": [],
+        "description": "UI-defined spans within `text` used to render or persist special elements.",
+        "items": {
+          "$ref": "#/definitions/TextElement"
+        },
+        "type": "array"
+      },
+      "type": {
+        "enum": [
+          "text"
+        ],
+        "title": "TextUserInputType",
+        "type": "string"
+      }
+    },
+    "required": [
+      "text",
+      "type"
+    ],
+    "title": "TextUserInput",
+    "type": "object"
+  },
+  "thread_start_field_names": [
+    "allowProviderModelFallback",
+    "approvalPolicy",
+    "approvalsReviewer",
+    "baseInstructions",
+    "config",
+    "cwd",
+    "daybreakEnabled",
+    "daybreakProgramPropagationEnrolled",
+    "developerInstructions",
+    "dynamicTools",
+    "environments",
+    "ephemeral",
+    "experimentalRawEvents",
+    "historyMode",
+    "mockExperimentalField",
+    "model",
+    "modelProvider",
+    "multiAgentMode",
+    "permissions",
+    "personality",
+    "projectId",
+    "runtimeWorkspaceRoots",
+    "sandbox",
+    "selectedCapabilityRoots",
+    "serviceName",
+    "serviceTier",
+    "sessionStartSource",
+    "threadSource",
+    "useSearchMcp"
+  ],
+  "turn_start_field_names": [
+    "additionalContext",
+    "approvalPolicy",
+    "approvalsReviewer",
+    "clientUserMessageId",
+    "collaborationMode",
+    "cwd",
+    "cyberAccessProgram",
+    "disabledPluginIds",
+    "effort",
+    "environments",
+    "input",
+    "model",
+    "multiAgentMode",
+    "outputSchema",
+    "parentTurnId",
+    "permissions",
+    "personality",
+    "responsesapiClientMetadata",
+    "responsesapiClientMetadataPatch",
+    "rootTurnId",
+    "runtimeWorkspaceRoots",
+    "sandboxPolicy",
+    "serviceTier",
+    "serviceTierForTurn",
+    "summary",
+    "threadId",
+    "toolOutput",
+    "turnTrigger"
+  ]
+}

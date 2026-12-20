@@ -1,0 +1,6 @@
+{
+  "started": "2026-12-19T07:05:37.670464+00:00",
+  "state": "transport_error",
+  "error": "Text client failed (exit 1): , line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/mnt/disk2_from_server2/siqizhu4/PolicymakerBench/governor_events_v2/clients.py\", line 132, in <module>\n    main()\n  File \"/mnt/disk2_from_server2/siqizhu4/PolicymakerBench/governor_events_v2/clients.py\", line 128, in main\n    print(json.dumps(call(payload[\"config\"], payload[\"messages\"])))\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/disk2_from_server2/siqizhu4/PolicymakerBench/governor_events_v2/clients.py\", line 84, in call\n    tid = client.start(config[\"model\"], config[\"effort\"], messages)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/disk2_from_server2/siqizhu4/PolicymakerBench/model_trial/text_client.py\", line 104, in start\n    check(\n  File \"/mnt/disk2_from_server2/siqizhu4/PolicymakerBench/model_trial/text_client.py\", line 9, in check\n    raise RuntimeError(reason)\nRuntimeError: unexpected provider or project instructions\n",
+  "finished": "2026-12-19T07:05:39.166849+00:00"
+}

@@ -1,0 +1,17 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"0\",\n    \"person\": \"50 if pay == 0 else 0\",\n    \"owner\": \"0.2*div\",\n    \"fund\": \"0\"\n  },\n  \"note\": \"This policy provides a modest safety net transfer for unemployed residents while maintaining a dividend surtax to support public finances, balancing consumption support with fiscal sustainability as automation shifts labor markets.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 1619,
+    "total_tokens": 10425,
+    "prompt_tokens": 8806,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1514
+    }
+  },
+  "finish": "stop",
+  "response_id": "6ywma6COHtz7ytMPuLqOuAY",
+  "transport": "cliproxyapi-chat-completions",
+  "start_unix": 1797663978.9295824,
+  "elapsed_seconds": 5.384085178375244
+}

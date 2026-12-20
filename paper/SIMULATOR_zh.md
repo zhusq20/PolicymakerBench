@@ -1,4 +1,8 @@
-# 论文主环境 · v5.1 三家供应商与退出
+# 论文环境与草稿索引
+
+当前主实验采用 40 季、四类事件和新进入者的 [governor_events_v2](../governor_events_v2/STUDY_zh.md)。新论文段落在 [方法](governance_methods.tex) 和 [实验设计](governance_experiments.tex)，尚无正式模型结果结论。下文 v5.1 及既有 Overleaf 说明保留为历史记录；本次没有修改远端论文。
+
+## 历史环境 · v5.1 三家供应商与退出
 
 主评测使用 [MAIN](../env_v5_1/oligopoly/market.py) 和[公开题面](../env_v5_1/oligopoly/protocol.py)。每地初始三家 AI 供应商，最小合约单位 0.025 个 agent-week。三家按各自成本、产能、历史成交与未满足需求独立决策，共用电网。企业可以跨供应商拆单。主排名只接受新题面下的独立答卷。
 

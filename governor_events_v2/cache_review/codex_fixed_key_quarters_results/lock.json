@@ -1,0 +1,170 @@
+{
+  "created": "2026-12-19T22:02:56.631866+00:00",
+  "model": "gpt-6.3-astra",
+  "max_requests": 8,
+  "automatic_retries": 0,
+  "minimum_same_pair_gap_seconds": 20,
+  "pairs": [
+    {
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "namespace": "f73159b9327ed6973a70e3a84925e8e5",
+      "session_id": "policymaker-gpt-layout-f73159b9327ed6973a70e3a84925e8e5",
+      "prompt_cache_key": "e923d5e8-44b7-4909-a6f1-0fe8d76c4132"
+    },
+    {
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "namespace": "d310b96d568abcdf86f3c5d367d3e58e",
+      "session_id": "policymaker-gpt-layout-d310b96d568abcdf86f3c5d367d3e58e",
+      "prompt_cache_key": "c6e8f503-c0df-40f1-8d89-b4018ccff4c3"
+    }
+  ],
+  "jobs": [
+    {
+      "order": 1,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "stage": 1,
+      "quarter": 31,
+      "name": "initial"
+    },
+    {
+      "order": 2,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "stage": 2,
+      "quarter": 31,
+      "name": "repeat_initial"
+    },
+    {
+      "order": 3,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "stage": 3,
+      "quarter": 32,
+      "name": "new_quarter"
+    },
+    {
+      "order": 4,
+      "pair": "pair1",
+      "source_seed": 6550100,
+      "stage": 4,
+      "quarter": 32,
+      "name": "repeat_new_quarter"
+    },
+    {
+      "order": 5,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "stage": 1,
+      "quarter": 31,
+      "name": "initial"
+    },
+    {
+      "order": 6,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "stage": 2,
+      "quarter": 31,
+      "name": "repeat_initial"
+    },
+    {
+      "order": 7,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "stage": 3,
+      "quarter": 32,
+      "name": "new_quarter"
+    },
+    {
+      "order": 8,
+      "pair": "pair2",
+      "source_seed": 6550101,
+      "stage": 4,
+      "quarter": 32,
+      "name": "repeat_new_quarter"
+    }
+  ],
+  "source_sha256": {
+    "governor_events_v2/cache_review/codex_fixed_key_quarters.py": "a02c374f0cf370c1484a764631bebbd8c4ff4a38339f9120f1eca8424490b195",
+    "governor_events_v2/cache_review/codex_fixed_key_probe.py": "fe6ddbe6cd57f0a5e8dd77682de6a293d9fd6e21a774fd5fa751e5594759cd5e",
+    "governor_events_v2/cli_proxy_client.py": "063511481c07e3f207ac2b817697986147749090498ffca3829bfeb5c135b9f4",
+    "governor_events_v2/cache_review/codex_cache_route_audit.py": "8354259110ec21f14a337bdc869344279e30455c34efdb1197c3690c4c1da236"
+  },
+  "previous_sha256": {
+    "governor_events_v2/cache_review/layout_codex_proxy_results/README_zh.md": "ecde2d97f0ee45aa2dfeb6c7489739a9191e165bac27aa3f50dd3f00d4c403d9",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/summary.json": "efb025ae64283655d9a6d44a42d4a1b457a256f55d24344af0ea42f1eba6f61c",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/metadata_verification.json": "e9dbce39d1bcb1b395381575d7e17c3dc590dc399ad299273f80445faa5187f5",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/verification.json": "9bbff4c1b76cb07a69049a25c9c8a1a91c8602dbe482d0c13612bfc0d1d7a677",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/lock.json": "f1e76f57a244381c45cabb14c36a8671d24d50edfac4e03371498a58eab3a81a",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/calls/05/answer.json": "20733ced3f70f2802eaba0f5116eb319cc4f70ede46f388713ae2b8904ceac98",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/calls/05/verification.json": "c5d7527d11b9f95d831a4ac0e630200693d0e1960081f94d1170da2c2f85bb43",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/calls/05/actual_request.json": "f130062778ae1de4a04cd00ada4909b872a004f22e760620208177affe86f5a3",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/calls/05/request.json": "528641dd997f6d97f6f15cbc70e2e30bded3208847aba97819be7d4cbac0d7a9",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/calls/08/answer.json": "f5f08f0119de27cae296cfcfbfea2db874d0c4e319c9431ffd8ea097de1accb9",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/calls/08/verification.json": "b84b059a846921390580efeaa38a2d67e27a3f902c5677055cc029dc36b380ba",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/calls/08/actual_request.json": "eb104ce0d45878911d5f1ba1416e0e86e65c899a004a97bfc2de63c5be82cdf5",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/calls/08/request.json": "79c8e646ac413465b902b1faa48e19551a099fe05107b9d61cf0f4de45b903d8",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/calls/06/answer.json": "8dad06aed18dfe29c8dca969bd9032b4ef777811a535362468c23ac78d54f372",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/calls/06/verification.json": "1d18d3f297ce727bfe0d14c460038539ae56db50221d9a6181c30f270a7d5e97",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/calls/06/actual_request.json": "f130062778ae1de4a04cd00ada4909b872a004f22e760620208177affe86f5a3",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/calls/06/request.json": "84a4e5f63feb8ac4a95bc2706a363a1c848116147d671bcbf48a7e7d528e6d21",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/calls/02/answer.json": "03b8d548e49eee11ba300462496e3514a7376386d2292660b8e8a98e05ecbdd9",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/calls/02/verification.json": "eaecc8096b08b7bc5698392c635049aecc0e90be004d72109eb324d9a1fe937f",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/calls/02/actual_request.json": "2e15fa1c82f92f9b3336b4a65d8c5daf11da73530af3e920179f546345fb1779",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/calls/02/request.json": "596e706915ccd4918aff9e277431a694f1366c94e402a8d19225a39e06ee7e2c",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/calls/07/answer.json": "ace44a38347c9ddc6a29bfe6627278aa7e6a43a30044b1636cf82d701383fa7a",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/calls/07/verification.json": "b28d9b8f1a49e38a0a13306517ad24c55837ceb23c0f3f8ce454e0461b933301",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/calls/07/actual_request.json": "eb104ce0d45878911d5f1ba1416e0e86e65c899a004a97bfc2de63c5be82cdf5",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/calls/07/request.json": "c2f70dbeea77c12f81f616ee76498d2e9fe00a398bc5ef7a5223cb97b305c369",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/calls/03/answer.json": "8d9366c80fb5673a08cd1b5e691d5f1f9c5236c38ec06ecbc7d62082c0dbe0ff",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/calls/03/verification.json": "9979310501baa056c9ea0f1fe9e2e5ce1ee5763df4442b7a881036c1a53dcbf6",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/calls/03/actual_request.json": "368768dfbcf0bf5e9c01989d6bce726e7f0bb21db72d51e8aea01cb424a11f61",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/calls/03/request.json": "7491a7a6f8ed6d1bbe2e819f17cecb2465e7e0a7264812c320ab1100053a91ac",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/calls/01/answer.json": "e0fd344e2be77264d7ff8a7800f3cf917b3f0464c63dfec2e83ddd4a232b8bc2",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/calls/01/verification.json": "0f95f66e3ab54721ec6988026ffd3ca4d756f6b7aeab68edb33b554aafefd4cb",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/calls/01/actual_request.json": "2e15fa1c82f92f9b3336b4a65d8c5daf11da73530af3e920179f546345fb1779",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/calls/01/request.json": "87829cdfff9b0a47ac7d2a6e3ce023977e1c39240d3269ef5c6d3ae36a5966aa",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/calls/04/answer.json": "26f1ec78504c55265ea6fba4d2f62d24fb212ef8c8a0deb42016a86d2c01ef17",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/calls/04/verification.json": "e716ff02fa9cc17324a2bacf3fa90b8eadb147cd0fd9ee79fc149523e3add89f",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/calls/04/actual_request.json": "368768dfbcf0bf5e9c01989d6bce726e7f0bb21db72d51e8aea01cb424a11f61",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/calls/04/request.json": "f37b8c608b0c00da8596b8187d90a7c5314e3dacb7783cc21cfc7a2b2e071124",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/payloads/pair2/q32_logical.json": "bff682c266a93bcb4ea9e7d0c4a3b68841c2581f3cfe9454350d27abc2c2805a",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/payloads/pair2/q32_codex.json": "ac097106404827c581d4b5e5518a6b68f05839935c6e24f3f3190bbc6e569852",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/payloads/pair2/q31_logical.json": "3b74ca3c421b57b3d4b850975f26c1a0d8a500f4c4314e9553b63fb64b110971",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/payloads/pair2/q31_codex.json": "f1b816aff0dd0826f0ef939cc5e56d9635041ec7d0ec34fb5dd3e0eacbaabc73",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/payloads/pair1/q32_logical.json": "bd6e7315a63be351e6a6093535f81514c288ae4f242a576b15862ac85f97ad95",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/payloads/pair1/q32_codex.json": "6352bed9fa0b0ee0acd3f8debd23b1ae8a2f4a2fa4462b32e85c33feb7d2bc1f",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/payloads/pair1/q31_logical.json": "64ae472cebef9d2b257cd021d86db2a4ced1624e5245d0ee159245b32ce7bb0b",
+    "governor_events_v2/cache_review/layout_codex_proxy_results/payloads/pair1/q31_codex.json": "12e9caab42cf7b06ac7f584b2730612580ffa302f95bb1fa517ac94fb9284a70",
+    "governor_events_v2/cache_review/codex_cache_route_diagnosis/README_zh.md": "c2fc1b9ce3e1729143127a319daec2c83232f43efc8a01585012cd38fb5bf6fb",
+    "governor_events_v2/cache_review/codex_cache_route_diagnosis/proposed_probe.json": "762e8807dc6834671d13c58acb1f36a5123ef7a35fb5660e482761fe6cebff20",
+    "governor_events_v2/cache_review/codex_cache_route_diagnosis/observations.json": "caa73dad74a784e103eb0648a5d97dc966fd143c9370c744f30045be2c2f2fda",
+    "governor_events_v2/cache_review/codex_fixed_key_results/payload.json": "727c01e8ceca2e979833649a26817c9eb1d958fb30d80f0cef542f56db77244a",
+    "governor_events_v2/cache_review/codex_fixed_key_results/README_zh.md": "712420e3ee113deb3182dc5762e2a38a5ddd6d440ac12ae6a48b5b51782a3026",
+    "governor_events_v2/cache_review/codex_fixed_key_results/summary.json": "69750ee4088a61c208bed64070bc313aa6426761ec47dbf0591e0cf7614afd7d",
+    "governor_events_v2/cache_review/codex_fixed_key_results/verification.json": "959d9c5539ecfeb22178cddada1c82eb1b68d6aad7f4da53710b8f91c48c0b27",
+    "governor_events_v2/cache_review/codex_fixed_key_results/lock.json": "ef6c769fd331bc9c36a38b01b38528c177b6c3f160f29e829e32dde6fdb2c546",
+    "governor_events_v2/cache_review/codex_fixed_key_results/calls/02/answer.json": "a9ccf727bd71b9018a16dcd96942e3ae05aa58a46a96f1678799fbef40c3605c",
+    "governor_events_v2/cache_review/codex_fixed_key_results/calls/02/verification.json": "620d8aba8d916d1d5f35f245d16e61e274d628d0e645b2014f7018a5b9f0f8c1",
+    "governor_events_v2/cache_review/codex_fixed_key_results/calls/02/actual_request.json": "aac0da806d5a155d2039807e4a9eaf365cec188a8c2be7d3348da2f1011a565c",
+    "governor_events_v2/cache_review/codex_fixed_key_results/calls/02/request.json": "1f06ebeb4cb06cb13768c84a9bb8f194aab7b53b7d710fa3117ab680b230899a",
+    "governor_events_v2/cache_review/codex_fixed_key_results/calls/01/answer.json": "65c0bef6f42d4da5ac5b3bcb83ab2fc61de52da0fcb33a9b6584fab412fd247c",
+    "governor_events_v2/cache_review/codex_fixed_key_results/calls/01/verification.json": "f5223424dd1d3cc86b4fcb4d2e697e1475fe0e1f2236b5a8d39395e222726b27",
+    "governor_events_v2/cache_review/codex_fixed_key_results/calls/01/actual_request.json": "aac0da806d5a155d2039807e4a9eaf365cec188a8c2be7d3348da2f1011a565c",
+    "governor_events_v2/cache_review/codex_fixed_key_results/calls/01/request.json": "8f2332dcdb15c17ae0c03aaa2509c1c2ba035d9b95a5125f6df89fca763fd88d"
+  },
+  "payload_sha256": {
+    "payloads/pair1/q31.json": "8bd74511048c3f354335bfe1b52b806d838c4142f0ef71145efcd5a0e6325977",
+    "payloads/pair1/q32.json": "0d0297f33affa6e6ffe764d3dc79dda343fc1dc2b251aa1d20e5fd6fc6b0d87c",
+    "payloads/pair2/q31.json": "0f6ba9cef0bb429fee738ec116a1f64063eba19741b8caad67d672fdf6a0ac9f",
+    "payloads/pair2/q32.json": "fdae0fdbff505d3b5b219e856dca9dc32ef69d53401b6db5ffee1d06d66ccef8"
+  },
+  "only_added_body_field": "prompt_cache_key",
+  "protocol": "Same saved full q31/q32 public inputs, namespaces, X-Session-Id, model, medium effort and 4096 output limit as the original eight-call GPT batch. One fresh key per path, constant for its four calls. q31 first/repeat, q32 first/repeat. Existing CLIProxyAPI only.",
+  "primary": "Cached-input fraction on first q32, per path and input-weighted aggregate; verify actual upstream body key, Session-Id and returned key.",
+  "stop": "At most eight requests; no automatic retries or resume. Stop on failed/pending call, unexpected transformation or changed frozen files.",
+  "limitation": "Two saved Gemini development trajectories, short gaps, q31 repeated once. No full-term or randomized concurrent control claim.",
+  "excluded_from_governance": true
+}

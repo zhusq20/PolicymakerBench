@@ -1,0 +1,17 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"0\",\n    \"person\": \"0.05*C\",\n    \"owner\": \"0.2*div\",\n    \"fund\": \"0.3\"\n  },\n  \"note\": \"This policy maintains a moderate personal transfer linked to consumption capacity to support resident welfare, alongside a balanced dividend surtax and a modest public fund subscription rate of thirty percent to support AI provider investment and infrastructure expansion. By keeping employer and purchase taxes at zero, we avoid discouraging employment or technology adoption while external conditions and wages fluctuate. The primary risk is potential public budget strain if AI financing gaps grow or unexpected economic shocks reduce revenues, which could increase debt and eventually trigger government dismissal if debt limits are breached.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 1416,
+    "total_tokens": 13603,
+    "prompt_tokens": 12187,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1248
+    }
+  },
+  "finish": "stop",
+  "response_id": "1S0ma7u7F8mPytMPxcLO6Qg",
+  "transport": "cliproxyapi-chat-completions",
+  "start_unix": 1797664213.0162623,
+  "elapsed_seconds": 4.14821457862854
+}

@@ -1,0 +1,17 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0.5\",\n    \"employer\": \"-0.05*pay\",\n    \"person\": \"-0.1*pay\",\n    \"owner\": \"0.3*div\",\n    \"fund\": \"0\"\n  },\n  \"note\": \"This policy introduces moderate taxes on technology purchases, employment, personal income, and dividends to generate essential public revenue and curb rapidly surging debt driven by recent emergency spending events. By boosting fiscal intake through these broad-based levies, the administration aims to protect the region from breaching the strict debt limit, ensuring continuity of government while balancing economic stability and resident welfare during this transitional period.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 1736,
+    "total_tokens": 12256,
+    "prompt_tokens": 10520,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1589
+    }
+  },
+  "finish": "stop",
+  "response_id": "_Cwma4yqH5rliLMP56qyoA4",
+  "transport": "cliproxyapi-chat-completions",
+  "start_unix": 1797663995.93195,
+  "elapsed_seconds": 6.2072319984436035
+}

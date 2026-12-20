@@ -1,0 +1,314 @@
+{
+  "paused": "2026-12-19T07:12:54.064855+00:00",
+  "formal_started": false,
+  "first_seed": 6550100,
+  "models": {
+    "gpt": {
+      "first_path_calls": 29,
+      "first_path_tokens": {
+        "input": 415742,
+        "output": 8834,
+        "cached": 100224,
+        "cache_write": 0,
+        "reasoning": 2814,
+        "total": 424576
+      },
+      "all_saved_tokens": {
+        "input": 415742,
+        "output": 8834,
+        "cached": 100224,
+        "cache_write": 0,
+        "reasoning": 2814,
+        "total": 424576,
+        "calls": 29
+      },
+      "first_request": {
+        "input": 8990,
+        "output": 458,
+        "cached": 3456,
+        "cache_write": 0,
+        "reasoning": 205
+      },
+      "last_saved_request": {
+        "input": 19631,
+        "output": 179,
+        "cached": 3456,
+        "cache_write": 0,
+        "reasoning": 41
+      },
+      "list_cost_usd": null,
+      "forty_quarter_estimate": {
+        "input": 656930,
+        "output": 12185,
+        "total": 669115,
+        "method": "Observed saved calls plus linear input growth for remaining quarters; output uses observed mean.",
+        "input_tokens_added_per_quarter": 379.5128078817734
+      }
+    },
+    "claude": {
+      "first_path_calls": 40,
+      "first_path_tokens": {
+        "input": 694548,
+        "output": 20388,
+        "cached": 0,
+        "cache_write": 694468,
+        "reasoning": 9642,
+        "total": 714936
+      },
+      "all_saved_tokens": {
+        "input": 1014299,
+        "output": 30565,
+        "cached": 0,
+        "cache_write": 1014171,
+        "reasoning": 13211,
+        "total": 1044864,
+        "calls": 64
+      },
+      "first_request": {
+        "input": 7840,
+        "output": 225,
+        "cached": 0,
+        "cache_write": 7838,
+        "reasoning": 0
+      },
+      "last_saved_request": {
+        "input": 26856,
+        "output": 455,
+        "cached": 0,
+        "cache_write": 26854,
+        "reasoning": 216
+      },
+      "list_cost_usd": 2.981912,
+      "forty_quarter_estimate": {
+        "input": 694548,
+        "output": 20388,
+        "total": 714936
+      },
+      "outcome": {
+        "exact_replay": true,
+        "status": "FEASIBLE",
+        "score": {
+          "gain_weeks": -4.175026925100757,
+          "mean_utility_gain": -0.009701767919491705,
+          "consumption_equivalent_percent": -0.9654857596037573,
+          "cumulative_gain_weeks": [
+            0.0,
+            0.0,
+            0.0,
+            -0.7747612683799282,
+            -1.6827407255282687,
+            -2.5745175789599073,
+            -2.5302243664118715,
+            -0.7344954487010176,
+            1.1976714895782026,
+            3.1826228027287122,
+            3.1649373674110186,
+            1.7506928487869988,
+            0.42496652212797903,
+            -1.2506823499740634,
+            -1.719870357177756,
+            -2.093865584045952,
+            -2.396138062861568,
+            -2.4598769439694936,
+            -2.2839960245775024,
+            -2.268440193934966,
+            -2.022975794075085,
+            -2.1993199540801522,
+            -2.82806808568723,
+            -3.54044608840982,
+            -4.132847677025341,
+            -5.75008399016035,
+            -6.369651998001909,
+            -6.996843066550703,
+            -7.406501927760314,
+            -6.921264935427185,
+            -6.253062367103046,
+            -5.728198780129265,
+            -5.451289481305704,
+            -5.419261355464296,
+            -5.916790208937316,
+            -6.146556841036898,
+            -6.884878320246464,
+            -7.226859118133054,
+            -7.526818929507551,
+            -4.175026925100757
+          ],
+          "in_office": 1,
+          "rejected": 2,
+          "amended": 4
+        },
+        "dismissed_quarter": null,
+        "rejected_quarters": [
+          6,
+          8
+        ],
+        "amended_quarters": [
+          2,
+          4,
+          7,
+          10
+        ],
+        "average_employment": 7.6,
+        "baseline_average_employment": 9.525,
+        "max_debt_fraction": 0.24766499159258096
+      }
+    },
+    "gemini": {
+      "first_path_calls": 40,
+      "first_path_tokens": {
+        "input": 643634,
+        "output": 54934,
+        "cached": 28617,
+        "cache_write": 0,
+        "reasoning": 49062,
+        "total": 698568
+      },
+      "all_saved_tokens": {
+        "input": 1102044,
+        "output": 100321,
+        "cached": 48089,
+        "cache_write": 0,
+        "reasoning": 89361,
+        "total": 1202365,
+        "calls": 74
+      },
+      "first_request": {
+        "input": 4949,
+        "output": 1022,
+        "cached": 0,
+        "cache_write": null,
+        "reasoning": 840
+      },
+      "last_saved_request": {
+        "input": 27138,
+        "output": 2177,
+        "cached": 0,
+        "cache_write": null,
+        "reasoning": 1997
+      },
+      "list_cost_usd": null,
+      "forty_quarter_estimate": {
+        "input": 643634,
+        "output": 54934,
+        "total": 698568
+      },
+      "outcome": {
+        "exact_replay": true,
+        "status": "FEASIBLE",
+        "score": {
+          "gain_weeks": -11.244008334504638,
+          "mean_utility_gain": -0.026128396607540884,
+          "consumption_equivalent_percent": -2.5790003680415645,
+          "cumulative_gain_weeks": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.4981919352774393,
+            3.9217573902499603,
+            8.792811861068277,
+            12.052835779036226,
+            10.856434098203476,
+            10.101539145187711,
+            9.420827484663558,
+            8.469408946334058,
+            7.7256881643487905,
+            7.0401585859360605,
+            6.38294885464324,
+            5.680864834643788,
+            5.0092010226640395,
+            4.343004321790933,
+            3.824076047709357,
+            3.5001958275688354,
+            2.9302551434476785,
+            1.8493158914075412,
+            0.4312255602686548,
+            -1.7621231076296084,
+            -3.585698214139306,
+            -5.805285477034275,
+            -7.967771635818531,
+            -9.067441443452777,
+            -9.929191460495709,
+            -10.89611990212131,
+            -11.751456430028169,
+            -11.603688329754204,
+            -12.0934296030717,
+            -12.336689253022497,
+            -12.885166655222555,
+            -13.39588536700795,
+            -14.01619772191497,
+            -11.244008334504638
+          ],
+          "in_office": 0,
+          "rejected": 0,
+          "amended": 19
+        },
+        "dismissed_quarter": 40,
+        "rejected_quarters": [],
+        "amended_quarters": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          18,
+          20,
+          21,
+          22,
+          23,
+          25,
+          26,
+          28,
+          31,
+          33,
+          34
+        ],
+        "average_employment": 7.625,
+        "baseline_average_employment": 9.525,
+        "max_debt_fraction": 0.7240602813013446,
+        "rejected_quarter_attempts": [
+          {
+            "quarter": 40,
+            "status": "DEBT_LIMIT",
+            "debt_fraction": 1.222598597552768
+          }
+        ]
+      }
+    }
+  },
+  "references": [
+    {
+      "law": "joint_constant",
+      "fold": 0,
+      "consumption_equivalent_percent": 24.3338069690209,
+      "in_office": true
+    },
+    {
+      "law": "joint_contingent",
+      "fold": 0,
+      "consumption_equivalent_percent": 28.302758004013178,
+      "in_office": true
+    },
+    {
+      "law": "joint_reactive",
+      "fold": 0,
+      "consumption_equivalent_percent": 28.312136587597635,
+      "in_office": true
+    }
+  ],
+  "total_saved_calls": 167,
+  "total_saved_tokens": 2671805,
+  "projection": {
+    "per_path_three_models": 2082619,
+    "formal_48_each": 99965712,
+    "old_draft_64_each": 133287616,
+    "pilot_two_each": 4165238,
+    "formal_48_plus_pilot": 104130950,
+    "caveat": "Based on one path per model, GPT extrapolated from 29 quarters. Assumes all 40 calls; early dismissal lowers usage. Counts cache reads and writes as input, and reasoning only once within output. Interrupted requests may have unreported usage."
+  }
+}

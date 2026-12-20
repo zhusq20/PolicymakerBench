@@ -1,0 +1,42 @@
+{
+  "checked_utc": "2026-12-19T23:11:27.516230+00:00",
+  "parallel_seconds": 36.471633195877075,
+  "preserved_files_checked": 2481,
+  "changed_preserved_files": [],
+  "handoff_tests_passed": 6,
+  "models": {
+    "gpt": {
+      "new_saved_answers": 3,
+      "tasks_with_new_answers": [
+        "demand_6560100_low",
+        "ownership_6560100_high"
+      ],
+      "transport_errors": [],
+      "returned_models": [
+        "gpt-6.3-astra"
+      ]
+    },
+    "claude": {
+      "new_saved_answers": 6,
+      "tasks_with_new_answers": [
+        "ownership_6560101_high",
+        "ownership_6560101_low"
+      ],
+      "transport_errors": [],
+      "returned_models": [
+        "claude-sonnet-5-5"
+      ]
+    },
+    "gemini": {
+      "new_saved_answers": 6,
+      "tasks_with_new_answers": [
+        "demand_6560101_low",
+        "ownership_6560101_high"
+      ],
+      "transport_errors": [],
+      "returned_models": [
+        "gemini-3-flash"
+      ]
+    }
+  }
+}

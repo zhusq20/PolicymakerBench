@@ -1,0 +1,70 @@
+{
+  "output": "OK",
+  "model": "gpt-6.3-astra",
+  "response_id": "resp_07e73e63883a0e8a016b26ef374a1887d1af85c115a5804a72",
+  "usage": {
+    "input_tokens": 21,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_30m_tokens": 0,
+        "ttl_12h_tokens": 0
+      }
+    },
+    "output_tokens": 5,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 26,
+    "attribution": {
+      "items": {
+        "msg_07e73e63883a0e8a016b26ef374a5887d1a0c67ed128f621e2": {
+          "input_tokens": 9,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0,
+          "content": [
+            {
+              "input_tokens": 9,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          ]
+        },
+        "msg_07e73e63883a0e8a016b26ef38619487d1bcce40ca48e67f62": {
+          "input_tokens": 2,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 5,
+          "content": [
+            {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 5
+            }
+          ]
+        }
+      },
+      "request_fields": {
+        "instructions": {
+          "input_tokens": 10,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "output_tokens": 0
+        }
+      }
+    }
+  },
+  "finish_reason": "completed",
+  "success": true,
+  "completed": "2026-12-19T20:55:20.446102+00:00",
+  "requested_model": "gpt-6.3-astra",
+  "inference_requests": 1,
+  "excluded_from_governance": true,
+  "protected_files_unchanged": true,
+  "config_unchanged": true,
+  "formal_results_absent": true
+}

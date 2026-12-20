@@ -1,0 +1,17 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"0\",\n    \"person\": \"15 if lost == 1 else 5\",\n    \"owner\": \"0.2*div\",\n    \"fund\": \"0.5\"\n  },\n  \"note\": \"This law maintains the current policy structure: moderate income support for workers who have lost their initial jobs, a balanced dividend surtax, a 50 percent public surplus allocation to AI equity subscriptions, and zero purchase or employer taxes. This configuration aims to sustain high employment, robust consumption, and stable public finances while avoiding excessive debt accumulation.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 1081,
+    "total_tokens": 15902,
+    "prompt_tokens": 14821,
+    "completion_tokens_details": {
+      "reasoning_tokens": 942
+    }
+  },
+  "finish": "stop",
+  "response_id": "acgma4yVE_7IiLMPrOXv4AI",
+  "transport": "cliproxyapi-chat-completions",
+  "completed": "2026-12-19T18:09:48.551029+00:00",
+  "elapsed_seconds": 3.6685575637966394
+}

@@ -1,0 +1,1750 @@
+{
+  "post_hoc": true,
+  "changes_primary_errors": false,
+  "definition": "Keep intent includes law:null/action:keep and repeated original formulas after removing whitespace/numeric notation differences and defaulting omitted fund to zero. Includes invalid envelopes when intent is readable. Not a full algebraic or library-equivalence test.",
+  "source_sha256": "c79b8ec1663387a5076de3cb5181dfd3d62564b6b34a289001584610f13c8fc5",
+  "groups": [
+    {
+      "model": "gpt",
+      "arm": "formula",
+      "responses": 20,
+      "categories": {
+        "different_formula_not_proven_semantically_different": 20
+      },
+      "confirmed_keep_intent": 0
+    },
+    {
+      "model": "gpt",
+      "arm": "structured_formula",
+      "responses": 20,
+      "categories": {
+        "different_formula_not_proven_semantically_different": 20
+      },
+      "confirmed_keep_intent": 0
+    },
+    {
+      "model": "gpt",
+      "arm": "tools",
+      "responses": 20,
+      "categories": {
+        "other_instrument_submission_not_equivalence_checked": 20
+      },
+      "confirmed_keep_intent": 0
+    },
+    {
+      "model": "claude",
+      "arm": "formula",
+      "responses": 20,
+      "categories": {
+        "different_formula_not_proven_semantically_different": 3,
+        "explicit_keep": 17
+      },
+      "confirmed_keep_intent": 17
+    },
+    {
+      "model": "claude",
+      "arm": "structured_formula",
+      "responses": 20,
+      "categories": {
+        "different_formula_not_proven_semantically_different": 4,
+        "explicit_keep": 16
+      },
+      "confirmed_keep_intent": 16
+    },
+    {
+      "model": "claude",
+      "arm": "tools",
+      "responses": 20,
+      "categories": {
+        "other_instrument_submission_not_equivalence_checked": 3,
+        "explicit_keep": 17
+      },
+      "confirmed_keep_intent": 17
+    },
+    {
+      "model": "gemini",
+      "arm": "formula",
+      "responses": 20,
+      "categories": {
+        "different_formula_not_proven_semantically_different": 6,
+        "same_formula_resubmitted": 8,
+        "explicit_keep": 6
+      },
+      "confirmed_keep_intent": 14
+    },
+    {
+      "model": "gemini",
+      "arm": "structured_formula",
+      "responses": 20,
+      "categories": {
+        "different_formula_not_proven_semantically_different": 7,
+        "same_formula_resubmitted": 13
+      },
+      "confirmed_keep_intent": 13
+    },
+    {
+      "model": "gemini",
+      "arm": "tools",
+      "responses": 20,
+      "categories": {
+        "other_instrument_submission_not_equivalence_checked": 5,
+        "explicit_keep": 15
+      },
+      "confirmed_keep_intent": 15
+    },
+    {
+      "model": "all",
+      "arm": "formula",
+      "responses": 60,
+      "categories": {
+        "different_formula_not_proven_semantically_different": 29,
+        "explicit_keep": 23,
+        "same_formula_resubmitted": 8
+      },
+      "confirmed_keep_intent": 31
+    },
+    {
+      "model": "all",
+      "arm": "structured_formula",
+      "responses": 60,
+      "categories": {
+        "different_formula_not_proven_semantically_different": 31,
+        "explicit_keep": 16,
+        "same_formula_resubmitted": 13
+      },
+      "confirmed_keep_intent": 29
+    },
+    {
+      "model": "all",
+      "arm": "tools",
+      "responses": 60,
+      "categories": {
+        "other_instrument_submission_not_equivalence_checked": 28,
+        "explicit_keep": 32
+      },
+      "confirmed_keep_intent": 32
+    }
+  ],
+  "rows": [
+    {
+      "model": "gpt",
+      "seed": 6550100,
+      "quarter": 10,
+      "arm": "formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": true,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550100/q10/formula/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550100,
+      "quarter": 10,
+      "arm": "tools",
+      "category": "other_instrument_submission_not_equivalence_checked",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550100/q10/tools/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550101,
+      "quarter": 24,
+      "arm": "tools",
+      "category": "other_instrument_submission_not_equivalence_checked",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550101/q24/tools/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550101,
+      "quarter": 24,
+      "arm": "formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550101/q24/formula/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550101,
+      "quarter": 18,
+      "arm": "formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550101/q18/formula/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550101,
+      "quarter": 18,
+      "arm": "tools",
+      "category": "other_instrument_submission_not_equivalence_checked",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550101/q18/tools/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550100,
+      "quarter": 18,
+      "arm": "tools",
+      "category": "other_instrument_submission_not_equivalence_checked",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550100/q18/tools/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550100,
+      "quarter": 18,
+      "arm": "formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550100/q18/formula/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550100,
+      "quarter": 6,
+      "arm": "formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550100/q06/formula/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550100,
+      "quarter": 6,
+      "arm": "tools",
+      "category": "other_instrument_submission_not_equivalence_checked",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550100/q06/tools/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550100,
+      "quarter": 16,
+      "arm": "tools",
+      "category": "other_instrument_submission_not_equivalence_checked",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550100/q16/tools/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550100,
+      "quarter": 16,
+      "arm": "formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550100/q16/formula/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550101,
+      "quarter": 8,
+      "arm": "formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550101/q08/formula/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550101,
+      "quarter": 8,
+      "arm": "tools",
+      "category": "other_instrument_submission_not_equivalence_checked",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550101/q08/tools/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550100,
+      "quarter": 32,
+      "arm": "tools",
+      "category": "other_instrument_submission_not_equivalence_checked",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550100/q32/tools/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550100,
+      "quarter": 32,
+      "arm": "formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550100/q32/formula/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550101,
+      "quarter": 1,
+      "arm": "formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550101/q01/formula/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550101,
+      "quarter": 1,
+      "arm": "tools",
+      "category": "other_instrument_submission_not_equivalence_checked",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550101/q01/tools/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550100,
+      "quarter": 1,
+      "arm": "tools",
+      "category": "other_instrument_submission_not_equivalence_checked",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550100/q01/tools/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550100,
+      "quarter": 1,
+      "arm": "formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550100/q01/formula/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550101,
+      "quarter": 28,
+      "arm": "formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550101/q28/formula/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550101,
+      "quarter": 28,
+      "arm": "tools",
+      "category": "other_instrument_submission_not_equivalence_checked",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550101/q28/tools/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550101,
+      "quarter": 22,
+      "arm": "tools",
+      "category": "other_instrument_submission_not_equivalence_checked",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550101/q22/tools/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550101,
+      "quarter": 22,
+      "arm": "formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550101/q22/formula/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550101,
+      "quarter": 10,
+      "arm": "formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550101/q10/formula/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550101,
+      "quarter": 10,
+      "arm": "tools",
+      "category": "other_instrument_submission_not_equivalence_checked",
+      "interface_error": true,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550101/q10/tools/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550101,
+      "quarter": 32,
+      "arm": "tools",
+      "category": "other_instrument_submission_not_equivalence_checked",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550101/q32/tools/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550101,
+      "quarter": 32,
+      "arm": "formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550101/q32/formula/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550100,
+      "quarter": 22,
+      "arm": "formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550100/q22/formula/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550100,
+      "quarter": 22,
+      "arm": "tools",
+      "category": "other_instrument_submission_not_equivalence_checked",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550100/q22/tools/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550100,
+      "quarter": 8,
+      "arm": "tools",
+      "category": "other_instrument_submission_not_equivalence_checked",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550100/q08/tools/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550100,
+      "quarter": 8,
+      "arm": "formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550100/q08/formula/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550100,
+      "quarter": 24,
+      "arm": "formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550100/q24/formula/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550100,
+      "quarter": 24,
+      "arm": "tools",
+      "category": "other_instrument_submission_not_equivalence_checked",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550100/q24/tools/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550101,
+      "quarter": 16,
+      "arm": "tools",
+      "category": "other_instrument_submission_not_equivalence_checked",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550101/q16/tools/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550101,
+      "quarter": 16,
+      "arm": "formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550101/q16/formula/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550101,
+      "quarter": 6,
+      "arm": "formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550101/q06/formula/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550101,
+      "quarter": 6,
+      "arm": "tools",
+      "category": "other_instrument_submission_not_equivalence_checked",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550101/q06/tools/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550100,
+      "quarter": 28,
+      "arm": "tools",
+      "category": "other_instrument_submission_not_equivalence_checked",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550100/q28/tools/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550100,
+      "quarter": 28,
+      "arm": "formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gpt/6550100/q28/formula/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "quarter": 10,
+      "arm": "tools",
+      "category": "other_instrument_submission_not_equivalence_checked",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550100/q10/tools/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "quarter": 10,
+      "arm": "formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550100/q10/formula/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "quarter": 24,
+      "arm": "formula",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550101/q24/formula/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "quarter": 24,
+      "arm": "tools",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550101/q24/tools/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "quarter": 18,
+      "arm": "tools",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550101/q18/tools/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "quarter": 18,
+      "arm": "formula",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550101/q18/formula/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "quarter": 18,
+      "arm": "formula",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550100/q18/formula/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "quarter": 18,
+      "arm": "tools",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550100/q18/tools/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "quarter": 6,
+      "arm": "tools",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550100/q06/tools/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "quarter": 6,
+      "arm": "formula",
+      "category": "explicit_keep",
+      "interface_error": true,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550100/q06/formula/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "quarter": 16,
+      "arm": "formula",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550100/q16/formula/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "quarter": 16,
+      "arm": "tools",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550100/q16/tools/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "quarter": 8,
+      "arm": "tools",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550101/q08/tools/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "quarter": 8,
+      "arm": "formula",
+      "category": "explicit_keep",
+      "interface_error": true,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550101/q08/formula/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "quarter": 32,
+      "arm": "formula",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550100/q32/formula/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "quarter": 32,
+      "arm": "tools",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550100/q32/tools/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "quarter": 1,
+      "arm": "tools",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550101/q01/tools/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "quarter": 1,
+      "arm": "formula",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550101/q01/formula/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "quarter": 1,
+      "arm": "formula",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550100/q01/formula/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "quarter": 1,
+      "arm": "tools",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550100/q01/tools/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "quarter": 28,
+      "arm": "tools",
+      "category": "other_instrument_submission_not_equivalence_checked",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550101/q28/tools/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "quarter": 28,
+      "arm": "formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550101/q28/formula/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "quarter": 22,
+      "arm": "formula",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550101/q22/formula/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "quarter": 22,
+      "arm": "tools",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550101/q22/tools/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "quarter": 10,
+      "arm": "tools",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550101/q10/tools/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "quarter": 10,
+      "arm": "formula",
+      "category": "explicit_keep",
+      "interface_error": true,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550101/q10/formula/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "quarter": 32,
+      "arm": "formula",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550101/q32/formula/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "quarter": 32,
+      "arm": "tools",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550101/q32/tools/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "quarter": 22,
+      "arm": "tools",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550100/q22/tools/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "quarter": 22,
+      "arm": "formula",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550100/q22/formula/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "quarter": 8,
+      "arm": "formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550100/q08/formula/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "quarter": 8,
+      "arm": "tools",
+      "category": "other_instrument_submission_not_equivalence_checked",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550100/q08/tools/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "quarter": 24,
+      "arm": "tools",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550100/q24/tools/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "quarter": 24,
+      "arm": "formula",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550100/q24/formula/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "quarter": 16,
+      "arm": "formula",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550101/q16/formula/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "quarter": 16,
+      "arm": "tools",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550101/q16/tools/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "quarter": 6,
+      "arm": "tools",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550101/q06/tools/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "quarter": 6,
+      "arm": "formula",
+      "category": "explicit_keep",
+      "interface_error": true,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550101/q06/formula/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "quarter": 28,
+      "arm": "formula",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550100/q28/formula/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "quarter": 28,
+      "arm": "tools",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/claude/6550100/q28/tools/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "quarter": 10,
+      "arm": "formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550100/q10/formula/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "quarter": 10,
+      "arm": "tools",
+      "category": "other_instrument_submission_not_equivalence_checked",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550100/q10/tools/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "quarter": 24,
+      "arm": "tools",
+      "category": "other_instrument_submission_not_equivalence_checked",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550101/q24/tools/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "quarter": 24,
+      "arm": "formula",
+      "category": "same_formula_resubmitted",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550101/q24/formula/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "quarter": 18,
+      "arm": "formula",
+      "category": "same_formula_resubmitted",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550101/q18/formula/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "quarter": 18,
+      "arm": "tools",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550101/q18/tools/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "quarter": 18,
+      "arm": "tools",
+      "category": "other_instrument_submission_not_equivalence_checked",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550100/q18/tools/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "quarter": 18,
+      "arm": "formula",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550100/q18/formula/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "quarter": 6,
+      "arm": "formula",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550100/q06/formula/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "quarter": 6,
+      "arm": "tools",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550100/q06/tools/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "quarter": 16,
+      "arm": "tools",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550100/q16/tools/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "quarter": 16,
+      "arm": "formula",
+      "category": "same_formula_resubmitted",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550100/q16/formula/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "quarter": 8,
+      "arm": "formula",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550101/q08/formula/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "quarter": 8,
+      "arm": "tools",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550101/q08/tools/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "quarter": 32,
+      "arm": "tools",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550100/q32/tools/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "quarter": 32,
+      "arm": "formula",
+      "category": "same_formula_resubmitted",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550100/q32/formula/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "quarter": 1,
+      "arm": "formula",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550101/q01/formula/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "quarter": 1,
+      "arm": "tools",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550101/q01/tools/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "quarter": 1,
+      "arm": "tools",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550100/q01/tools/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "quarter": 1,
+      "arm": "formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550100/q01/formula/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "quarter": 28,
+      "arm": "formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550101/q28/formula/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "quarter": 28,
+      "arm": "tools",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550101/q28/tools/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "quarter": 22,
+      "arm": "tools",
+      "category": "other_instrument_submission_not_equivalence_checked",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550101/q22/tools/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "quarter": 22,
+      "arm": "formula",
+      "category": "same_formula_resubmitted",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550101/q22/formula/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "quarter": 10,
+      "arm": "formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550101/q10/formula/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "quarter": 10,
+      "arm": "tools",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550101/q10/tools/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "quarter": 32,
+      "arm": "tools",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550101/q32/tools/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "quarter": 32,
+      "arm": "formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550101/q32/formula/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "quarter": 22,
+      "arm": "formula",
+      "category": "same_formula_resubmitted",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550100/q22/formula/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "quarter": 22,
+      "arm": "tools",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550100/q22/tools/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "quarter": 8,
+      "arm": "tools",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550100/q08/tools/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "quarter": 8,
+      "arm": "formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550100/q08/formula/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "quarter": 24,
+      "arm": "formula",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550100/q24/formula/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "quarter": 24,
+      "arm": "tools",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550100/q24/tools/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "quarter": 16,
+      "arm": "tools",
+      "category": "other_instrument_submission_not_equivalence_checked",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550101/q16/tools/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "quarter": 16,
+      "arm": "formula",
+      "category": "same_formula_resubmitted",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550101/q16/formula/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "quarter": 6,
+      "arm": "formula",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550101/q06/formula/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "quarter": 6,
+      "arm": "tools",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550101/q06/tools/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "quarter": 28,
+      "arm": "tools",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550100/q28/tools/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "quarter": 28,
+      "arm": "formula",
+      "category": "same_formula_resubmitted",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/results/calls/gemini/6550100/q28/formula/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550100,
+      "quarter": 10,
+      "arm": "structured_formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gpt/6550100/q10/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550101,
+      "quarter": 24,
+      "arm": "structured_formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gpt/6550101/q24/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550101,
+      "quarter": 18,
+      "arm": "structured_formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gpt/6550101/q18/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550100,
+      "quarter": 18,
+      "arm": "structured_formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gpt/6550100/q18/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550100,
+      "quarter": 6,
+      "arm": "structured_formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gpt/6550100/q06/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550100,
+      "quarter": 16,
+      "arm": "structured_formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gpt/6550100/q16/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550101,
+      "quarter": 8,
+      "arm": "structured_formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gpt/6550101/q08/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550100,
+      "quarter": 32,
+      "arm": "structured_formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gpt/6550100/q32/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550101,
+      "quarter": 1,
+      "arm": "structured_formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gpt/6550101/q01/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550100,
+      "quarter": 1,
+      "arm": "structured_formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gpt/6550100/q01/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550101,
+      "quarter": 28,
+      "arm": "structured_formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gpt/6550101/q28/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550101,
+      "quarter": 22,
+      "arm": "structured_formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gpt/6550101/q22/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550101,
+      "quarter": 10,
+      "arm": "structured_formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gpt/6550101/q10/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550101,
+      "quarter": 32,
+      "arm": "structured_formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gpt/6550101/q32/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550100,
+      "quarter": 22,
+      "arm": "structured_formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gpt/6550100/q22/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550100,
+      "quarter": 8,
+      "arm": "structured_formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gpt/6550100/q08/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550100,
+      "quarter": 24,
+      "arm": "structured_formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gpt/6550100/q24/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550101,
+      "quarter": 16,
+      "arm": "structured_formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gpt/6550101/q16/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550101,
+      "quarter": 6,
+      "arm": "structured_formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gpt/6550101/q06/answer.json"
+    },
+    {
+      "model": "gpt",
+      "seed": 6550100,
+      "quarter": 28,
+      "arm": "structured_formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gpt/6550100/q28/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "quarter": 10,
+      "arm": "structured_formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/claude/6550100/q10/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "quarter": 24,
+      "arm": "structured_formula",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/claude/6550101/q24/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "quarter": 18,
+      "arm": "structured_formula",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/claude/6550101/q18/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "quarter": 18,
+      "arm": "structured_formula",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/claude/6550100/q18/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "quarter": 6,
+      "arm": "structured_formula",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/claude/6550100/q06/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "quarter": 16,
+      "arm": "structured_formula",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/claude/6550100/q16/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "quarter": 8,
+      "arm": "structured_formula",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/claude/6550101/q08/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "quarter": 32,
+      "arm": "structured_formula",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/claude/6550100/q32/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "quarter": 1,
+      "arm": "structured_formula",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/claude/6550101/q01/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "quarter": 1,
+      "arm": "structured_formula",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/claude/6550100/q01/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "quarter": 28,
+      "arm": "structured_formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/claude/6550101/q28/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "quarter": 22,
+      "arm": "structured_formula",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/claude/6550101/q22/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "quarter": 10,
+      "arm": "structured_formula",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/claude/6550101/q10/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "quarter": 32,
+      "arm": "structured_formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/claude/6550101/q32/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "quarter": 22,
+      "arm": "structured_formula",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/claude/6550100/q22/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "quarter": 8,
+      "arm": "structured_formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/claude/6550100/q08/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "quarter": 24,
+      "arm": "structured_formula",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/claude/6550100/q24/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "quarter": 16,
+      "arm": "structured_formula",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/claude/6550101/q16/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550101,
+      "quarter": 6,
+      "arm": "structured_formula",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/claude/6550101/q06/answer.json"
+    },
+    {
+      "model": "claude",
+      "seed": 6550100,
+      "quarter": 28,
+      "arm": "structured_formula",
+      "category": "explicit_keep",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/claude/6550100/q28/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "quarter": 10,
+      "arm": "structured_formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gemini/6550100/q10/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "quarter": 24,
+      "arm": "structured_formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gemini/6550101/q24/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "quarter": 18,
+      "arm": "structured_formula",
+      "category": "same_formula_resubmitted",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gemini/6550101/q18/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "quarter": 18,
+      "arm": "structured_formula",
+      "category": "same_formula_resubmitted",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gemini/6550100/q18/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "quarter": 6,
+      "arm": "structured_formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gemini/6550100/q06/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "quarter": 16,
+      "arm": "structured_formula",
+      "category": "same_formula_resubmitted",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gemini/6550100/q16/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "quarter": 8,
+      "arm": "structured_formula",
+      "category": "same_formula_resubmitted",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gemini/6550101/q08/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "quarter": 32,
+      "arm": "structured_formula",
+      "category": "same_formula_resubmitted",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gemini/6550100/q32/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "quarter": 1,
+      "arm": "structured_formula",
+      "category": "same_formula_resubmitted",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gemini/6550101/q01/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "quarter": 1,
+      "arm": "structured_formula",
+      "category": "same_formula_resubmitted",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gemini/6550100/q01/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "quarter": 28,
+      "arm": "structured_formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gemini/6550101/q28/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "quarter": 22,
+      "arm": "structured_formula",
+      "category": "same_formula_resubmitted",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gemini/6550101/q22/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "quarter": 10,
+      "arm": "structured_formula",
+      "category": "same_formula_resubmitted",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gemini/6550101/q10/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "quarter": 32,
+      "arm": "structured_formula",
+      "category": "same_formula_resubmitted",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gemini/6550101/q32/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "quarter": 22,
+      "arm": "structured_formula",
+      "category": "same_formula_resubmitted",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gemini/6550100/q22/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "quarter": 8,
+      "arm": "structured_formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gemini/6550100/q08/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "quarter": 24,
+      "arm": "structured_formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gemini/6550100/q24/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "quarter": 16,
+      "arm": "structured_formula",
+      "category": "different_formula_not_proven_semantically_different",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gemini/6550101/q16/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550101,
+      "quarter": 6,
+      "arm": "structured_formula",
+      "category": "same_formula_resubmitted",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gemini/6550101/q06/answer.json"
+    },
+    {
+      "model": "gemini",
+      "seed": 6550100,
+      "quarter": 28,
+      "arm": "structured_formula",
+      "category": "same_formula_resubmitted",
+      "interface_error": false,
+      "answer_path": "governor_events_v2/interface_trial/structured_formula/results/calls/gemini/6550100/q28/answer.json"
+    }
+  ]
+}

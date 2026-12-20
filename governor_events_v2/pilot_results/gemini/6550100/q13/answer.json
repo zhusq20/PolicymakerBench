@@ -1,0 +1,17 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"0\",\n    \"person\": \"10 if lost == 1 else 0\",\n    \"owner\": \"0.2*div\",\n    \"fund\": \"0\"\n  },\n  \"note\": \"This policy introduces a modest personal transfer for workers who have lost their initial job or are unemployed, supporting household consumption through structural transitions. Employer and purchase taxes remain zero to encourage hiring and technology adoption, while the existing dividend surtax is maintained.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 1402,
+    "total_tokens": 13129,
+    "prompt_tokens": 11727,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1284
+    }
+  },
+  "finish": "stop",
+  "response_id": "By0ma9rkFO3ExdIPs4r3gQU",
+  "transport": "cliproxyapi-chat-completions",
+  "start_unix": 1797664006.983188,
+  "elapsed_seconds": 4.559115409851074
+}

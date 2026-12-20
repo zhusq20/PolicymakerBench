@@ -1,0 +1,20 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"0\",\n    \"person\": \"15 if lost == 1 else 5\",\n    \"owner\": \"0.2*div\",\n    \"fund\": \"0.5\"\n  },\n  \"note\": \"This law maintains the current policy mix: targeted personal transfers for workers experiencing job displacement, a dividend surtax, and a moderate public fund allocation to support AI infrastructure investment. This approach supports stable employment, prevents public debt accumulation, and fosters steady economic growth.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 710,
+    "total_tokens": 13649,
+    "prompt_tokens": 12939,
+    "completion_tokens_details": {
+      "reasoning_tokens": 587
+    },
+    "prompt_tokens_details": {
+      "cached_tokens": 8169
+    }
+  },
+  "finish": "stop",
+  "response_id": "Dy0ma4mRDd7jytMPwpDZ6QI",
+  "transport": "cliproxyapi-chat-completions",
+  "start_unix": 1797664014.6801238,
+  "elapsed_seconds": 2.7773585319519043
+}

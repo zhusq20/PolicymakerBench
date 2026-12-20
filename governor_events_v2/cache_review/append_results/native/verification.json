@@ -1,0 +1,126 @@
+{
+  "passed": true,
+  "checked": "2026-12-19T18:39:51.011770+00:00",
+  "actual_requests": 8,
+  "upstream_attempts": 8,
+  "original_entry_requests": 6,
+  "total_requests": 14,
+  "unique_accounts": 1,
+  "all_model_names_verified": true,
+  "no_model_messages": true,
+  "all_user_and_system_text_verified": true,
+  "all_usage_verified": true,
+  "all_headers_verified": true,
+  "all_generation_parameters_identical": true,
+  "all_within_stream_session_ids_stable": true,
+  "all_public_updates_reconstruct_exactly": true,
+  "original_experiment_still_paused": true,
+  "rows": [
+    {
+      "order": 1,
+      "arm": "append",
+      "stage": 1,
+      "upstream_user_messages": 1,
+      "seconds_since_previous_completion": null
+    },
+    {
+      "order": 2,
+      "arm": "joined",
+      "stage": 1,
+      "upstream_user_messages": 1,
+      "seconds_since_previous_completion": null
+    },
+    {
+      "order": 3,
+      "arm": "joined",
+      "stage": 2,
+      "upstream_user_messages": 1,
+      "seconds_since_previous_completion": 20.000822067260742
+    },
+    {
+      "order": 4,
+      "arm": "append",
+      "stage": 2,
+      "upstream_user_messages": 1,
+      "seconds_since_previous_completion": 36.1652991771698
+    },
+    {
+      "order": 5,
+      "arm": "append",
+      "stage": 3,
+      "upstream_user_messages": 2,
+      "seconds_since_previous_completion": 20.00065851211548
+    },
+    {
+      "order": 6,
+      "arm": "joined",
+      "stage": 3,
+      "upstream_user_messages": 1,
+      "seconds_since_previous_completion": 33.65726375579834
+    },
+    {
+      "order": 7,
+      "arm": "joined",
+      "stage": 4,
+      "upstream_user_messages": 1,
+      "seconds_since_previous_completion": 20.00057363510132
+    },
+    {
+      "order": 8,
+      "arm": "append",
+      "stage": 4,
+      "upstream_user_messages": 2,
+      "seconds_since_previous_completion": 30.629350185394287
+    }
+  ],
+  "transitions": [
+    {
+      "arm": "joined",
+      "old_user_messages": 1,
+      "new_user_messages": 1,
+      "old_messages_preserved_exactly": false,
+      "differing_fields": [
+        ".contents[0].parts[0].text"
+      ]
+    },
+    {
+      "arm": "append",
+      "old_user_messages": 1,
+      "new_user_messages": 2,
+      "old_messages_preserved_exactly": true,
+      "differing_fields": [
+        ".contents"
+      ]
+    }
+  ],
+  "repeats": [
+    {
+      "arm": "joined",
+      "quarter": 23,
+      "differing_fields": [
+        ".requestId"
+      ]
+    },
+    {
+      "arm": "joined",
+      "quarter": 24,
+      "differing_fields": [
+        ".requestId"
+      ]
+    },
+    {
+      "arm": "append",
+      "quarter": 23,
+      "differing_fields": [
+        ".requestId"
+      ]
+    },
+    {
+      "arm": "append",
+      "quarter": 24,
+      "differing_fields": [
+        ".requestId"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"50\",\n    \"person\": \"100 if pay == 0 else 0\",\n    \"owner\": \"0.2*div\",\n    \"fund\": \"0\"\n  },\n  \"note\": \"This policy provides modest employment subsidies to encourage hiring and retain workforce engagement, offers targeted personal transfers to support unemployed residents' consumption, and maintains dividend taxation to help balance public finances against emergency spending pressures.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 1383,
+    "total_tokens": 11330,
+    "prompt_tokens": 9947,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1271
+    }
+  },
+  "finish": "stop",
+  "response_id": "9ywma6zoBu-ho_UPzs2LqQE",
+  "transport": "cliproxyapi-chat-completions",
+  "start_unix": 1797663990.5383918,
+  "elapsed_seconds": 5.091631889343262
+}

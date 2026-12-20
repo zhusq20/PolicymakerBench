@@ -1,0 +1,73 @@
+{
+  "checked": "2026-12-19T20:48:21.520289+00:00",
+  "target": "gpt-6.3-astra",
+  "process": {
+    "pid": 3670609,
+    "executable": "/home/siqizhu4/.local/share/cliproxyapi/8.1.17/cli-proxy-api",
+    "local_model_flag": true,
+    "config": "/mnt/disk2_from_server2/siqizhu4/offpolicy-exp/config/codex-cpa.yaml"
+  },
+  "model_catalog_override": null,
+  "oauth_provider_override": null,
+  "route_model_aliases": null,
+  "excluded_models": null,
+  "live_advertised_models": [
+    "gpt-6-chat-thinking",
+    "gpt-5.6-sol",
+    "gpt-image-2.5",
+    "gpt-image-2.6-flare",
+    "gpt-image-2.6",
+    "gpt-6.2-astra",
+    "gpt-6.2-sol",
+    "gpt-6-astra",
+    "gpt-6-sol",
+    "gpt-6-luna",
+    "gpt-image-1.5",
+    "gpt-6.1-sol",
+    "gpt-5.6-terra",
+    "gpt-5.6-luna",
+    "gpt-image-2",
+    "gpt-image-2.5-sunburst",
+    "gpt-6.1-terra",
+    "codex-auto-review",
+    "gpt-image-2.5-flare",
+    "gpt-image-2.6-sunburst"
+  ],
+  "target_advertised": false,
+  "remote_catalogs_from_proxy_host": [
+    {
+      "url": "https://raw.githubusercontent.com/router-for-me/models/refs/heads/main/models.json",
+      "http_status": 200,
+      "bytes": 171860,
+      "sha256": "6592221db1813633987c580d3935f3b7d3665a55acfab090e240358b2568cc4d",
+      "target_in_codex_tiers": {
+        "codex-free": false,
+        "codex-team": true,
+        "codex-plus": true,
+        "codex-pro": true
+      }
+    },
+    {
+      "url": "https://raw.githubusercontent.com/router-for-me/models/refs/heads/main/codex_client_models.json",
+      "http_status": 200,
+      "bytes": 1048044,
+      "sha256": "cafec667741eeecc5e50c14e374e74f150eccc6012aa0087de2b82337845ce12",
+      "target_present": true,
+      "model_count": 15
+    }
+  ],
+  "previous_rejected_requests": [
+    {
+      "path": "/home/siqizhu4/.apiopt/codex-oauth/logs/error-v1-responses-2026-12-19T200111-6b7c9393.log",
+      "sha256": "a5abe84ddf2c0185170ee57e54155363896d51ad5b6ceaabd26a94bfe64ba2e3",
+      "upstream_attempts": 0
+    }
+  ],
+  "config_sha256": "84b8b0a756378b336468e4d3f03f65a75708963e344da014e48825fdb886a078",
+  "config_changed": false,
+  "proxy_restarted": false,
+  "inference_calls_this_check": 0,
+  "requested_model_changed": false,
+  "formal_files_and_previous_results_unchanged": true,
+  "excluded_from_governance": true
+}

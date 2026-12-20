@@ -1,0 +1,276 @@
+{
+  "checked": "2026-12-19T18:15:34.850436+00:00",
+  "actual_requests": 8,
+  "actual_upstream_attempts": 8,
+  "unique_auth_accounts": 1,
+  "all_payload_bytes_and_headers_verified": true,
+  "all_usage_verified_against_upstream": true,
+  "all_saved_final_answers_verified": true,
+  "all_minimum_intervals_verified": true,
+  "original_pause_unchanged": true,
+  "repeat_pairs": [
+    {
+      "arm": "fixed",
+      "quarter": 18,
+      "orders": [
+        1,
+        3
+      ],
+      "all_client_headers_identical": true,
+      "upstream_differing_fields": [
+        ".requestId"
+      ],
+      "upstream_contents_identical": true,
+      "upstream_system_instruction_identical": true,
+      "upstream_session_id_identical": true
+    },
+    {
+      "arm": "fixed",
+      "quarter": 19,
+      "orders": [
+        5,
+        7
+      ],
+      "all_client_headers_identical": true,
+      "upstream_differing_fields": [
+        ".requestId"
+      ],
+      "upstream_contents_identical": true,
+      "upstream_system_instruction_identical": true,
+      "upstream_session_id_identical": true
+    },
+    {
+      "arm": "plain",
+      "quarter": 18,
+      "orders": [
+        2,
+        4
+      ],
+      "all_client_headers_identical": true,
+      "upstream_differing_fields": [
+        ".requestId"
+      ],
+      "upstream_contents_identical": true,
+      "upstream_system_instruction_identical": true,
+      "upstream_session_id_identical": true
+    },
+    {
+      "arm": "plain",
+      "quarter": 19,
+      "orders": [
+        6,
+        8
+      ],
+      "all_client_headers_identical": true,
+      "upstream_differing_fields": [
+        ".requestId"
+      ],
+      "upstream_contents_identical": true,
+      "upstream_system_instruction_identical": true,
+      "upstream_session_id_identical": true
+    }
+  ],
+  "quarter_changes": [
+    {
+      "arm": "fixed",
+      "old_input_characters": 36801,
+      "new_input_characters": 37731,
+      "shared_prefix_characters": 36641,
+      "shared_fraction_of_old_input_characters": 0.995652292057281,
+      "system_instruction_identical": true,
+      "old_message_parts": [
+        1
+      ],
+      "new_message_parts": [
+        1
+      ],
+      "upstream_differing_fields": [
+        ".contents[0].parts[0].text"
+      ]
+    },
+    {
+      "arm": "plain",
+      "old_input_characters": 36801,
+      "new_input_characters": 37731,
+      "shared_prefix_characters": 36641,
+      "shared_fraction_of_old_input_characters": 0.995652292057281,
+      "system_instruction_identical": true,
+      "old_message_parts": [
+        1
+      ],
+      "new_message_parts": [
+        1
+      ],
+      "upstream_differing_fields": [
+        ".contents[0].parts[0].text",
+        ".labels.cascade_id",
+        ".labels.request_id",
+        ".labels.root_cascade_id",
+        ".labels.trajectory_id",
+        ".sessionId"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "order": 1,
+      "arm": "fixed",
+      "stage": 1,
+      "name": "initial",
+      "quarter": 18,
+      "payload": "payloads/fixed/q18.json",
+      "log": "/home/siqizhu4/.apiopt/antigravity-oauth/logs/v1-chat-completions-2026-12-19T181404-0fa9e9be.log",
+      "input_body_byte_identical": true,
+      "incoming_header_matches": true,
+      "upstream_usage_matches": true,
+      "saved_final_answer_matches": true,
+      "upstream_attempts": 1,
+      "upstream_session_id": "-3110222103513414619",
+      "input": 14817,
+      "output": 1694,
+      "cached": 0,
+      "fraction": 0.0,
+      "total": 16511
+    },
+    {
+      "order": 2,
+      "arm": "plain",
+      "stage": 1,
+      "name": "initial",
+      "quarter": 18,
+      "payload": "payloads/plain/q18.json",
+      "log": "/home/siqizhu4/.apiopt/antigravity-oauth/logs/v1-chat-completions-2026-12-19T181412-7f159918.log",
+      "input_body_byte_identical": true,
+      "incoming_header_matches": true,
+      "upstream_usage_matches": true,
+      "saved_final_answer_matches": true,
+      "upstream_attempts": 1,
+      "upstream_session_id": "-3098562787919519606",
+      "input": 14821,
+      "output": 1593,
+      "cached": 0,
+      "fraction": 0.0,
+      "total": 16414
+    },
+    {
+      "order": 3,
+      "arm": "fixed",
+      "stage": 2,
+      "name": "exact_repeat",
+      "quarter": 18,
+      "payload": "payloads/fixed/q18.json",
+      "log": "/home/siqizhu4/.apiopt/antigravity-oauth/logs/v1-chat-completions-2026-12-19T181429-92f83339.log",
+      "input_body_byte_identical": true,
+      "incoming_header_matches": true,
+      "upstream_usage_matches": true,
+      "saved_final_answer_matches": true,
+      "upstream_attempts": 1,
+      "upstream_session_id": "-3110222103513414619",
+      "input": 14817,
+      "output": 1708,
+      "cached": 12766,
+      "fraction": 0.8615779172572046,
+      "total": 16525
+    },
+    {
+      "order": 4,
+      "arm": "plain",
+      "stage": 2,
+      "name": "exact_repeat",
+      "quarter": 18,
+      "payload": "payloads/plain/q18.json",
+      "log": "/home/siqizhu4/.apiopt/antigravity-oauth/logs/v1-chat-completions-2026-12-19T181435-2e62ee4d.log",
+      "input_body_byte_identical": true,
+      "incoming_header_matches": true,
+      "upstream_usage_matches": true,
+      "saved_final_answer_matches": true,
+      "upstream_attempts": 1,
+      "upstream_session_id": "-3098562787919519606",
+      "input": 14821,
+      "output": 682,
+      "cached": 12258,
+      "fraction": 0.8270696984009176,
+      "total": 15503
+    },
+    {
+      "order": 5,
+      "arm": "fixed",
+      "stage": 3,
+      "name": "new_quarter",
+      "quarter": 19,
+      "payload": "payloads/fixed/q19.json",
+      "log": "/home/siqizhu4/.apiopt/antigravity-oauth/logs/v1-chat-completions-2026-12-19T181453-7a3b244c.log",
+      "input_body_byte_identical": true,
+      "incoming_header_matches": true,
+      "upstream_usage_matches": true,
+      "saved_final_answer_matches": true,
+      "upstream_attempts": 1,
+      "upstream_session_id": "-3110222103513414619",
+      "input": 15364,
+      "output": 1056,
+      "cached": 0,
+      "fraction": 0.0,
+      "total": 16420
+    },
+    {
+      "order": 6,
+      "arm": "plain",
+      "stage": 3,
+      "name": "new_quarter",
+      "quarter": 19,
+      "payload": "payloads/plain/q19.json",
+      "log": "/home/siqizhu4/.apiopt/antigravity-oauth/logs/v1-chat-completions-2026-12-19T181500-8b4f1041.log",
+      "input_body_byte_identical": true,
+      "incoming_header_matches": true,
+      "upstream_usage_matches": true,
+      "saved_final_answer_matches": true,
+      "upstream_attempts": 1,
+      "upstream_session_id": "8028267929843198108",
+      "input": 15368,
+      "output": 1520,
+      "cached": 0,
+      "fraction": 0.0,
+      "total": 16888
+    },
+    {
+      "order": 7,
+      "arm": "fixed",
+      "stage": 4,
+      "name": "exact_repeat_new_quarter",
+      "quarter": 19,
+      "payload": "payloads/fixed/q19.json",
+      "log": "/home/siqizhu4/.apiopt/antigravity-oauth/logs/v1-chat-completions-2026-12-19T181518-93cde12c.log",
+      "input_body_byte_identical": true,
+      "incoming_header_matches": true,
+      "upstream_usage_matches": true,
+      "saved_final_answer_matches": true,
+      "upstream_attempts": 1,
+      "upstream_session_id": "-3110222103513414619",
+      "input": 15364,
+      "output": 1551,
+      "cached": 12259,
+      "fraction": 0.7979041916167665,
+      "total": 16915
+    },
+    {
+      "order": 8,
+      "arm": "plain",
+      "stage": 4,
+      "name": "exact_repeat_new_quarter",
+      "quarter": 19,
+      "payload": "payloads/plain/q19.json",
+      "log": "/home/siqizhu4/.apiopt/antigravity-oauth/logs/v1-chat-completions-2026-12-19T181524-be0c7972.log",
+      "input_body_byte_identical": true,
+      "incoming_header_matches": true,
+      "upstream_usage_matches": true,
+      "saved_final_answer_matches": true,
+      "upstream_attempts": 1,
+      "upstream_session_id": "8028267929843198108",
+      "input": 15368,
+      "output": 1429,
+      "cached": 12259,
+      "fraction": 0.7976965122332119,
+      "total": 16797
+    }
+  ]
+}

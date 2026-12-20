@@ -9,3 +9,40 @@ __pycache__/
 
 # Local multiprocessing warning
 /governor_v2/adapt.log
+
+# Local experiment locks and interrupted atomic writes
+/governor_events_v2/**/*.lock
+/governor_events_v2/**/*.tmp
+
+# Keep published summaries and offline test fixtures; raw runs stay local.
+/governor_events_v2/**/*.log
+/governor_events_v2/**/*.tar.gz
+/governor_events_v2/*.pending.txt
+/governor_events_v2/cache_review/**/calls/
+/governor_events_v2/cache_review/**/payloads/**/*.json
+!/governor_events_v2/cache_review/codex_fixed_key_quarters_results/payloads/**/*.json
+/governor_events_v2/interface_trial/results/calls/
+/governor_events_v2/interface_trial/results/payloads/**/*.json
+!/governor_events_v2/interface_trial/results/payloads/gpt/6550100/q10/formula.json
+/governor_events_v2/interface_trial/structured_formula/results/calls/
+/governor_events_v2/interface_trial/structured_formula/results/payloads/
+/governor_events_v2/interface_trial/structured_formula/history_results/claude/
+/governor_events_v2/interface_trial/structured_formula/history_results/gemini/
+/governor_events_v2/interface_trial/structured_formula/history_results/gpt/
+/governor_events_v2/interface_trial/structured_formula/history_results/logs/
+/governor_events_v2/interface_trial/structured_formula/formal_results/claude/
+/governor_events_v2/interface_trial/structured_formula/formal_results/gemini/
+/governor_events_v2/interface_trial/structured_formula/formal_results/gpt/
+/governor_events_v2/interface_trial/structured_formula/formal_results/recovery_*/
+/governor_events_v2/study_results/formal/claude/
+/governor_events_v2/study_results/formal/gemini/
+/governor_events_v2/study_results/formal/gpt/
+/governor_events_v2/study_results/pilot/claude/
+/governor_events_v2/study_results/pilot/gemini/
+/governor_events_v2/study_results/pilot/gpt/
+/reports/high_tax_audit_20261220/*.log
+/reports/high_tax_audit_20261220/contracts.csv
+/reports/high_tax_audit_20261220/providers.csv
+/reports/high_tax_audit_20261220/example.json
+/reports/submission_audit_20261220/*.log
+/reports/submission_audit_20261220/examples.json

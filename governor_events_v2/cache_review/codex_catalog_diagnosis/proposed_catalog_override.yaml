@@ -1,0 +1,6 @@
+# Merge this section into the existing Codex proxy configuration.
+# This is a reviewable proposal only, not an applied or standalone configuration.
+# Explicit catalog sources override -local-model in CLIProxyAPI v8.1.17.
+models:
+  catalog: "https://raw.githubusercontent.com/router-for-me/models/refs/heads/main/models.json"
+  codex-catalog: "https://raw.githubusercontent.com/router-for-me/models/refs/heads/main/codex_client_models.json"

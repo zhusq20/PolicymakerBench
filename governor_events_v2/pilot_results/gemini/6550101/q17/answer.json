@@ -1,0 +1,17 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"0\",\n    \"person\": \"0.05*C\",\n    \"owner\": \"0.2*div\",\n    \"fund\": \"0.5\"\n  },\n  \"note\": \"This law maintains a modest personal transfer to support resident consumption and welfare, continues public equity co-financing for AI infrastructure capacity expansion through the fund channel, and preserves the existing dividend surtax. These measures aim to sustain high average consumption and utility while buffering against external wage and energy shocks without risking public debt limits.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 1199,
+    "total_tokens": 14382,
+    "prompt_tokens": 13183,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1068
+    }
+  },
+  "finish": "stop",
+  "response_id": "3y0ma_XtDpbP0_gPsZnPwAU",
+  "transport": "cliproxyapi-chat-completions",
+  "start_unix": 1797664222.928818,
+  "elapsed_seconds": 3.980926752090454
+}

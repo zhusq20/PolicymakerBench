@@ -1,0 +1,58 @@
+{
+  "checked_utc": "2026-12-19T23:03:51.967474+00:00",
+  "host_processes_verified_alive": true,
+  "frozen_sources_and_proxy_configs_unchanged": true,
+  "models": {
+    "gpt": {
+      "completed_tasks": 2,
+      "total_tasks": 48,
+      "exact_replay_verified": 2,
+      "scored_tasks": 2,
+      "invalid_initial": 0,
+      "saved_decisions": 109,
+      "transport_error_count": 0,
+      "active": [
+        {
+          "task": "ownership_6560100_low",
+          "saved_decisions": 29,
+          "latest_saved_quarter": "q29"
+        }
+      ]
+    },
+    "claude": {
+      "completed_tasks": 6,
+      "total_tasks": 48,
+      "exact_replay_verified": 6,
+      "scored_tasks": 6,
+      "invalid_initial": 0,
+      "saved_decisions": 246,
+      "transport_error_count": 0,
+      "active": [
+        {
+          "task": "wage_6560101_low",
+          "saved_decisions": 6,
+          "latest_saved_quarter": "q06"
+        }
+      ]
+    },
+    "gemini": {
+      "completed_tasks": 6,
+      "total_tasks": 48,
+      "exact_replay_verified": 6,
+      "scored_tasks": 5,
+      "invalid_initial": 1,
+      "saved_decisions": 240,
+      "transport_error_count": 0,
+      "active": [
+        {
+          "task": "wage_6560101_low",
+          "saved_decisions": 39,
+          "latest_saved_quarter": "q39"
+        }
+      ]
+    }
+  },
+  "all_complete": false,
+  "paper_results_updated": false,
+  "reason": "Formal collection incomplete; no final ranking or first-law benefit reported."
+}

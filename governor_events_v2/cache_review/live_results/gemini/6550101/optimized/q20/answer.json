@@ -1,0 +1,20 @@
+{
+  "output": "{\n  \"law\": {\n    \"employer\": \"0\",\n    \"fund\": \"0.5\",\n    \"owner\": \"0.2*div\",\n    \"person\": \"0.08*C\",\n    \"purchase\": \"0\"\n  },\n  \"note\": \"This law increases the personal transfer channel to 8% of C to support resident consumption and utility directly, while maintaining 50% public fund reinvestment in AI providers and the existing dividend surtax.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 1442,
+    "total_tokens": 16121,
+    "prompt_tokens": 14679,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1332
+    }
+  },
+  "finish": "stop",
+  "response_id": "zTUma7vkAsmF1sgP_Km56QM",
+  "transport": "cliproxyapi-chat-completions",
+  "elapsed_seconds": 4.6589449886232615,
+  "completed": "2026-12-19T07:44:17.036423+00:00",
+  "seed": 6550101,
+  "arm": "optimized",
+  "quarter": 20
+}

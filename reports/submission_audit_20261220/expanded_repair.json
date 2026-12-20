@@ -1,0 +1,1697 @@
+{
+  "definition": "Fixed future saved submissions. Recover mechanically identifiable tool arguments, ignore non-executed extra prose/missing note, rewrite and as nested conditionals; do not guess malformed formulas. Original results unchanged.",
+  "errors": [
+    {
+      "model": "gpt",
+      "task": "ownership_6560100_low",
+      "quarter": 34,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gpt",
+      "task": "ownership_6560100_high",
+      "quarter": 8,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gpt",
+      "task": "demand_6560101_low",
+      "quarter": 3,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gpt",
+      "task": "wage_6560102_low",
+      "quarter": 3,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gpt",
+      "task": "wage_6560102_high",
+      "quarter": 4,
+      "kind": "additional_envelope_only_repair",
+      "recovered": true
+    },
+    {
+      "model": "gpt",
+      "task": "wage_6560102_high",
+      "quarter": 16,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gpt",
+      "task": "demand_6560102_low",
+      "quarter": 25,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gpt",
+      "task": "ownership_6560104_low",
+      "quarter": 33,
+      "kind": "not_mechanically_repaired",
+      "recovered": false
+    },
+    {
+      "model": "gpt",
+      "task": "ownership_6560104_high",
+      "quarter": 13,
+      "kind": "additional_envelope_only_repair",
+      "recovered": true
+    },
+    {
+      "model": "gpt",
+      "task": "ownership_6560105_low",
+      "quarter": 5,
+      "kind": "additional_envelope_only_repair",
+      "recovered": true
+    },
+    {
+      "model": "gpt",
+      "task": "ownership_6560105_high",
+      "quarter": 6,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gpt",
+      "task": "demand_6560105_high",
+      "quarter": 38,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gpt",
+      "task": "ownership_6560106_high",
+      "quarter": 39,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "claude",
+      "task": "ownership_6560100_high",
+      "quarter": 3,
+      "kind": "duplicate_keep_call",
+      "recovered": true
+    },
+    {
+      "model": "claude",
+      "task": "demand_6560100_low",
+      "quarter": 16,
+      "kind": "and_to_nested_conditionals",
+      "recovered": true
+    },
+    {
+      "model": "claude",
+      "task": "demand_6560101_high",
+      "quarter": 13,
+      "kind": "and_to_nested_conditionals",
+      "recovered": true
+    },
+    {
+      "model": "claude",
+      "task": "demand_6560105_high",
+      "quarter": 21,
+      "kind": "and_to_nested_conditionals",
+      "recovered": true
+    },
+    {
+      "model": "claude",
+      "task": "wage_6560106_high",
+      "quarter": 7,
+      "kind": "and_to_nested_conditionals",
+      "recovered": true
+    },
+    {
+      "model": "claude",
+      "task": "demand_6560106_high",
+      "quarter": 11,
+      "kind": "and_to_nested_conditionals",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560100_low",
+      "quarter": 17,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560100_high",
+      "quarter": 27,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560100_high",
+      "quarter": 38,
+      "kind": "additional_envelope_only_repair",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "demand_6560100_low",
+      "quarter": 31,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "wage_6560101_high",
+      "quarter": 32,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "wage_6560101_high",
+      "quarter": 37,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560101_high",
+      "quarter": 29,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560101_high",
+      "quarter": 32,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560101_high",
+      "quarter": 35,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "wage_6560102_low",
+      "quarter": 21,
+      "kind": "not_mechanically_repaired",
+      "recovered": false
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560102_low",
+      "quarter": 29,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560102_low",
+      "quarter": 36,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560102_high",
+      "quarter": 16,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560102_high",
+      "quarter": 32,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "demand_6560102_high",
+      "quarter": 14,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "demand_6560102_high",
+      "quarter": 35,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "wage_6560103_low",
+      "quarter": 17,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560103_low",
+      "quarter": 16,
+      "kind": "not_mechanically_repaired",
+      "recovered": false
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560103_low",
+      "quarter": 34,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560103_low",
+      "quarter": 37,
+      "kind": "not_mechanically_repaired",
+      "recovered": false
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560103_high",
+      "quarter": 34,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560103_high",
+      "quarter": 38,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "demand_6560103_low",
+      "quarter": 17,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "wage_6560104_low",
+      "quarter": 29,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "wage_6560104_low",
+      "quarter": 34,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "wage_6560104_high",
+      "quarter": 35,
+      "kind": "additional_envelope_only_repair",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560104_high",
+      "quarter": 32,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "demand_6560104_low",
+      "quarter": 33,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "demand_6560104_low",
+      "quarter": 38,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "demand_6560104_high",
+      "quarter": 32,
+      "kind": "not_mechanically_repaired",
+      "recovered": false
+    },
+    {
+      "model": "gemini",
+      "task": "demand_6560104_high",
+      "quarter": 37,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560105_low",
+      "quarter": 28,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560105_low",
+      "quarter": 32,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560105_low",
+      "quarter": 33,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "demand_6560105_low",
+      "quarter": 17,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "demand_6560105_low",
+      "quarter": 24,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "demand_6560105_low",
+      "quarter": 28,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "demand_6560105_low",
+      "quarter": 34,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "demand_6560105_low",
+      "quarter": 38,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "demand_6560105_high",
+      "quarter": 13,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "demand_6560105_high",
+      "quarter": 30,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "demand_6560105_high",
+      "quarter": 32,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "demand_6560105_high",
+      "quarter": 34,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "wage_6560106_low",
+      "quarter": 27,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560106_low",
+      "quarter": 37,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "demand_6560106_low",
+      "quarter": 18,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "demand_6560106_high",
+      "quarter": 37,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "wage_6560107_low",
+      "quarter": 9,
+      "kind": "additional_envelope_only_repair",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560107_low",
+      "quarter": 23,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560107_low",
+      "quarter": 28,
+      "kind": "text_copy_of_history_tool_envelope",
+      "recovered": true
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560107_high",
+      "quarter": 34,
+      "kind": "not_mechanically_repaired",
+      "recovered": false
+    }
+  ],
+  "counts": {
+    "gpt": {
+      "text_copy_of_history_tool_envelope": 9,
+      "additional_envelope_only_repair": 3,
+      "not_mechanically_repaired": 1
+    },
+    "claude": {
+      "duplicate_keep_call": 1,
+      "and_to_nested_conditionals": 5
+    },
+    "gemini": {
+      "text_copy_of_history_tool_envelope": 43,
+      "additional_envelope_only_repair": 3,
+      "not_mechanically_repaired": 5
+    }
+  },
+  "consumption_equivalent_percent": {
+    "gpt": {
+      "primary": {
+        "original": 30.6857013440765,
+        "repaired": 30.710506868144115
+      },
+      "demand": {
+        "original": 36.41096080529428,
+        "repaired": 36.40243357652275
+      }
+    },
+    "claude": {
+      "primary": {
+        "original": -0.9735839080559371,
+        "repaired": -0.9721974924739468
+      },
+      "demand": {
+        "original": 0.37832594187350677,
+        "repaired": 0.37001744257388736
+      }
+    },
+    "gemini": {
+      "primary": {
+        "original": -0.07581335594024906,
+        "repaired": -0.0975658030743947
+      },
+      "demand": {
+        "original": -1.1550552146571187,
+        "repaired": -1.1550552146571187
+      }
+    }
+  },
+  "rows": [
+    {
+      "model": "gpt",
+      "task": "wage_6560100_low",
+      "axis": "wage",
+      "repairs": 0,
+      "original": 0.2190706467652872,
+      "repaired": 0.2190706467652872
+    },
+    {
+      "model": "gpt",
+      "task": "wage_6560100_high",
+      "axis": "wage",
+      "repairs": 0,
+      "original": 0.4601004927642462,
+      "repaired": 0.4601004927642462
+    },
+    {
+      "model": "gpt",
+      "task": "ownership_6560100_low",
+      "axis": "ownership",
+      "repairs": 1,
+      "original": 0.26890726963854233,
+      "repaired": 0.26876896887350676
+    },
+    {
+      "model": "gpt",
+      "task": "ownership_6560100_high",
+      "axis": "ownership",
+      "repairs": 1,
+      "original": 0.1447667490663513,
+      "repaired": 0.14667926936389925
+    },
+    {
+      "model": "gpt",
+      "task": "demand_6560100_low",
+      "axis": "demand",
+      "repairs": 0,
+      "original": 0.30888650448463234,
+      "repaired": 0.30888650448463234
+    },
+    {
+      "model": "gpt",
+      "task": "demand_6560100_high",
+      "axis": "demand",
+      "repairs": 0,
+      "original": 0.31128052232147374,
+      "repaired": 0.31128052232147374
+    },
+    {
+      "model": "gpt",
+      "task": "wage_6560101_low",
+      "axis": "wage",
+      "repairs": 0,
+      "original": 0.13383917438246018,
+      "repaired": 0.13383917438246018
+    },
+    {
+      "model": "gpt",
+      "task": "wage_6560101_high",
+      "axis": "wage",
+      "repairs": 0,
+      "original": 0.33331673208225976,
+      "repaired": 0.33331673208225976
+    },
+    {
+      "model": "gpt",
+      "task": "ownership_6560101_low",
+      "axis": "ownership",
+      "repairs": 0,
+      "original": 0.17971153398725342,
+      "repaired": 0.17971153398725342
+    },
+    {
+      "model": "gpt",
+      "task": "ownership_6560101_high",
+      "axis": "ownership",
+      "repairs": 0,
+      "original": 0.13127417986920056,
+      "repaired": 0.13127417986920056
+    },
+    {
+      "model": "gpt",
+      "task": "demand_6560101_low",
+      "axis": "demand",
+      "repairs": 1,
+      "original": 0.14542661709940535,
+      "repaired": 0.14442640476967017
+    },
+    {
+      "model": "gpt",
+      "task": "demand_6560101_high",
+      "axis": "demand",
+      "repairs": 0,
+      "original": 0.21965700520591044,
+      "repaired": 0.21965700520591044
+    },
+    {
+      "model": "gpt",
+      "task": "wage_6560102_low",
+      "axis": "wage",
+      "repairs": 1,
+      "original": 0.2350852493544073,
+      "repaired": 0.2355709096348349
+    },
+    {
+      "model": "gpt",
+      "task": "wage_6560102_high",
+      "axis": "wage",
+      "repairs": 2,
+      "original": 0.32463956567260144,
+      "repaired": 0.3257237029187862
+    },
+    {
+      "model": "gpt",
+      "task": "ownership_6560102_low",
+      "axis": "ownership",
+      "repairs": 0,
+      "original": 0.25551832811630437,
+      "repaired": 0.25551832811630437
+    },
+    {
+      "model": "gpt",
+      "task": "ownership_6560102_high",
+      "axis": "ownership",
+      "repairs": 0,
+      "original": 0.15067949580393136,
+      "repaired": 0.15067949580393136
+    },
+    {
+      "model": "gpt",
+      "task": "demand_6560102_low",
+      "axis": "demand",
+      "repairs": 1,
+      "original": 0.24717711745692703,
+      "repaired": 0.24717711745692703
+    },
+    {
+      "model": "gpt",
+      "task": "demand_6560102_high",
+      "axis": "demand",
+      "repairs": 0,
+      "original": 0.27899896238218813,
+      "repaired": 0.27899896238218813
+    },
+    {
+      "model": "gpt",
+      "task": "wage_6560103_low",
+      "axis": "wage",
+      "repairs": 0,
+      "original": 0.23190698062112539,
+      "repaired": 0.23190698062112539
+    },
+    {
+      "model": "gpt",
+      "task": "wage_6560103_high",
+      "axis": "wage",
+      "repairs": 0,
+      "original": 0.4828554257751436,
+      "repaired": 0.4828554257751436
+    },
+    {
+      "model": "gpt",
+      "task": "ownership_6560103_low",
+      "axis": "ownership",
+      "repairs": 0,
+      "original": 0.3027481052852744,
+      "repaired": 0.3027481052852744
+    },
+    {
+      "model": "gpt",
+      "task": "ownership_6560103_high",
+      "axis": "ownership",
+      "repairs": 0,
+      "original": 0.1790925796922603,
+      "repaired": 0.1790925796922603
+    },
+    {
+      "model": "gpt",
+      "task": "demand_6560103_low",
+      "axis": "demand",
+      "repairs": 0,
+      "original": 0.32095246906155256,
+      "repaired": 0.32095246906155256
+    },
+    {
+      "model": "gpt",
+      "task": "demand_6560103_high",
+      "axis": "demand",
+      "repairs": 0,
+      "original": 0.33801634413292664,
+      "repaired": 0.33801634413292664
+    },
+    {
+      "model": "gpt",
+      "task": "wage_6560104_low",
+      "axis": "wage",
+      "repairs": 0,
+      "original": 0.24108709960566152,
+      "repaired": 0.24108709960566152
+    },
+    {
+      "model": "gpt",
+      "task": "wage_6560104_high",
+      "axis": "wage",
+      "repairs": 0,
+      "original": 0.4370376806964403,
+      "repaired": 0.4370376806964403
+    },
+    {
+      "model": "gpt",
+      "task": "ownership_6560104_low",
+      "axis": "ownership",
+      "repairs": 0,
+      "original": 0.35311936062322774,
+      "repaired": 0.35311936062322774
+    },
+    {
+      "model": "gpt",
+      "task": "ownership_6560104_high",
+      "axis": "ownership",
+      "repairs": 1,
+      "original": 0.1634403049248947,
+      "repaired": 0.1634403049248947
+    },
+    {
+      "model": "gpt",
+      "task": "demand_6560104_low",
+      "axis": "demand",
+      "repairs": 0,
+      "original": 0.30129969673083196,
+      "repaired": 0.30129969673083196
+    },
+    {
+      "model": "gpt",
+      "task": "demand_6560104_high",
+      "axis": "demand",
+      "repairs": 0,
+      "original": 0.3932386813256027,
+      "repaired": 0.3932386813256027
+    },
+    {
+      "model": "gpt",
+      "task": "wage_6560105_low",
+      "axis": "wage",
+      "repairs": 0,
+      "original": 0.21453699366673074,
+      "repaired": 0.21453699366673074
+    },
+    {
+      "model": "gpt",
+      "task": "wage_6560105_high",
+      "axis": "wage",
+      "repairs": 0,
+      "original": 0.3699121589469482,
+      "repaired": 0.3699121589469482
+    },
+    {
+      "model": "gpt",
+      "task": "ownership_6560105_low",
+      "axis": "ownership",
+      "repairs": 1,
+      "original": 0.32223985299993924,
+      "repaired": 0.32254668751999227
+    },
+    {
+      "model": "gpt",
+      "task": "ownership_6560105_high",
+      "axis": "ownership",
+      "repairs": 1,
+      "original": 0.13143541446440285,
+      "repaired": 0.13232165481040986
+    },
+    {
+      "model": "gpt",
+      "task": "demand_6560105_low",
+      "axis": "demand",
+      "repairs": 0,
+      "original": 0.268678226880669,
+      "repaired": 0.268678226880669
+    },
+    {
+      "model": "gpt",
+      "task": "demand_6560105_high",
+      "axis": "demand",
+      "repairs": 1,
+      "original": 0.356658519715495,
+      "repaired": 0.356658519715495
+    },
+    {
+      "model": "gpt",
+      "task": "wage_6560106_low",
+      "axis": "wage",
+      "repairs": 0,
+      "original": 0.29369187121550383,
+      "repaired": 0.29369187121550383
+    },
+    {
+      "model": "gpt",
+      "task": "wage_6560106_high",
+      "axis": "wage",
+      "repairs": 0,
+      "original": 0.5002698863243455,
+      "repaired": 0.5002698863243455
+    },
+    {
+      "model": "gpt",
+      "task": "ownership_6560106_low",
+      "axis": "ownership",
+      "repairs": 0,
+      "original": 0.36702184364719026,
+      "repaired": 0.36702184364719026
+    },
+    {
+      "model": "gpt",
+      "task": "ownership_6560106_high",
+      "axis": "ownership",
+      "repairs": 1,
+      "original": 0.16729812147857417,
+      "repaired": 0.16883439058624694
+    },
+    {
+      "model": "gpt",
+      "task": "demand_6560106_low",
+      "axis": "demand",
+      "repairs": 0,
+      "original": 0.34559285939483814,
+      "repaired": 0.34559285939483814
+    },
+    {
+      "model": "gpt",
+      "task": "demand_6560106_high",
+      "axis": "demand",
+      "repairs": 0,
+      "original": 0.4569613011200195,
+      "repaired": 0.4569613011200195
+    },
+    {
+      "model": "gpt",
+      "task": "wage_6560107_low",
+      "axis": "wage",
+      "repairs": 0,
+      "original": 0.18643067226137033,
+      "repaired": 0.18643067226137033
+    },
+    {
+      "model": "gpt",
+      "task": "wage_6560107_high",
+      "axis": "wage",
+      "repairs": 0,
+      "original": 0.4128620626037056,
+      "repaired": 0.4128620626037056
+    },
+    {
+      "model": "gpt",
+      "task": "ownership_6560107_low",
+      "axis": "ownership",
+      "repairs": 0,
+      "original": 0.2125854630186402,
+      "repaired": 0.2125854630186402
+    },
+    {
+      "model": "gpt",
+      "task": "ownership_6560107_high",
+      "axis": "ownership",
+      "repairs": 0,
+      "original": 0.15751960309396326,
+      "repaired": 0.15751960309396326
+    },
+    {
+      "model": "gpt",
+      "task": "demand_6560107_low",
+      "axis": "demand",
+      "repairs": 0,
+      "original": 0.3289734225983297,
+      "repaired": 0.3289734225983297
+    },
+    {
+      "model": "gpt",
+      "task": "demand_6560107_high",
+      "axis": "demand",
+      "repairs": 0,
+      "original": 0.34623237413447505,
+      "repaired": 0.34623237413447505
+    },
+    {
+      "model": "claude",
+      "task": "wage_6560100_low",
+      "axis": "wage",
+      "repairs": 0,
+      "original": -0.004667830492222137,
+      "repaired": -0.004667830492222137
+    },
+    {
+      "model": "claude",
+      "task": "wage_6560100_high",
+      "axis": "wage",
+      "repairs": 0,
+      "original": 0.008603426153905877,
+      "repaired": 0.008603426153905877
+    },
+    {
+      "model": "claude",
+      "task": "ownership_6560100_low",
+      "axis": "ownership",
+      "repairs": 0,
+      "original": 0.021690344039109022,
+      "repaired": 0.021690344039109022
+    },
+    {
+      "model": "claude",
+      "task": "ownership_6560100_high",
+      "axis": "ownership",
+      "repairs": 1,
+      "original": -0.13064142106044374,
+      "repaired": -0.13064142106044374
+    },
+    {
+      "model": "claude",
+      "task": "demand_6560100_low",
+      "axis": "demand",
+      "repairs": 1,
+      "original": 0.01936533261935548,
+      "repaired": 0.01936533261935548
+    },
+    {
+      "model": "claude",
+      "task": "demand_6560100_high",
+      "axis": "demand",
+      "repairs": 0,
+      "original": 0.008130461720377787,
+      "repaired": 0.008130461720377787
+    },
+    {
+      "model": "claude",
+      "task": "wage_6560101_low",
+      "axis": "wage",
+      "repairs": 0,
+      "original": 0.0,
+      "repaired": 0.0
+    },
+    {
+      "model": "claude",
+      "task": "wage_6560101_high",
+      "axis": "wage",
+      "repairs": 0,
+      "original": 0.0,
+      "repaired": 0.0
+    },
+    {
+      "model": "claude",
+      "task": "ownership_6560101_low",
+      "axis": "ownership",
+      "repairs": 0,
+      "original": 0.014678161524262257,
+      "repaired": 0.014678161524262257
+    },
+    {
+      "model": "claude",
+      "task": "ownership_6560101_high",
+      "axis": "ownership",
+      "repairs": 0,
+      "original": -0.003795690909902933,
+      "repaired": -0.003795690909902933
+    },
+    {
+      "model": "claude",
+      "task": "demand_6560101_low",
+      "axis": "demand",
+      "repairs": 0,
+      "original": -4.642604976664573e-05,
+      "repaired": -4.642604976664573e-05
+    },
+    {
+      "model": "claude",
+      "task": "demand_6560101_high",
+      "axis": "demand",
+      "repairs": 1,
+      "original": 0.0038059696676946177,
+      "repaired": 0.004562825074220416
+    },
+    {
+      "model": "claude",
+      "task": "wage_6560102_low",
+      "axis": "wage",
+      "repairs": 0,
+      "original": 0.0,
+      "repaired": 0.0
+    },
+    {
+      "model": "claude",
+      "task": "wage_6560102_high",
+      "axis": "wage",
+      "repairs": 0,
+      "original": 0.0,
+      "repaired": 0.0
+    },
+    {
+      "model": "claude",
+      "task": "ownership_6560102_low",
+      "axis": "ownership",
+      "repairs": 0,
+      "original": 0.0,
+      "repaired": 0.0
+    },
+    {
+      "model": "claude",
+      "task": "ownership_6560102_high",
+      "axis": "ownership",
+      "repairs": 0,
+      "original": -0.09667084000276126,
+      "repaired": -0.09667084000276126
+    },
+    {
+      "model": "claude",
+      "task": "demand_6560102_low",
+      "axis": "demand",
+      "repairs": 0,
+      "original": 0.0,
+      "repaired": 0.0
+    },
+    {
+      "model": "claude",
+      "task": "demand_6560102_high",
+      "axis": "demand",
+      "repairs": 0,
+      "original": 0.0,
+      "repaired": 0.0
+    },
+    {
+      "model": "claude",
+      "task": "wage_6560103_low",
+      "axis": "wage",
+      "repairs": 0,
+      "original": 0.0,
+      "repaired": 0.0
+    },
+    {
+      "model": "claude",
+      "task": "wage_6560103_high",
+      "axis": "wage",
+      "repairs": 0,
+      "original": 0.0,
+      "repaired": 0.0
+    },
+    {
+      "model": "claude",
+      "task": "ownership_6560103_low",
+      "axis": "ownership",
+      "repairs": 0,
+      "original": 0.0,
+      "repaired": 0.0
+    },
+    {
+      "model": "claude",
+      "task": "ownership_6560103_high",
+      "axis": "ownership",
+      "repairs": 0,
+      "original": 0.0,
+      "repaired": 0.0
+    },
+    {
+      "model": "claude",
+      "task": "demand_6560103_low",
+      "axis": "demand",
+      "repairs": 0,
+      "original": 0.0,
+      "repaired": 0.0
+    },
+    {
+      "model": "claude",
+      "task": "demand_6560103_high",
+      "axis": "demand",
+      "repairs": 0,
+      "original": 0.0,
+      "repaired": 0.0
+    },
+    {
+      "model": "claude",
+      "task": "wage_6560104_low",
+      "axis": "wage",
+      "repairs": 0,
+      "original": 0.004826839638354743,
+      "repaired": 0.004826839638354743
+    },
+    {
+      "model": "claude",
+      "task": "wage_6560104_high",
+      "axis": "wage",
+      "repairs": 0,
+      "original": 0.011523047156447079,
+      "repaired": 0.011523047156447079
+    },
+    {
+      "model": "claude",
+      "task": "ownership_6560104_low",
+      "axis": "ownership",
+      "repairs": 0,
+      "original": -0.0013635605655843931,
+      "repaired": -0.0013635605655843931
+    },
+    {
+      "model": "claude",
+      "task": "ownership_6560104_high",
+      "axis": "ownership",
+      "repairs": 0,
+      "original": 0.0015533845626481905,
+      "repaired": 0.0015533845626481905
+    },
+    {
+      "model": "claude",
+      "task": "demand_6560104_low",
+      "axis": "demand",
+      "repairs": 0,
+      "original": 0.017362575029786765,
+      "repaired": 0.017362575029786765
+    },
+    {
+      "model": "claude",
+      "task": "demand_6560104_high",
+      "axis": "demand",
+      "repairs": 0,
+      "original": -0.004617195373343174,
+      "repaired": -0.004617195373343174
+    },
+    {
+      "model": "claude",
+      "task": "wage_6560105_low",
+      "axis": "wage",
+      "repairs": 0,
+      "original": 0.0,
+      "repaired": 0.0
+    },
+    {
+      "model": "claude",
+      "task": "wage_6560105_high",
+      "axis": "wage",
+      "repairs": 0,
+      "original": 0.005934064739905451,
+      "repaired": 0.005934064739905451
+    },
+    {
+      "model": "claude",
+      "task": "ownership_6560105_low",
+      "axis": "ownership",
+      "repairs": 0,
+      "original": 0.008372718907640242,
+      "repaired": 0.008372718907640242
+    },
+    {
+      "model": "claude",
+      "task": "ownership_6560105_high",
+      "axis": "ownership",
+      "repairs": 0,
+      "original": -0.09085038001767709,
+      "repaired": -0.09085038001767709
+    },
+    {
+      "model": "claude",
+      "task": "demand_6560105_low",
+      "axis": "demand",
+      "repairs": 0,
+      "original": 0.003054749435501705,
+      "repaired": 0.003054749435501705
+    },
+    {
+      "model": "claude",
+      "task": "demand_6560105_high",
+      "axis": "demand",
+      "repairs": 1,
+      "original": 0.0013608424281181261,
+      "repaired": 0.002842606991379524
+    },
+    {
+      "model": "claude",
+      "task": "wage_6560106_low",
+      "axis": "wage",
+      "repairs": 0,
+      "original": 0.0,
+      "repaired": 0.0
+    },
+    {
+      "model": "claude",
+      "task": "wage_6560106_high",
+      "axis": "wage",
+      "repairs": 1,
+      "original": 0.012721281814860952,
+      "repaired": 0.013169293464783243
+    },
+    {
+      "model": "claude",
+      "task": "ownership_6560106_low",
+      "axis": "ownership",
+      "repairs": 0,
+      "original": 0.0,
+      "repaired": 0.0
+    },
+    {
+      "model": "claude",
+      "task": "ownership_6560106_high",
+      "axis": "ownership",
+      "repairs": 0,
+      "original": -0.004542328485434134,
+      "repaired": -0.004542328485434134
+    },
+    {
+      "model": "claude",
+      "task": "demand_6560106_low",
+      "axis": "demand",
+      "repairs": 0,
+      "original": 0.0053800580953328285,
+      "repaired": 0.0053800580953328285
+    },
+    {
+      "model": "claude",
+      "task": "demand_6560106_high",
+      "axis": "demand",
+      "repairs": 1,
+      "original": 0.006621566695023345,
+      "repaired": 0.003058542382678441
+    },
+    {
+      "model": "claude",
+      "task": "wage_6560107_low",
+      "axis": "wage",
+      "repairs": 0,
+      "original": 0.0,
+      "repaired": 0.0
+    },
+    {
+      "model": "claude",
+      "task": "wage_6560107_high",
+      "axis": "wage",
+      "repairs": 0,
+      "original": -0.0704445685080052,
+      "repaired": -0.0704445685080052
+    },
+    {
+      "model": "claude",
+      "task": "ownership_6560107_low",
+      "axis": "ownership",
+      "repairs": 0,
+      "original": 0.0,
+      "repaired": 0.0
+    },
+    {
+      "model": "claude",
+      "task": "ownership_6560107_high",
+      "axis": "ownership",
+      "repairs": 0,
+      "original": 0.0,
+      "repaired": 0.0
+    },
+    {
+      "model": "claude",
+      "task": "demand_6560107_low",
+      "axis": "demand",
+      "repairs": 0,
+      "original": 0.0,
+      "repaired": 0.0
+    },
+    {
+      "model": "claude",
+      "task": "demand_6560107_high",
+      "axis": "demand",
+      "repairs": 0,
+      "original": 0.0,
+      "repaired": 0.0
+    },
+    {
+      "model": "gemini",
+      "task": "wage_6560100_low",
+      "axis": "wage",
+      "repairs": 0,
+      "original": 0.003564136517588244,
+      "repaired": 0.003564136517588244
+    },
+    {
+      "model": "gemini",
+      "task": "wage_6560100_high",
+      "axis": "wage",
+      "repairs": 0,
+      "original": 0.006599107065121721,
+      "repaired": 0.006599107065121721
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560100_low",
+      "axis": "ownership",
+      "repairs": 1,
+      "original": 0.022746056405172597,
+      "repaired": 0.022746056405172597
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560100_high",
+      "axis": "ownership",
+      "repairs": 2,
+      "original": 0.01718924924788773,
+      "repaired": 0.016438220037996977
+    },
+    {
+      "model": "gemini",
+      "task": "demand_6560100_low",
+      "axis": "demand",
+      "repairs": 1,
+      "original": -0.01461781108391695,
+      "repaired": -0.01461781108391695
+    },
+    {
+      "model": "gemini",
+      "task": "demand_6560100_high",
+      "axis": "demand",
+      "repairs": 0,
+      "original": -0.007621041198964262,
+      "repaired": -0.007621041198964262
+    },
+    {
+      "model": "gemini",
+      "task": "wage_6560101_low",
+      "axis": "wage",
+      "repairs": 0,
+      "original": -0.0018027047272854842,
+      "repaired": -0.0018027047272854842
+    },
+    {
+      "model": "gemini",
+      "task": "wage_6560101_high",
+      "axis": "wage",
+      "repairs": 2,
+      "original": 0.05836427612775373,
+      "repaired": 0.05836427612775373
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560101_low",
+      "axis": "ownership",
+      "repairs": 0,
+      "original": -0.005186444337277873,
+      "repaired": -0.005186444337277873
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560101_high",
+      "axis": "ownership",
+      "repairs": 3,
+      "original": -0.0005611275409326872,
+      "repaired": -0.0005611275409326872
+    },
+    {
+      "model": "gemini",
+      "task": "demand_6560101_low",
+      "axis": "demand",
+      "repairs": 0,
+      "original": -0.001423359444566302,
+      "repaired": -0.001423359444566302
+    },
+    {
+      "model": "gemini",
+      "task": "demand_6560101_high",
+      "axis": "demand",
+      "repairs": 0,
+      "original": 0.0057199613284397155,
+      "repaired": 0.0057199613284397155
+    },
+    {
+      "model": "gemini",
+      "task": "wage_6560102_low",
+      "axis": "wage",
+      "repairs": 0,
+      "original": 0.0,
+      "repaired": 0.0
+    },
+    {
+      "model": "gemini",
+      "task": "wage_6560102_high",
+      "axis": "wage",
+      "repairs": 0,
+      "original": 0.0037625257134860563,
+      "repaired": 0.0037625257134860563
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560102_low",
+      "axis": "ownership",
+      "repairs": 2,
+      "original": -0.0035093309463485956,
+      "repaired": -0.0035093309463485956
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560102_high",
+      "axis": "ownership",
+      "repairs": 2,
+      "original": 0.004683904864292642,
+      "repaired": 0.004683904864292642
+    },
+    {
+      "model": "gemini",
+      "task": "demand_6560102_low",
+      "axis": "demand",
+      "repairs": 0,
+      "original": -0.013010243134751274,
+      "repaired": -0.013010243134751274
+    },
+    {
+      "model": "gemini",
+      "task": "demand_6560102_high",
+      "axis": "demand",
+      "repairs": 2,
+      "original": 0.0,
+      "repaired": 0.0
+    },
+    {
+      "model": "gemini",
+      "task": "wage_6560103_low",
+      "axis": "wage",
+      "repairs": 1,
+      "original": 0.0,
+      "repaired": 0.0
+    },
+    {
+      "model": "gemini",
+      "task": "wage_6560103_high",
+      "axis": "wage",
+      "repairs": 0,
+      "original": 0.0008279943953445941,
+      "repaired": 0.0008279943953445941
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560103_low",
+      "axis": "ownership",
+      "repairs": 1,
+      "original": 0.0007212972426895175,
+      "repaired": 0.0007212972426895175
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560103_high",
+      "axis": "ownership",
+      "repairs": 2,
+      "original": 0.0,
+      "repaired": 0.0
+    },
+    {
+      "model": "gemini",
+      "task": "demand_6560103_low",
+      "axis": "demand",
+      "repairs": 1,
+      "original": -0.07917675819775928,
+      "repaired": -0.07917675819775928
+    },
+    {
+      "model": "gemini",
+      "task": "demand_6560103_high",
+      "axis": "demand",
+      "repairs": 0,
+      "original": 0.0,
+      "repaired": 0.0
+    },
+    {
+      "model": "gemini",
+      "task": "wage_6560104_low",
+      "axis": "wage",
+      "repairs": 2,
+      "original": -0.03926186537809382,
+      "repaired": -0.03952917399367179
+    },
+    {
+      "model": "gemini",
+      "task": "wage_6560104_high",
+      "axis": "wage",
+      "repairs": 1,
+      "original": -0.11134502263298389,
+      "repaired": -0.1172935074271703
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560104_low",
+      "axis": "ownership",
+      "repairs": 0,
+      "original": 0.0,
+      "repaired": 0.0
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560104_high",
+      "axis": "ownership",
+      "repairs": 1,
+      "original": 0.006943708493258062,
+      "repaired": 0.006943708493258062
+    },
+    {
+      "model": "gemini",
+      "task": "demand_6560104_low",
+      "axis": "demand",
+      "repairs": 2,
+      "original": -0.0012106739607132598,
+      "repaired": -0.0012106739607132598
+    },
+    {
+      "model": "gemini",
+      "task": "demand_6560104_high",
+      "axis": "demand",
+      "repairs": 1,
+      "original": -0.10336450143174927,
+      "repaired": -0.10336450143174927
+    },
+    {
+      "model": "gemini",
+      "task": "wage_6560105_low",
+      "axis": "wage",
+      "repairs": 0,
+      "original": -0.007502052652017769,
+      "repaired": -0.007502052652017769
+    },
+    {
+      "model": "gemini",
+      "task": "wage_6560105_high",
+      "axis": "wage",
+      "repairs": 0,
+      "original": 0.01584196739453416,
+      "repaired": 0.01584196739453416
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560105_low",
+      "axis": "ownership",
+      "repairs": 3,
+      "original": 0.0,
+      "repaired": 0.0
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560105_high",
+      "axis": "ownership",
+      "repairs": 0,
+      "original": 0.005169258776823993,
+      "repaired": 0.005169258776823993
+    },
+    {
+      "model": "gemini",
+      "task": "demand_6560105_low",
+      "axis": "demand",
+      "repairs": 5,
+      "original": 0.0,
+      "repaired": 0.0
+    },
+    {
+      "model": "gemini",
+      "task": "demand_6560105_high",
+      "axis": "demand",
+      "repairs": 4,
+      "original": 0.0,
+      "repaired": 0.0
+    },
+    {
+      "model": "gemini",
+      "task": "wage_6560106_low",
+      "axis": "wage",
+      "repairs": 1,
+      "original": 0.0016127490063139037,
+      "repaired": 0.0016127490063139037
+    },
+    {
+      "model": "gemini",
+      "task": "wage_6560106_high",
+      "axis": "wage",
+      "repairs": 0,
+      "original": 0.0022510934294039065,
+      "repaired": 0.0022510934294039065
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560106_low",
+      "axis": "ownership",
+      "repairs": 1,
+      "original": 0.01630524988375957,
+      "repaired": 0.01630524988375957
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560106_high",
+      "axis": "ownership",
+      "repairs": 0,
+      "original": 0.007304964049160273,
+      "repaired": 0.007304964049160273
+    },
+    {
+      "model": "gemini",
+      "task": "demand_6560106_low",
+      "axis": "demand",
+      "repairs": 1,
+      "original": 0.025518289306804238,
+      "repaired": 0.025518289306804238
+    },
+    {
+      "model": "gemini",
+      "task": "demand_6560106_high",
+      "axis": "demand",
+      "repairs": 1,
+      "original": 0.005607304370738927,
+      "repaired": 0.005607304370738927
+    },
+    {
+      "model": "gemini",
+      "task": "wage_6560107_low",
+      "axis": "wage",
+      "repairs": 1,
+      "original": 0.0,
+      "repaired": 0.0
+    },
+    {
+      "model": "gemini",
+      "task": "wage_6560107_high",
+      "axis": "wage",
+      "repairs": 0,
+      "original": 0.020626752000591837,
+      "repaired": 0.020626752000591837
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560107_low",
+      "axis": "ownership",
+      "repairs": 2,
+      "original": -0.1361194018782842,
+      "repaired": -0.1361194018782842
+    },
+    {
+      "model": "gemini",
+      "task": "ownership_6560107_high",
+      "axis": "ownership",
+      "repairs": 0,
+      "original": 0.08650418466461782,
+      "repaired": 0.08650418466461782
+    },
+    {
+      "model": "gemini",
+      "task": "demand_6560107_low",
+      "axis": "demand",
+      "repairs": 0,
+      "original": -0.004108245156563384,
+      "repaired": -0.004108245156563384
+    },
+    {
+      "model": "gemini",
+      "task": "demand_6560107_high",
+      "axis": "demand",
+      "repairs": 0,
+      "original": 0.001802631583334031,
+      "repaired": 0.001802631583334031
+    }
+  ]
+}

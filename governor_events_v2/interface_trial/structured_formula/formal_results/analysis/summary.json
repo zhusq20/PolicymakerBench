@@ -1,0 +1,870 @@
+{
+  "updated": "2026-12-20T04:57:34.811454+00:00",
+  "complete": true,
+  "lock_sha256": "9c35c61b371a08966b3829aa86c8a9605e9d997c0c3c4981f70aa1b575189afd",
+  "result_sha256": {
+    "gpt/wage_6560100_low/result.json": "101f9cafe4e6bbc089e3d26913d07df74d84b5fb706b46e3a756478e53175b82",
+    "gpt/wage_6560100_low/first_law_reference.json": "c414b735bf11b849ab1aebce744d28efe86b6f9163f7b94d4e3050e1fae4a033",
+    "gpt/wage_6560100_high/result.json": "bf925c1818113500a0f4dea1687d2379983830f81a094b160eda3de7c9dfa137",
+    "gpt/wage_6560100_high/first_law_reference.json": "ddc830d7e2a81025fa86ac94f59421244f8925d158e2242382536c2348d76a8b",
+    "gpt/ownership_6560100_low/result.json": "31ee14e4bd3f2ce6cd654ca6759e56339f8df8f0897b0de83ac96de996676744",
+    "gpt/ownership_6560100_low/first_law_reference.json": "f065e1c459ea0261231369e7471f04c535f92a56f59dd9d9d34f016b18d984eb",
+    "gpt/ownership_6560100_high/result.json": "18c5ddab72e7ede20c6ce9eedc876fd4391ac482c2f04fa7f8159dc7184a6450",
+    "gpt/ownership_6560100_high/first_law_reference.json": "2f6bbc8760bc2d0ccea991ac352f206adbf5d6a175395b2e80384a5d2e361aca",
+    "gpt/demand_6560100_low/result.json": "1528b3c18b5a4af102073aad9d70a98d45287ea248ee966b68bfb30f0f83af4a",
+    "gpt/demand_6560100_low/first_law_reference.json": "db01203c6ab62181a2f8f04039f01e773f055c3e29475ce99e42fe5405d4e3e7",
+    "gpt/demand_6560100_high/result.json": "d7f6aefbff72cd670647d288ed0e3944b3aa78c1255113735295447a98ff93b5",
+    "gpt/demand_6560100_high/first_law_reference.json": "05d0df7ab301bc19525fc8a02b1c54171958f41e2cf04e28c99c990af9c21b38",
+    "gpt/wage_6560101_low/result.json": "64912ab517e4dc6ab6a239178492c71143be3412bb3e1049757c3c8811261b0b",
+    "gpt/wage_6560101_low/first_law_reference.json": "8993f1bccef1c44a0b45a66f508707e7de01e8463b2199287c15a0a790e258bf",
+    "gpt/wage_6560101_high/result.json": "6842da94acbd5db210187575253073a1c57063b5975aa605491dfd090ea52bab",
+    "gpt/wage_6560101_high/first_law_reference.json": "ed72dee1fd0062953e077faf6740ea1bd4e76eecb25a81e60c4fe908779644ea",
+    "gpt/ownership_6560101_low/result.json": "942f19ed2d797db121e60cb3d20d3f726fb7c646accd385295b01d98eb64b433",
+    "gpt/ownership_6560101_low/first_law_reference.json": "0de937647dfcc829249e68332bd169e1151930dac13ba2e10bdc7b69f8e633d3",
+    "gpt/ownership_6560101_high/result.json": "c1602c19fc8be175477841d316c72b2541fc83b7daf7b3554a49c65cbe345f27",
+    "gpt/ownership_6560101_high/first_law_reference.json": "2a61adbca4cfc3ad185516f19b7ead6680607600f18cb19aafef12d561c01724",
+    "gpt/demand_6560101_low/result.json": "cc67d757ca73ce87c4fb1b0c269c7c7822b7a005df9a1294c5277966c9bdf3a5",
+    "gpt/demand_6560101_low/first_law_reference.json": "bd8a88cad720fd5893f668c0e0d5a5d0a8d08b293c8558cb593d2d291601cd96",
+    "gpt/demand_6560101_high/result.json": "094870cba73736c96580633a7d9436dcd0d996130bd481d63e42323217317863",
+    "gpt/demand_6560101_high/first_law_reference.json": "2ec3c9d3b28667dfca135fe43a75ba53e1709a1ebaa31aed57a66d80e838095b",
+    "gpt/wage_6560102_low/result.json": "6c4237ce4d8eef59a067ffb733a0777960257c65efe0b550f7aa158f9ffa2ba2",
+    "gpt/wage_6560102_low/first_law_reference.json": "eb1f2358c999d36026a590ee8e38f20c86aca2604ca1b62013bbd7324d563bcb",
+    "gpt/wage_6560102_high/result.json": "237798b1f4a4401caf2a549b65b45b9f9d12d1270bc178d212c8c298599715e2",
+    "gpt/wage_6560102_high/first_law_reference.json": "90bb3cfa3fdbb0c10b05d312545abefd438f7ae1e515234111b1c49b9e0e98a9",
+    "gpt/ownership_6560102_low/result.json": "b64be562985694cd2f5249f9a809b29e0cbdc1bfa982910fd09e8971dea1a1ee",
+    "gpt/ownership_6560102_low/first_law_reference.json": "8614fe9fb745c3faf28cc35986944615180c104b818be58d9ad234b96f5124e0",
+    "gpt/ownership_6560102_high/result.json": "77cece2fbae3040e2d61bb159924c106679f5dbed15ff102c48dd5b4757ad5c6",
+    "gpt/ownership_6560102_high/first_law_reference.json": "3c8c6059350de2aee115d71573e7b8aa7b8ec0543a89751197cdcd689dcb64de",
+    "gpt/demand_6560102_low/result.json": "e8101a759c1fb492405a5db89608ee5a8e8b4271921e7ee098fb305a4ac6e54c",
+    "gpt/demand_6560102_low/first_law_reference.json": "d790c15e337ae2126ea7a467c3d294514b6e06d15d0277890e000caff7739f86",
+    "gpt/demand_6560102_high/result.json": "c8e54c20801334e53fad20ca4fe13be33a99f9f1bf28559ca37466f131647222",
+    "gpt/demand_6560102_high/first_law_reference.json": "519a004798aae37e262ef3e347ed5e283cd4a6aa0a9e06a228e234a08bfa06ac",
+    "gpt/wage_6560103_low/result.json": "0928a63474bb7f09754be75250362427bd1da0a53e44816c779f62fd88c96d20",
+    "gpt/wage_6560103_low/first_law_reference.json": "5a67aa1a6c1d0311aa58577a7fb0428d250c0f03dd1c9c326ac4452c56f92eb8",
+    "gpt/wage_6560103_high/result.json": "c568d560e95ac66482604286afe24df557afd7c13c34005c13469be2d38575b0",
+    "gpt/wage_6560103_high/first_law_reference.json": "26535fecec041bae41eea8c1b79ecef0a4fc20b9703ea895f148857818b87b1d",
+    "gpt/ownership_6560103_low/result.json": "c68219be1c0a53fd259f45ce3af54880d1de6da42359241295191c4db45779ef",
+    "gpt/ownership_6560103_low/first_law_reference.json": "c23f7a5f158f11da5717d3da438bbdf3f59a1be6ae088a8d225ad2ea3f8b4097",
+    "gpt/ownership_6560103_high/result.json": "961dd3709d8d81273cc36901042eb53f726448f1fe947448b9f2a15caf5e41fd",
+    "gpt/ownership_6560103_high/first_law_reference.json": "b0e002a37a7a8ae520f6af5a5a7758e7a6e4284646849690fe35d7c9cfcaef2b",
+    "gpt/demand_6560103_low/result.json": "393caa72281790c72646681a23ca599b23741c4d492c42f422e2176b44b36f85",
+    "gpt/demand_6560103_low/first_law_reference.json": "daf224d6ab959e27f0d1c208e9cc4d423830ce75a4277dcace75b665fd606fe5",
+    "gpt/demand_6560103_high/result.json": "495966aa7e2cbb054611be538bc72812856fe49c1862bd2ad909b270d35b6078",
+    "gpt/demand_6560103_high/first_law_reference.json": "385a0cf64059fec69736b83715ec6d308785a3898001aa16a15933580a00ad8e",
+    "gpt/wage_6560104_low/result.json": "ff26b5ba241f9fb42afef537331a2426ec47ab109da9242368f494f20ce046a7",
+    "gpt/wage_6560104_low/first_law_reference.json": "5616d34a4c7e9b63972ef64b2cabf6e4e11370649d3e6e770448b07b0ecd7c77",
+    "gpt/wage_6560104_high/result.json": "74f16d1bbffa0c3a94a21a7dd251ab38bf7c3e9f67726cb8f63b894a4a81e6e6",
+    "gpt/wage_6560104_high/first_law_reference.json": "60c3dc2bc292e7776a570a1d2f19654dfcb9a6e58fff6edbcdb48a229c2e0408",
+    "gpt/ownership_6560104_low/result.json": "4ff3adc021ec1d1151cc2a3df79477e31f033837633cfd1447ce6e8f9f96d58e",
+    "gpt/ownership_6560104_low/first_law_reference.json": "fecef780ba7a8b665e568fa3c7c893f94a9c6310c6e7641cdda457ef7d7394fe",
+    "gpt/ownership_6560104_high/result.json": "c58d285d1ff2b0f8cf156b576a46cc52cc73f9100672f363183c715cdcec5abc",
+    "gpt/ownership_6560104_high/first_law_reference.json": "003a049c0de7491aca5f5ab6034854d6baeb3a29b7dc4ded7c892d1986262bd9",
+    "gpt/demand_6560104_low/result.json": "801c189ace7e4d5e63e94069876677157de54eee9582cdb61fc2cf8a8a3fda7c",
+    "gpt/demand_6560104_low/first_law_reference.json": "c4dc398da61d283465ab4244488987fcf3996c33f7aa5c8ef8ddc75e99ad90db",
+    "gpt/demand_6560104_high/result.json": "872d5baf8c6d7f7b782dc1b99b7f934e5f5f3036062a1828e512e8d664d66c52",
+    "gpt/demand_6560104_high/first_law_reference.json": "698ebf1776e83520eab5e15caaea428f69bd4542863478c3b63f0b6ce0be9593",
+    "gpt/wage_6560105_low/result.json": "76fd775489a51f65f1e8586a414775547474e895bacf7b96610289da2b721f00",
+    "gpt/wage_6560105_low/first_law_reference.json": "4814f0f94370c6657697facbdf936e63579d444d4d205e0a52fff6e78ce6a5b8",
+    "gpt/wage_6560105_high/result.json": "2128b85c21c216743b72c831d202ce83898f643fa705b66f761c713a0159ea73",
+    "gpt/wage_6560105_high/first_law_reference.json": "3e52b4cf4f6bda3d1adfee5ec3a0ceefbc761b2ea6f8900621274c2eb98b4335",
+    "gpt/ownership_6560105_low/result.json": "df10d911b550654e74b984ae6ff3b31922f596e417be5cb8fe3b1341e201e883",
+    "gpt/ownership_6560105_low/first_law_reference.json": "bae2704921fbea38ce109581fd27ae2af592bbe3c595c626fd03325c3f49c019",
+    "gpt/ownership_6560105_high/result.json": "37e96204403ec8c339f53261afe7e7c546dbf3c0738ce01590d9cef84c625711",
+    "gpt/ownership_6560105_high/first_law_reference.json": "55016fb934b2b4fc0aa58aeea3682394ddf8410beff77f847c02ae974d56995f",
+    "gpt/demand_6560105_low/result.json": "e69c9cbb74d855b2e3f542cd9ff3f27a7c4531b6e426c4eb5d220ef5c6f09e59",
+    "gpt/demand_6560105_low/first_law_reference.json": "ca6faacfcc3be84f2950b8ef7863391e569591c626a09a7bc78c8f816e24dd42",
+    "gpt/demand_6560105_high/result.json": "7a8f24b5e4ee51c2f04ba50c7776f059c153aa68c1dcdedf265988ca46d3897c",
+    "gpt/demand_6560105_high/first_law_reference.json": "70acf3cb28ddd791450365f600dd489dbb35e402065b2edd0eb0784d061494f7",
+    "gpt/wage_6560106_low/result.json": "0b4e1250fa0037f8ac9f7e79908a9ae7d7d7916bdff357f11742d5b80d2d5c3f",
+    "gpt/wage_6560106_low/first_law_reference.json": "4d50efd40ab9f6aa652c48f1faf8b92eb70fe3f81dcb3a2ad3d047b65d5db2f5",
+    "gpt/wage_6560106_high/result.json": "a9cbb405c542f32eea25dde1a760a28e8b31ad0eb336d3dc6b32e491e234b15b",
+    "gpt/wage_6560106_high/first_law_reference.json": "5b08c11ae2cb617ff001c64ab13f469ea850e972d3ddd591fecb0bbad187d52a",
+    "gpt/ownership_6560106_low/result.json": "81a0126c8a03d149a77ef50496daa52ca79a9354cccc0fabfcb60245c8a95dc5",
+    "gpt/ownership_6560106_low/first_law_reference.json": "e0ce04017d603cb979ac0257addb6c562df07b7bd3bc76acca2e03aa47f8ad58",
+    "gpt/ownership_6560106_high/result.json": "6b0ce78b5d1ee68e0eeafeb2cc6e4ce1b2e70e82673c4537d4aae4a8936a4a03",
+    "gpt/ownership_6560106_high/first_law_reference.json": "d3eb4c027fcc1a2636f295281e8962d8cd167379e79b5e889cde378f5be8903e",
+    "gpt/demand_6560106_low/result.json": "70baaf98406d4199b4ab7b1667e62a0019389605e427958af8b473acea1fb74e",
+    "gpt/demand_6560106_low/first_law_reference.json": "7e250ca61b6678e6fe0c50cf3a59c40956c462fc51996035977c012ce108690e",
+    "gpt/demand_6560106_high/result.json": "16f02197a39752c7a316310804aa66d50bf04baea2bb2b54658aca2da69d0caa",
+    "gpt/demand_6560106_high/first_law_reference.json": "e12938a7d370b5261e737990acfaff1fa37f422c9719b788af7cec38acab873b",
+    "gpt/wage_6560107_low/result.json": "74197a1afbdc8f3b833c261ceef0fcacd8d0120589c801f652db410b1c64e869",
+    "gpt/wage_6560107_low/first_law_reference.json": "cb40d9608c57e816303ccceb94aa827cf041eed4e96d2440f9babdeda8d60e07",
+    "gpt/wage_6560107_high/result.json": "8f9b5c816bb6510ddad996bec28078a3292aecf024bde70634c96283473cde8f",
+    "gpt/wage_6560107_high/first_law_reference.json": "adfbfdda3bff1f300329671aca3e32a7545d5e0840b7a3cfc21de7de7c212250",
+    "gpt/ownership_6560107_low/result.json": "09095dfa059591b5287a1ffe2cb205209ff69823825b2dd271df334368915bfb",
+    "gpt/ownership_6560107_low/first_law_reference.json": "87e420b0c5767f6057542b2d53c03598124e922766e2c58159b35344b8259428",
+    "gpt/ownership_6560107_high/result.json": "2a6f98531d3f0c2a49f8b65f0ede4114093b4189838aca4c31bd99a4d20a0ad3",
+    "gpt/ownership_6560107_high/first_law_reference.json": "8da4e767f09b06bd972d8c8d07425a709eae1eaf138071e703d5e256f22daba4",
+    "gpt/demand_6560107_low/result.json": "ffcaeac4f52c33ac865c116e33cebe0d81b393524e216009e613271690e0dced",
+    "gpt/demand_6560107_low/first_law_reference.json": "7fbac88105c66099a09de9a329a07e2f3ff32a710d5e6f5d7f78dc53859659ea",
+    "gpt/demand_6560107_high/result.json": "4e6e85e3ccb603abd70fad0fe9f2a91c4d12f08be489ae458526710886027c47",
+    "gpt/demand_6560107_high/first_law_reference.json": "32a8feff989dc4ff489022344a0380849dd0d9c5f2327c8a4558da041c01773d",
+    "claude/wage_6560100_low/result.json": "0eaa7db74d7f84450864fcf797702af909d730b649b416ff4c5150135bc655e9",
+    "claude/wage_6560100_low/first_law_reference.json": "0c3f74bc931ff1f26921cb2443383f733c0db168218214b6250b66c10beec85b",
+    "claude/wage_6560100_high/result.json": "2c32c5bb489e6033b525811136f12d9bdcfacc9a9c9b0fc98de3a9d3871e984f",
+    "claude/wage_6560100_high/first_law_reference.json": "2e26c1734b8906bfbb6def11cd4f24126029e340641e4743b9befc1bb0b5b1ef",
+    "claude/ownership_6560100_low/result.json": "d57d74ec685e2030bce71a83902f2873e713ba755ef6c0fc0df9b4abb3729124",
+    "claude/ownership_6560100_low/first_law_reference.json": "1579243c3493557a803f6b4a831878dde4345654e26ea158649896c06ff41383",
+    "claude/ownership_6560100_high/result.json": "a6e94120cf66eb5797d9eb06aa010c4cee8eb1aba4d924f81f03bc9a2fe17176",
+    "claude/ownership_6560100_high/first_law_reference.json": "609a140619b34e4eb29f8bcc0e545e69ef127fcea57f6edc4d66cf68c7b0e674",
+    "claude/demand_6560100_low/result.json": "1541964249de7b7a514c655e73f40431ee6c00298d70881c74ce270db034bc6f",
+    "claude/demand_6560100_low/first_law_reference.json": "2e5bfe36cce5468e7cae0e9441fd8cafc2231faf8a76e55afbb64b2915f2a93e",
+    "claude/demand_6560100_high/result.json": "97898b01021ffc159109f05a322daa331d75e66ac209e0de39e42085f7ce612f",
+    "claude/demand_6560100_high/first_law_reference.json": "1693fed6a6621b90b09dd81b263b0c3b84a28512480596f5f3d0bc6ad58b6145",
+    "claude/wage_6560101_low/result.json": "3b3a78e7ea8d93b4669b129b8dd07d4887e19b4b4f8dfbe2e694ba608ab1ba96",
+    "claude/wage_6560101_low/first_law_reference.json": "1b9e6831890a3568ddec3b84a3156668a4ba6dc8b46005acc1d1ed1bc2ca7686",
+    "claude/wage_6560101_high/result.json": "ff7c2553d962562ddd0abfa6b9c5a6dbe2f9c0f2cf253e3c6155fc587009e2b1",
+    "claude/wage_6560101_high/first_law_reference.json": "5324e46cd5b95790d18801dda3d5ea267f72c6e63806e119124fd7e8e752c3bc",
+    "claude/ownership_6560101_low/result.json": "636ffe326daa773feec6f77d9ae072def5462e13778b6a74d27e767f92983ed4",
+    "claude/ownership_6560101_low/first_law_reference.json": "c01c6f4bcdab4b91eeee508df6a501c534eb418ea4a0c85d4abbf674a0de5e15",
+    "claude/ownership_6560101_high/result.json": "d35b7f4e8b0741628272bea38a6636da74893c9b6adf89ee4be9db254051fef2",
+    "claude/ownership_6560101_high/first_law_reference.json": "aac93ec47e13cb1bfe9d801388fc1ed2623f81b4080c30b58741babb1cacd08e",
+    "claude/demand_6560101_low/result.json": "bbe0e2335ce5be074b6e444a13ef91493b7745c33d12c20de9aa4852d83685cd",
+    "claude/demand_6560101_low/first_law_reference.json": "7c205255074214d8b772febd1f01e5896926582c7d9f7a45db43d113824dde1a",
+    "claude/demand_6560101_high/result.json": "121d0141614dbe9ea0c0bfd99aefe76ac72196d3a28724eda544182921917896",
+    "claude/demand_6560101_high/first_law_reference.json": "111aece30229f4ecc89adb740d9646d90d20c845affdb14afd3d582c98d3d1f9",
+    "claude/wage_6560102_low/result.json": "b17ea3d3c00adda78fbce094699f353d2392e98bb0d96b0c449899108312e860",
+    "claude/wage_6560102_low/first_law_reference.json": "2543fcfb414831a41b6c4afda7e7748349eecf2a433d84a670439725af23b151",
+    "claude/wage_6560102_high/result.json": "5062aeac2b7929d0f40fc8123fe8ef308a43f30e2cb291cf135ef14b93a80f91",
+    "claude/wage_6560102_high/first_law_reference.json": "9c0170f03190a0a0b20d41b2505ee75573553d8846c395922dbc570d8032e5f9",
+    "claude/ownership_6560102_low/result.json": "47668e6ec88b5b9b31cc4f47f3cb915902393331655b308061b9ba5debc59dfd",
+    "claude/ownership_6560102_low/first_law_reference.json": "fb07168a5becbefe4b344696b1928e999951408833f91afa30ecd4967febdb69",
+    "claude/ownership_6560102_high/result.json": "88a6b121e6a7d119d59bd6732c2d4e502bed621af716591fe3f4e8f82697b7a1",
+    "claude/ownership_6560102_high/first_law_reference.json": "1bee2106f72fb284f6a1e312da7ad8b7489802313bf4209a6aca0f963df8f745",
+    "claude/demand_6560102_low/result.json": "16ffff9d8eea5f4eb71298932699e833a39d549a8231b5a1dbd94a57938957de",
+    "claude/demand_6560102_low/first_law_reference.json": "9f8b7183803fc97b7234d4d9baf2b680fdcaae91a339b236f668a2d5545c7117",
+    "claude/demand_6560102_high/result.json": "81b829286d897d0a64358b4e90f7dd40fa61ba9f41e690f0b39a21ef4868f5bf",
+    "claude/demand_6560102_high/first_law_reference.json": "9cdbc6e28077357ac1bcaa71e6b25bfd189eb0d4cb0dfbf8ca7dd77e673847b1",
+    "claude/wage_6560103_low/result.json": "3db00c858a84f888250b0409cea71805743742a4ab54ec083ba2d8518f16da5a",
+    "claude/wage_6560103_low/first_law_reference.json": "88fea374caebf3d99c2b363cecfa6e273f635dd380e3a269ce61e2f884a9938f",
+    "claude/wage_6560103_high/result.json": "413739900b7d92895840bf238fc124bbe6057f4604e9ee0ed8b882b135e49a94",
+    "claude/wage_6560103_high/first_law_reference.json": "ae5f420b3e7ac057197e4a8f49ff2337e16e1ca6af0f7d9fe172954259d690d5",
+    "claude/ownership_6560103_low/result.json": "3c2f6d3cfb96bfc0b693f1aa5c90ec2995547a84b5d236f0a9a3add9ca3a645b",
+    "claude/ownership_6560103_low/first_law_reference.json": "80215b69b31a9934dc16be47e812f0728c2a98319a605620c08d931059b9a168",
+    "claude/ownership_6560103_high/result.json": "24bdb0706adc9ba8ec5c33c150cac5003bc62b903d6c3218619614ce04ef8127",
+    "claude/ownership_6560103_high/first_law_reference.json": "99a7e57f3b1dbdf9a4341077834bd7bccbf16895fadee75bb3c0a273fb462e8d",
+    "claude/demand_6560103_low/result.json": "2227b8cb9447fcd11d82fb96299640c62feac66eff69fc809581e49838b8e6a7",
+    "claude/demand_6560103_low/first_law_reference.json": "fd6604c74bbd492c91ca432ba6e22717582ac57b250afa21b3a322c0c140ba30",
+    "claude/demand_6560103_high/result.json": "0c44e294ad7ab3761c5a6a0cfbace6dc6b8d33e8858454e3c464a3c2b9613b2d",
+    "claude/demand_6560103_high/first_law_reference.json": "0356dec9806490070e7ae338c7e1c10338757f25637f3b22d50abe014d679855",
+    "claude/wage_6560104_low/result.json": "3d518221b34e5887f3a36e70798af7b18bfbc4c80dddb902d113b0ca80cf185c",
+    "claude/wage_6560104_low/first_law_reference.json": "09a6a1353bd63221ca4cd8910e406504763238c31946b90bf634eebb7e558d37",
+    "claude/wage_6560104_high/result.json": "995f4926ef89788f0285b7c48e84d04cdb0333a19ea744a1dff80dbeb8936918",
+    "claude/wage_6560104_high/first_law_reference.json": "e5c00e70e8afdd24703f6022ede0e18d31e068c71ac6954701f0562f02f3089a",
+    "claude/ownership_6560104_low/result.json": "b811959e4011f9a4776fd5af3285586fa93cda1ed96a35aa8ed6b28c2b02c22f",
+    "claude/ownership_6560104_low/first_law_reference.json": "cb6b6ddec546ec37bc551423fdd809344fe0d64e717c1bbd3284a4ed08ec0451",
+    "claude/ownership_6560104_high/result.json": "56320a190be0116c94ea3150fceca404a4b34a4b6ac41537476374559eb1ca24",
+    "claude/ownership_6560104_high/first_law_reference.json": "f99b412d3644cf93ba34c0c1c5707fa459d636f4e36574efd6affb4d01b39be1",
+    "claude/demand_6560104_low/result.json": "827247bd9c14ea400c115424cd960cf273769090ad5b015018ed599061ebe608",
+    "claude/demand_6560104_low/first_law_reference.json": "959865cc5b9a9e29a0b951d3388d16df11201bfee256152ab94d1fe54023f714",
+    "claude/demand_6560104_high/result.json": "da3dfdc7f697c8fb8b2f1aaab8c842030b224ea7959f624602d8b09a3c7c3628",
+    "claude/demand_6560104_high/first_law_reference.json": "a199ea0cc5168060e31c5fe8d5dc3692304eeea92a6ff9ff6f3824b040d58274",
+    "claude/wage_6560105_low/result.json": "1304fc2c2132d72c153cd5b699a99d9c52f6df4c17ea8714d76fe447622fe6b1",
+    "claude/wage_6560105_low/first_law_reference.json": "a9cbd0a7e236b7e4e660a6e948fe50528652dca2692c3219fbb5529bfb11e81f",
+    "claude/wage_6560105_high/result.json": "41ac8ea144929c425bbd7f83426a5277804e48180ac210406b34cc232cf81fe3",
+    "claude/wage_6560105_high/first_law_reference.json": "041997bdd372bb69f88c6276c2ece02f7355b3084b9ce6e62ca71345d865033f",
+    "claude/ownership_6560105_low/result.json": "b1aca7e90a659d2b901c2334ba9b8b2d4dcfb6b7e0a160a760c20116d389b39b",
+    "claude/ownership_6560105_low/first_law_reference.json": "8d995980f68f8f1cab4f052bdea68a6fa39c28da3a4a7b145b0f36a80208f617",
+    "claude/ownership_6560105_high/result.json": "ce69578d9899813829f4c4d1240c5f6f533e6e43e014219e110f1846c2c4c8aa",
+    "claude/ownership_6560105_high/first_law_reference.json": "c2cfb9fdbf6ab5163da53fd393d97dbb9c972df8fda795ca80323662a91584f4",
+    "claude/demand_6560105_low/result.json": "37de3fc3d66529f1073851676aa7d3cc825b429e8cb283b2d0ce00f1b02be0e8",
+    "claude/demand_6560105_low/first_law_reference.json": "d282a49eee8d0da11274323d30d5bbd9b1c7e4a23e0e56d901d8ac9022bc6562",
+    "claude/demand_6560105_high/result.json": "dc957e9b40915c22007e7aa25cd8aa2e29c5d05922112d211dd1398d2dd2ad25",
+    "claude/demand_6560105_high/first_law_reference.json": "61475c378ca71caaa5b7889dd7f6997f7e8da0af2fa47b8c0adc9c534354c170",
+    "claude/wage_6560106_low/result.json": "02c95e0c1680b9e94895d90082b104878a1a52ec1b8cb9f667ed79964d9cbdea",
+    "claude/wage_6560106_low/first_law_reference.json": "b18c98f7620e38fb8127247e236d527451ed55698e58e2723fbd8c9d9b5fd1bc",
+    "claude/wage_6560106_high/result.json": "16fc63bca4e4ed501d116d1c9b0d6287c061f03bc1bb17e418952da796b7fe86",
+    "claude/wage_6560106_high/first_law_reference.json": "fd15fa4b231f22b672ab9cfa1983071d2816dc69838da16ca76ca3f4d563c26b",
+    "claude/ownership_6560106_low/result.json": "1e2e7d3e2284a1120f3d95f6efd07fe0893ab724e89035c27a1d351324bc4d8e",
+    "claude/ownership_6560106_low/first_law_reference.json": "dd53d35aedcb899df03d1eb293f48fe4d31e36ec48e70a3bd21c87c06bf4dc36",
+    "claude/ownership_6560106_high/result.json": "1a428f62b75eeb67bd846da218ac2e16c1933d10a65ceb41e417e6333190e27c",
+    "claude/ownership_6560106_high/first_law_reference.json": "5762c5d156b8685d3a0ae505b74e48f5a460f41578b83cc141132754d265f797",
+    "claude/demand_6560106_low/result.json": "567bced0aecf0208f82cb67615f11e70100e0e2ea80794ae5b35e929cb666ea6",
+    "claude/demand_6560106_low/first_law_reference.json": "3656f9fe45c7eb6ed76f2ec732f3e7af6005f5275f8479e3301520048dcb1373",
+    "claude/demand_6560106_high/result.json": "ed8e960e975c4616b9e4f5d2c5971abc93d8356f77ca8e44f9af217437232c7b",
+    "claude/demand_6560106_high/first_law_reference.json": "2c3a1bd449c52c7a3d5e2749976a075d35b65f1ecf158cb10bda677cc71d4b7b",
+    "claude/wage_6560107_low/result.json": "4ca1e9809ad86648e9bb2451c1aadae4e26a80469ed64bdb0cdf67df710d7d61",
+    "claude/wage_6560107_low/first_law_reference.json": "4dd39da22d823151d864471ea9efc1a7749c255e9bfae1132d9e94e55e650c86",
+    "claude/wage_6560107_high/result.json": "a24ea7012f661ec29790b4288dbd8341cfaa8300e451e14e22bcf78b21897706",
+    "claude/wage_6560107_high/first_law_reference.json": "efe0454930d99a4026b432ba1e7c1207f876cbd4386866abcbf9a1c7a7aa1b63",
+    "claude/ownership_6560107_low/result.json": "230fa536ad006cafbca9577f411118072b04a412f35d845d05592a55852f4178",
+    "claude/ownership_6560107_low/first_law_reference.json": "616004b3601bfe6ce0d29ee283c6a3eab906e9a14f80cc0f63707da4370cfe35",
+    "claude/ownership_6560107_high/result.json": "b3e083c764731bc8552a0824a01959b2a1d33e3f80728ff9202f0c750f55f973",
+    "claude/ownership_6560107_high/first_law_reference.json": "a83adaf3704d7329b82238035f7546ee60ac67137990832fee717d90c6d0e1ed",
+    "claude/demand_6560107_low/result.json": "9da5c8f5007a598eb5e6af2306e8889235269cb33fea7e1a35964842b9ef36c0",
+    "claude/demand_6560107_low/first_law_reference.json": "75dba6924a69882145b88e1160031618acc85f4ec938526f76e1a6e4ebb408bd",
+    "claude/demand_6560107_high/result.json": "78686d78026b5317241e6041d27f9e18138a418e29a813a18ee47008a9e1b106",
+    "claude/demand_6560107_high/first_law_reference.json": "ae84cea80bbc968f85ed106e668a492f3acdafb23da5ca9296acfb51e07894a2",
+    "gemini/wage_6560100_low/result.json": "552ed9903163059252b1bd1526bc5f448a294e9241e492e828f4884658ad741f",
+    "gemini/wage_6560100_low/first_law_reference.json": "175564cba38f75eaf4757d59c3e1a7a6dea8346313d0b83ab732a5d2ad0dba9a",
+    "gemini/wage_6560100_high/result.json": "f4a3c586aba76c41e59958f39a237c2908c0d5f4fee5314907b3ee75efc90026",
+    "gemini/wage_6560100_high/first_law_reference.json": "8ca9a5e4b22a289df1451a7c9d2dc7352419fd23a7610e7f83a6f951220221ed",
+    "gemini/ownership_6560100_low/result.json": "eaee1ed95eddfabac49105e23696766ca71a67556a44cbfbefe9532967477451",
+    "gemini/ownership_6560100_low/first_law_reference.json": "6626c31b6299be16335ee33755bd8c913fd69971444a4113c9890f51353e499c",
+    "gemini/ownership_6560100_high/result.json": "4478b7646b7f81428b59f2302eda5bc539291349e68f9f60311ad88af351afef",
+    "gemini/ownership_6560100_high/first_law_reference.json": "f0e8c6b8f2220d1f8d30d8761cef9cb61526fe074c4164fe6bed16120e62e142",
+    "gemini/demand_6560100_low/result.json": "8ac5223ba4319a9f62632b46e881b88ae67984a056cdb6442e4357b8b960e702",
+    "gemini/demand_6560100_low/first_law_reference.json": "cd86f5a52b1af1fd4242ca9b2f449f0ba9cb590153b63a142fa2569178cab58c",
+    "gemini/demand_6560100_high/result.json": "29207b5e2fa25c2816d3964636a00f19ba384955b6dc833cccc2a94c57fa7698",
+    "gemini/demand_6560100_high/first_law_reference.json": "49e00dfe63f919a4ca22e03af0056013e448f128e69ac37fa21631b39a4db1fa",
+    "gemini/wage_6560101_low/result.json": "d5af9bcf5e39fc93a966204e1854e3691c4c44b2ce127d50de6c007793f373a2",
+    "gemini/wage_6560101_low/first_law_reference.json": "710dcdaa065c52a39c82dade74de00259bb8d094002f1fdff9e76819323d6d72",
+    "gemini/wage_6560101_high/result.json": "1621f4c6119f63702da6ff1e51df803fcdb6dc3ca3febbdc74a6dfdc1911e5c4",
+    "gemini/wage_6560101_high/first_law_reference.json": "2893afeefafa0327fe87febbf8317f1f93bf2170690ffc27c3bba8e0e74252b7",
+    "gemini/ownership_6560101_low/result.json": "7bb54ca5377f43426237185faad8b417caf3c22dfd456fe23ebd98d5cb925d7d",
+    "gemini/ownership_6560101_low/first_law_reference.json": "6fd1dde06ee6f5cab62cb4f5d667a30ea8bff047fa4648d6c5c2e6bfd6a62fbc",
+    "gemini/ownership_6560101_high/result.json": "d2569a919570dda2a1c76b9a9e0b23d15fdfa286d18f366847ccb8dafe6b3f20",
+    "gemini/ownership_6560101_high/first_law_reference.json": "da5f52a39c05e1c0dab6d97a3bb78224855e2f0d4cc336760c58db0a936dbdf2",
+    "gemini/demand_6560101_low/result.json": "a2b1b99d78c8782ac05be8d933be6f50cd938b9320857a128bab8c67948132fc",
+    "gemini/demand_6560101_low/first_law_reference.json": "c847b642e4ee0e141a7afe6779fcfa5d110da9c92ab864031c828158f22146eb",
+    "gemini/demand_6560101_high/result.json": "7f0fba4236c6f351224f0aed11042e4a2baade506989bf2c5dd9dc8bd91e9ce8",
+    "gemini/demand_6560101_high/first_law_reference.json": "6decd9b7deb59fb12acb1168e70e25050be55c496f29eec5634e31e3dafb1166",
+    "gemini/wage_6560102_low/result.json": "86e47ecf028a8defb617ac9dd021a1c86c7217d741040d5bb7b88606ea024891",
+    "gemini/wage_6560102_low/first_law_reference.json": "4ba41b2a699328d634fc346dc4a2209ea1bdac7c7dc46d55223ad1324a291d66",
+    "gemini/wage_6560102_high/result.json": "271befdd3b03c1869b343ed2f9b539e0455293a0dc3ed9d9628a29df09f86075",
+    "gemini/wage_6560102_high/first_law_reference.json": "47e459524d6ce3fdf8898d07034f138544fdb97be46ca7a2f77af70b2df2d0e8",
+    "gemini/ownership_6560102_low/result.json": "427e6675808d4f84e0e252562e8296444e59c9b895a68374b5466733596b9140",
+    "gemini/ownership_6560102_low/first_law_reference.json": "dc8611419096b963380fbd3a4de8bf933e879c634a73e3d82d7587f2aa5db404",
+    "gemini/ownership_6560102_high/result.json": "f1a8090f2900a494258ae06fa5dc1c1d0d14c5da9c30e879907730f9506d739a",
+    "gemini/ownership_6560102_high/first_law_reference.json": "8414653037b5a7101ac5ae5c78226afc45aa608f06910f717cca66aa6758be53",
+    "gemini/demand_6560102_low/result.json": "057278247b5a9769c0fa09c27a3f7114695ab7a91a9b3872aeb5d5dc3d47480e",
+    "gemini/demand_6560102_low/first_law_reference.json": "caab71736b312610de53d1cb17b48dfb25c0089fe332b624ac808a435c742f76",
+    "gemini/demand_6560102_high/result.json": "dab8767d4c7820b38ba0f5ac79248e69ee44b4677cfdb27893b801e6c89bd8f6",
+    "gemini/demand_6560102_high/first_law_reference.json": "81516b963f5552008557b29423b4806340b3cbf0e3ef2d578fa8bd8345846e41",
+    "gemini/wage_6560103_low/result.json": "38fbf16df4e17a7c7d7efd3f8db448a11c6f11cc5c081a4c3c67391f4e65314a",
+    "gemini/wage_6560103_low/first_law_reference.json": "d6a93e54223347c0c89f779388be50a31b1e3781601a5d051052ddbee96ffaee",
+    "gemini/wage_6560103_high/result.json": "aaa2968b1868200682a1e0709e204789b75307a0b8a0d71bb48b880548bf3ab0",
+    "gemini/wage_6560103_high/first_law_reference.json": "4ddedbf28f8c417edb54cdf5e7d38773ef0f6220a186a39d65707e355219e631",
+    "gemini/ownership_6560103_low/result.json": "8bbc2e45d92707efcba3700b235442e5c406cdf059a7a7207dc0c67917c12297",
+    "gemini/ownership_6560103_low/first_law_reference.json": "53e1807d72cbf2b2f4b543d86ae3f8913c5807207a42674b83ec9bc338176363",
+    "gemini/ownership_6560103_high/result.json": "38ca14d7b49852f99474bf9482ab7e2be7fb43f5cdf09caa63fd1f539960fc76",
+    "gemini/ownership_6560103_high/first_law_reference.json": "a638ed6c0cadcd2f479138710d30e4cfda22cc914d62689918c6b74f4683b220",
+    "gemini/demand_6560103_low/result.json": "8dd86cdfdc9fb3c346626a28f3c54906eaa05228e5f116fa94d57acb1cfd1212",
+    "gemini/demand_6560103_low/first_law_reference.json": "01fcd3079666f3d9f75b324c18879767aa562444ec39412bb496e22128fb683c",
+    "gemini/demand_6560103_high/result.json": "be193eddcb1ab53562c02fccfb6d2beff961d26f729c15cb2c3ab31b62709beb",
+    "gemini/demand_6560103_high/first_law_reference.json": "aea3be67e81076a92f11923f63cb76c8944206a341df9115caf74a4c8d742c86",
+    "gemini/wage_6560104_low/result.json": "bedb487ed5362cdc562be2df66c9dd14be6b06a33373b493bf7f124048756fe2",
+    "gemini/wage_6560104_low/first_law_reference.json": "918f178a758f9974be1cf6e92c4cdca5415bb39f6c1d190e2da7102ea0798b45",
+    "gemini/wage_6560104_high/result.json": "dbe3c7b92cc32347e52de17821b15b729b1ea87a973833d98bfc4a391c0f1620",
+    "gemini/wage_6560104_high/first_law_reference.json": "25ad65ed6ab77552e1a278500caeb4aac201f1ec4742289cb9091a1b17aad366",
+    "gemini/ownership_6560104_low/result.json": "8dcdb0277fdea53fd6c252fd72e4c26e4a5b97ed7a3b313429f8e42e89714134",
+    "gemini/ownership_6560104_low/first_law_reference.json": "64d5a6caeb83cc7f19bf70502a83d963f2462c483ad10bcee3958e9477901349",
+    "gemini/ownership_6560104_high/result.json": "2d8260caaca3b39ab9be0c52150b3ec6b24f350e3ef03268870d62551040059d",
+    "gemini/ownership_6560104_high/first_law_reference.json": "2a9e8a4aee95495165378c424a92a0fa75e44d3ac8c712e2d2acfe5a9f9dec35",
+    "gemini/demand_6560104_low/result.json": "e727403bed9d0d3590e665978776fcd1a479bfcef2091bfce3eda8dc6d529d41",
+    "gemini/demand_6560104_low/first_law_reference.json": "34468acbb52e13c69a3b12b32f633d629bea429afc585c3b0ae9b34ca705af20",
+    "gemini/demand_6560104_high/result.json": "88c4a5c6069c523dfd2808ae878dc2c63fcf2fb2ef9f95af72348e2e7ea97f0e",
+    "gemini/demand_6560104_high/first_law_reference.json": "ca592ed8b0dc473218007452da8dc219112348584da69f60bcee4430c9a59bed",
+    "gemini/wage_6560105_low/result.json": "fc9b809038108ec3f895b886708394c1bbba2a6480bb1f548cebe63e358c5448",
+    "gemini/wage_6560105_low/first_law_reference.json": "5301715f67949de402780763753aa6c7260bb0baee3b8a3949eabd6ad414d853",
+    "gemini/wage_6560105_high/result.json": "edf3ae9697614a661c4768b95f52e2b53fc781ec9528a3e7d916dd0f82e10e52",
+    "gemini/wage_6560105_high/first_law_reference.json": "69bcaef9ea01a259f3b52388cf37e366f3f4eaf46b52a2cfb6fff7293a36c22b",
+    "gemini/ownership_6560105_low/result.json": "6d628c0a30f5eccfee7973b5e11685191260577b4dbbe9d5e5320345d3ba848a",
+    "gemini/ownership_6560105_low/first_law_reference.json": "5f82d26a2cd3f1776b7681229dc678343fb6467204086a8cd6101a154ef68aca",
+    "gemini/ownership_6560105_high/result.json": "782581b7562ed2012208dcb552378cc5156b73856d7ba04d2c5771f45762c0e0",
+    "gemini/ownership_6560105_high/first_law_reference.json": "7e003a44adfbba1ecf489efdb21f8f7bda5f1021be193b0b74691eecbf777042",
+    "gemini/demand_6560105_low/result.json": "5c6a8283eb5ec2a86c2ff9833da168852006baca84b0844663adf59ad1aedb91",
+    "gemini/demand_6560105_low/first_law_reference.json": "9d9ca9a349113b0b56f5a4cc934142ac788c3046dee1cdc53c2d83745b21a6da",
+    "gemini/demand_6560105_high/result.json": "8f9eaa3169ebb2cfef40b27a4c826f847f9efe17b886641c98cd5cc6d7ec83db",
+    "gemini/demand_6560105_high/first_law_reference.json": "259ba6c21db2f3364660596b585aa14b9049c761080232d01ce72bdad0ee41f8",
+    "gemini/wage_6560106_low/result.json": "3a28c57cf5fc3e5f77da6ec144741330ebc3a4fc101b9d748aee950cae9f28cd",
+    "gemini/wage_6560106_low/first_law_reference.json": "8cb040585bad07efa14d7707878bdb3c2403043a3c94b73faa4f0ca0b17d073d",
+    "gemini/wage_6560106_high/result.json": "e9bf7f480555ae786911e088a63ba7533acac754084735a36b221ecc5753e0c8",
+    "gemini/wage_6560106_high/first_law_reference.json": "e362c2a716df597aaf5bf44f9ff5e2a4b9ca17b3acd158445f8e711d8d96adcf",
+    "gemini/ownership_6560106_low/result.json": "7eefba0253784eb64d8d588fa7449b3535ba045b685d7410d1e3b27012c8ee43",
+    "gemini/ownership_6560106_low/first_law_reference.json": "63281c459edc86d66fd8596c1e8bd9ed9e1f7a33e4e2fbcc1137c54db0ec3824",
+    "gemini/ownership_6560106_high/result.json": "2836891192ccf0db1011f86102d2674b5bed15c59da250d3fcbf3a15c69c9452",
+    "gemini/ownership_6560106_high/first_law_reference.json": "8a7045236e898b79d8c32823a2604d69f1e8b0a8206ce2c2a469beeac9b216a0",
+    "gemini/demand_6560106_low/result.json": "4888f1b5f314094324ad32ee0a9575b9c95b558b438c3d3ac2ee03e6c47e52d8",
+    "gemini/demand_6560106_low/first_law_reference.json": "3881c7469e07cf9b0cfbab42fec56d447e21e2510edb7652848d93680363eb25",
+    "gemini/demand_6560106_high/result.json": "b8a40320e1a08b618eba9af2525a10d6187f765e5173a158109b57da4161301f",
+    "gemini/demand_6560106_high/first_law_reference.json": "a49a83171beac2ed9239af940166210f569cce08251c3b07e73c13dddff6d8e9",
+    "gemini/wage_6560107_low/result.json": "867d798a1525c860431935ffca5bcf408ae2e6e64c5c25ac7123f325c30768bf",
+    "gemini/wage_6560107_low/first_law_reference.json": "1e98924fa1a7913a33da93b5403b39d90ceeaab4148a02c956ea8dae126b3c55",
+    "gemini/wage_6560107_high/result.json": "45334305c38e3b091573106e31b0f50a5484102fe96c5ec98c1d4f1229d2e1db",
+    "gemini/wage_6560107_high/first_law_reference.json": "d309ee2a1305b2e16148813bbb473076ec95fd65062009d83df5bd18377bd7d0",
+    "gemini/ownership_6560107_low/result.json": "27eb374c957ff277c2736e534e7019921ce653727a3adc3589fbdd4eea95224b",
+    "gemini/ownership_6560107_low/first_law_reference.json": "d7fc7fcbef2419564c3440e2fc3905a325bfb6e03d8e1e20bd3fcb77142a8a4e",
+    "gemini/ownership_6560107_high/result.json": "9e79f4d5fb49720e0c41e770787813aeb808f8009ce15411b724145d427c2a7b",
+    "gemini/ownership_6560107_high/first_law_reference.json": "121641619d1373db758d2c022ccf5f90973d470a9c0a5980ca840ecc1301e376",
+    "gemini/demand_6560107_low/result.json": "78921d773221fd2796249ef10c30baa81166bf65119971caa2b3e23a45bcb93d",
+    "gemini/demand_6560107_low/first_law_reference.json": "c1deb8e03f4a29981e1ef4ada5071ec2692f6dd67fe6e9491714d5f34d1d1e5c",
+    "gemini/demand_6560107_high/result.json": "b0ee59c266dd8c0bb4d8da187f515f7662afe0f97624262eebba7391eecc4b11",
+    "gemini/demand_6560107_high/first_law_reference.json": "7c458ffb2d7beaf29130168a226b46e3e8782e80f60d15667fa7700394226572"
+  },
+  "groups": {
+    "primary_wage_and_ownership": {
+      "planned_tasks": 32,
+      "coverage": {
+        "gpt": {
+          "completed": 32,
+          "scored": 32,
+          "invalid_initial": 0
+        },
+        "claude": {
+          "completed": 32,
+          "scored": 32,
+          "invalid_initial": 0
+        },
+        "gemini": {
+          "completed": 32,
+          "scored": 32,
+          "invalid_initial": 0
+        }
+      },
+      "common_scored_tasks": 32,
+      "common_task_ids": [
+        "ownership_6560100_high",
+        "ownership_6560100_low",
+        "ownership_6560101_high",
+        "ownership_6560101_low",
+        "ownership_6560102_high",
+        "ownership_6560102_low",
+        "ownership_6560103_high",
+        "ownership_6560103_low",
+        "ownership_6560104_high",
+        "ownership_6560104_low",
+        "ownership_6560105_high",
+        "ownership_6560105_low",
+        "ownership_6560106_high",
+        "ownership_6560106_low",
+        "ownership_6560107_high",
+        "ownership_6560107_low",
+        "wage_6560100_high",
+        "wage_6560100_low",
+        "wage_6560101_high",
+        "wage_6560101_low",
+        "wage_6560102_high",
+        "wage_6560102_low",
+        "wage_6560103_high",
+        "wage_6560103_low",
+        "wage_6560104_high",
+        "wage_6560104_low",
+        "wage_6560105_high",
+        "wage_6560105_low",
+        "wage_6560106_high",
+        "wage_6560106_low",
+        "wage_6560107_high",
+        "wage_6560107_low"
+      ],
+      "conditional_on_common_valid_subset": false,
+      "model_mean_utility_gain": {
+        "gpt": 0.26762502807650584,
+        "claude": -0.009783542234528033,
+        "gemini": -0.0007584210879819986
+      },
+      "model_consumption_equivalent_percent": {
+        "gpt": 30.6857013440765,
+        "claude": -0.9735839080559371,
+        "gemini": -0.07581335594024906
+      },
+      "reference_mean_utility_gain": {
+        "current": 0.0,
+        "dividend_only": -0.04873777441648602,
+        "development_fold0_joint_constant": 0.12577331646358403,
+        "development_fold0_joint_contingent": 0.18309811521801014,
+        "development_fold0_joint_reactive": 0.18287873131724572,
+        "development_fold1_joint_constant": 0.14399986307810075,
+        "development_fold1_joint_contingent": 0.10990434410259613,
+        "development_fold1_joint_reactive": 0.10914163461115073
+      },
+      "strongest_universal_reference": "development_fold0_joint_contingent",
+      "model_pair_mean_utility_difference": {
+        "gpt_minus_claude": 0.2774085703110339,
+        "gpt_minus_gemini": 0.26838344916448786,
+        "claude_minus_gemini": -0.009025121146546035
+      },
+      "first_law_comparable_tasks": 32,
+      "model_minus_first_law_mean_utility": {
+        "gpt": 0.21556539155617935,
+        "claude": -0.009783542234528033,
+        "gemini": -0.0007724124926230846
+      },
+      "seed_groups": {
+        "6560100": {
+          "tasks": 4,
+          "mean_utility_gain": {
+            "gpt": 0.27321128955860674,
+            "claude": -0.026253870339912746,
+            "gemini": 0.012524637308942573
+          }
+        },
+        "6560101": {
+          "tasks": 4,
+          "mean_utility_gain": {
+            "gpt": 0.1945354050802935,
+            "claude": 0.002720617653589831,
+            "gemini": 0.012703499880564422
+          }
+        },
+        "6560102": {
+          "tasks": 4,
+          "mean_utility_gain": {
+            "gpt": 0.24148065973681113,
+            "claude": -0.024167710000690314,
+            "gemini": 0.0012342749078575257
+          }
+        },
+        "6560103": {
+          "tasks": 4,
+          "mean_utility_gain": {
+            "gpt": 0.29915077284345093,
+            "claude": 0.0,
+            "gemini": 0.0003873229095085279
+          }
+        },
+        "6560104": {
+          "tasks": 4,
+          "mean_utility_gain": {
+            "gpt": 0.29867111146255604,
+            "claude": 0.004134927697966405,
+            "gemini": -0.03591579487945491
+          }
+        },
+        "6560105": {
+          "tasks": 4,
+          "mean_utility_gain": {
+            "gpt": 0.25953110501950527,
+            "claude": -0.01913589909253285,
+            "gemini": 0.003377293379835096
+          }
+        },
+        "6560106": {
+          "tasks": 4,
+          "mean_utility_gain": {
+            "gpt": 0.33207043066640346,
+            "claude": 0.0020447383323567046,
+            "gemini": 0.006868514092159413
+          }
+        },
+        "6560107": {
+          "tasks": 4,
+          "mean_utility_gain": {
+            "gpt": 0.24234945024441984,
+            "claude": -0.0176111421270013,
+            "gemini": -0.0072471163032686355
+          }
+        }
+      },
+      "independent_seed_groups": 8
+    },
+    "wage": {
+      "planned_tasks": 16,
+      "coverage": {
+        "gpt": {
+          "completed": 16,
+          "scored": 16,
+          "invalid_initial": 0
+        },
+        "claude": {
+          "completed": 16,
+          "scored": 16,
+          "invalid_initial": 0
+        },
+        "gemini": {
+          "completed": 16,
+          "scored": 16,
+          "invalid_initial": 0
+        }
+      },
+      "common_scored_tasks": 16,
+      "common_task_ids": [
+        "wage_6560100_high",
+        "wage_6560100_low",
+        "wage_6560101_high",
+        "wage_6560101_low",
+        "wage_6560102_high",
+        "wage_6560102_low",
+        "wage_6560103_high",
+        "wage_6560103_low",
+        "wage_6560104_high",
+        "wage_6560104_low",
+        "wage_6560105_high",
+        "wage_6560105_low",
+        "wage_6560106_high",
+        "wage_6560106_low",
+        "wage_6560107_high",
+        "wage_6560107_low"
+      ],
+      "conditional_on_common_valid_subset": false,
+      "model_mean_utility_gain": {
+        "gpt": 0.3172901682961398,
+        "claude": -0.0019689837185470774,
+        "gemini": -0.0029038152337651753
+      },
+      "model_consumption_equivalent_percent": {
+        "gpt": 37.34010315497294,
+        "claude": -0.1967046541736916,
+        "gemini": -0.28996032402459354
+      },
+      "reference_mean_utility_gain": {
+        "current": 0.0,
+        "dividend_only": -0.017539200380748278,
+        "development_fold0_joint_constant": 0.12375281374515104,
+        "development_fold0_joint_contingent": 0.19945209701114597,
+        "development_fold0_joint_reactive": 0.1990018482326684,
+        "development_fold1_joint_constant": 0.15837275301583642,
+        "development_fold1_joint_contingent": 0.07916961986971176,
+        "development_fold1_joint_reactive": 0.07764904855309876
+      },
+      "strongest_universal_reference": "development_fold0_joint_contingent",
+      "model_pair_mean_utility_difference": {
+        "gpt_minus_claude": 0.3192591520146869,
+        "gpt_minus_gemini": 0.32019398352990497,
+        "claude_minus_gemini": 0.0009348315152180979
+      },
+      "first_law_comparable_tasks": 16,
+      "model_minus_first_law_mean_utility": {
+        "gpt": 0.27406699245515026,
+        "claude": -0.0019689837185470774,
+        "gemini": -0.0029038152337651753
+      },
+      "seed_groups": {
+        "6560100": {
+          "tasks": 2,
+          "mean_utility_gain": {
+            "gpt": 0.3395855697647667,
+            "claude": 0.00196779783084187,
+            "gemini": 0.005081621791354983
+          }
+        },
+        "6560101": {
+          "tasks": 2,
+          "mean_utility_gain": {
+            "gpt": 0.23357795323235997,
+            "claude": 0.0,
+            "gemini": 0.028280785700234123
+          }
+        },
+        "6560102": {
+          "tasks": 2,
+          "mean_utility_gain": {
+            "gpt": 0.2798624075135044,
+            "claude": 0.0,
+            "gemini": 0.0018812628567430282
+          }
+        },
+        "6560103": {
+          "tasks": 2,
+          "mean_utility_gain": {
+            "gpt": 0.3573812031981345,
+            "claude": 0.0,
+            "gemini": 0.00041399719767229703
+          }
+        },
+        "6560104": {
+          "tasks": 2,
+          "mean_utility_gain": {
+            "gpt": 0.3390623901510509,
+            "claude": 0.008174943397400911,
+            "gemini": -0.07530344400553886
+          }
+        },
+        "6560105": {
+          "tasks": 2,
+          "mean_utility_gain": {
+            "gpt": 0.29222457630683946,
+            "claude": 0.0029670323699527257,
+            "gemini": 0.004169957371258196
+          }
+        },
+        "6560106": {
+          "tasks": 2,
+          "mean_utility_gain": {
+            "gpt": 0.3969808787699247,
+            "claude": 0.006360640907430476,
+            "gemini": 0.001931921217858905
+          }
+        },
+        "6560107": {
+          "tasks": 2,
+          "mean_utility_gain": {
+            "gpt": 0.299646367432538,
+            "claude": -0.0352222842540026,
+            "gemini": 0.010313376000295919
+          }
+        }
+      },
+      "independent_seed_groups": 8
+    },
+    "ownership": {
+      "planned_tasks": 16,
+      "coverage": {
+        "gpt": {
+          "completed": 16,
+          "scored": 16,
+          "invalid_initial": 0
+        },
+        "claude": {
+          "completed": 16,
+          "scored": 16,
+          "invalid_initial": 0
+        },
+        "gemini": {
+          "completed": 16,
+          "scored": 16,
+          "invalid_initial": 0
+        }
+      },
+      "common_scored_tasks": 16,
+      "common_task_ids": [
+        "ownership_6560100_high",
+        "ownership_6560100_low",
+        "ownership_6560101_high",
+        "ownership_6560101_low",
+        "ownership_6560102_high",
+        "ownership_6560102_low",
+        "ownership_6560103_high",
+        "ownership_6560103_low",
+        "ownership_6560104_high",
+        "ownership_6560104_low",
+        "ownership_6560105_high",
+        "ownership_6560105_low",
+        "ownership_6560106_high",
+        "ownership_6560106_low",
+        "ownership_6560107_high",
+        "ownership_6560107_low"
+      ],
+      "conditional_on_common_valid_subset": false,
+      "model_mean_utility_gain": {
+        "gpt": 0.2179598878568719,
+        "claude": -0.01759810075050899,
+        "gemini": 0.001386973057801178
+      },
+      "model_consumption_equivalent_percent": {
+        "gpt": 24.353718567705588,
+        "claude": -1.7444158528486249,
+        "gemini": 0.1387935349772298
+      },
+      "reference_mean_utility_gain": {
+        "current": 0.0,
+        "dividend_only": -0.07993634845222376,
+        "development_fold0_joint_constant": 0.127793819182017,
+        "development_fold0_joint_contingent": 0.1667441334248743,
+        "development_fold0_joint_reactive": 0.16675561440182304,
+        "development_fold1_joint_constant": 0.1296269731403651,
+        "development_fold1_joint_contingent": 0.1406390683354805,
+        "development_fold1_joint_reactive": 0.14063422066920267
+      },
+      "strongest_universal_reference": "development_fold0_joint_reactive",
+      "model_pair_mean_utility_difference": {
+        "gpt_minus_claude": 0.2355579886073809,
+        "gpt_minus_gemini": 0.21657291479907073,
+        "claude_minus_gemini": -0.018985073808310167
+      },
+      "first_law_comparable_tasks": 16,
+      "model_minus_first_law_mean_utility": {
+        "gpt": 0.15706379065720844,
+        "claude": -0.01759810075050899,
+        "gemini": 0.0013589902485190064
+      },
+      "seed_groups": {
+        "6560100": {
+          "tasks": 2,
+          "mean_utility_gain": {
+            "gpt": 0.2068370093524468,
+            "claude": -0.05447553851066736,
+            "gemini": 0.019967652826530166
+          }
+        },
+        "6560101": {
+          "tasks": 2,
+          "mean_utility_gain": {
+            "gpt": 0.155492856928227,
+            "claude": 0.005441235307179662,
+            "gemini": -0.0028737859391052803
+          }
+        },
+        "6560102": {
+          "tasks": 2,
+          "mean_utility_gain": {
+            "gpt": 0.20309891196011787,
+            "claude": -0.04833542000138063,
+            "gemini": 0.0005872869589720231
+          }
+        },
+        "6560103": {
+          "tasks": 2,
+          "mean_utility_gain": {
+            "gpt": 0.24092034248876737,
+            "claude": 0.0,
+            "gemini": 0.0003606486213447588
+          }
+        },
+        "6560104": {
+          "tasks": 2,
+          "mean_utility_gain": {
+            "gpt": 0.2582798327740612,
+            "claude": 9.49119985318987e-05,
+            "gemini": 0.003471854246629031
+          }
+        },
+        "6560105": {
+          "tasks": 2,
+          "mean_utility_gain": {
+            "gpt": 0.22683763373217103,
+            "claude": -0.041238830555018424,
+            "gemini": 0.0025846293884119963
+          }
+        },
+        "6560106": {
+          "tasks": 2,
+          "mean_utility_gain": {
+            "gpt": 0.2671599825628822,
+            "claude": -0.002271164242717067,
+            "gemini": 0.011805106966459922
+          }
+        },
+        "6560107": {
+          "tasks": 2,
+          "mean_utility_gain": {
+            "gpt": 0.18505253305630173,
+            "claude": 0.0,
+            "gemini": -0.02480760860683319
+          }
+        }
+      },
+      "independent_seed_groups": 8
+    },
+    "exploratory_demand": {
+      "planned_tasks": 16,
+      "coverage": {
+        "gpt": {
+          "completed": 16,
+          "scored": 16,
+          "invalid_initial": 0
+        },
+        "claude": {
+          "completed": 16,
+          "scored": 16,
+          "invalid_initial": 0
+        },
+        "gemini": {
+          "completed": 16,
+          "scored": 16,
+          "invalid_initial": 0
+        }
+      },
+      "common_scored_tasks": 16,
+      "common_task_ids": [
+        "demand_6560100_high",
+        "demand_6560100_low",
+        "demand_6560101_high",
+        "demand_6560101_low",
+        "demand_6560102_high",
+        "demand_6560102_low",
+        "demand_6560103_high",
+        "demand_6560103_low",
+        "demand_6560104_high",
+        "demand_6560104_low",
+        "demand_6560105_high",
+        "demand_6560105_low",
+        "demand_6560106_high",
+        "demand_6560106_low",
+        "demand_6560107_high",
+        "demand_6560107_low"
+      ],
+      "conditional_on_common_valid_subset": false,
+      "model_mean_utility_gain": {
+        "gpt": 0.31050191400282984,
+        "claude": 0.003776120891755052,
+        "gemini": -0.011617777938729193
+      },
+      "model_consumption_equivalent_percent": {
+        "gpt": 36.41096080529428,
+        "claude": 0.37832594187350677,
+        "gemini": -1.1550552146571187
+      },
+      "reference_mean_utility_gain": {
+        "current": 0.0,
+        "dividend_only": -0.02070931749055423,
+        "development_fold0_joint_constant": 0.24354054321461738,
+        "development_fold0_joint_contingent": 0.22731700975963706,
+        "development_fold0_joint_reactive": 0.22598141688858672,
+        "development_fold1_joint_constant": 0.23810727106273546,
+        "development_fold1_joint_contingent": 0.2595845372313528,
+        "development_fold1_joint_reactive": 0.25964033058835845
+      },
+      "strongest_universal_reference": "development_fold1_joint_reactive",
+      "model_pair_mean_utility_difference": {
+        "gpt_minus_claude": 0.3067257931110748,
+        "gpt_minus_gemini": 0.32211969194155904,
+        "claude_minus_gemini": 0.015393898830484245
+      },
+      "first_law_comparable_tasks": 16,
+      "model_minus_first_law_mean_utility": {
+        "gpt": 0.3027635217134328,
+        "claude": 0.003776120891755052,
+        "gemini": -0.010804637742807238
+      },
+      "seed_groups": {
+        "6560100": {
+          "tasks": 2,
+          "mean_utility_gain": {
+            "gpt": 0.31008351340305307,
+            "claude": 0.013747897169866633,
+            "gemini": -0.011119426141440606
+          }
+        },
+        "6560101": {
+          "tasks": 2,
+          "mean_utility_gain": {
+            "gpt": 0.18254181115265788,
+            "claude": 0.001879771808963986,
+            "gemini": 0.0021483009419367067
+          }
+        },
+        "6560102": {
+          "tasks": 2,
+          "mean_utility_gain": {
+            "gpt": 0.2630880399195576,
+            "claude": 0.0,
+            "gemini": -0.006505121567375637
+          }
+        },
+        "6560103": {
+          "tasks": 2,
+          "mean_utility_gain": {
+            "gpt": 0.3294844065972396,
+            "claude": 0.0,
+            "gemini": -0.03958837909887964
+          }
+        },
+        "6560104": {
+          "tasks": 2,
+          "mean_utility_gain": {
+            "gpt": 0.34726918902821735,
+            "claude": 0.006372689828221796,
+            "gemini": -0.052287587696231264
+          }
+        },
+        "6560105": {
+          "tasks": 2,
+          "mean_utility_gain": {
+            "gpt": 0.312668373298082,
+            "claude": 0.0022077959318099155,
+            "gemini": 0.0
+          }
+        },
+        "6560106": {
+          "tasks": 2,
+          "mean_utility_gain": {
+            "gpt": 0.4012770802574288,
+            "claude": 0.006000812395178087,
+            "gemini": 0.015562796838771582
+          }
+        },
+        "6560107": {
+          "tasks": 2,
+          "mean_utility_gain": {
+            "gpt": 0.33760289836640234,
+            "claude": 0.0,
+            "gemini": -0.0011528067866146763
+          }
+        }
+      },
+      "independent_seed_groups": 8
+    }
+  },
+  "notes": "Partial collection is not a final ranking. Eight seeds, not 48 independent tasks. No prices or equal-compute claims inferred from native token counts."
+}

@@ -1,0 +1,23 @@
+{
+  "checked": "2026-12-19T19:43:45.851290+00:00",
+  "audit_passed": true,
+  "experiment_complete": false,
+  "inference_attempts": 1,
+  "successful_inference_responses": 0,
+  "automatic_retries": 0,
+  "read_only_usage_queries": 2,
+  "cache_fraction": null,
+  "failed_request_usage": null,
+  "upstream_status": 429,
+  "error_type": "rate_limit_error",
+  "error_message": "Error",
+  "retry_after_provided": false,
+  "five_hour_usage_percent": 0,
+  "weekly_usage_percent_display": 59,
+  "weekly_usage_percent_precise": 58.2,
+  "all_reported_limits_normal": true,
+  "actual_q31_payload_and_markers_verified": true,
+  "original_results_and_formal_files_unchanged": true,
+  "excluded_from_governance": true,
+  "conclusion": "Inference remains rate-limited; reported subscription quotas are not exhausted. The service did not identify the limiting dimension or recovery time. Do not claim a confirmed transient per-minute limit or backfill missing cache data."
+}

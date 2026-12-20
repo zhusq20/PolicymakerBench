@@ -1,0 +1,17 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"0\",\n    \"person\": \"50 if lost == 1 else 10\",\n    \"owner\": \"0.2*div\",\n    \"fund\": \"0.5\"\n  },\n  \"note\": \"This policy maintains our balanced approach to regional governance through ongoing technological shifts. We preserve modest personal transfers to support displaced or unemployed residents and provide a steady baseline for all workers, mitigating transition shocks without distorting labor supply. The dividend surtax captures public value from corporate earnings, while a moderate public investment fund fraction supports local infrastructure and AI capacity expansion without risking public debt limits. This continuity ensures stable consumption growth, high capacity utilization, and steady employment as automation deepens across sectors.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 1153,
+    "total_tokens": 19349,
+    "prompt_tokens": 18196,
+    "completion_tokens_details": {
+      "reasoning_tokens": 984
+    }
+  },
+  "finish": "stop",
+  "response_id": "PC0ma-ayJuaho_UPveXi-Ak",
+  "transport": "cliproxyapi-chat-completions",
+  "start_unix": 1797664060.072717,
+  "elapsed_seconds": 4.400443077087402
+}

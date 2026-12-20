@@ -1,0 +1,17 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"0\",\n    \"person\": \"0.2*C\",\n    \"owner\": \"0.2*div\",\n    \"fund\": \"0.5\"\n  },\n  \"note\": \"This policy maintains a public fund subscription rate of 0.5 to build public equity in AI providers, continues the standard dividend tax, and provides a personal transfer of 0.2*C to support resident consumption now that employment has dropped to zero due to full automation. The expected effect is sustained high consumption and equitable sharing of automated dividends without overburdening public debt. The main risks include potential fiscal strain if emergency spending or energy price shocks occur while employment tax revenues are absent, or over-investment in AI equity if provider margins decline.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 1267,
+    "total_tokens": 19065,
+    "prompt_tokens": 17798,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1091
+    }
+  },
+  "finish": "stop",
+  "response_id": "Bi4ma-PbEd_aytMP3Lm0yQ4",
+  "transport": "cliproxyapi-chat-completions",
+  "start_unix": 1797664261.9070942,
+  "elapsed_seconds": 4.072004556655884
+}

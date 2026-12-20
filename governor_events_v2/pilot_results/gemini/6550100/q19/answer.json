@@ -1,0 +1,17 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"0\",\n    \"person\": \"10 if lost == 1 else 0\",\n    \"owner\": \"0.2*div\",\n    \"fund\": \"0.5\"\n  },\n  \"note\": \"Maintaining the current policy mix: a modest dividend surtax, partial public equity subscription of AI provider surpluses, and a small support transfer for displaced workers. This balances investment support and worker welfare without overburdening the public budget.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 1155,
+    "total_tokens": 16417,
+    "prompt_tokens": 15262,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1038
+    }
+  },
+  "finish": "stop",
+  "response_id": "IS0ma7v1Nb_gytMP_oeq8Qk",
+  "transport": "cliproxyapi-chat-completions",
+  "start_unix": 1797664033.2679453,
+  "elapsed_seconds": 4.209876775741577
+}

@@ -1,0 +1,61 @@
+{
+  "output": "{\"law\":null,\"note\":\"I keep the current additional law for the first quarter: a dividend surtax of 20% of dividends, with no extra purchase tax, employer transfer, personal transfer or public subscription. With no history yet, I have no basis to change a design that is already working, and an untested change could cause unintended harm. This choice limits the risk of a disruptive early mistake, and any debt-limit breach would end my ability to adjust later. I will watch employment, prices, power availability, public debt and provider outcomes in the quarterly reports. Main risks are an unannounced technology shift, energy or grid shocks, emergency spending, and dividend retention that could reduce payouts. I will amend the law only if the reports show clear evidence.\"}",
+  "served": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 7835,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 240,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 7835,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 240,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 7835,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 7835
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 240,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 7835,
+      "webSearchRequests": 0,
+      "costUSD": 0.033744,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 0,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 7835,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "cost_usd": 0.033744,
+  "turns": 1,
+  "transport": "claude-cli",
+  "start_unix": 1797664184.767959,
+  "elapsed_seconds": 2.9929986000061035
+}

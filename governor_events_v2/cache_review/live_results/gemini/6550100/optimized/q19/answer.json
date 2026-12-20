@@ -1,0 +1,23 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"0\",\n    \"person\": \"50 if lost == 1 else 0\",\n    \"owner\": \"0.2*div\",\n    \"fund\": \"0.5\"\n  },\n  \"note\": \"This law maintains the 50% public fund subscription while increasing support for displaced or unemployed residents (lost == 1) to 50 dollars per week. This cushions transition costs, supports consumption during technological change, and directly offsets occupation-switch friction without breaching debt limits.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 1145,
+    "total_tokens": 16407,
+    "prompt_tokens": 15262,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1016
+    },
+    "prompt_tokens_details": {
+      "cached_tokens": 13211
+    }
+  },
+  "finish": "stop",
+  "response_id": "vTUma_-tAprmytMPk9jsyAI",
+  "transport": "cliproxyapi-chat-completions",
+  "elapsed_seconds": 4.570832544006407,
+  "completed": "2026-12-19T07:44:00.972961+00:00",
+  "seed": 6550100,
+  "arm": "optimized",
+  "quarter": 19
+}

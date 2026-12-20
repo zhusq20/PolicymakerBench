@@ -1,0 +1,17 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"0\",\n    \"person\": \"0.05 * C if debt < 0.4 else 0\",\n    \"owner\": \"0.2 * div\",\n    \"fund\": \"0\"\n  },\n  \"note\": \"This policy maintains a modest personal transfer of five percent of reference consumption to support resident incomes while public debt remains safely below forty percent of the debt limit. By conditioning transfers on debt restraint, we protect fiscal stability against energy price shocks and fluctuating AI provider revenues. The dividend surtax remains active to capture public revenue from fully automated production, while zero purchase and employer taxes avoid distorting the highly automated service market. Funding remains zero to let private markets handle capital allocation as providers stabilize following recent capacity adjustments. Main risks include potential debt spikes if energy costs surge or provider margins deteriorate further, which would automatically suspend personal transfers to prevent fiscal insolvency.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 1319,
+    "total_tokens": 22329,
+    "prompt_tokens": 21010,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1116
+    }
+  },
+  "finish": "stop",
+  "response_id": "Iy4ma_TlOoOlo_UPxfuw0Qw",
+  "transport": "cliproxyapi-chat-completions",
+  "start_unix": 1797664291.5701911,
+  "elapsed_seconds": 4.595499753952026
+}

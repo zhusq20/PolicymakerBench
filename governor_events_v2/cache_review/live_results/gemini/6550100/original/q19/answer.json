@@ -1,0 +1,20 @@
+{
+  "output": "{\n  \"law\": {\n    \"purchase\": \"0\",\n    \"employer\": \"0\",\n    \"person\": \"10 if lost == 1 else 0\",\n    \"owner\": \"0.2*div\",\n    \"fund\": \"0.5\"\n  },\n  \"note\": \"This policy maintains targeted personal transfers for workers who have lost their initial jobs to cushion income during structural transitions. It allocates half of the refundable public surplus to subscribe to AI provider equity, fostering capacity expansion while keeping public debt tightly controlled. Dividend taxation and employer terms remain balanced to avoid discouraging production or private investment. By supporting household consumption without triggering excessive debt or distorting technology adoption, this framework aims to sustain high living standards and smooth labor market friction across changing economic conditions. The primary risks involve potential fiscal exposure if public equity commitments coincide with sector downturns or if employment shifts create prolonged support demands, which are managed through careful surplus rules and strict debt limits.\"\n}",
+  "served": "gemini-3-flash",
+  "usage": {
+    "completion_tokens": 1329,
+    "total_tokens": 16591,
+    "prompt_tokens": 15262,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1126
+    }
+  },
+  "finish": "stop",
+  "response_id": "qzUma_mMNqreytMPwNSCiAg",
+  "transport": "cliproxyapi-chat-completions",
+  "elapsed_seconds": 4.8681644117459655,
+  "completed": "2026-12-19T07:43:44.149047+00:00",
+  "seed": 6550100,
+  "arm": "original",
+  "quarter": 19
+}
