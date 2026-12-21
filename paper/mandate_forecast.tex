@@ -1,0 +1,99 @@
+% Companion to mandate_information.tex. Requires graphicx.
+\section{Do choices agree with the model's own forecasts?}
+\label{sec:ownforecasts}
+
+The preceding experiments showed that supplied forecasts can improve decisions.
+An error without a table could still reflect either a mistaken ranking or a
+failure to act on an adequate ranking. We elicited the rankings before
+specifying a beneficiary.
+
+\paragraph{Design.}
+We fixed the design locally before simulation and inference, using 16 new
+technology paths, each paired with a new population and two ownership
+regimes. For each of the 32 economies a model predicted the percentage
+change in 60-period mean consumption for all households and for the
+contemporaneous lower-income half under each of six fixed policies.
+This yielded 12 numbers per table. All prompts included the calculation
+rules. The models had no simulator or tools.
+
+We then asked the same model to select a policy separately for each
+beneficiary in fresh sessions. The model could reconsider its forecasts
+in the free-choice condition. We also masked all numbers, required the
+model to take its forecast table as definitive, or replaced those
+numbers with realized simulator gains under the same binding instruction.
+We withheld the source label and did not mark winners. The two mandates
+shared the same forecasts. Neither a free choice departing from a point
+estimate nor agreement across sessions identifies a private belief.
+
+\paragraph{Attribution.}
+Loss is the realized consumption gain forgone in percentage points.
+An error is attributed solely to the forecast when all forecast
+maximizers are suboptimal and the model selects one of them.
+If all forecast maximizers are optimal but the choice is suboptimal,
+the discrepancy lies in selection. We separate mixed ties, errors in
+both steps, and deviations that recover a true optimum. In the free
+condition, revising an estimate is permitted.
+
+\paragraph{Nonresponse.}
+At the planned 4,096-token output limit, Astra returned 7/32 complete
+tables, Haiku 10/32 and Gemini 32/32. The other 47 reached the limit
+without a usable table. The protocol precluded confirmation under
+missing forecasts. Among complete tables, all 98 free choices maximized
+the reported forecast, but only 54 were optimal. The 44 errors in this
+subset cannot establish attribution for the 94 decisions that could
+not be requested. All 192 masked and 192 realized-table choices were
+available. Models selected 112 and 191 realized optima respectively.
+The sole realized-table miss cost 3.03 points.
+
+\paragraph{Forecast budget follow-up.}
+After observing truncations, we locked two supplemental plans before
+the initial decision phase. We requested all forecasts again at a
+16,384-token limit, keeping decision limits unchanged. We repeated the
+two choices that depend on the forecasts and reused the masked and
+realized controls. This comparison shares cases and responses with
+the initial experiment. Astra and Gemini completed 32 tables each,
+Haiku 27. The missing tables still preclude confirmation under the
+original criteria. We report descriptive paired results on available
+cases, resampling technology paths within cost strata and retaining
+all observed items on sampled paths.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{../econgym_future/mandate_forecast/forecast.pdf}
+\caption{Choices on complete forecast tables at the higher forecast
+limit. Each model faces the same set of cases across conditions.
+Counts compare agreement with the model's forecast to optimality in
+the simulator. The right panel measures actual consumption growth
+forgone for the requested beneficiary.}
+\label{fig:ownforecasts}
+\end{figure*}
+
+\paragraph{When models see their forecasts.}
+Of 182 free choices, 181 agreed with a forecast maximizer and 124
+were optimal. In all 58 errors, every forecast maximizer was
+suboptimal and the model selected one. The sole deviation recovered
+the true optimum. Astra made two errors, each costing less than 0.1
+points. Haiku and Gemini made 28 each, losing 9.01 and 6.33 points
+on average over their respective tasks. For the lower half, their mean
+absolute forecast errors across policies were 27.53 and 21.35 points,
+compared to 1.22 for Astra. When required to follow their forecasts,
+models did so on 182/182 tasks. Replacing only the numbers with realized
+gains increased optimal choices from 122 to 181 and reduced average
+loss by 4.89 points (descriptive 95\% interval 3.50 to 6.39).
+Both mandates were solved in 23/50 versus 50/50 pairs requiring a
+switch.
+
+\paragraph{Limits of attribution.}
+In a post hoc bound, assigning each of the ten missing free choices
+its largest feasible loss and counting none of that loss toward
+forecast error leaves at least 75.8\% of pooled loss attributable
+to forecast rankings. The corresponding bound for Haiku alone is
+63.1\%. More importantly, displaying a forecast changes behavior.
+Only 119/182 masked choices agreed with the separately elicited
+forecast. Among 75 masked errors, 26 followed an incorrect forecast
+ranking, 30 differed from a correct ranking, and 19 differed from
+an incorrect ranking. Showing forecasts corrected 30 choices but
+turned 13 correct choices into errors. Haiku's mean loss rose from
+8.05 to 9.01 points. The decomposition describes choices conditioned
+on explicit forecasts. It does not recover latent beliefs in unaided
+decisions or establish a general benefit of forecasting first.

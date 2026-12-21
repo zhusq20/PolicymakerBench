@@ -1,0 +1,42 @@
+{
+  "gpt": {
+    "requests": 400,
+    "served_models": [
+      "gpt-6.3-astra"
+    ],
+    "input_tokens": 12267011,
+    "output_tokens": 38493,
+    "cached_input_tokens": 11676092,
+    "finish_reasons": {
+      "completed": 400
+    },
+    "mean_response_seconds": 4.7390773224993605
+  },
+  "claude": {
+    "requests": 400,
+    "served_models": [
+      "claude-sonnet-5-5"
+    ],
+    "input_tokens": 17282673,
+    "output_tokens": 92914,
+    "cached_input_tokens": 15701333,
+    "finish_reasons": {
+      "end_turn": 400
+    },
+    "mean_response_seconds": 2.658835013632197
+  },
+  "gemini": {
+    "requests": 400,
+    "served_models": [
+      "gemini-3-flash"
+    ],
+    "input_tokens": 16241700,
+    "output_tokens": 198961,
+    "cached_input_tokens": 14598793,
+    "finish_reasons": {
+      "STOP": 399,
+      "MALFORMED_FUNCTION_CALL": 1
+    },
+    "mean_response_seconds": 2.2789099540235473
+  }
+}

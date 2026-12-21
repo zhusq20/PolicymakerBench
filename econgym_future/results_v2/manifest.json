@@ -1,0 +1,164 @@
+{
+  "description": "Parameters fixed before the first policy comparison; functional bug fixes are logged separately.",
+  "households": 256,
+  "warmup_periods": 40,
+  "evaluation_periods": 40,
+  "development_seeds": [
+    1,
+    2,
+    3
+  ],
+  "test_seeds": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "discount_factor": 0.97,
+  "tax_rates": [
+    0.15,
+    0.35
+  ],
+  "ai_investment_caps": [
+    0.0,
+    0.25,
+    0.6
+  ],
+  "training_budget_shares": [
+    0.0,
+    0.4
+  ],
+  "scenarios": [
+    {
+      "name": "limited_ai",
+      "capital_services": 0.3,
+      "routine_services": 0.25,
+      "onset": 4,
+      "ramp": 12
+    },
+    {
+      "name": "labor_complementing_ai",
+      "capital_services": 4.0,
+      "routine_services": 0.1,
+      "onset": 4,
+      "ramp": 12
+    },
+    {
+      "name": "routine_replacing_ai",
+      "capital_services": 0.1,
+      "routine_services": 3.0,
+      "onset": 4,
+      "ramp": 12
+    }
+  ],
+  "feedback_policy": {
+    "description": "Uses only last observed unfilled desired hours; no scenario labels.",
+    "unfilled_hours_trigger": 0.05,
+    "normal": {
+      "tax": 0.15,
+      "ai_investment_cap": 0.6,
+      "training_budget_share": 0.0
+    },
+    "displacement": {
+      "tax": 0.35,
+      "ai_investment_cap": 0.25,
+      "training_budget_share": 0.4
+    }
+  },
+  "selection_metric": "discounted_mean_upstream_household_utility",
+  "terminal_sensitivity": "append a 20-period common-policy continuation with realized technology frozen",
+  "notes": "Synthetic mechanism experiment, not calibrated macroeconomic forecasting. No model API calls. No threshold chosen from observed policy results.",
+  "upstream_commit": "f0ccbb89869c96ea7058e9539a38c6a637402603",
+  "parameters": {
+    "routine_share": 0.6,
+    "future_earnings_discount": 0.75,
+    "ai_depreciation": 0.15,
+    "ai_build_delay": 2,
+    "training_delay": 2,
+    "training_cost_per_output": 0.5,
+    "retrained_skill": 0.8,
+    "wage_floor_ratio": 0.8,
+    "investment_return_scale": 0.1
+  },
+  "policies": {
+    "T15-A00-R00": {
+      "tax": 0.15,
+      "ai_investment_cap": 0.0,
+      "training_budget_share": 0.0
+    },
+    "T15-A00-R40": {
+      "tax": 0.15,
+      "ai_investment_cap": 0.0,
+      "training_budget_share": 0.4
+    },
+    "T15-A25-R00": {
+      "tax": 0.15,
+      "ai_investment_cap": 0.25,
+      "training_budget_share": 0.0
+    },
+    "T15-A25-R40": {
+      "tax": 0.15,
+      "ai_investment_cap": 0.25,
+      "training_budget_share": 0.4
+    },
+    "T15-A60-R00": {
+      "tax": 0.15,
+      "ai_investment_cap": 0.6,
+      "training_budget_share": 0.0
+    },
+    "T15-A60-R40": {
+      "tax": 0.15,
+      "ai_investment_cap": 0.6,
+      "training_budget_share": 0.4
+    },
+    "T35-A00-R00": {
+      "tax": 0.35,
+      "ai_investment_cap": 0.0,
+      "training_budget_share": 0.0
+    },
+    "T35-A00-R40": {
+      "tax": 0.35,
+      "ai_investment_cap": 0.0,
+      "training_budget_share": 0.4
+    },
+    "T35-A25-R00": {
+      "tax": 0.35,
+      "ai_investment_cap": 0.25,
+      "training_budget_share": 0.0
+    },
+    "T35-A25-R40": {
+      "tax": 0.35,
+      "ai_investment_cap": 0.25,
+      "training_budget_share": 0.4
+    },
+    "T35-A60-R00": {
+      "tax": 0.35,
+      "ai_investment_cap": 0.6,
+      "training_budget_share": 0.0
+    },
+    "T35-A60-R40": {
+      "tax": 0.35,
+      "ai_investment_cap": 0.6,
+      "training_budget_share": 0.4
+    }
+  },
+  "source_sha256": {
+    "settled.py": "3d443ea0fb91b31ac2fc5ae7d85d066b421ebbe4ba799512a40b9c27dbef503a",
+    "compare_v2.py": "5e3ede404ba9065e465206288a6791cbcaf3d2365b2d234abf23b00cbbac9034",
+    "experiment_v2.json": "65a3c6c744048985efec97c3aa83c26846e55ebfb25975a07cc6948793feae3d",
+    "verify.py": "90cc6f7f385e1a1c67c32e43d5a163ee1c7af299bde2f4bccc881f8d711d5141"
+  },
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "pandas": "2.3.2",
+    "gymnasium": "1.2.3",
+    "omegaconf": "2.3.0"
+  },
+  "python": "3.12.3 (main, Aug 14 2025, 17:47:21) [GCC 13.3.0]",
+  "floor_sensitivity": "rerun development-selected global/scenario policies on the same test seeds with wage_floor_ratio=0"
+}

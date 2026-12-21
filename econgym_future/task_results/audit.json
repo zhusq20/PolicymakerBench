@@ -1,0 +1,23 @@
+{
+  "status": "pass",
+  "runs": 600,
+  "periods": 36000,
+  "max_independent_relative_error": 1.0547118733938987e-14,
+  "replayed_exactly": [
+    "main_seed401_gradual_expensive_concentrated_T00_open",
+    "main_seed401_gradual_expensive_broad_T00_open",
+    "main_seed401_gradual_affordable_concentrated_T00_open",
+    "main_seed401_gradual_affordable_broad_T00_open",
+    "main_seed401_fast_expensive_concentrated_T00_open",
+    "main_seed401_fast_expensive_broad_T00_open",
+    "main_seed401_fast_affordable_concentrated_T00_open",
+    "main_seed401_fast_affordable_broad_T00_open"
+  ],
+  "population_pairing": "pass",
+  "ownership_aggregate_invariance": "pass",
+  "no_ai_stability": "pass",
+  "coverage_and_cost_paths": "pass",
+  "construction_delay_and_financing": "pass",
+  "source_freeze": "pass",
+  "model_calls": 0
+}

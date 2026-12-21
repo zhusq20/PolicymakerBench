@@ -1,0 +1,65 @@
+{
+  "status": "passed",
+  "at": "2026-12-21T02:34:42.108338+00:00",
+  "unique_sessions": 1296,
+  "unique_responses": 1295,
+  "invalid_by_model": {
+    "gpt": 0,
+    "haiku55": 1,
+    "gemini": 2
+  },
+  "failed_calls": [
+    {
+      "model": "gemini",
+      "case": "case07_s864",
+      "goal": "all",
+      "arm": "dynamic",
+      "step": 3,
+      "at": "2026-12-21T02:19:30.012406+00:00",
+      "kind": "ProxyError",
+      "status": 500,
+      "rate_limit": false
+    }
+  ],
+  "rate_limit_rejections": 0,
+  "finishes": {
+    "completed": 432,
+    "end_turn": 431,
+    "max_tokens": 1,
+    "STOP": 431
+  },
+  "tokens": {
+    "gpt": {
+      "input": 867748,
+      "output": 64555,
+      "cached": 1664,
+      "total": 932303,
+      "calls": 432
+    },
+    "haiku55": {
+      "input": 1388410,
+      "output": 385954,
+      "cached": 0,
+      "total": 1774364,
+      "calls": 432
+    },
+    "gemini": {
+      "input": 992170,
+      "output": 328359,
+      "cached": 0,
+      "total": 1320529,
+      "calls": 431
+    }
+  },
+  "fixed_replays": 144,
+  "dynamic_replays": 144,
+  "audited_periods": 17280,
+  "max_relative_error": 1.6006760002747756e-15,
+  "distinct_populations": 6,
+  "matched_prompts": true,
+  "payloads_recreated": true,
+  "tools": false,
+  "outcomes_sha256": "2146f425c757518b6605ade8280dff3762cdb75587d949999a59a39ed39478d8",
+  "design_sha256": "9cc44ce472a5662b1250caacb0e6f52dd352cf1a9d1b72011f6ce23a344125dd",
+  "journal_sha256": "6d9c554ec5fbb50e0bfd912bce11f7359b361e8e6f6b06d34bfbef4e2a0ae0f7"
+}

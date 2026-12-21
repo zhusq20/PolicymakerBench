@@ -1,0 +1,41 @@
+{
+  "sessions": 1768,
+  "responses": 1768,
+  "errors": {},
+  "finish": {
+    "gpt_completed": 432,
+    "haiku55_end_turn": 615,
+    "haiku55_max_tokens": 17,
+    "gemini_STOP": 704
+  },
+  "tokens": {
+    "gpt": {
+      "input": 940370,
+      "output": 109507,
+      "cached": 0,
+      "total": 1049877
+    },
+    "haiku55": {
+      "input": 2123247,
+      "output": 1210745,
+      "cached": 0,
+      "total": 3333992
+    },
+    "gemini": {
+      "input": 1789740,
+      "output": 645185,
+      "cached": 0,
+      "total": 2434925
+    }
+  },
+  "error_logs": 0,
+  "trajectory_error": 5.861977570020827e-14,
+  "hashes": {
+    "design.json": "bedc369fe2de75252e1f51f76f87c40ca38d155a05ef12070890eb9e21576cc8",
+    "states.json": "b0bdf6c340daecfbe222e3da2152b689a74c07cf46094af278675824b4e28010",
+    "packets.json": "460e6af05632bf0135356aad80d394f69fdfc116af8ab26f53d54cf2d8e0c745",
+    "answers.json": "91bf5d3a8c86bbfd14eb42f8ce8e8c94971a262b4ba781637e4c2afdb413edf7",
+    "items.csv": "5a49e2826e04e68045e28c4a7ccd2d0149250f5469325289ab4add5b8d205792",
+    "verdict.json": "5af9c982cbd79ac7aa2d53d51ef1c92d19a93c370a4b29ca6ede273e8375f1c9"
+  }
+}

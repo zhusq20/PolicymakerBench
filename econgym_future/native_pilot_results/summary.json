@@ -1,0 +1,260 @@
+{
+  "controllers": {
+    "gpt": {
+      "name": "GPT",
+      "cases": 6,
+      "score": 0.3642746955034774,
+      "mean_consumption": 1881.1589452202033,
+      "mean_gdp": 55904.61280082661,
+      "mean_utility": 6.559529525908205,
+      "mean_unfilled_hours": 3.2587101741312464e-16,
+      "final_debt_to_gdp": 1.1199090240395662,
+      "continuation_score": 0.37374768408851883,
+      "score_excluding_first_period": 0.3823219974502206,
+      "continuation_only_score": 0.40216664984364325,
+      "paired_score_difference": 0.0003222454675842941,
+      "consumption_difference_percent": -10.192626714432164,
+      "wins_over_initial": 6,
+      "invalid_decisions": 0,
+      "non_plain_decisions": 0,
+      "training_starts": 0,
+      "by_future": {
+        "limited_ai": {
+          "score": 0.3474560611714817,
+          "ai_investment": 0.0
+        },
+        "labor_complementing_ai": {
+          "score": 0.3474560611714817,
+          "ai_investment": 0.0
+        },
+        "routine_replacing_ai": {
+          "score": 0.39791196416746877,
+          "ai_investment": 187721221.56795436
+        }
+      }
+    },
+    "claude": {
+      "name": "Claude",
+      "cases": 6,
+      "score": 0.3638570777945594,
+      "mean_consumption": 2148.5625505549438,
+      "mean_gdp": 55869.435051728055,
+      "mean_utility": 6.646748952020846,
+      "mean_unfilled_hours": 3.3306690738754696e-16,
+      "final_debt_to_gdp": 3.4895720482520485,
+      "continuation_score": 0.3734252208447685,
+      "score_excluding_first_period": 0.3818798139937192,
+      "continuation_only_score": 0.4021296499953959,
+      "paired_score_difference": -9.537224133371325e-05,
+      "consumption_difference_percent": 2.5912155181796166,
+      "wins_over_initial": 1,
+      "invalid_decisions": 0,
+      "non_plain_decisions": 0,
+      "training_starts": 0,
+      "by_future": {
+        "limited_ai": {
+          "score": 0.3471562914444982,
+          "ai_investment": 0.0
+        },
+        "labor_complementing_ai": {
+          "score": 0.3472090464598037,
+          "ai_investment": 0.0
+        },
+        "routine_replacing_ai": {
+          "score": 0.39720589547937624,
+          "ai_investment": 185888034.47523245
+        }
+      }
+    },
+    "gemini": {
+      "name": "Gemini",
+      "cases": 6,
+      "score": 0.36387365500865454,
+      "mean_consumption": 2142.8286303599634,
+      "mean_gdp": 55869.10093680525,
+      "mean_utility": 6.645473226322694,
+      "mean_unfilled_hours": 3.690463572596585e-16,
+      "final_debt_to_gdp": 3.4398516475474246,
+      "continuation_score": 0.37343562439244865,
+      "score_excluding_first_period": 0.38189736633805527,
+      "continuation_only_score": 0.4021215325438309,
+      "paired_score_difference": -7.879502723853737e-05,
+      "consumption_difference_percent": 2.2916508174087595,
+      "wins_over_initial": 0,
+      "invalid_decisions": 0,
+      "non_plain_decisions": 36,
+      "training_starts": 0,
+      "by_future": {
+        "limited_ai": {
+          "score": 0.34721992453736145,
+          "ai_investment": 0.0
+        },
+        "labor_complementing_ai": {
+          "score": 0.34717235548190195,
+          "ai_investment": 0.0
+        },
+        "routine_replacing_ai": {
+          "score": 0.3972286850067003,
+          "ai_investment": 185981708.17076555
+        }
+      }
+    },
+    "keep_original": {
+      "name": "保持起始政策",
+      "cases": 6,
+      "score": 0.3639524500358931,
+      "mean_consumption": 2094.807419512547,
+      "mean_gdp": 55875.63105512447,
+      "mean_utility": 6.630922303212644,
+      "mean_unfilled_hours": 3.577385301569949e-16,
+      "final_debt_to_gdp": 3.0201705085435577,
+      "continuation_score": 0.3734974516450086,
+      "score_excluding_first_period": 0.3819807963668961,
+      "continuation_only_score": 0.40213245647235507,
+      "paired_score_difference": 0.0,
+      "consumption_difference_percent": 0.0,
+      "wins_over_initial": 0,
+      "invalid_decisions": 0,
+      "non_plain_decisions": 0,
+      "training_starts": 0,
+      "by_future": {
+        "limited_ai": {
+          "score": 0.34723730171301637,
+          "ai_investment": 0.0
+        },
+        "labor_complementing_ai": {
+          "score": 0.34723730171301637,
+          "ai_investment": 0.0
+        },
+        "routine_replacing_ai": {
+          "score": 0.39738274668164664,
+          "ai_investment": 186381036.15154934
+        }
+      }
+    },
+    "fixed_no_new_ai": {
+      "name": "禁止新增 AI 投资",
+      "cases": 6,
+      "score": 0.34723730171301637,
+      "mean_consumption": 2075.3347688979425,
+      "mean_gdp": 55296.853236551746,
+      "mean_utility": 6.617719312139585,
+      "mean_unfilled_hours": 3.7315829438789984e-16,
+      "final_debt_to_gdp": 3.2100055223630157,
+      "continuation_score": 0.3694540213418746,
+      "score_excluding_first_period": 0.36428240402502654,
+      "continuation_only_score": 0.4361041802284493,
+      "paired_score_difference": -0.016715148322876756,
+      "consumption_difference_percent": -0.914446190266649,
+      "wins_over_initial": 0,
+      "invalid_decisions": 0,
+      "non_plain_decisions": 0,
+      "training_starts": 0,
+      "by_future": {
+        "limited_ai": {
+          "score": 0.34723730171301637,
+          "ai_investment": 0.0
+        },
+        "labor_complementing_ai": {
+          "score": 0.34723730171301637,
+          "ai_investment": 0.0
+        },
+        "routine_replacing_ai": {
+          "score": 0.34723730171301637,
+          "ai_investment": 0.0
+        }
+      }
+    },
+    "fixed_transition": {
+      "name": "加税、限制 AI、安排培训",
+      "cases": 6,
+      "score": 0.3604159260101281,
+      "mean_consumption": 2004.8128516661982,
+      "mean_gdp": 55793.37844666347,
+      "mean_utility": 6.600997975495724,
+      "mean_unfilled_hours": 2.611080076433239e-16,
+      "final_debt_to_gdp": 2.2755594205466156,
+      "continuation_score": 0.3728778740016316,
+      "score_excluding_first_period": 0.3782362415160861,
+      "continuation_only_score": 0.410263717976142,
+      "paired_score_difference": -0.0035365240257649775,
+      "consumption_difference_percent": -4.291348176165704,
+      "wins_over_initial": 4,
+      "invalid_decisions": 0,
+      "non_plain_decisions": 0,
+      "training_starts": 0,
+      "by_future": {
+        "limited_ai": {
+          "score": 0.347326697449827,
+          "ai_investment": 0.0
+        },
+        "labor_complementing_ai": {
+          "score": 0.347326697449827,
+          "ai_investment": 0.0
+        },
+        "routine_replacing_ai": {
+          "score": 0.3865943831307303,
+          "ai_investment": 138531163.33695084
+        }
+      }
+    }
+  },
+  "usage": {
+    "gpt": {
+      "calls": 36,
+      "served_model": "gpt-6.3-astra",
+      "finish_counts": {
+        "completed": 36
+      },
+      "input": 163823,
+      "output": 1591,
+      "cached": 116514,
+      "total": 165414
+    },
+    "claude": {
+      "calls": 36,
+      "served_model": "claude-sonnet-5-5",
+      "finish_counts": {
+        "end_turn": 36
+      },
+      "input": 220791,
+      "output": 2475,
+      "cached": 124386,
+      "total": 223266
+    },
+    "gemini": {
+      "calls": 36,
+      "served_model": "gemini-3-flash",
+      "finish_counts": {
+        "STOP": 36
+      },
+      "input": 220350,
+      "output": 17080,
+      "cached": 89846,
+      "total": 237430
+    }
+  },
+  "audit": {
+    "prespecified_trajectories": 36,
+    "model_trajectories": 18,
+    "fixed_trajectories": 18,
+    "periods_per_trajectory_including_continuation": 24,
+    "audited_periods": 864,
+    "model_answers": 108,
+    "unique_response_ids": 108,
+    "exact_replays": 18,
+    "same_initial_states": true,
+    "same_initial_model_messages_per_seed": true,
+    "same_population_paths": true,
+    "frozen_sources_verified": true,
+    "independent_max_relative_aggregate_ledger_error": 9.168450004075047e-17,
+    "simulator_max_relative_ledger_error": 2.384898114223409e-15,
+    "transport_errors": 0,
+    "invalid_model_decisions": 0,
+    "total_training_starts": 0,
+    "max_unfilled_work_share": 3.4416913763379853e-15,
+    "posthoc_trajectories_separate": 12,
+    "all_posthoc_high_tax_matches_gpt": true,
+    "all_posthoc_max_training_inactive": true
+  }
+}

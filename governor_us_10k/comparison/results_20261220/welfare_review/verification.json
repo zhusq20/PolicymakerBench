@@ -1,0 +1,19 @@
+{
+  "checked_trajectories": 30,
+  "quarters": 1200,
+  "adults_per_quarter": 10000,
+  "independently_reconstructed_utilities": true,
+  "binding_consumption_floor_count": 0,
+  "original_score_reconstruction_tolerance": 1e-10,
+  "additive_contributions_sum_to_original_score": true,
+  "regenerated_baselines_match_original": true,
+  "full_recorded_policy_schedules_match_economic_trajectories": true,
+  "paid_model_calls": 0,
+  "channel_removal_counterfactuals": 150,
+  "format_only_counterfactuals": 30,
+  "terminal_accounts_independently_checked": 300000,
+  "additional_channel_split_counterfactuals": 40,
+  "total_counterfactual_trajectories": 220,
+  "all_original_model_results_unchanged": true,
+  "analysis_unit_tests_passed": 4
+}

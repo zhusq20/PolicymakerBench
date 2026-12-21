@@ -1,0 +1,4601 @@
+{
+  "decomposition": {
+    "model": "gpt",
+    "task": "case08_moderate",
+    "future": "moderate",
+    "welfare_percent": 15.262394157119965,
+    "consumption_level_raw_utility": -0.05964815089282413,
+    "consumption_distribution_raw_utility": 0.19906328870968665,
+    "leisure_raw_utility": 0.001841602256359218,
+    "occupation_changes_raw_utility": -2.188259737727532e-05,
+    "terminal_assets_raw_utility": 0.00080617412409886,
+    "consumption_level_contribution_pp": -6.436828631309235,
+    "consumption_distribution_contribution_pp": 21.416058213596507,
+    "leisure_contribution_pp": 0.19858939594635228,
+    "occupation_changes_contribution_pp": -0.002359764327935308,
+    "terminal_assets_contribution_pp": 0.08693494321425356,
+    "original_score_percent": 15.262394157119955,
+    "no_terminal_score_percent": 15.169510042884102,
+    "no_explicit_leisure_score_percent": 15.05032200817771,
+    "no_terminal_or_leisure_score_percent": 14.957608792124672,
+    "no_bonus_for_searching_score_percent": 15.050322008177714,
+    "no_leisure_or_extra_home_score_percent": 15.910381575557794,
+    "only_current_consumption_without_extra_home_score_percent": 15.820903430769068,
+    "half_terminal_assets_score_percent": 15.254441957246852,
+    "double_terminal_assets_score_percent": 15.267781449247272,
+    "discounted_mean_consumption_change_percent": -5.660852169111708,
+    "discounted_market_consumption_change_percent": -7.1179941832160925,
+    "extra_home_change_weekly": 2.4121463165242085,
+    "leisure_searching_gain": 0.0018416022563592187,
+    "first_nonzero_executed_quarter": 1,
+    "nonzero_executed_quarters": 40,
+    "terminal_total_change_dollars": 107437061.78000021,
+    "final_household_cash_change_dollars": -139468158.84000003,
+    "final_equipment_change_dollars": -818579.6799999997,
+    "strip_fences_score_percent": 15.262394157119965,
+    "strip_fences_rejected_quarters": 0,
+    "fenced_reply_count": 0
+  },
+  "metrics": [
+    {
+      "q": 1,
+      "components": {
+        "consumption_level": 6.738878623354167,
+        "consumption_distribution": -0.08711496479956526,
+        "leisure": 0.032216,
+        "occupation_changes": -0.0,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.683979658554602,
+        "no_terminal": 6.683979658554602,
+        "no_explicit_leisure": 6.651763658554602,
+        "no_terminal_or_leisure": 6.651763658554602,
+        "no_bonus_for_searching": 6.679763658554601,
+        "no_leisure_or_extra_home": 6.6414145911476705,
+        "only_current_consumption_without_extra_home": 6.6414145911476705,
+        "half_terminal_assets": 6.683979658554602,
+        "double_terminal_assets": 6.683979658554602
+      },
+      "mean_consumption": 844.6130752307693,
+      "market_consumption": 689.3430752307693,
+      "extra_home": 5.27,
+      "searching": 527.0,
+      "leisure_searching": 0.004216,
+      "leisure_other": 0.028,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 435.38984461538456,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 205.02545461538463,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 0.0
+        },
+        {
+          "group": 2,
+          "mean_consumption": 437.8232338461538,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 205.02543999999997,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 0.0
+        },
+        {
+          "group": 3,
+          "mean_consumption": 442.69442538461544,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 205.02545538461538,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 0.0
+        },
+        {
+          "group": 4,
+          "mean_consumption": 807.4909592307692,
+          "transfer_weekly": -101.26031461538463,
+          "rebate_weekly": 205.0254507692308,
+          "wage_tax_weekly": 57.50382538461538,
+          "owner_tax_weekly": 0.0
+        },
+        {
+          "group": 5,
+          "mean_consumption": 1020.6094692307692,
+          "transfer_weekly": -301.85896538461543,
+          "rebate_weekly": 205.02545,
+          "wage_tax_weekly": 114.79960461538462,
+          "owner_tax_weekly": 0.0
+        },
+        {
+          "group": 6,
+          "mean_consumption": 1028.3226223076922,
+          "transfer_weekly": -303.53011615384617,
+          "rebate_weekly": 205.0254476923077,
+          "wage_tax_weekly": 115.41854923076923,
+          "owner_tax_weekly": 0.0
+        },
+        {
+          "group": 7,
+          "mean_consumption": 1030.5007269230769,
+          "transfer_weekly": -305.05359307692305,
+          "rebate_weekly": 205.02545692307692,
+          "wage_tax_weekly": 115.57540384615385,
+          "owner_tax_weekly": 0.0
+        },
+        {
+          "group": 8,
+          "mean_consumption": 1033.6024961538462,
+          "transfer_weekly": -295.9737546153846,
+          "rebate_weekly": 205.02545692307692,
+          "wage_tax_weekly": 112.87916461538461,
+          "owner_tax_weekly": 0.0
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1064.2607723076922,
+          "transfer_weekly": -304.00787615384615,
+          "rebate_weekly": 205.02543769230772,
+          "wage_tax_weekly": 115.44734230769232,
+          "owner_tax_weekly": 0.0
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1145.4362023076922,
+          "transfer_weekly": -297.15520230769226,
+          "rebate_weekly": 205.0254469230769,
+          "wage_tax_weekly": 113.3907846153846,
+          "owner_tax_weekly": 0.0
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 2,
+      "components": {
+        "consumption_level": 6.815251205831953,
+        "consumption_distribution": -0.10065596370491647,
+        "leisure": 0.032776,
+        "occupation_changes": -1.7999999999999997e-05,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.747353242127037,
+        "no_terminal": 6.747353242127037,
+        "no_explicit_leisure": 6.714577242127037,
+        "no_terminal_or_leisure": 6.714577242127037,
+        "no_bonus_for_searching": 6.742577242127037,
+        "no_leisure_or_extra_home": 6.70369676606978,
+        "only_current_consumption_without_extra_home": 6.70369676606978,
+        "half_terminal_assets": 6.747353242127037,
+        "double_terminal_assets": 6.747353242127037
+      },
+      "mean_consumption": 911.6454976878725,
+      "market_consumption": 755.6754976878726,
+      "extra_home": 5.97,
+      "searching": 597.0,
+      "leisure_searching": 0.004776,
+      "leisure_other": 0.028,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 453.3287498170064,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 221.40371,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 0.8324446153846154
+        },
+        {
+          "group": 2,
+          "mean_consumption": 459.28895565853395,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 221.40369615384614,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 2.0705
+        },
+        {
+          "group": 3,
+          "mean_consumption": 471.22008788159576,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 221.40369076923076,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 4.548858461538461
+        },
+        {
+          "group": 4,
+          "mean_consumption": 942.8639475572882,
+          "transfer_weekly": -98.2530523076923,
+          "rebate_weekly": 221.40370153846152,
+          "wage_tax_weekly": 56.64928461538462,
+          "owner_tax_weekly": 42.936103076923075
+        },
+        {
+          "group": 5,
+          "mean_consumption": 1050.8999973656632,
+          "transfer_weekly": -299.1526207692308,
+          "rebate_weekly": 221.40368846153845,
+          "wage_tax_weekly": 114.05651615384615,
+          "owner_tax_weekly": 5.470386153846154
+        },
+        {
+          "group": 6,
+          "mean_consumption": 1063.864283426188,
+          "transfer_weekly": -300.1056923076923,
+          "rebate_weekly": 221.40369461538464,
+          "wage_tax_weekly": 114.48357692307692,
+          "owner_tax_weekly": 7.5583184615384615
+        },
+        {
+          "group": 7,
+          "mean_consumption": 1065.113911372207,
+          "transfer_weekly": -297.0763953846154,
+          "rebate_weekly": 221.40370692307692,
+          "wage_tax_weekly": 113.28755230769231,
+          "owner_tax_weekly": 9.32823
+        },
+        {
+          "group": 8,
+          "mean_consumption": 1099.4897016039133,
+          "transfer_weekly": -295.9495892307692,
+          "rebate_weekly": 221.40369692307692,
+          "wage_tax_weekly": 112.90725076923077,
+          "owner_tax_weekly": 16.84257076923077
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1152.8853277997514,
+          "transfer_weekly": -300.8368046153846,
+          "rebate_weekly": 221.40369153846154,
+          "wage_tax_weekly": 114.5691669230769,
+          "owner_tax_weekly": 26.14640153846154
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1357.5000143965788,
+          "transfer_weekly": -288.1352961538462,
+          "rebate_weekly": 221.40368615384617,
+          "wage_tax_weekly": 110.79082076923078,
+          "owner_tax_weekly": 72.12266846153845
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 3,
+      "components": {
+        "consumption_level": 6.844976599676462,
+        "consumption_distribution": -0.11367211313074232,
+        "leisure": 0.034192,
+        "occupation_changes": -1.2e-05,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.76548448654572,
+        "no_terminal": 6.76548448654572,
+        "no_explicit_leisure": 6.73129248654572,
+        "no_terminal_or_leisure": 6.73129248654572,
+        "no_bonus_for_searching": 6.75929248654572,
+        "no_leisure_or_extra_home": 6.719643941763061,
+        "only_current_consumption_without_extra_home": 6.719643941763061,
+        "half_terminal_assets": 6.76548448654572,
+        "double_terminal_assets": 6.76548448654572
+      },
+      "mean_consumption": 939.1513043084227,
+      "market_consumption": 781.4113043084226,
+      "extra_home": 7.74,
+      "searching": 774.0,
+      "leisure_searching": 0.0061920000000000005,
+      "leisure_other": 0.028,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 448.81184915531884,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 214.73533692307694,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 1.3868469230769231
+        },
+        {
+          "group": 2,
+          "mean_consumption": 457.09657606586836,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 214.73532769230766,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 3.449400769230769
+        },
+        {
+          "group": 3,
+          "mean_consumption": 473.68095345894875,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 214.73532846153847,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 7.578251538461539
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1014.0995736886852,
+          "transfer_weekly": -81.47836230769231,
+          "rebate_weekly": 214.73533,
+          "wage_tax_weekly": 54.14189384615385,
+          "owner_tax_weekly": 71.53030461538461
+        },
+        {
+          "group": 5,
+          "mean_consumption": 1052.388623623284,
+          "transfer_weekly": -274.4051423076923,
+          "rebate_weekly": 214.73532538461538,
+          "wage_tax_weekly": 110.62412,
+          "owner_tax_weekly": 9.11350923076923
+        },
+        {
+          "group": 6,
+          "mean_consumption": 1068.2550125586754,
+          "transfer_weekly": -273.31553,
+          "rebate_weekly": 214.73533384615385,
+          "wage_tax_weekly": 110.6612976923077,
+          "owner_tax_weekly": 12.591886153846154
+        },
+        {
+          "group": 7,
+          "mean_consumption": 1072.913029307617,
+          "transfer_weekly": -271.1759976923077,
+          "rebate_weekly": 214.73532615384616,
+          "wage_tax_weekly": 109.58740615384615,
+          "owner_tax_weekly": 15.540553846153847
+        },
+        {
+          "group": 8,
+          "mean_consumption": 1123.7296318806098,
+          "transfer_weekly": -271.73193076923076,
+          "rebate_weekly": 214.73532384615382,
+          "wage_tax_weekly": 109.71923153846153,
+          "owner_tax_weekly": 28.059244615384614
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1191.0898401774639,
+          "transfer_weekly": -273.99589076923075,
+          "rebate_weekly": 214.73533076923076,
+          "wage_tax_weekly": 110.59475846153845,
+          "owner_tax_weekly": 43.55914307692308
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1489.4479531677543,
+          "transfer_weekly": -263.91951,
+          "rebate_weekly": 214.73532846153847,
+          "wage_tax_weekly": 108.13682999999999,
+          "owner_tax_weekly": 120.15424999999999
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 4,
+      "components": {
+        "consumption_level": 6.8638175382972335,
+        "consumption_distribution": -0.12264903978650032,
+        "leisure": 0.0342,
+        "occupation_changes": -1.2e-05,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.7753564985107335,
+        "no_terminal": 6.7753564985107335,
+        "no_explicit_leisure": 6.741156498510733,
+        "no_terminal_or_leisure": 6.741156498510733,
+        "no_bonus_for_searching": 6.769156498510734,
+        "no_leisure_or_extra_home": 6.728554041541481,
+        "only_current_consumption_without_extra_home": 6.728554041541481,
+        "half_terminal_assets": 6.7753564985107335,
+        "double_terminal_assets": 6.7753564985107335
+      },
+      "mean_consumption": 957.0135386257396,
+      "market_consumption": 799.2635386257396,
+      "extra_home": 7.75,
+      "searching": 775.0,
+      "leisure_searching": 0.0062,
+      "leisure_other": 0.028,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 456.23600487703453,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 229.14060692307692,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 1.8055584615384617
+        },
+        {
+          "group": 2,
+          "mean_consumption": 466.05165753882704,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 229.14060307692307,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 4.490863076923077
+        },
+        {
+          "group": 3,
+          "mean_consumption": 485.70063369851556,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 229.1405915384615,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 9.866316153846153
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1062.4300959091777,
+          "transfer_weekly": -84.35730076923076,
+          "rebate_weekly": 229.14059692307694,
+          "wage_tax_weekly": 53.724932307692306,
+          "owner_tax_weekly": 93.12700307692309
+        },
+        {
+          "group": 5,
+          "mean_consumption": 1049.0022338390843,
+          "transfer_weekly": -282.93699,
+          "rebate_weekly": 229.14059,
+          "wage_tax_weekly": 110.97665307692309,
+          "owner_tax_weekly": 11.865068461538462
+        },
+        {
+          "group": 6,
+          "mean_consumption": 1063.5080614568544,
+          "transfer_weekly": -279.44357615384615,
+          "rebate_weekly": 229.14059384615385,
+          "wage_tax_weekly": 110.20131461538462,
+          "owner_tax_weekly": 16.393693076923075
+        },
+        {
+          "group": 7,
+          "mean_consumption": 1072.3496590910936,
+          "transfer_weekly": -277.57372846153845,
+          "rebate_weekly": 229.14060538461538,
+          "wage_tax_weekly": 109.37915538461539,
+          "owner_tax_weekly": 20.23265153846154
+        },
+        {
+          "group": 8,
+          "mean_consumption": 1134.4103006589714,
+          "transfer_weekly": -280.66449615384613,
+          "rebate_weekly": 229.14058769230772,
+          "wage_tax_weekly": 110.11647692307693,
+          "owner_tax_weekly": 36.530993076923075
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1212.7618183706193,
+          "transfer_weekly": -281.9408376923077,
+          "rebate_weekly": 229.14057384615384,
+          "wage_tax_weekly": 110.79288384615386,
+          "owner_tax_weekly": 56.71067153846155
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1567.6849208172177,
+          "transfer_weekly": -273.8885976923077,
+          "rebate_weekly": 229.1405915384615,
+          "wage_tax_weekly": 108.53278692307691,
+          "owner_tax_weekly": 156.43173076923077
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 5,
+      "components": {
+        "consumption_level": 6.879245631875442,
+        "consumption_distribution": -0.12308408731707932,
+        "leisure": 0.0336,
+        "occupation_changes": -1.2e-05,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.789749544558362,
+        "no_terminal": 6.789749544558362,
+        "no_explicit_leisure": 6.756149544558363,
+        "no_terminal_or_leisure": 6.756149544558363,
+        "no_bonus_for_searching": 6.784149544558362,
+        "no_leisure_or_extra_home": 6.744925451041412,
+        "only_current_consumption_without_extra_home": 6.744925451041412,
+        "half_terminal_assets": 6.789749544558362,
+        "double_terminal_assets": 6.789749544558362
+      },
+      "mean_consumption": 971.8929181462335,
+      "market_consumption": 814.8929181462335,
+      "extra_home": 7.0,
+      "searching": 700.0,
+      "leisure_searching": 0.0056,
+      "leisure_other": 0.027999999999999997,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 462.3971742211729,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 236.12320307692306,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 1.9005115384615385
+        },
+        {
+          "group": 2,
+          "mean_consumption": 472.5603769943976,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 236.12318000000002,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 4.727088461538462
+        },
+        {
+          "group": 3,
+          "mean_consumption": 492.9052040710666,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 236.12318769230768,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 10.38529076923077
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1083.1815289126578,
+          "transfer_weekly": -87.0320376923077,
+          "rebate_weekly": 236.1231884615385,
+          "wage_tax_weekly": 54.4377976923077,
+          "owner_tax_weekly": 98.02555384615384
+        },
+        {
+          "group": 5,
+          "mean_consumption": 1063.0421006830852,
+          "transfer_weekly": -289.84558230769227,
+          "rebate_weekly": 236.1231823076923,
+          "wage_tax_weekly": 112.75761230769231,
+          "owner_tax_weekly": 12.489186923076922
+        },
+        {
+          "group": 6,
+          "mean_consumption": 1075.164005118959,
+          "transfer_weekly": -283.0588161538462,
+          "rebate_weekly": 236.12318384615386,
+          "wage_tax_weekly": 111.15140538461537,
+          "owner_tax_weekly": 17.256043076923078
+        },
+        {
+          "group": 7,
+          "mean_consumption": 1086.6346328902655,
+          "transfer_weekly": -283.28355076923077,
+          "rebate_weekly": 236.12319538461537,
+          "wage_tax_weekly": 110.88279384615386,
+          "owner_tax_weekly": 21.296894615384616
+        },
+        {
+          "group": 8,
+          "mean_consumption": 1149.903660900429,
+          "transfer_weekly": -285.67017153846155,
+          "rebate_weekly": 236.1231869230769,
+          "wage_tax_weekly": 111.41487538461537,
+          "owner_tax_weekly": 38.45256307692308
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1229.5785454758056,
+          "transfer_weekly": -285.52760538461536,
+          "rebate_weekly": 236.12317,
+          "wage_tax_weekly": 111.73242846153846,
+          "owner_tax_weekly": 59.693711538461535
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1603.5619521944955,
+          "transfer_weekly": -284.1660484615385,
+          "rebate_weekly": 236.12318076923077,
+          "wage_tax_weekly": 111.17258461538461,
+          "owner_tax_weekly": 164.66017615384615
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 6,
+      "components": {
+        "consumption_level": 6.782080860536376,
+        "consumption_distribution": -0.13726596098196353,
+        "leisure": 0.039336,
+        "occupation_changes": -1.2e-05,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.684138899554412,
+        "no_terminal": 6.684138899554412,
+        "no_explicit_leisure": 6.644802899554413,
+        "no_terminal_or_leisure": 6.644802899554413,
+        "no_bonus_for_searching": 6.672802899554412,
+        "no_leisure_or_extra_home": 6.624871327110336,
+        "only_current_consumption_without_extra_home": 6.624871327110336,
+        "half_terminal_assets": 6.684138899554412,
+        "double_terminal_assets": 6.684138899554412
+      },
+      "mean_consumption": 881.9019310476068,
+      "market_consumption": 720.5659310476068,
+      "extra_home": 11.336,
+      "searching": 1417.0,
+      "leisure_searching": 0.011336,
+      "leisure_other": 0.028000000000000004,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 417.80349745040377,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 193.01935923076923,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 1.9564923076923078
+        },
+        {
+          "group": 2,
+          "mean_consumption": 427.8950866944101,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 193.0193376923077,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 4.866256923076923
+        },
+        {
+          "group": 3,
+          "mean_consumption": 448.0964250123169,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 193.01934615384616,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 10.69107153846154
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1013.0644024224661,
+          "transfer_weekly": -71.35384769230768,
+          "rebate_weekly": 193.01934923076925,
+          "wage_tax_weekly": 50.40883923076923,
+          "owner_tax_weekly": 100.91169076923077
+        },
+        {
+          "group": 5,
+          "mean_consumption": 952.1398759962351,
+          "transfer_weekly": -237.3129869230769,
+          "rebate_weekly": 193.01934076923078,
+          "wage_tax_weekly": 99.24554076923077,
+          "owner_tax_weekly": 12.85691923076923
+        },
+        {
+          "group": 6,
+          "mean_consumption": 956.3255695645641,
+          "transfer_weekly": -223.63379615384616,
+          "rebate_weekly": 193.01934076923078,
+          "wage_tax_weekly": 95.75325000000001,
+          "owner_tax_weekly": 17.764085384615385
+        },
+        {
+          "group": 7,
+          "mean_consumption": 975.0291015426064,
+          "transfer_weekly": -230.49737076923077,
+          "rebate_weekly": 193.01935230769232,
+          "wage_tax_weekly": 97.2768,
+          "owner_tax_weekly": 21.92392076923077
+        },
+        {
+          "group": 8,
+          "mean_consumption": 1040.0574650634376,
+          "transfer_weekly": -234.97965923076922,
+          "rebate_weekly": 193.01934538461538,
+          "wage_tax_weekly": 98.36283384615385,
+          "owner_tax_weekly": 39.58469461538462
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1107.6516849382722,
+          "transfer_weekly": -224.04352692307694,
+          "rebate_weekly": 193.01932846153846,
+          "wage_tax_weekly": 95.79388076923077,
+          "owner_tax_weekly": 61.45123
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1480.956201791356,
+          "transfer_weekly": -222.86193153846153,
+          "rebate_weekly": 193.01934,
+          "wage_tax_weekly": 95.46736,
+          "owner_tax_weekly": 169.50816615384616
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 7,
+      "components": {
+        "consumption_level": 6.786520305280721,
+        "consumption_distribution": -0.13325887084147414,
+        "leisure": 0.039016,
+        "occupation_changes": -1.2e-05,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.692265434439247,
+        "no_terminal": 6.692265434439247,
+        "no_explicit_leisure": 6.653249434439247,
+        "no_terminal_or_leisure": 6.653249434439247,
+        "no_bonus_for_searching": 6.6812494344392475,
+        "no_leisure_or_extra_home": 6.6339237654912235,
+        "only_current_consumption_without_extra_home": 6.6339237654912235,
+        "half_terminal_assets": 6.692265434439247,
+        "double_terminal_assets": 6.692265434439247
+      },
+      "mean_consumption": 885.8257893720311,
+      "market_consumption": 724.809789372031,
+      "extra_home": 11.016,
+      "searching": 1377.0,
+      "leisure_searching": 0.011016,
+      "leisure_other": 0.028000000000000004,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 421.3921665442968,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 192.04716923076924,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 1.7872500000000002
+        },
+        {
+          "group": 2,
+          "mean_consumption": 430.9319955319834,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 192.04714076923077,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 4.445316153846154
+        },
+        {
+          "group": 3,
+          "mean_consumption": 450.02880954864514,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 192.04714846153846,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 9.766270769230768
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1003.8313258783847,
+          "transfer_weekly": -72.49933461538461,
+          "rebate_weekly": 192.0471546153846,
+          "wage_tax_weekly": 50.721982307692315,
+          "owner_tax_weekly": 92.18270538461539
+        },
+        {
+          "group": 5,
+          "mean_consumption": 968.0139637415532,
+          "transfer_weekly": -242.16469999999998,
+          "rebate_weekly": 192.04714846153846,
+          "wage_tax_weekly": 100.54247076923077,
+          "owner_tax_weekly": 11.744767692307693
+        },
+        {
+          "group": 6,
+          "mean_consumption": 969.213359150177,
+          "transfer_weekly": -226.5988,
+          "rebate_weekly": 192.04714076923077,
+          "wage_tax_weekly": 96.57362,
+          "owner_tax_weekly": 16.227473076923076
+        },
+        {
+          "group": 7,
+          "mean_consumption": 986.3533465722882,
+          "transfer_weekly": -232.76958769230768,
+          "rebate_weekly": 192.04717846153846,
+          "wage_tax_weekly": 97.89613846153846,
+          "owner_tax_weekly": 20.02747
+        },
+        {
+          "group": 8,
+          "mean_consumption": 1047.4875471269602,
+          "transfer_weekly": -236.43144153846154,
+          "rebate_weekly": 192.04715846153846,
+          "wage_tax_weekly": 98.78941846153846,
+          "owner_tax_weekly": 36.16056769230769
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1113.6098003637321,
+          "transfer_weekly": -228.18604846153846,
+          "rebate_weekly": 192.04714384615386,
+          "wage_tax_weekly": 96.93925692307693,
+          "owner_tax_weekly": 56.13562846153846
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1467.39557926229,
+          "transfer_weekly": -228.51401076923077,
+          "rebate_weekly": 192.04716769230768,
+          "wage_tax_weekly": 96.94961153846154,
+          "owner_tax_weekly": 154.84549307692308
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 8,
+      "components": {
+        "consumption_level": 6.779038376051886,
+        "consumption_distribution": -0.13880454765973305,
+        "leisure": 0.039048,
+        "occupation_changes": -1.2e-05,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.679269828392154,
+        "no_terminal": 6.679269828392154,
+        "no_explicit_leisure": 6.6402218283921535,
+        "no_terminal_or_leisure": 6.6402218283921535,
+        "no_bonus_for_searching": 6.668221828392154,
+        "no_leisure_or_extra_home": 6.620456623476001,
+        "only_current_consumption_without_extra_home": 6.620456623476001,
+        "half_terminal_assets": 6.679269828392154,
+        "double_terminal_assets": 6.679269828392154
+      },
+      "mean_consumption": 879.2228357251622,
+      "market_consumption": 718.174835725162,
+      "extra_home": 11.048,
+      "searching": 1381.0,
+      "leisure_searching": 0.011048,
+      "leisure_other": 0.027999999999999997,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 410.5101595816325,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 177.91105153846155,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 1.8348961538461537
+        },
+        {
+          "group": 2,
+          "mean_consumption": 420.25448632370234,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 177.91103384615386,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 4.563856153846154
+        },
+        {
+          "group": 3,
+          "mean_consumption": 439.7607219480649,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 177.91103,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 10.026706923076922
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1001.3440509883524,
+          "transfer_weekly": -72.78843153846154,
+          "rebate_weekly": 177.91103923076923,
+          "wage_tax_weekly": 50.77349846153846,
+          "owner_tax_weekly": 94.64075846153847
+        },
+        {
+          "group": 5,
+          "mean_consumption": 960.4242555524684,
+          "transfer_weekly": -242.07559230769232,
+          "rebate_weekly": 177.91102615384617,
+          "wage_tax_weekly": 100.50946615384615,
+          "owner_tax_weekly": 12.057944615384615
+        },
+        {
+          "group": 6,
+          "mean_consumption": 960.9413378578674,
+          "transfer_weekly": -226.05299846153846,
+          "rebate_weekly": 177.91102846153845,
+          "wage_tax_weekly": 96.37147076923077,
+          "owner_tax_weekly": 16.66018076923077
+        },
+        {
+          "group": 7,
+          "mean_consumption": 976.5915980241999,
+          "transfer_weekly": -229.8089315384615,
+          "rebate_weekly": 177.91106307692309,
+          "wage_tax_weekly": 97.13292923076924,
+          "owner_tax_weekly": 20.561506153846153
+        },
+        {
+          "group": 8,
+          "mean_consumption": 1042.5629813661853,
+          "transfer_weekly": -237.0077769230769,
+          "rebate_weekly": 177.91104923076924,
+          "wage_tax_weekly": 98.94732,
+          "owner_tax_weekly": 37.12481384615385
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1109.2255456102887,
+          "transfer_weekly": -228.03871307692307,
+          "rebate_weekly": 177.91102923076923,
+          "wage_tax_weekly": 96.8846876923077,
+          "owner_tax_weekly": 57.63250769230769
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1470.6132199988592,
+          "transfer_weekly": -228.36953384615381,
+          "rebate_weekly": 177.91104153846155,
+          "wage_tax_weekly": 96.89609846153846,
+          "owner_tax_weekly": 158.9744623076923
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 9,
+      "components": {
+        "consumption_level": 6.779092878136998,
+        "consumption_distribution": -0.13861327038188342,
+        "leisure": 0.039192,
+        "occupation_changes": -6e-06,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.679665607755115,
+        "no_terminal": 6.679665607755115,
+        "no_explicit_leisure": 6.640473607755115,
+        "no_terminal_or_leisure": 6.640473607755115,
+        "no_bonus_for_searching": 6.668473607755114,
+        "no_leisure_or_extra_home": 6.620514908869845,
+        "only_current_consumption_without_extra_home": 6.620514908869845,
+        "half_terminal_assets": 6.679665607755115,
+        "double_terminal_assets": 6.679665607755115
+      },
+      "mean_consumption": 879.2707565088665,
+      "market_consumption": 718.0787565088666,
+      "extra_home": 11.192,
+      "searching": 1399.0,
+      "leisure_searching": 0.011192,
+      "leisure_other": 0.027999999999999997,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 410.451283160855,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 176.84205846153847,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 1.8248215384615385
+        },
+        {
+          "group": 2,
+          "mean_consumption": 420.1511990554299,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 176.84206,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 4.538830769230769
+        },
+        {
+          "group": 3,
+          "mean_consumption": 439.5684397064536,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 176.84204846153847,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 9.971681538461539
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1000.2902327098116,
+          "transfer_weekly": -72.00991076923077,
+          "rebate_weekly": 176.8420469230769,
+          "wage_tax_weekly": 50.596269230769224,
+          "owner_tax_weekly": 94.12150461538462
+        },
+        {
+          "group": 5,
+          "mean_consumption": 961.1217997867728,
+          "transfer_weekly": -240.73006692307692,
+          "rebate_weekly": 176.84203846153846,
+          "wage_tax_weekly": 100.17779076923077,
+          "owner_tax_weekly": 11.991793076923077
+        },
+        {
+          "group": 6,
+          "mean_consumption": 965.385588739032,
+          "transfer_weekly": -228.40314,
+          "rebate_weekly": 176.84204846153847,
+          "wage_tax_weekly": 97.01967538461538,
+          "owner_tax_weekly": 16.568771538461537
+        },
+        {
+          "group": 7,
+          "mean_consumption": 980.052088675544,
+          "transfer_weekly": -230.9394669230769,
+          "rebate_weekly": 176.8420569230769,
+          "wage_tax_weekly": 97.49609307692307,
+          "owner_tax_weekly": 20.448675384615385
+        },
+        {
+          "group": 8,
+          "mean_consumption": 1043.6848751186833,
+          "transfer_weekly": -236.34214461538463,
+          "rebate_weekly": 176.84206,
+          "wage_tax_weekly": 98.81190307692307,
+          "owner_tax_weekly": 36.921086153846154
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1104.630754900656,
+          "transfer_weekly": -222.20929153846157,
+          "rebate_weekly": 176.84203615384615,
+          "wage_tax_weekly": 95.39231076923078,
+          "owner_tax_weekly": 57.316293076923074
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1467.3713032354274,
+          "transfer_weekly": -226.04541,
+          "rebate_weekly": 176.8420476923077,
+          "wage_tax_weekly": 96.25753538461538,
+          "owner_tax_weekly": 158.10223538461537
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 10,
+      "components": {
+        "consumption_level": 6.875481584914428,
+        "consumption_distribution": -0.12131782735155738,
+        "leisure": 0.032512,
+        "occupation_changes": -0.00011399999999999999,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.78656175756287,
+        "no_terminal": 6.78656175756287,
+        "no_explicit_leisure": 6.75404975756287,
+        "no_terminal_or_leisure": 6.75404975756287,
+        "no_bonus_for_searching": 6.78204975756287,
+        "no_leisure_or_extra_home": 6.743388500400543,
+        "only_current_consumption_without_extra_home": 6.743388500400543,
+        "half_terminal_assets": 6.78656175756287,
+        "double_terminal_assets": 6.78656175756287
+      },
+      "mean_consumption": 968.2415438444957,
+      "market_consumption": 811.4735438444958,
+      "extra_home": 6.768,
+      "searching": 564.0,
+      "leisure_searching": 0.0045119999999999995,
+      "leisure_other": 0.028,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 455.80236969605494,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 229.98399461538463,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 1.8754730769230767
+        },
+        {
+          "group": 2,
+          "mean_consumption": 465.6427030358412,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 229.98397076923078,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 4.664769230769231
+        },
+        {
+          "group": 3,
+          "mean_consumption": 485.3411012064236,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 229.98398,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 10.248383846153846
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1077.9201009933226,
+          "transfer_weekly": -98.41105076923077,
+          "rebate_weekly": 229.98398153846153,
+          "wage_tax_weekly": 57.430022307692305,
+          "owner_tax_weekly": 96.73352692307692
+        },
+        {
+          "group": 5,
+          "mean_consumption": 1066.6729600393865,
+          "transfer_weekly": -300.0747715384615,
+          "rebate_weekly": 229.98396923076922,
+          "wage_tax_weekly": 115.4350923076923,
+          "owner_tax_weekly": 12.324569230769232
+        },
+        {
+          "group": 6,
+          "mean_consumption": 1083.073268122045,
+          "transfer_weekly": -298.8398146153846,
+          "rebate_weekly": 229.98397153846153,
+          "wage_tax_weekly": 115.21843923076922,
+          "owner_tax_weekly": 17.028567692307693
+        },
+        {
+          "group": 7,
+          "mean_consumption": 1090.135125794799,
+          "transfer_weekly": -293.87003153846155,
+          "rebate_weekly": 229.98398615384613,
+          "wage_tax_weekly": 113.69259615384615,
+          "owner_tax_weekly": 21.016176153846153
+        },
+        {
+          "group": 8,
+          "mean_consumption": 1147.4034554576176,
+          "transfer_weekly": -292.3753738461538,
+          "rebate_weekly": 229.98397615384616,
+          "wage_tax_weekly": 113.17606307692309,
+          "owner_tax_weekly": 37.94572384615385
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1225.2636966729415,
+          "transfer_weekly": -293.63504923076925,
+          "rebate_weekly": 229.98396,
+          "wage_tax_weekly": 113.79073846153845,
+          "owner_tax_weekly": 58.90692076923077
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1585.1606574265259,
+          "transfer_weekly": -289.8606169230769,
+          "rebate_weekly": 229.98397384615387,
+          "wage_tax_weekly": 112.61501769230769,
+          "owner_tax_weekly": 162.48981923076923
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 11,
+      "components": {
+        "consumption_level": 6.889042080616304,
+        "consumption_distribution": -0.1219725946019583,
+        "leisure": 0.032591999999999996,
+        "occupation_changes": -3e-05,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.799631486014346,
+        "no_terminal": 6.799631486014346,
+        "no_explicit_leisure": 6.767039486014346,
+        "no_terminal_or_leisure": 6.767039486014346,
+        "no_bonus_for_searching": 6.795039486014346,
+        "no_leisure_or_extra_home": 6.756513595612023,
+        "only_current_consumption_without_extra_home": 6.756513595612023,
+        "half_terminal_assets": 6.799631486014346,
+        "double_terminal_assets": 6.799631486014346
+      },
+      "mean_consumption": 981.4608064447068,
+      "market_consumption": 824.5728064447068,
+      "extra_home": 6.888,
+      "searching": 574.0,
+      "leisure_searching": 0.004592000000000001,
+      "leisure_other": 0.027999999999999997,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 468.80164491603244,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 256.41630923076923,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 2.181706923076923
+        },
+        {
+          "group": 2,
+          "mean_consumption": 479.5080549779077,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 256.4162830769231,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 5.4264069230769225
+        },
+        {
+          "group": 3,
+          "mean_consumption": 500.94012809114497,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 256.4162923076923,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 11.921732307692308
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1111.860959421128,
+          "transfer_weekly": -98.94591230769231,
+          "rebate_weekly": 256.41629307692307,
+          "wage_tax_weekly": 57.572564615384614,
+          "owner_tax_weekly": 112.52784384615383
+        },
+        {
+          "group": 5,
+          "mean_consumption": 1062.3499335156469,
+          "transfer_weekly": -297.4312846153846,
+          "rebate_weekly": 256.4162830769231,
+          "wage_tax_weekly": 114.7338023076923,
+          "owner_tax_weekly": 14.336889999999999
+        },
+        {
+          "group": 6,
+          "mean_consumption": 1079.963749121616,
+          "transfer_weekly": -296.0552407692308,
+          "rebate_weekly": 256.4162823076923,
+          "wage_tax_weekly": 114.46489461538462,
+          "owner_tax_weekly": 19.808924615384615
+        },
+        {
+          "group": 7,
+          "mean_consumption": 1092.0266723249833,
+          "transfer_weekly": -295.3672430769231,
+          "rebate_weekly": 256.4162984615385,
+          "wage_tax_weekly": 114.02489692307692,
+          "owner_tax_weekly": 24.447624615384616
+        },
+        {
+          "group": 8,
+          "mean_consumption": 1152.2963957841996,
+          "transfer_weekly": -290.47113384615386,
+          "rebate_weekly": 256.41628846153844,
+          "wage_tax_weekly": 112.69301384615385,
+          "owner_tax_weekly": 44.14136923076923
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1235.8861892804584,
+          "transfer_weekly": -291.667196923077,
+          "rebate_weekly": 256.4162723076923,
+          "wage_tax_weekly": 113.2285723076923,
+          "owner_tax_weekly": 68.52501846153847
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1630.9743370139506,
+          "transfer_weekly": -290.7212907692308,
+          "rebate_weekly": 256.41628615384616,
+          "wage_tax_weekly": 112.82267538461538,
+          "owner_tax_weekly": 189.02058538461537
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 12,
+      "components": {
+        "consumption_level": 6.8923321901928105,
+        "consumption_distribution": -0.12296661046009749,
+        "leisure": 0.032656000000000004,
+        "occupation_changes": -3e-05,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.8019915797327135,
+        "no_terminal": 6.8019915797327135,
+        "no_explicit_leisure": 6.769335579732713,
+        "no_terminal_or_leisure": 6.769335579732713,
+        "no_bonus_for_searching": 6.797335579732714,
+        "no_leisure_or_extra_home": 6.75869532384292,
+        "only_current_consumption_without_extra_home": 6.75869532384292,
+        "half_terminal_assets": 6.8019915797327135,
+        "double_terminal_assets": 6.8019915797327135
+      },
+      "mean_consumption": 984.6952379423013,
+      "market_consumption": 827.7112379423013,
+      "extra_home": 6.984,
+      "searching": 582.0,
+      "leisure_searching": 0.004656,
+      "leisure_other": 0.028000000000000004,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 469.5687778841432,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 257.44200923076926,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 2.232933846153846
+        },
+        {
+          "group": 2,
+          "mean_consumption": 480.43778749220564,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 257.44201846153845,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 5.553849230769231
+        },
+        {
+          "group": 3,
+          "mean_consumption": 502.1952696548323,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 257.44199846153845,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 12.20165923076923
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1120.5451995134126,
+          "transfer_weekly": -101.85112384615385,
+          "rebate_weekly": 257.4419946153846,
+          "wage_tax_weekly": 58.315235384615384,
+          "owner_tax_weekly": 115.17017384615384
+        },
+        {
+          "group": 5,
+          "mean_consumption": 1062.5151033625414,
+          "transfer_weekly": -295.75954538461536,
+          "rebate_weekly": 257.44199692307694,
+          "wage_tax_weekly": 114.33686153846155,
+          "owner_tax_weekly": 14.673558461538462
+        },
+        {
+          "group": 6,
+          "mean_consumption": 1079.629780235991,
+          "transfer_weekly": -293.1578753846154,
+          "rebate_weekly": 257.44201230769227,
+          "wage_tax_weekly": 113.78068538461538,
+          "owner_tax_weekly": 20.274090769230767
+        },
+        {
+          "group": 7,
+          "mean_consumption": 1094.2406508777017,
+          "transfer_weekly": -295.03617,
+          "rebate_weekly": 257.44201923076923,
+          "wage_tax_weekly": 114.01338846153845,
+          "owner_tax_weekly": 25.021676153846155
+        },
+        {
+          "group": 8,
+          "mean_consumption": 1155.4060009362065,
+          "transfer_weekly": -290.37040461538464,
+          "rebate_weekly": 257.4420130769231,
+          "wage_tax_weekly": 112.71126153846154,
+          "owner_tax_weekly": 45.17789
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1239.7099747941097,
+          "transfer_weekly": -291.02979999999997,
+          "rebate_weekly": 257.4419846153846,
+          "wage_tax_weekly": 113.10361153846155,
+          "owner_tax_weekly": 70.13411846153846
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1642.7038346718693,
+          "transfer_weekly": -292.14430384615383,
+          "rebate_weekly": 257.4419992307692,
+          "wage_tax_weekly": 113.23860615384615,
+          "owner_tax_weekly": 193.45913153846155
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 13,
+      "components": {
+        "consumption_level": 6.894231435982226,
+        "consumption_distribution": -0.12415042714986235,
+        "leisure": 0.032712,
+        "occupation_changes": -3e-05,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.802763008832364,
+        "no_terminal": 6.802763008832364,
+        "no_explicit_leisure": 6.770051008832364,
+        "no_terminal_or_leisure": 6.770051008832364,
+        "no_bonus_for_searching": 6.798051008832364,
+        "no_leisure_or_extra_home": 6.759264620909728,
+        "only_current_consumption_without_extra_home": 6.759264620909728,
+        "half_terminal_assets": 6.802763008832364,
+        "double_terminal_assets": 6.802763008832364
+      },
+      "mean_consumption": 986.5671933158021,
+      "market_consumption": 829.4991933158021,
+      "extra_home": 7.068,
+      "searching": 589.0,
+      "leisure_searching": 0.004712,
+      "leisure_other": 0.027999999999999997,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 469.7591520536735,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 258.1206223076923,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 2.2881453846153845
+        },
+        {
+          "group": 2,
+          "mean_consumption": 480.79664865977014,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 258.1206130769231,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 5.6912038461538454
+        },
+        {
+          "group": 3,
+          "mean_consumption": 502.89157415771047,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 258.1206038461538,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 12.503421538461538
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1125.2572546985186,
+          "transfer_weekly": -100.83479384615384,
+          "rebate_weekly": 258.12061923076925,
+          "wage_tax_weekly": 58.049928461538464,
+          "owner_tax_weekly": 118.01837076923078
+        },
+        {
+          "group": 5,
+          "mean_consumption": 1061.9356284316275,
+          "transfer_weekly": -294.80058461538465,
+          "rebate_weekly": 258.12060461538465,
+          "wage_tax_weekly": 114.09280230769231,
+          "owner_tax_weekly": 15.036424615384615
+        },
+        {
+          "group": 6,
+          "mean_consumption": 1076.6976353786379,
+          "transfer_weekly": -288.90754923076923,
+          "rebate_weekly": 258.12061,
+          "wage_tax_weekly": 112.70649307692307,
+          "owner_tax_weekly": 20.775480769230768
+        },
+        {
+          "group": 7,
+          "mean_consumption": 1096.935514466182,
+          "transfer_weekly": -297.6969184615385,
+          "rebate_weekly": 258.1206176923077,
+          "wage_tax_weekly": 114.6655176923077,
+          "owner_tax_weekly": 25.64048230769231
+        },
+        {
+          "group": 8,
+          "mean_consumption": 1158.218133797384,
+          "transfer_weekly": -291.73539307692306,
+          "rebate_weekly": 258.1206107692308,
+          "wage_tax_weekly": 113.05014461538461,
+          "owner_tax_weekly": 46.29515076923077
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1241.3246863719537,
+          "transfer_weekly": -289.4715069230769,
+          "rebate_weekly": 258.1206,
+          "wage_tax_weekly": 112.69313384615384,
+          "owner_tax_weekly": 71.86855
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1651.8557051425637,
+          "transfer_weekly": -292.07008384615386,
+          "rebate_weekly": 258.12060615384615,
+          "wage_tax_weekly": 113.2111176923077,
+          "owner_tax_weekly": 198.24342076923077
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 14,
+      "components": {
+        "consumption_level": 6.881252805525422,
+        "consumption_distribution": -0.1267671396651977,
+        "leisure": 0.033368,
+        "occupation_changes": -3.5999999999999994e-05,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.787817665860225,
+        "no_terminal": 6.787817665860225,
+        "no_explicit_leisure": 6.754449665860225,
+        "no_terminal_or_leisure": 6.754449665860225,
+        "no_bonus_for_searching": 6.782449665860225,
+        "no_leisure_or_extra_home": 6.743914634856921,
+        "only_current_consumption_without_extra_home": 6.743914634856921,
+        "half_terminal_assets": 6.787817665860225,
+        "double_terminal_assets": 6.787817665860225
+      },
+      "mean_consumption": 973.8456350675311,
+      "market_consumption": 817.1356350675311,
+      "extra_home": 6.71,
+      "searching": 671.0,
+      "leisure_searching": 0.005368,
+      "leisure_other": 0.028,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 463.7699244902258,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 253.71575461538464,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 2.342193846153846
+        },
+        {
+          "group": 2,
+          "mean_consumption": 474.90205159557064,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 253.71575461538464,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 5.825668461538461
+        },
+        {
+          "group": 3,
+          "mean_consumption": 497.1864262289229,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 253.71573923076923,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 12.798863076923078
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1117.2916247915894,
+          "transfer_weekly": -98.30626230769231,
+          "rebate_weekly": 253.71574,
+          "wage_tax_weekly": 57.39121153846153,
+          "owner_tax_weekly": 120.8068046153846
+        },
+        {
+          "group": 5,
+          "mean_consumption": 1046.1569155637476,
+          "transfer_weekly": -290.36056692307693,
+          "rebate_weekly": 253.71574923076923,
+          "wage_tax_weekly": 112.89279538461538,
+          "owner_tax_weekly": 15.391706153846155
+        },
+        {
+          "group": 6,
+          "mean_consumption": 1057.542443704791,
+          "transfer_weekly": -281.1673492307692,
+          "rebate_weekly": 253.71574538461536,
+          "wage_tax_weekly": 110.61752846153847,
+          "owner_tax_weekly": 21.266353846153844
+        },
+        {
+          "group": 7,
+          "mean_consumption": 1075.7342137380906,
+          "transfer_weekly": -286.7359915384615,
+          "rebate_weekly": 253.71577846153846,
+          "wage_tax_weekly": 111.77257846153847,
+          "owner_tax_weekly": 26.24630307692308
+        },
+        {
+          "group": 8,
+          "mean_consumption": 1141.8293992275185,
+          "transfer_weekly": -285.7378976923077,
+          "rebate_weekly": 253.7157630769231,
+          "wage_tax_weekly": 111.43995846153845,
+          "owner_tax_weekly": 47.388956923076925
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1225.9846055216892,
+          "transfer_weekly": -283.99577230769233,
+          "rebate_weekly": 253.7157276923077,
+          "wage_tax_weekly": 111.22063538461539,
+          "owner_tax_weekly": 73.56657692307692
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1638.0587458131658,
+          "transfer_weekly": -284.69276384615387,
+          "rebate_weekly": 253.7157446153846,
+          "wage_tax_weekly": 111.20099615384616,
+          "owner_tax_weekly": 202.92733153846154
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 15,
+      "components": {
+        "consumption_level": 6.887838110973415,
+        "consumption_distribution": -0.12675468436690807,
+        "leisure": 0.033192,
+        "occupation_changes": -3e-05,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.794245426606507,
+        "no_terminal": 6.794245426606507,
+        "no_explicit_leisure": 6.761053426606507,
+        "no_terminal_or_leisure": 6.761053426606507,
+        "no_bonus_for_searching": 6.789053426606507,
+        "no_leisure_or_extra_home": 6.750937389320956,
+        "only_current_consumption_without_extra_home": 6.750937389320956,
+        "half_terminal_assets": 6.794245426606507,
+        "double_terminal_assets": 6.794245426606507
+      },
+      "mean_consumption": 980.2798684774451,
+      "market_consumption": 823.7898684774451,
+      "extra_home": 6.49,
+      "searching": 649.0,
+      "leisure_searching": 0.0051920000000000004,
+      "leisure_other": 0.027999999999999997,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 466.4806644475403,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 255.78910307692306,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 2.3651853846153847
+        },
+        {
+          "group": 2,
+          "mean_consumption": 477.70594822607165,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 255.78909153846155,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 5.882827692307693
+        },
+        {
+          "group": 3,
+          "mean_consumption": 500.1767170522022,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 255.78909153846155,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 12.92441
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1122.9540426179533,
+          "transfer_weekly": -96.90744000000001,
+          "rebate_weekly": 255.78910076923077,
+          "wage_tax_weekly": 57.039796153846154,
+          "owner_tax_weekly": 121.99204692307691
+        },
+        {
+          "group": 5,
+          "mean_consumption": 1055.572057441172,
+          "transfer_weekly": -295.09546,
+          "rebate_weekly": 255.7890876923077,
+          "wage_tax_weekly": 114.14645923076922,
+          "owner_tax_weekly": 15.542731538461538
+        },
+        {
+          "group": 6,
+          "mean_consumption": 1061.9325033499845,
+          "transfer_weekly": -280.0373215384615,
+          "rebate_weekly": 255.78908692307695,
+          "wage_tax_weekly": 110.36566538461538,
+          "owner_tax_weekly": 21.474978461538463
+        },
+        {
+          "group": 7,
+          "mean_consumption": 1082.1916513181561,
+          "transfer_weekly": -287.9319853846154,
+          "rebate_weekly": 255.78910000000002,
+          "wage_tax_weekly": 112.10442769230768,
+          "owner_tax_weekly": 26.503794615384614
+        },
+        {
+          "group": 8,
+          "mean_consumption": 1150.7672519066862,
+          "transfer_weekly": -289.52799384615383,
+          "rebate_weekly": 255.78909846153846,
+          "wage_tax_weekly": 112.39925230769231,
+          "owner_tax_weekly": 47.853892307692306
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1237.429664876502,
+          "transfer_weekly": -289.2563515384615,
+          "rebate_weekly": 255.78908615384614,
+          "wage_tax_weekly": 112.61344153846153,
+          "owner_tax_weekly": 74.28836769230769
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1647.5881835381826,
+          "transfer_weekly": -284.23753,
+          "rebate_weekly": 255.78909307692308,
+          "wage_tax_weekly": 111.08794461538463,
+          "owner_tax_weekly": 204.91825076923078
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 16,
+      "components": {
+        "consumption_level": 6.892297325915892,
+        "consumption_distribution": -0.1275195315599662,
+        "leisure": 0.03312,
+        "occupation_changes": -3.5999999999999994e-05,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.797861794355926,
+        "no_terminal": 6.797861794355926,
+        "no_explicit_leisure": 6.764741794355926,
+        "no_terminal_or_leisure": 6.764741794355926,
+        "no_bonus_for_searching": 6.792741794355926,
+        "no_leisure_or_extra_home": 6.754850599100105,
+        "only_current_consumption_without_extra_home": 6.754850599100105,
+        "half_terminal_assets": 6.797861794355926,
+        "double_terminal_assets": 6.797861794355926
+      },
+      "mean_consumption": 984.6609078532953,
+      "market_consumption": 828.2609078532953,
+      "extra_home": 6.4,
+      "searching": 640.0,
+      "leisure_searching": 0.00512,
+      "leisure_other": 0.027999999999999997,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 467.9800629565879,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 257.6756084615385,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 2.423576923076923
+        },
+        {
+          "group": 2,
+          "mean_consumption": 479.3972564553451,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 257.6755907692308,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 6.028049230769231
+        },
+        {
+          "group": 3,
+          "mean_consumption": 502.25223403082475,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 257.67559384615384,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 13.243486153846153
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1130.4116359642046,
+          "transfer_weekly": -96.37144384615384,
+          "rebate_weekly": 257.67559846153847,
+          "wage_tax_weekly": 56.89683307692308,
+          "owner_tax_weekly": 125.00378923076923
+        },
+        {
+          "group": 5,
+          "mean_consumption": 1058.2137811951645,
+          "transfer_weekly": -295.89971076923075,
+          "rebate_weekly": 257.6755907692308,
+          "wage_tax_weekly": 114.33321846153846,
+          "owner_tax_weekly": 15.926423846153845
+        },
+        {
+          "group": 6,
+          "mean_consumption": 1064.3367870804161,
+          "transfer_weekly": -280.5514192307692,
+          "rebate_weekly": 257.67558307692303,
+          "wage_tax_weekly": 110.44496153846154,
+          "owner_tax_weekly": 22.00516923076923
+        },
+        {
+          "group": 7,
+          "mean_consumption": 1087.6916656198766,
+          "transfer_weekly": -291.2435123076923,
+          "rebate_weekly": 257.67561461538463,
+          "wage_tax_weekly": 112.94203307692308,
+          "owner_tax_weekly": 27.158115384615385
+        },
+        {
+          "group": 8,
+          "mean_consumption": 1153.4548789036292,
+          "transfer_weekly": -288.1073030769231,
+          "rebate_weekly": 257.67560307692304,
+          "wage_tax_weekly": 112.03974000000001,
+          "owner_tax_weekly": 49.03529384615384
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1243.4068216974429,
+          "transfer_weekly": -290.12744615384617,
+          "rebate_weekly": 257.67558461538465,
+          "wage_tax_weekly": 112.82495923076922,
+          "owner_tax_weekly": 76.12239076923076
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1659.463954629461,
+          "transfer_weekly": -283.93773153846155,
+          "rebate_weekly": 257.67560000000003,
+          "wage_tax_weekly": 110.97690846153846,
+          "owner_tax_weekly": 209.97726307692307
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 17,
+      "components": {
+        "consumption_level": 6.885860477552423,
+        "consumption_distribution": -0.12988647559765631,
+        "leisure": 0.03372,
+        "occupation_changes": -5.4e-05,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.789640001954766,
+        "no_terminal": 6.789640001954766,
+        "no_explicit_leisure": 6.755920001954766,
+        "no_terminal_or_leisure": 6.755920001954766,
+        "no_bonus_for_searching": 6.783920001954765,
+        "no_leisure_or_extra_home": 6.744782459145827,
+        "only_current_consumption_without_extra_home": 6.744782459145827,
+        "half_terminal_assets": 6.789640001954766,
+        "double_terminal_assets": 6.789640001954766
+      },
+      "mean_consumption": 978.343149938488,
+      "market_consumption": 821.193149938488,
+      "extra_home": 7.15,
+      "searching": 715.0,
+      "leisure_searching": 0.00572,
+      "leisure_other": 0.028,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 464.0739531463153,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 253.7729053846154,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 2.483373076923077
+        },
+        {
+          "group": 2,
+          "mean_consumption": 475.6649606642501,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 253.77290307692306,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 6.176786923076923
+        },
+        {
+          "group": 3,
+          "mean_consumption": 498.8678461666107,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 253.77288923076924,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 13.570223846153848
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1130.1548704970603,
+          "transfer_weekly": -94.97340307692308,
+          "rebate_weekly": 253.77289384615383,
+          "wage_tax_weekly": 56.490150769230766,
+          "owner_tax_weekly": 128.08763153846155
+        },
+        {
+          "group": 5,
+          "mean_consumption": 1043.6614807876138,
+          "transfer_weekly": -285.83396307692306,
+          "rebate_weekly": 253.7728923076923,
+          "wage_tax_weekly": 111.60516384615384,
+          "owner_tax_weekly": 16.31933153846154
+        },
+        {
+          "group": 6,
+          "mean_consumption": 1049.9079670171673,
+          "transfer_weekly": -269.8479830769231,
+          "rebate_weekly": 253.77289307692308,
+          "wage_tax_weekly": 107.59183615384615,
+          "owner_tax_weekly": 22.54804
+        },
+        {
+          "group": 7,
+          "mean_consumption": 1084.6449364496332,
+          "transfer_weekly": -292.49463,
+          "rebate_weekly": 253.77290461538462,
+          "wage_tax_weekly": 113.2387446153846,
+          "owner_tax_weekly": 27.82812
+        },
+        {
+          "group": 8,
+          "mean_consumption": 1144.9497233402687,
+          "transfer_weekly": -282.2207792307692,
+          "rebate_weekly": 253.77288846153846,
+          "wage_tax_weekly": 110.4706576923077,
+          "owner_tax_weekly": 50.24502538461539
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1228.3894725762405,
+          "transfer_weekly": -276.1618515384615,
+          "rebate_weekly": 253.7728723076923,
+          "wage_tax_weekly": 109.09696307692307,
+          "owner_tax_weekly": 78.00033307692308
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1663.1162887397206,
+          "transfer_weekly": -283.0081123076923,
+          "rebate_weekly": 253.7728923076923,
+          "wage_tax_weekly": 110.68816307692308,
+          "owner_tax_weekly": 215.15747384615386
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 18,
+      "components": {
+        "consumption_level": 6.836024518244479,
+        "consumption_distribution": -0.1403459667855289,
+        "leisure": 0.037752,
+        "occupation_changes": -2.4e-05,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.733406551458951,
+        "no_terminal": 6.733406551458951,
+        "no_explicit_leisure": 6.695654551458951,
+        "no_terminal_or_leisure": 6.695654551458951,
+        "no_bonus_for_searching": 6.723654551458951,
+        "no_leisure_or_extra_home": 6.6757237592033905,
+        "only_current_consumption_without_extra_home": 6.6757237592033905,
+        "half_terminal_assets": 6.733406551458951,
+        "double_terminal_assets": 6.733406551458951
+      },
+      "mean_consumption": 930.7814649931983,
+      "market_consumption": 768.5914649931984,
+      "extra_home": 12.19,
+      "searching": 1219.0,
+      "leisure_searching": 0.009752,
+      "leisure_other": 0.028,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 437.7126957815742,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 223.50084615384614,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 2.551906153846154
+        },
+        {
+          "group": 2,
+          "mean_consumption": 449.471813782422,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 223.50083153846154,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 6.347207692307693
+        },
+        {
+          "group": 3,
+          "mean_consumption": 473.01125798591994,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 223.5008453846154,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 13.944676923076925
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1092.4785779279164,
+          "transfer_weekly": -77.71461153846154,
+          "rebate_weekly": 223.5008446153846,
+          "wage_tax_weekly": 51.98689538461539,
+          "owner_tax_weekly": 131.62210769230768
+        },
+        {
+          "group": 5,
+          "mean_consumption": 980.701288392007,
+          "transfer_weekly": -246.42967076923077,
+          "rebate_weekly": 223.5008423076923,
+          "wage_tax_weekly": 101.4554276923077,
+          "owner_tax_weekly": 16.769649230769232
+        },
+        {
+          "group": 6,
+          "mean_consumption": 987.197631239564,
+          "transfer_weekly": -230.1131246153846,
+          "rebate_weekly": 223.50083692307692,
+          "wage_tax_weekly": 97.37522538461539,
+          "owner_tax_weekly": 23.17020923076923
+        },
+        {
+          "group": 7,
+          "mean_consumption": 1019.8015132310593,
+          "transfer_weekly": -250.50198,
+          "rebate_weekly": 223.50084923076923,
+          "wage_tax_weekly": 102.40813769230769,
+          "owner_tax_weekly": 28.596018461538463
+        },
+        {
+          "group": 8,
+          "mean_consumption": 1090.1031151119805,
+          "transfer_weekly": -250.2612223076923,
+          "rebate_weekly": 223.50084846153845,
+          "wage_tax_weekly": 102.24489461538462,
+          "owner_tax_weekly": 51.631493846153845
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1166.2817993068572,
+          "transfer_weekly": -235.1639269230769,
+          "rebate_weekly": 223.5008276923077,
+          "wage_tax_weekly": 98.46809999999999,
+          "owner_tax_weekly": 80.15269692307692
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1611.0549571726826,
+          "transfer_weekly": -245.36048769230771,
+          "rebate_weekly": 223.50083615384617,
+          "wage_tax_weekly": 101.02237692307692,
+          "owner_tax_weekly": 221.09455846153844
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 19,
+      "components": {
+        "consumption_level": 6.831214370018267,
+        "consumption_distribution": -0.1391312548238126,
+        "leisure": 0.038128,
+        "occupation_changes": -1.2e-05,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.730199115194455,
+        "no_terminal": 6.730199115194455,
+        "no_explicit_leisure": 6.692071115194454,
+        "no_terminal_or_leisure": 6.692071115194454,
+        "no_bonus_for_searching": 6.720071115194455,
+        "no_leisure_or_extra_home": 6.671463478353573,
+        "only_current_consumption_without_extra_home": 6.671463478353573,
+        "half_terminal_assets": 6.730199115194455,
+        "double_terminal_assets": 6.730199115194455
+      },
+      "mean_consumption": 926.3150189260557,
+      "market_consumption": 763.655018926056,
+      "extra_home": 12.66,
+      "searching": 1266.0,
+      "leisure_searching": 0.010128,
+      "leisure_other": 0.028000000000000004,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 436.06291839282227,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 218.1002876923077,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 2.4663976923076922
+        },
+        {
+          "group": 2,
+          "mean_consumption": 447.58512703311874,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 218.1002753846154,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 6.1345638461538465
+        },
+        {
+          "group": 3,
+          "mean_consumption": 470.6502275159552,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 218.10027000000002,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 13.47753076923077
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1084.4064166710496,
+          "transfer_weekly": -76.89528538461538,
+          "rebate_weekly": 218.10027769230769,
+          "wage_tax_weekly": 51.73899615384616,
+          "owner_tax_weekly": 127.21266769230769
+        },
+        {
+          "group": 5,
+          "mean_consumption": 977.8585472320138,
+          "transfer_weekly": -240.86185769230767,
+          "rebate_weekly": 218.10026615384618,
+          "wage_tax_weekly": 99.94883076923077,
+          "owner_tax_weekly": 16.207846923076925
+        },
+        {
+          "group": 6,
+          "mean_consumption": 985.2352789689281,
+          "transfer_weekly": -225.84699923076923,
+          "rebate_weekly": 218.10026846153846,
+          "wage_tax_weekly": 96.23962307692307,
+          "owner_tax_weekly": 22.39399076923077
+        },
+        {
+          "group": 7,
+          "mean_consumption": 1021.3018749834141,
+          "transfer_weekly": -250.2264253846154,
+          "rebate_weekly": 218.10030461538463,
+          "wage_tax_weekly": 102.30608000000001,
+          "owner_tax_weekly": 27.638024615384616
+        },
+        {
+          "group": 8,
+          "mean_consumption": 1085.0699329640065,
+          "transfer_weekly": -244.93451384615386,
+          "rebate_weekly": 218.1002876923077,
+          "wage_tax_weekly": 100.77203923076922,
+          "owner_tax_weekly": 49.901796153846156
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1159.1456068926766,
+          "transfer_weekly": -229.49748,
+          "rebate_weekly": 218.10026923076921,
+          "wage_tax_weekly": 96.92497230769231,
+          "owner_tax_weekly": 77.4675
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1595.834258606574,
+          "transfer_weekly": -240.26812846153845,
+          "rebate_weekly": 218.10028,
+          "wage_tax_weekly": 99.63631846153847,
+          "owner_tax_weekly": 213.68770615384614
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 20,
+      "components": {
+        "consumption_level": 6.823106392948203,
+        "consumption_distribution": -0.1426748276261378,
+        "leisure": 0.039,
+        "occupation_changes": -1.2e-05,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.719419565322065,
+        "no_terminal": 6.719419565322065,
+        "no_explicit_leisure": 6.680419565322065,
+        "no_terminal_or_leisure": 6.680419565322065,
+        "no_bonus_for_searching": 6.708419565322065,
+        "no_leisure_or_extra_home": 6.657881305127474,
+        "only_current_consumption_without_extra_home": 6.657881305127474,
+        "half_terminal_assets": 6.719419565322065,
+        "double_terminal_assets": 6.719419565322065
+      },
+      "mean_consumption": 918.8348435167048,
+      "market_consumption": 755.0848435167048,
+      "extra_home": 13.75,
+      "searching": 1375.0,
+      "leisure_searching": 0.011,
+      "leisure_other": 0.028,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 430.91722359079216,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 213.3107523076923,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 2.5516123076923076
+        },
+        {
+          "group": 2,
+          "mean_consumption": 442.6866251566049,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 213.31075307692308,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 6.3464684615384614
+        },
+        {
+          "group": 3,
+          "mean_consumption": 466.2465461551588,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 213.31075307692308,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 13.943078461538462
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1081.1073723275606,
+          "transfer_weekly": -70.58172153846154,
+          "rebate_weekly": 213.31075461538464,
+          "wage_tax_weekly": 50.12286153846154,
+          "owner_tax_weekly": 131.60701538461538
+        },
+        {
+          "group": 5,
+          "mean_consumption": 965.167018049269,
+          "transfer_weekly": -233.57822692307693,
+          "rebate_weekly": 213.3107553846154,
+          "wage_tax_weekly": 98.08452230769231,
+          "owner_tax_weekly": 16.76772230769231
+        },
+        {
+          "group": 6,
+          "mean_consumption": 972.4716850317772,
+          "transfer_weekly": -218.00564153846153,
+          "rebate_weekly": 213.31074999999998,
+          "wage_tax_weekly": 94.22430461538463,
+          "owner_tax_weekly": 23.16757076923077
+        },
+        {
+          "group": 7,
+          "mean_consumption": 1009.4981862360875,
+          "transfer_weekly": -243.28760153846153,
+          "rebate_weekly": 213.31075153846155,
+          "wage_tax_weekly": 100.51392076923077,
+          "owner_tax_weekly": 28.592713846153845
+        },
+        {
+          "group": 8,
+          "mean_consumption": 1073.635259082566,
+          "transfer_weekly": -236.85355846153846,
+          "rebate_weekly": 213.31075307692308,
+          "wage_tax_weekly": 98.66798153846155,
+          "owner_tax_weekly": 51.62555923076923
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1152.0871034996605,
+          "transfer_weekly": -222.97469153846154,
+          "rebate_weekly": 213.31075769230767,
+          "wage_tax_weekly": 95.34245692307692,
+          "owner_tax_weekly": 80.14347615384615
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1594.5314160375713,
+          "transfer_weekly": -230.63413692307694,
+          "rebate_weekly": 213.31075153846155,
+          "wage_tax_weekly": 97.17928461538462,
+          "owner_tax_weekly": 221.06915615384614
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 21,
+      "components": {
+        "consumption_level": 6.82972451154785,
+        "consumption_distribution": -0.1443720194259983,
+        "leisure": 0.038967999999999996,
+        "occupation_changes": -4.2e-05,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.724278492121852,
+        "no_terminal": 6.724278492121852,
+        "no_explicit_leisure": 6.685310492121852,
+        "no_terminal_or_leisure": 6.685310492121852,
+        "no_bonus_for_searching": 6.713310492121852,
+        "no_leisure_or_extra_home": 6.662936553990697,
+        "only_current_consumption_without_extra_home": 6.662936553990697,
+        "half_terminal_assets": 6.724278492121852,
+        "double_terminal_assets": 6.724278492121852
+      },
+      "mean_consumption": 924.9359681991253,
+      "market_consumption": 761.2259681991253,
+      "extra_home": 13.71,
+      "searching": 1371.0,
+      "leisure_searching": 0.010968,
+      "leisure_other": 0.027999999999999997,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 432.76653491247805,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 214.18719692307695,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 2.62211
+        },
+        {
+          "group": 2,
+          "mean_consumption": 444.8261826370883,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 214.18717615384617,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 6.521816153846155
+        },
+        {
+          "group": 3,
+          "mean_consumption": 468.9672358115388,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 214.18717692307695,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 14.328266153846153
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1095.55057071756,
+          "transfer_weekly": -73.12459076923076,
+          "rebate_weekly": 214.1871853846154,
+          "wage_tax_weekly": 50.73133230769231,
+          "owner_tax_weekly": 135.24294692307691
+        },
+        {
+          "group": 5,
+          "mean_consumption": 966.3044153566742,
+          "transfer_weekly": -230.89163384615387,
+          "rebate_weekly": 214.1871746153846,
+          "wage_tax_weekly": 97.25615461538462,
+          "owner_tax_weekly": 17.230985384615384
+        },
+        {
+          "group": 6,
+          "mean_consumption": 976.671100423899,
+          "transfer_weekly": -218.30316538461537,
+          "rebate_weekly": 214.18717538461536,
+          "wage_tax_weekly": 94.16783461538462,
+          "owner_tax_weekly": 23.807628461538464
+        },
+        {
+          "group": 7,
+          "mean_consumption": 1013.4667068680703,
+          "transfer_weekly": -242.38390076923076,
+          "rebate_weekly": 214.1872123076923,
+          "wage_tax_weekly": 100.17921692307692,
+          "owner_tax_weekly": 29.38266230769231
+        },
+        {
+          "group": 8,
+          "mean_consumption": 1078.4718208855256,
+          "transfer_weekly": -234.70171,
+          "rebate_weekly": 214.1871930769231,
+          "wage_tax_weekly": 98.03766384615385,
+          "owner_tax_weekly": 53.05182615384615
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1159.6705465709215,
+          "transfer_weekly": -222.21828076923077,
+          "rebate_weekly": 214.1871746153846,
+          "wage_tax_weekly": 95.00675153846154,
+          "owner_tax_weekly": 82.35762153846153
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1612.6645678074974,
+          "transfer_weekly": -229.47143538461538,
+          "rebate_weekly": 214.18719076923077,
+          "wage_tax_weekly": 96.74865153846154,
+          "owner_tax_weekly": 227.17668076923076
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 22,
+      "components": {
+        "consumption_level": 6.8726998188017925,
+        "consumption_distribution": -0.13915308186413888,
+        "leisure": 0.036224,
+        "occupation_changes": -8.999999999999999e-05,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.769680736937653,
+        "no_terminal": 6.769680736937653,
+        "no_explicit_leisure": 6.7334567369376535,
+        "no_terminal_or_leisure": 6.7334567369376535,
+        "no_bonus_for_searching": 6.761456736937653,
+        "no_leisure_or_extra_home": 6.714390530610341,
+        "only_current_consumption_without_extra_home": 6.714390530610341,
+        "half_terminal_assets": 6.769680736937653,
+        "double_terminal_assets": 6.769680736937653
+      },
+      "mean_consumption": 965.5518650920317,
+      "market_consumption": 803.2158650920317,
+      "extra_home": 12.336,
+      "searching": 1028.0,
+      "leisure_searching": 0.008223999999999999,
+      "leisure_other": 0.028,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 452.0675713797617,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 237.39592615384618,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 2.719901538461538
+        },
+        {
+          "group": 2,
+          "mean_consumption": 464.48805650993836,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 237.39592230769233,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 6.765094615384615
+        },
+        {
+          "group": 3,
+          "mean_consumption": 489.35138849507763,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 237.39590769230767,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 14.862733846153846
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1138.1906435379985,
+          "transfer_weekly": -84.46938769230769,
+          "rebate_weekly": 237.39590384615383,
+          "wage_tax_weekly": 53.59977461538461,
+          "owner_tax_weekly": 140.28768615384615
+        },
+        {
+          "group": 5,
+          "mean_consumption": 1008.6565001281263,
+          "transfer_weekly": -251.81401076923075,
+          "rebate_weekly": 237.39590153846154,
+          "wage_tax_weekly": 102.6162946153846,
+          "owner_tax_weekly": 17.87370923076923
+        },
+        {
+          "group": 6,
+          "mean_consumption": 1026.0301045040244,
+          "transfer_weekly": -247.55075846153844,
+          "rebate_weekly": 237.3959092307692,
+          "wage_tax_weekly": 101.55583384615385,
+          "owner_tax_weekly": 24.69569153846154
+        },
+        {
+          "group": 7,
+          "mean_consumption": 1060.8114366625412,
+          "transfer_weekly": -268.3461123076923,
+          "rebate_weekly": 237.3959169230769,
+          "wage_tax_weekly": 106.85040538461539,
+          "owner_tax_weekly": 30.478664615384616
+        },
+        {
+          "group": 8,
+          "mean_consumption": 1129.4467684741594,
+          "transfer_weekly": -262.9431646153846,
+          "rebate_weekly": 237.39592076923077,
+          "wage_tax_weekly": 105.21968384615386,
+          "owner_tax_weekly": 55.03071923076923
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1211.8428359989123,
+          "transfer_weekly": -248.55011615384618,
+          "rebate_weekly": 237.3958923076923,
+          "wage_tax_weekly": 101.64817230769232,
+          "owner_tax_weekly": 85.42966615384616
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1674.633345229777,
+          "transfer_weekly": -251.3127876923077,
+          "rebate_weekly": 237.39590538461542,
+          "wage_tax_weekly": 102.28248923076923,
+          "owner_tax_weekly": 235.65065846153848
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 23,
+      "components": {
+        "consumption_level": 6.869936413510836,
+        "consumption_distribution": -0.1461265115667878,
+        "leisure": 0.037016,
+        "occupation_changes": -1.7999999999999997e-05,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.760807901944049,
+        "no_terminal": 6.760807901944049,
+        "no_explicit_leisure": 6.723791901944049,
+        "no_terminal_or_leisure": 6.723791901944049,
+        "no_bonus_for_searching": 6.751791901944049,
+        "no_leisure_or_extra_home": 6.702798426526767,
+        "only_current_consumption_without_extra_home": 6.702798426526767,
+        "half_terminal_assets": 6.760807901944049,
+        "double_terminal_assets": 6.760807901944049
+      },
+      "mean_consumption": 962.8873372401439,
+      "market_consumption": 799.3633372401437,
+      "extra_home": 13.524,
+      "searching": 1127.0,
+      "leisure_searching": 0.009016,
+      "leisure_other": 0.028,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 447.3843687726646,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 236.39395615384615,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 2.981610769230769
+        },
+        {
+          "group": 2,
+          "mean_consumption": 460.5968630161072,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 236.39393076923076,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 7.4159784615384625
+        },
+        {
+          "group": 3,
+          "mean_consumption": 487.045579446473,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 236.39394153846155,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 16.29278692307692
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1153.3915806537655,
+          "transfer_weekly": -80.75698846153847,
+          "rebate_weekly": 236.3939423076923,
+          "wage_tax_weekly": 52.61370076923077,
+          "owner_tax_weekly": 153.7857230769231
+        },
+        {
+          "group": 5,
+          "mean_consumption": 992.9911457362957,
+          "transfer_weekly": -244.32101076923078,
+          "rebate_weekly": 236.39394153846155,
+          "wage_tax_weekly": 100.61888692307693,
+          "owner_tax_weekly": 19.59346076923077
+        },
+        {
+          "group": 6,
+          "mean_consumption": 1009.0973652210574,
+          "transfer_weekly": -237.23898999999997,
+          "rebate_weekly": 236.39393307692308,
+          "wage_tax_weekly": 98.79221615384616,
+          "owner_tax_weekly": 27.071823076923078
+        },
+        {
+          "group": 7,
+          "mean_consumption": 1049.1305131573822,
+          "transfer_weekly": -262.6228753846154,
+          "rebate_weekly": 236.39395538461537,
+          "wage_tax_weekly": 105.34179846153846,
+          "owner_tax_weekly": 33.411254615384614
+        },
+        {
+          "group": 8,
+          "mean_consumption": 1116.9208385047093,
+          "transfer_weekly": -251.08902615384616,
+          "rebate_weekly": 236.39394769230768,
+          "wage_tax_weekly": 102.05148615384616,
+          "owner_tax_weekly": 60.32563230769231
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1208.8000462343355,
+          "transfer_weekly": -239.8608923076923,
+          "rebate_weekly": 236.39393,
+          "wage_tax_weekly": 99.37438615384616,
+          "owner_tax_weekly": 93.64946230769232
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1703.5150716586463,
+          "transfer_weekly": -246.2067646153846,
+          "rebate_weekly": 236.39394,
+          "wage_tax_weekly": 100.89137153846154,
+          "owner_tax_weekly": 258.32426846153845
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 24,
+      "components": {
+        "consumption_level": 6.861770357255805,
+        "consumption_distribution": -0.14946004570027505,
+        "leisure": 0.03784,
+        "occupation_changes": -5.4e-05,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.75009631155553,
+        "no_terminal": 6.75009631155553,
+        "no_explicit_leisure": 6.71225631155553,
+        "no_terminal_or_leisure": 6.71225631155553,
+        "no_bonus_for_searching": 6.74025631155553,
+        "no_leisure_or_extra_home": 6.689206022652949,
+        "only_current_consumption_without_extra_home": 6.689206022652949,
+        "half_terminal_assets": 6.75009631155553,
+        "double_terminal_assets": 6.75009631155553
+      },
+      "mean_consumption": 955.0563626833521,
+      "market_consumption": 790.2963626833521,
+      "extra_home": 14.76,
+      "searching": 1230.0,
+      "leisure_searching": 0.00984,
+      "leisure_other": 0.027999999999999997,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 442.2560735912316,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 231.22916615384617,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 3.0615176923076923
+        },
+        {
+          "group": 2,
+          "mean_consumption": 455.6986147767569,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 231.2291615384615,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 7.614763846153846
+        },
+        {
+          "group": 3,
+          "mean_consumption": 482.607906529123,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 231.22915615384613,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 16.729436923076925
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1152.017499959576,
+          "transfer_weekly": -77.11023153846155,
+          "rebate_weekly": 231.22916,
+          "wage_tax_weekly": 51.65193923076922,
+          "owner_tax_weekly": 157.90725461538463
+        },
+        {
+          "group": 5,
+          "mean_consumption": 979.4997275676076,
+          "transfer_weekly": -236.4156,
+          "rebate_weekly": 231.2291523076923,
+          "wage_tax_weekly": 98.46873615384615,
+          "owner_tax_weekly": 20.118565384615383
+        },
+        {
+          "group": 6,
+          "mean_consumption": 997.9158309579703,
+          "transfer_weekly": -231.18267846153847,
+          "rebate_weekly": 231.22915769230772,
+          "wage_tax_weekly": 97.16024769230769,
+          "owner_tax_weekly": 27.797369999999997
+        },
+        {
+          "group": 7,
+          "mean_consumption": 1035.1260847951166,
+          "transfer_weekly": -252.97061461538462,
+          "rebate_weekly": 231.2291569230769,
+          "wage_tax_weekly": 102.76688923076924,
+          "owner_tax_weekly": 34.306674615384615
+        },
+        {
+          "group": 8,
+          "mean_consumption": 1106.9518882783464,
+          "transfer_weekly": -243.9429630769231,
+          "rebate_weekly": 231.22915846153847,
+          "wage_tax_weekly": 100.18257307692308,
+          "owner_tax_weekly": 61.94237384615384
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1197.712232552296,
+          "transfer_weekly": -229.77891615384615,
+          "rebate_weekly": 231.22915384615388,
+          "wage_tax_weekly": 96.69587307692308,
+          "owner_tax_weekly": 96.15931384615384
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1700.7777678254963,
+          "transfer_weekly": -235.7505753846154,
+          "rebate_weekly": 231.2291615384615,
+          "wage_tax_weekly": 98.12981923076923,
+          "owner_tax_weekly": 265.2474669230769
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 25,
+      "components": {
+        "consumption_level": 6.867253750866224,
+        "consumption_distribution": -0.15170920984576153,
+        "leisure": 0.037808,
+        "occupation_changes": -1.2e-05,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.753340541020463,
+        "no_terminal": 6.753340541020463,
+        "no_explicit_leisure": 6.715532541020463,
+        "no_terminal_or_leisure": 6.715532541020463,
+        "no_bonus_for_searching": 6.743532541020463,
+        "no_leisure_or_extra_home": 6.691131719006819,
+        "only_current_consumption_without_extra_home": 6.691131719006819,
+        "half_terminal_assets": 6.753340541020463,
+        "double_terminal_assets": 6.753340541020463
+      },
+      "mean_consumption": 960.3076970488183,
+      "market_consumption": 795.5956970488185,
+      "extra_home": 14.712,
+      "searching": 1226.0,
+      "leisure_searching": 0.009807999999999999,
+      "leisure_other": 0.028000000000000004,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 448.63595086384043,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 239.1704676923077,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 3.140582307692308
+        },
+        {
+          "group": 2,
+          "mean_consumption": 462.3519973296538,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 239.17047615384615,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 7.811493846153845
+        },
+        {
+          "group": 3,
+          "mean_consumption": 489.80887584137656,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 239.17045769230768,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 17.161623076923078
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1163.7906830987968,
+          "transfer_weekly": -81.04153692307693,
+          "rebate_weekly": 239.17045153846155,
+          "wage_tax_weekly": 51.533904615384614,
+          "owner_tax_weekly": 161.98660076923076
+        },
+        {
+          "group": 5,
+          "mean_consumption": 978.6588919881679,
+          "transfer_weekly": -245.97055230769232,
+          "rebate_weekly": 239.17045307692305,
+          "wage_tax_weekly": 98.39649615384616,
+          "owner_tax_weekly": 20.638305384615382
+        },
+        {
+          "group": 6,
+          "mean_consumption": 996.3313871560199,
+          "transfer_weekly": -240.73801,
+          "rebate_weekly": 239.17046846153846,
+          "wage_tax_weekly": 96.90296384615385,
+          "owner_tax_weekly": 28.51548923076923
+        },
+        {
+          "group": 7,
+          "mean_consumption": 1038.937883159484,
+          "transfer_weekly": -263.44335,
+          "rebate_weekly": 239.17047769230768,
+          "wage_tax_weekly": 103.4234576923077,
+          "owner_tax_weekly": 35.19296923076923
+        },
+        {
+          "group": 8,
+          "mean_consumption": 1106.559129570693,
+          "transfer_weekly": -249.85504307692307,
+          "rebate_weekly": 239.1704692307692,
+          "wage_tax_weekly": 99.31667615384616,
+          "owner_tax_weekly": 63.54258000000001
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1202.0349624677106,
+          "transfer_weekly": -241.20308769230772,
+          "rebate_weekly": 239.17043999999999,
+          "wage_tax_weekly": 96.96408384615384,
+          "owner_tax_weekly": 98.64345461538461
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1715.967209012441,
+          "transfer_weekly": -246.5522876923077,
+          "rebate_weekly": 239.17045769230768,
+          "wage_tax_weekly": 98.42675076923076,
+          "owner_tax_weekly": 272.0998253846154
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 26,
+      "components": {
+        "consumption_level": 6.743843327664561,
+        "consumption_distribution": -0.17211433178272628,
+        "leisure": 0.046504000000000004,
+        "occupation_changes": -6e-06,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.618226995881835,
+        "no_terminal": 6.618226995881835,
+        "no_explicit_leisure": 6.571722995881835,
+        "no_terminal_or_leisure": 6.571722995881835,
+        "no_bonus_for_searching": 6.599722995881835,
+        "no_leisure_or_extra_home": 6.528417782162245,
+        "only_current_consumption_without_extra_home": 6.528417782162245,
+        "half_terminal_assets": 6.618226995881835,
+        "double_terminal_assets": 6.618226995881835
+      },
+      "mean_consumption": 848.8167557870144,
+      "market_consumption": 675.6867557870144,
+      "extra_home": 23.13,
+      "searching": 2313.0,
+      "leisure_searching": 0.018504,
+      "leisure_other": 0.028000000000000004,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 394.8940168259237,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 189.90883384615384,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 3.2114646153846156
+        },
+        {
+          "group": 2,
+          "mean_consumption": 408.07198726185703,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 189.90883384615384,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 7.987730000000001
+        },
+        {
+          "group": 3,
+          "mean_consumption": 434.45166426916876,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 189.90881846153846,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 17.548873076923076
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1052.8668363850352,
+          "transfer_weekly": -50.52392615384616,
+          "rebate_weekly": 189.90881846153846,
+          "wage_tax_weekly": 43.379232307692305,
+          "owner_tax_weekly": 165.64165615384616
+        },
+        {
+          "group": 5,
+          "mean_consumption": 847.8664147760817,
+          "transfer_weekly": -187.44185615384615,
+          "rebate_weekly": 189.90882846153846,
+          "wage_tax_weekly": 82.75625,
+          "owner_tax_weekly": 21.103994615384615
+        },
+        {
+          "group": 6,
+          "mean_consumption": 861.6553147376571,
+          "transfer_weekly": -179.43755000000002,
+          "rebate_weekly": 189.90882384615384,
+          "wage_tax_weekly": 80.4213176923077,
+          "owner_tax_weekly": 29.15891
+        },
+        {
+          "group": 7,
+          "mean_consumption": 904.2073862618822,
+          "transfer_weekly": -202.68043230769229,
+          "rebate_weekly": 189.90885615384616,
+          "wage_tax_weekly": 87.17795538461539,
+          "owner_tax_weekly": 35.98705923076923
+        },
+        {
+          "group": 8,
+          "mean_consumption": 975.2443590672395,
+          "transfer_weekly": -195.4092823076923,
+          "rebate_weekly": 189.90884,
+          "wage_tax_weekly": 84.89232769230769,
+          "owner_tax_weekly": 64.97636307692308
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1057.7951686614779,
+          "transfer_weekly": -178.42817538461537,
+          "rebate_weekly": 189.90880923076924,
+          "wage_tax_weekly": 80.04746615384616,
+          "owner_tax_weekly": 100.86925923076925
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1551.1144096238208,
+          "transfer_weekly": -182.45604153846153,
+          "rebate_weekly": 189.90882307692308,
+          "wage_tax_weekly": 81.20594,
+          "owner_tax_weekly": 278.23948923076927
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 27,
+      "components": {
+        "consumption_level": 6.724730239642645,
+        "consumption_distribution": -0.16025865896222058,
+        "leisure": 0.046856,
+        "occupation_changes": -6e-06,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.611321580680425,
+        "no_terminal": 6.611321580680425,
+        "no_explicit_leisure": 6.564465580680425,
+        "no_terminal_or_leisure": 6.564465580680425,
+        "no_bonus_for_searching": 6.592465580680424,
+        "no_leisure_or_extra_home": 6.521467989941158,
+        "only_current_consumption_without_extra_home": 6.521467989941158,
+        "half_terminal_assets": 6.611321580680425,
+        "double_terminal_assets": 6.611321580680425
+      },
+      "mean_consumption": 832.7473040335793,
+      "market_consumption": 659.1773040335793,
+      "extra_home": 23.57,
+      "searching": 2357.0,
+      "leisure_searching": 0.018856,
+      "leisure_other": 0.028,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 386.845490054682,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 166.0766146153846,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 2.5945715384615387
+        },
+        {
+          "group": 2,
+          "mean_consumption": 398.35395300642983,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 166.07662461538462,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 6.45336076923077
+        },
+        {
+          "group": 3,
+          "mean_consumption": 421.3915588275873,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 166.07660307692308,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 14.177881538461538
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1006.8099763595327,
+          "transfer_weekly": -35.98200461538462,
+          "rebate_weekly": 166.07659846153848,
+          "wage_tax_weekly": 42.993335384615385,
+          "owner_tax_weekly": 133.82322615384615
+        },
+        {
+          "group": 5,
+          "mean_consumption": 871.134391571364,
+          "transfer_weekly": -158.55712692307694,
+          "rebate_weekly": 166.07660384615383,
+          "wage_tax_weekly": 82.16461769230769,
+          "owner_tax_weekly": 17.05008923076923
+        },
+        {
+          "group": 6,
+          "mean_consumption": 875.0693244417811,
+          "transfer_weekly": -154.59617307692307,
+          "rebate_weekly": 166.07661615384615,
+          "wage_tax_weekly": 79.27628923076924,
+          "owner_tax_weekly": 23.557701538461536
+        },
+        {
+          "group": 7,
+          "mean_consumption": 912.3409462440849,
+          "transfer_weekly": -195.25104000000002,
+          "rebate_weekly": 166.07662846153846,
+          "wage_tax_weekly": 87.51946461538462,
+          "owner_tax_weekly": 29.07424230769231
+        },
+        {
+          "group": 8,
+          "mean_consumption": 960.939390564999,
+          "transfer_weekly": -186.49783076923077,
+          "rebate_weekly": 166.07661923076924,
+          "wage_tax_weekly": 83.18425538461538,
+          "owner_tax_weekly": 52.4949323076923
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1031.452015713566,
+          "transfer_weekly": -173.06420384615384,
+          "rebate_weekly": 166.07658692307692,
+          "wage_tax_weekly": 79.02350615384616,
+          "owner_tax_weekly": 81.49308307692309
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1463.1359935517664,
+          "transfer_weekly": -178.9050446153846,
+          "rebate_weekly": 166.07660307692308,
+          "wage_tax_weekly": 80.44156846153847,
+          "owner_tax_weekly": 224.79194692307695
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 28,
+      "components": {
+        "consumption_level": 6.71470410536526,
+        "consumption_distribution": -0.1642848078586585,
+        "leisure": 0.04704,
+        "occupation_changes": -1.2e-05,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.597447297506601,
+        "no_terminal": 6.597447297506601,
+        "no_explicit_leisure": 6.5504072975066014,
+        "no_terminal_or_leisure": 6.5504072975066014,
+        "no_bonus_for_searching": 6.578407297506601,
+        "no_leisure_or_extra_home": 6.50454736190659,
+        "only_current_consumption_without_extra_home": 6.50454736190659,
+        "half_terminal_assets": 6.597447297506601,
+        "double_terminal_assets": 6.597447297506601
+      },
+      "mean_consumption": 824.4397834939748,
+      "market_consumption": 650.6397834939748,
+      "extra_home": 23.8,
+      "searching": 2380.0,
+      "leisure_searching": 0.01904,
+      "leisure_other": 0.027999999999999997,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 390.09027257453613,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 162.94303692307693,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 2.6452784615384615
+        },
+        {
+          "group": 2,
+          "mean_consumption": 402.05010154236953,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 162.94303153846153,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 6.579452307692308
+        },
+        {
+          "group": 3,
+          "mean_consumption": 425.99120157805635,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 162.94302846153846,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 14.454944615384616
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1014.2728412959881,
+          "transfer_weekly": -30.262147692307693,
+          "rebate_weekly": 162.94303076923077,
+          "wage_tax_weekly": 40.07487384615385,
+          "owner_tax_weekly": 136.43836076923077
+        },
+        {
+          "group": 5,
+          "mean_consumption": 852.9184800188289,
+          "transfer_weekly": -148.48569,
+          "rebate_weekly": 162.94303615384615,
+          "wage_tax_weekly": 76.4025076923077,
+          "owner_tax_weekly": 17.38326923076923
+        },
+        {
+          "group": 6,
+          "mean_consumption": 858.09968805369,
+          "transfer_weekly": -151.23737153846156,
+          "rebate_weekly": 162.94303384615384,
+          "wage_tax_weekly": 74.4851976923077,
+          "owner_tax_weekly": 24.018052307692308
+        },
+        {
+          "group": 7,
+          "mean_consumption": 894.3050588284675,
+          "transfer_weekly": -187.5919953846154,
+          "rebate_weekly": 162.94302769230768,
+          "wage_tax_weekly": 81.86550692307692,
+          "owner_tax_weekly": 29.64237384615385
+        },
+        {
+          "group": 8,
+          "mean_consumption": 942.7700009328992,
+          "transfer_weekly": -183.39816307692308,
+          "rebate_weekly": 162.94302384615386,
+          "wage_tax_weekly": 77.71230076923077,
+          "owner_tax_weekly": 53.52075769230769
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1009.018750666082,
+          "transfer_weekly": -183.42330307692308,
+          "rebate_weekly": 162.9430330769231,
+          "wage_tax_weekly": 74.11494615384615,
+          "owner_tax_weekly": 83.08559615384615
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1454.8814394488302,
+          "transfer_weekly": -190.33884076923076,
+          "rebate_weekly": 162.94303538461537,
+          "wage_tax_weekly": 75.24972307692308,
+          "owner_tax_weekly": 229.1847369230769
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 29,
+      "components": {
+        "consumption_level": 6.716032464578506,
+        "consumption_distribution": -0.17083448739867002,
+        "leisure": 0.047552000000000004,
+        "occupation_changes": -0.0,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.592749977179835,
+        "no_terminal": 6.592749977179835,
+        "no_explicit_leisure": 6.545197977179836,
+        "no_terminal_or_leisure": 6.545197977179836,
+        "no_bonus_for_searching": 6.573197977179835,
+        "no_leisure_or_extra_home": 6.500088912506605,
+        "only_current_consumption_without_extra_home": 6.500088912506605,
+        "half_terminal_assets": 6.592749977179835,
+        "double_terminal_assets": 6.592749977179835
+      },
+      "mean_consumption": 825.5356633760709,
+      "market_consumption": 651.0956633760709,
+      "extra_home": 24.44,
+      "searching": 2444.0,
+      "leisure_searching": 0.019552,
+      "leisure_other": 0.028000000000000004,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 380.8025824115018,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 156.84151846153844,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 2.9253215384615388
+        },
+        {
+          "group": 2,
+          "mean_consumption": 393.5402160217297,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 156.84151692307694,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 7.27601
+        },
+        {
+          "group": 3,
+          "mean_consumption": 419.03846551102635,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 156.8415176923077,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 15.985182307692309
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1026.3729521491537,
+          "transfer_weekly": -19.906416153846155,
+          "rebate_weekly": 156.84151615384616,
+          "wage_tax_weekly": 38.650526923076924,
+          "owner_tax_weekly": 150.8822253846154
+        },
+        {
+          "group": 5,
+          "mean_consumption": 844.8351612801388,
+          "transfer_weekly": -135.1594730769231,
+          "rebate_weekly": 156.84151692307694,
+          "wage_tax_weekly": 75.74833615384615,
+          "owner_tax_weekly": 19.22353230769231
+        },
+        {
+          "group": 6,
+          "mean_consumption": 851.3776979933863,
+          "transfer_weekly": -128.27069153846153,
+          "rebate_weekly": 156.84151538461538,
+          "wage_tax_weekly": 72.57812846153845,
+          "owner_tax_weekly": 26.560705384615385
+        },
+        {
+          "group": 7,
+          "mean_consumption": 887.9109290592515,
+          "transfer_weekly": -169.6122146153846,
+          "rebate_weekly": 156.84151461538463,
+          "wage_tax_weekly": 80.52998307692307,
+          "owner_tax_weekly": 32.78041846153846
+        },
+        {
+          "group": 8,
+          "mean_consumption": 945.0642799303841,
+          "transfer_weekly": -167.1616269230769,
+          "rebate_weekly": 156.84151615384616,
+          "wage_tax_weekly": 77.13743615384615,
+          "owner_tax_weekly": 59.186666153846154
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1015.9294292085527,
+          "transfer_weekly": -165.05399615384616,
+          "rebate_weekly": 156.84152153846154,
+          "wage_tax_weekly": 72.99905846153845,
+          "owner_tax_weekly": 91.88131230769231
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1490.4849201955847,
+          "transfer_weekly": -173.64846076923078,
+          "rebate_weekly": 156.84152,
+          "wage_tax_weekly": 74.31496076923077,
+          "owner_tax_weekly": 253.44703
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 30,
+      "components": {
+        "consumption_level": 6.758068353317843,
+        "consumption_distribution": -0.16366586141685957,
+        "leisure": 0.044871999999999995,
+        "occupation_changes": -4.8e-05,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.639226491900984,
+        "no_terminal": 6.639226491900984,
+        "no_explicit_leisure": 6.594354491900984,
+        "no_terminal_or_leisure": 6.594354491900984,
+        "no_bonus_for_searching": 6.622354491900984,
+        "no_leisure_or_extra_home": 6.547478736630788,
+        "only_current_consumption_without_extra_home": 6.547478736630788,
+        "half_terminal_assets": 6.639226491900984,
+        "double_terminal_assets": 6.639226491900984
+      },
+      "mean_consumption": 860.9774841887947,
+      "market_consumption": 685.6694841887946,
+      "extra_home": 25.308,
+      "searching": 2109.0,
+      "leisure_searching": 0.016872,
+      "leisure_other": 0.027999999999999994,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 404.1694061881736,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 186.66328615384614,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 2.972903846153846
+        },
+        {
+          "group": 2,
+          "mean_consumption": 417.0587782915958,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 186.66326692307692,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 7.394373076923077
+        },
+        {
+          "group": 3,
+          "mean_consumption": 442.86073160535454,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 186.66327923076923,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 16.245267692307692
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1060.2191972689297,
+          "transfer_weekly": -40.56495769230769,
+          "rebate_weekly": 186.66328076923077,
+          "wage_tax_weekly": 41.58332230769231,
+          "owner_tax_weekly": 153.33718307692305
+        },
+        {
+          "group": 5,
+          "mean_consumption": 878.1453815406654,
+          "transfer_weekly": -175.42100923076924,
+          "rebate_weekly": 186.66326692307692,
+          "wage_tax_weekly": 81.33461923076923,
+          "owner_tax_weekly": 19.53632230769231
+        },
+        {
+          "group": 6,
+          "mean_consumption": 891.8106197139938,
+          "transfer_weekly": -175.59210769230768,
+          "rebate_weekly": 186.66326384615382,
+          "wage_tax_weekly": 80.04497230769232,
+          "owner_tax_weekly": 26.992872307692306
+        },
+        {
+          "group": 7,
+          "mean_consumption": 926.1693328359969,
+          "transfer_weekly": -207.7627146153846,
+          "rebate_weekly": 186.66329153846155,
+          "wage_tax_weekly": 86.68199615384616,
+          "owner_tax_weekly": 33.313796153846155
+        },
+        {
+          "group": 8,
+          "mean_consumption": 988.5677929658,
+          "transfer_weekly": -209.22252846153847,
+          "rebate_weekly": 186.66328384615386,
+          "wage_tax_weekly": 84.45412153846154,
+          "owner_tax_weekly": 60.149680000000004
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1055.1418422203064,
+          "transfer_weekly": -190.97145384615385,
+          "rebate_weekly": 186.66326153846154,
+          "wage_tax_weekly": 77.19125153846153,
+          "owner_tax_weekly": 93.37629538461537
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1545.6317592571297,
+          "transfer_weekly": -202.93168230769228,
+          "rebate_weekly": 186.66328307692308,
+          "wage_tax_weekly": 80.66963461538461,
+          "owner_tax_weekly": 257.5708076923077
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 31,
+      "components": {
+        "consumption_level": 6.751762392143639,
+        "consumption_distribution": -0.16961677562741784,
+        "leisure": 0.045624000000000005,
+        "occupation_changes": -0.0,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.627769616516221,
+        "no_terminal": 6.627769616516221,
+        "no_explicit_leisure": 6.582145616516221,
+        "no_terminal_or_leisure": 6.582145616516221,
+        "no_bonus_for_searching": 6.610145616516221,
+        "no_leisure_or_extra_home": 6.532903143738439,
+        "only_current_consumption_without_extra_home": 6.532903143738439,
+        "half_terminal_assets": 6.627769616516221,
+        "double_terminal_assets": 6.627769616516221
+      },
+      "mean_consumption": 855.565276123358,
+      "market_consumption": 679.1292761233578,
+      "extra_home": 26.436,
+      "searching": 2203.0,
+      "leisure_searching": 0.017624,
+      "leisure_other": 0.028000000000000004,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 399.4883790957625,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 186.12184307692308,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 3.1928030769230773
+        },
+        {
+          "group": 2,
+          "mean_consumption": 412.92777806284835,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 186.12182846153846,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 7.941319230769231
+        },
+        {
+          "group": 3,
+          "mean_consumption": 439.8307948924146,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 186.12182615384617,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 17.44686923076923
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1067.886870071359,
+          "transfer_weekly": -37.26626538461538,
+          "rebate_weekly": 186.12183076923077,
+          "wage_tax_weekly": 40.71158230769231,
+          "owner_tax_weekly": 164.67907923076925
+        },
+        {
+          "group": 5,
+          "mean_consumption": 861.4102527116277,
+          "transfer_weekly": -166.91765230769232,
+          "rebate_weekly": 186.12182615384617,
+          "wage_tax_weekly": 79.08492307692308,
+          "owner_tax_weekly": 20.98137
+        },
+        {
+          "group": 6,
+          "mean_consumption": 874.492172523403,
+          "transfer_weekly": -166.0962323076923,
+          "rebate_weekly": 186.1218176923077,
+          "wage_tax_weekly": 77.40688999999999,
+          "owner_tax_weekly": 28.989454615384613
+        },
+        {
+          "group": 7,
+          "mean_consumption": 910.8426174797777,
+          "transfer_weekly": -200.9856576923077,
+          "rebate_weekly": 186.1218623076923,
+          "wage_tax_weekly": 84.66384461538462,
+          "owner_tax_weekly": 35.77791307692308
+        },
+        {
+          "group": 8,
+          "mean_consumption": 979.1682007683894,
+          "transfer_weekly": -204.9997576923077,
+          "rebate_weekly": 186.12184384615384,
+          "wage_tax_weekly": 83.13431307692308,
+          "owner_tax_weekly": 64.5987476923077
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1047.7672386402323,
+          "transfer_weekly": -184.6372723076923,
+          "rebate_weekly": 186.12182384615386,
+          "wage_tax_weekly": 75.13568153846154,
+          "owner_tax_weekly": 100.28308461538461
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1561.8384569877637,
+          "transfer_weekly": -199.57512692307694,
+          "rebate_weekly": 186.12183384615383,
+          "wage_tax_weekly": 79.57496153846154,
+          "owner_tax_weekly": 276.6225623076923
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 32,
+      "components": {
+        "consumption_level": 6.739395683657209,
+        "consumption_distribution": -0.1719455918995747,
+        "leisure": 0.04644,
+        "occupation_changes": -6e-06,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.613884091757634,
+        "no_terminal": 6.613884091757634,
+        "no_explicit_leisure": 6.567444091757634,
+        "no_terminal_or_leisure": 6.567444091757634,
+        "no_bonus_for_searching": 6.595444091757634,
+        "no_leisure_or_extra_home": 6.515424794523469,
+        "only_current_consumption_without_extra_home": 6.515424794523469,
+        "half_terminal_assets": 6.613884091757634,
+        "double_terminal_assets": 6.613884091757634
+      },
+      "mean_consumption": 845.0499040470894,
+      "market_consumption": 667.3899040470892,
+      "extra_home": 27.66,
+      "searching": 2305.0,
+      "leisure_searching": 0.01844,
+      "leisure_other": 0.028,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 394.2583787705232,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 181.1338076923077,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 3.2294530769230767
+        },
+        {
+          "group": 2,
+          "mean_consumption": 407.73818916904554,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 181.1338076923077,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 8.032516923076924
+        },
+        {
+          "group": 3,
+          "mean_consumption": 434.72208671898557,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 181.13380692307692,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 17.64724
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1058.926459186188,
+          "transfer_weekly": -32.42640769230769,
+          "rebate_weekly": 181.13380384615385,
+          "wage_tax_weekly": 39.41904230769231,
+          "owner_tax_weekly": 166.57026769230768
+        },
+        {
+          "group": 5,
+          "mean_consumption": 851.8967468842387,
+          "transfer_weekly": -164.0755023076923,
+          "rebate_weekly": 181.13381,
+          "wage_tax_weekly": 78.33135692307692,
+          "owner_tax_weekly": 21.222295384615386
+        },
+        {
+          "group": 6,
+          "mean_consumption": 858.4478573589095,
+          "transfer_weekly": -156.47186923076922,
+          "rebate_weekly": 181.13381076923076,
+          "wage_tax_weekly": 74.69126307692308,
+          "owner_tax_weekly": 29.32236230769231
+        },
+        {
+          "group": 7,
+          "mean_consumption": 898.361425147437,
+          "transfer_weekly": -195.52541461538462,
+          "rebate_weekly": 181.1338076923077,
+          "wage_tax_weekly": 83.07530230769231,
+          "owner_tax_weekly": 36.18879230769231
+        },
+        {
+          "group": 8,
+          "mean_consumption": 963.9659086533405,
+          "transfer_weekly": -197.35086076923076,
+          "rebate_weekly": 181.13379923076923,
+          "wage_tax_weekly": 80.72359461538461,
+          "owner_tax_weekly": 65.34063538461538
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1033.9903860816576,
+          "transfer_weekly": -178.2655046153846,
+          "rebate_weekly": 181.13380846153845,
+          "wage_tax_weekly": 73.07272461538462,
+          "owner_tax_weekly": 101.43472923076922
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1548.1916025005667,
+          "transfer_weekly": -192.29921153846155,
+          "rebate_weekly": 181.13380846153845,
+          "wage_tax_weekly": 77.19029153846154,
+          "owner_tax_weekly": 279.7993030769231
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 33,
+      "components": {
+        "consumption_level": 6.7459385392895035,
+        "consumption_distribution": -0.17292354471763627,
+        "leisure": 0.046416000000000006,
+        "occupation_changes": -1.2e-05,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.619418994571867,
+        "no_terminal": 6.619418994571867,
+        "no_explicit_leisure": 6.573002994571867,
+        "no_terminal_or_leisure": 6.573002994571867,
+        "no_bonus_for_searching": 6.601002994571867,
+        "no_leisure_or_extra_home": 6.5213250579064175,
+        "only_current_consumption_without_extra_home": 6.5213250579064175,
+        "half_terminal_assets": 6.619418994571867,
+        "double_terminal_assets": 6.619418994571867
+      },
+      "mean_consumption": 850.5970709383998,
+      "market_consumption": 672.9730709383998,
+      "extra_home": 27.624,
+      "searching": 2302.0,
+      "leisure_searching": 0.018416,
+      "leisure_other": 0.028000000000000008,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 396.12999874513787,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 181.97475461538463,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 3.262471538461538
+        },
+        {
+          "group": 2,
+          "mean_consumption": 409.781729094437,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 181.97473307692306,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 8.114621538461538
+        },
+        {
+          "group": 3,
+          "mean_consumption": 437.1098550148233,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 181.97474307692306,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 17.82760923076923
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1067.8023024825313,
+          "transfer_weekly": -32.82674461538461,
+          "rebate_weekly": 181.97474153846153,
+          "wage_tax_weekly": 39.51731538461539,
+          "owner_tax_weekly": 168.27276076923079
+        },
+        {
+          "group": 5,
+          "mean_consumption": 856.4929085946887,
+          "transfer_weekly": -164.23062307692308,
+          "rebate_weekly": 181.97473153846155,
+          "wage_tax_weekly": 78.38945538461539,
+          "owner_tax_weekly": 21.439215384615384
+        },
+        {
+          "group": 6,
+          "mean_consumption": 861.059132146159,
+          "transfer_weekly": -154.22837846153845,
+          "rebate_weekly": 181.97473538461537,
+          "wage_tax_weekly": 74.08473307692309,
+          "owner_tax_weekly": 29.622063846153843
+        },
+        {
+          "group": 7,
+          "mean_consumption": 904.5099780241683,
+          "transfer_weekly": -196.76754846153847,
+          "rebate_weekly": 181.97474846153847,
+          "wage_tax_weekly": 83.44534923076922,
+          "owner_tax_weekly": 36.55867692307692
+        },
+        {
+          "group": 8,
+          "mean_consumption": 971.0244927513153,
+          "transfer_weekly": -198.15983,
+          "rebate_weekly": 181.97473846153846,
+          "wage_tax_weekly": 81.04182153846153,
+          "owner_tax_weekly": 66.00846307692308
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1039.3949536220468,
+          "transfer_weekly": -177.26215692307693,
+          "rebate_weekly": 181.9747253846154,
+          "wage_tax_weekly": 72.71234769230769,
+          "owner_tax_weekly": 102.47150615384616
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1562.6653589086914,
+          "transfer_weekly": -193.21678307692306,
+          "rebate_weekly": 181.97473384615387,
+          "wage_tax_weekly": 77.50101923076923,
+          "owner_tax_weekly": 282.6591161538462
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 34,
+      "components": {
+        "consumption_level": 6.729229365970059,
+        "consumption_distribution": -0.17674172778454977,
+        "leisure": 0.046784,
+        "occupation_changes": -6e-06,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.599265638185509,
+        "no_terminal": 6.599265638185509,
+        "no_explicit_leisure": 6.552481638185509,
+        "no_terminal_or_leisure": 6.552481638185509,
+        "no_bonus_for_searching": 6.580481638185509,
+        "no_leisure_or_extra_home": 6.5073917952395,
+        "only_current_consumption_without_extra_home": 6.5073917952395,
+        "half_terminal_assets": 6.599265638185509,
+        "double_terminal_assets": 6.599265638185509
+      },
+      "mean_consumption": 836.5023803002566,
+      "market_consumption": 663.0223803002566,
+      "extra_home": 23.48,
+      "searching": 2348.0,
+      "leisure_searching": 0.018784,
+      "leisure_other": 0.028,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 391.6089422437049,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 180.91531846153845,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 3.339056153846154
+        },
+        {
+          "group": 2,
+          "mean_consumption": 405.30856102594083,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 180.91530692307694,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 8.305095384615385
+        },
+        {
+          "group": 3,
+          "mean_consumption": 432.73250769598366,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 180.91530461538463,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 18.24607230769231
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1058.0282979396568,
+          "transfer_weekly": -32.38660307692308,
+          "rebate_weekly": 180.91531076923079,
+          "wage_tax_weekly": 39.4043,
+          "owner_tax_weekly": 172.22257769230768
+        },
+        {
+          "group": 5,
+          "mean_consumption": 834.9741590139525,
+          "transfer_weekly": -158.97471153846155,
+          "rebate_weekly": 180.91530153846153,
+          "wage_tax_weekly": 76.99282076923078,
+          "owner_tax_weekly": 21.94246
+        },
+        {
+          "group": 6,
+          "mean_consumption": 841.3076562456529,
+          "transfer_weekly": -151.77338,
+          "rebate_weekly": 180.9153076923077,
+          "wage_tax_weekly": 73.39183,
+          "owner_tax_weekly": 30.31737076923077
+        },
+        {
+          "group": 7,
+          "mean_consumption": 882.6816705345004,
+          "transfer_weekly": -191.31843153846154,
+          "rebate_weekly": 180.91530538461538,
+          "wage_tax_weekly": 81.83515692307692,
+          "owner_tax_weekly": 37.41681230769231
+        },
+        {
+          "group": 8,
+          "mean_consumption": 954.6734861274731,
+          "transfer_weekly": -197.5079146153846,
+          "rebate_weekly": 180.91530538461538,
+          "wage_tax_weekly": 80.91005692307692,
+          "owner_tax_weekly": 67.55785461538461
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1021.4400925065926,
+          "transfer_weekly": -175.93496846153846,
+          "rebate_weekly": 180.91529923076922,
+          "wage_tax_weekly": 72.31271692307693,
+          "owner_tax_weekly": 104.87677384615385
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1542.2684296691082,
+          "transfer_weekly": -187.9888323076923,
+          "rebate_weekly": 180.9153076923077,
+          "wage_tax_weekly": 75.81351076923077,
+          "owner_tax_weekly": 289.2939230769231
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 35,
+      "components": {
+        "consumption_level": 6.720770097907196,
+        "consumption_distribution": -0.17710069172487852,
+        "leisure": 0.047215999999999994,
+        "occupation_changes": -1.7999999999999997e-05,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.590867406182317,
+        "no_terminal": 6.590867406182317,
+        "no_explicit_leisure": 6.543651406182318,
+        "no_terminal_or_leisure": 6.543651406182318,
+        "no_bonus_for_searching": 6.571651406182317,
+        "no_leisure_or_extra_home": 6.497162431290318,
+        "only_current_consumption_without_extra_home": 6.497162431290318,
+        "half_terminal_assets": 6.590867406182317,
+        "double_terminal_assets": 6.590867406182317
+      },
+      "mean_consumption": 829.4560279410476,
+      "market_consumption": 655.4360279410475,
+      "extra_home": 24.02,
+      "searching": 2402.0,
+      "leisure_searching": 0.019216,
+      "leisure_other": 0.027999999999999994,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 388.682299429681,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 177.14568076923078,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 3.3071846153846156
+        },
+        {
+          "group": 2,
+          "mean_consumption": 402.25649838171137,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 177.14566538461537,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 8.225763076923077
+        },
+        {
+          "group": 3,
+          "mean_consumption": 429.4293290651415,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 177.14566307692309,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 18.071840769230768
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1049.5842608177036,
+          "transfer_weekly": -31.155726923076923,
+          "rebate_weekly": 177.14567076923078,
+          "wage_tax_weekly": 39.048419230769234,
+          "owner_tax_weekly": 170.57790461538463
+        },
+        {
+          "group": 5,
+          "mean_consumption": 830.0488929611631,
+          "transfer_weekly": -156.57024769230767,
+          "rebate_weekly": 177.14566076923077,
+          "wage_tax_weekly": 76.40195384615384,
+          "owner_tax_weekly": 21.732921538461536
+        },
+        {
+          "group": 6,
+          "mean_consumption": 834.6165963947549,
+          "transfer_weekly": -148.21224230769232,
+          "rebate_weekly": 177.14565692307693,
+          "wage_tax_weekly": 72.41793692307692,
+          "owner_tax_weekly": 30.027860769230767
+        },
+        {
+          "group": 7,
+          "mean_consumption": 874.4127499216455,
+          "transfer_weekly": -186.8757023076923,
+          "rebate_weekly": 177.14569384615385,
+          "wage_tax_weekly": 80.52355538461539,
+          "owner_tax_weekly": 37.059485384615385
+        },
+        {
+          "group": 8,
+          "mean_consumption": 942.6712138917767,
+          "transfer_weekly": -190.41511846153847,
+          "rebate_weekly": 177.14567538461537,
+          "wage_tax_weekly": 78.76570307692307,
+          "owner_tax_weekly": 66.91271153846154
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1011.7175145573874,
+          "transfer_weekly": -172.12058846153846,
+          "rebate_weekly": 177.14565846153846,
+          "wage_tax_weekly": 71.13321923076923,
+          "owner_tax_weekly": 103.87523076923075
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1531.140923989511,
+          "transfer_weekly": -187.30467,
+          "rebate_weekly": 177.14566846153846,
+          "wage_tax_weekly": 75.55945846153847,
+          "owner_tax_weekly": 286.53123846153846
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 36,
+      "components": {
+        "consumption_level": 6.716025235447852,
+        "consumption_distribution": -0.18115229441987513,
+        "leisure": 0.048232,
+        "occupation_changes": -1.2e-05,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.583092941027976,
+        "no_terminal": 6.583092941027976,
+        "no_explicit_leisure": 6.5348609410279765,
+        "no_terminal_or_leisure": 6.5348609410279765,
+        "no_bonus_for_searching": 6.562860941027976,
+        "no_leisure_or_extra_home": 6.485670165887231,
+        "only_current_consumption_without_extra_home": 6.485670165887231,
+        "half_terminal_assets": 6.583092941027976,
+        "double_terminal_assets": 6.583092941027976
+      },
+      "mean_consumption": 825.5296954924721,
+      "market_consumption": 650.2396954924723,
+      "extra_home": 25.29,
+      "searching": 2529.0,
+      "leisure_searching": 0.020232,
+      "leisure_other": 0.027999999999999997,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 385.69688852860116,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 170.51066307692307,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 3.336637692307692
+        },
+        {
+          "group": 2,
+          "mean_consumption": 399.4810741118164,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 170.51064846153847,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 8.299096153846154
+        },
+        {
+          "group": 3,
+          "mean_consumption": 427.0742410311049,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 170.51064769230769,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 18.23294769230769
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1050.3628537299708,
+          "transfer_weekly": -25.641746153846153,
+          "rebate_weekly": 170.51066,
+          "wage_tax_weekly": 37.55620384615385,
+          "owner_tax_weekly": 172.09866076923078
+        },
+        {
+          "group": 5,
+          "mean_consumption": 821.1903630420318,
+          "transfer_weekly": -145.63368538461538,
+          "rebate_weekly": 170.51064923076925,
+          "wage_tax_weekly": 73.45137692307692,
+          "owner_tax_weekly": 21.926655384615383
+        },
+        {
+          "group": 6,
+          "mean_consumption": 829.283302428547,
+          "transfer_weekly": -141.46994307692307,
+          "rebate_weekly": 170.5106523076923,
+          "wage_tax_weekly": 70.54285538461538,
+          "owner_tax_weekly": 30.295545384615387
+        },
+        {
+          "group": 7,
+          "mean_consumption": 863.3101210052556,
+          "transfer_weekly": -174.54262,
+          "rebate_weekly": 170.51065461538462,
+          "wage_tax_weekly": 76.88563692307692,
+          "owner_tax_weekly": 37.38987076923077
+        },
+        {
+          "group": 8,
+          "mean_consumption": 938.0454423096023,
+          "transfer_weekly": -184.04488615384616,
+          "rebate_weekly": 170.5106553846154,
+          "wage_tax_weekly": 76.76007307692308,
+          "owner_tax_weekly": 67.50923923076923
+        },
+        {
+          "group": 9,
+          "mean_consumption": 1008.4107140564076,
+          "transfer_weekly": -166.1324153846154,
+          "rebate_weekly": 170.51064076923078,
+          "wage_tax_weekly": 69.20265384615385,
+          "owner_tax_weekly": 104.80132615384615
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1532.4419546813842,
+          "transfer_weekly": -178.88792384615385,
+          "rebate_weekly": 170.51065307692306,
+          "wage_tax_weekly": 72.79305153846154,
+          "owner_tax_weekly": 289.08571923076926
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 37,
+      "components": {
+        "consumption_level": 6.701120895455677,
+        "consumption_distribution": -0.18550512641235795,
+        "leisure": 0.049144,
+        "occupation_changes": -1.2e-05,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.564747769043319,
+        "no_terminal": 6.564747769043319,
+        "no_explicit_leisure": 6.515603769043319,
+        "no_terminal_or_leisure": 6.515603769043319,
+        "no_bonus_for_searching": 6.54360376904332,
+        "no_leisure_or_extra_home": 6.463588332921396,
+        "only_current_consumption_without_extra_home": 6.463588332921396,
+        "half_terminal_assets": 6.564747769043319,
+        "double_terminal_assets": 6.564747769043319
+      },
+      "mean_consumption": 813.3169577119074,
+      "market_consumption": 636.8869577119075,
+      "extra_home": 26.43,
+      "searching": 2643.0,
+      "leisure_searching": 0.021144,
+      "leisure_other": 0.028,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 379.1314738553396,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 167.0210423076923,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 3.4719638461538462
+        },
+        {
+          "group": 2,
+          "mean_consumption": 393.13737951298725,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 167.02102,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 8.635654615384615
+        },
+        {
+          "group": 3,
+          "mean_consumption": 421.1745280160803,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 167.02102153846155,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 18.97232923076923
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1043.597789614706,
+          "transfer_weekly": -20.01637,
+          "rebate_weekly": 167.0210269230769,
+          "wage_tax_weekly": 36.07273153846154,
+          "owner_tax_weekly": 179.07761153846153
+        },
+        {
+          "group": 5,
+          "mean_consumption": 803.615609127183,
+          "transfer_weekly": -138.64885,
+          "rebate_weekly": 167.02101923076924,
+          "wage_tax_weekly": 71.61381384615385,
+          "owner_tax_weekly": 22.81584
+        },
+        {
+          "group": 6,
+          "mean_consumption": 812.624464882001,
+          "transfer_weekly": -135.3755323076923,
+          "rebate_weekly": 167.0210176923077,
+          "wage_tax_weekly": 68.8697876923077,
+          "owner_tax_weekly": 31.52409769230769
+        },
+        {
+          "group": 7,
+          "mean_consumption": 843.5398793337924,
+          "transfer_weekly": -166.0355923076923,
+          "rebate_weekly": 167.02105692307694,
+          "wage_tax_weekly": 74.39583076923077,
+          "owner_tax_weekly": 38.90612384615385
+        },
+        {
+          "group": 8,
+          "mean_consumption": 919.9519577583102,
+          "transfer_weekly": -176.49457846153845,
+          "rebate_weekly": 167.02103307692306,
+          "wage_tax_weekly": 74.4175923076923,
+          "owner_tax_weekly": 70.24687461538461
+        },
+        {
+          "group": 9,
+          "mean_consumption": 994.5594014307366,
+          "transfer_weekly": -160.49198307692308,
+          "rebate_weekly": 167.02101615384615,
+          "wage_tax_weekly": 67.41709769230769,
+          "owner_tax_weekly": 109.05121615384616
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1521.837093587938,
+          "transfer_weekly": -169.77871461538462,
+          "rebate_weekly": 167.02103538461537,
+          "wage_tax_weekly": 69.78413538461538,
+          "owner_tax_weekly": 300.80875153846154
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 38,
+      "components": {
+        "consumption_level": 6.6973179860852445,
+        "consumption_distribution": -0.18592171283037207,
+        "leisure": 0.04940800000000001,
+        "occupation_changes": -6e-06,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.560798273254872,
+        "no_terminal": 6.560798273254872,
+        "no_explicit_leisure": 6.5113902732548725,
+        "no_terminal_or_leisure": 6.5113902732548725,
+        "no_bonus_for_searching": 6.539390273254872,
+        "no_leisure_or_extra_home": 6.458671740056664,
+        "only_current_consumption_without_extra_home": 6.458671740056664,
+        "half_terminal_assets": 6.560798273254872,
+        "double_terminal_assets": 6.560798273254872
+      },
+      "mean_consumption": 810.229860727813,
+      "market_consumption": 633.469860727813,
+      "extra_home": 26.76,
+      "searching": 2676.0,
+      "leisure_searching": 0.021408,
+      "leisure_other": 0.028000000000000008,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 377.6356362392928,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 165.18119384615383,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 3.4750592307692307
+        },
+        {
+          "group": 2,
+          "mean_consumption": 391.63683350456404,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 165.1812023076923,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 8.643337692307693
+        },
+        {
+          "group": 3,
+          "mean_consumption": 419.6643996850523,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 165.18118307692308,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 18.989214615384615
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1040.8708841091548,
+          "transfer_weekly": -18.942497692307693,
+          "rebate_weekly": 165.18117384615385,
+          "wage_tax_weekly": 35.775000769230765,
+          "owner_tax_weekly": 179.23695307692307
+        },
+        {
+          "group": 5,
+          "mean_consumption": 798.4943697711535,
+          "transfer_weekly": -134.40069923076925,
+          "rebate_weekly": 165.18118153846154,
+          "wage_tax_weekly": 70.49039153846154,
+          "owner_tax_weekly": 22.836125384615386
+        },
+        {
+          "group": 6,
+          "mean_consumption": 809.3401751927638,
+          "transfer_weekly": -133.51459307692306,
+          "rebate_weekly": 165.18119076923077,
+          "wage_tax_weekly": 68.36193076923077,
+          "owner_tax_weekly": 31.552154615384616
+        },
+        {
+          "group": 7,
+          "mean_consumption": 841.9429559997526,
+          "transfer_weekly": -166.06495307692308,
+          "rebate_weekly": 165.18120692307693,
+          "wage_tax_weekly": 74.41024076923077,
+          "owner_tax_weekly": 38.94073
+        },
+        {
+          "group": 8,
+          "mean_consumption": 915.5508581391039,
+          "transfer_weekly": -174.0988669230769,
+          "rebate_weekly": 165.18120461538462,
+          "wage_tax_weekly": 73.65966,
+          "owner_tax_weekly": 70.30940230769231
+        },
+        {
+          "group": 9,
+          "mean_consumption": 991.5640237165996,
+          "transfer_weekly": -159.45902153846154,
+          "rebate_weekly": 165.18116538461538,
+          "wage_tax_weekly": 67.0892,
+          "owner_tax_weekly": 109.14826153846153
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1515.5984709206941,
+          "transfer_weekly": -165.93378153846155,
+          "rebate_weekly": 165.18118692307692,
+          "wage_tax_weekly": 68.56723076923076,
+          "owner_tax_weekly": 301.0764315384615
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 39,
+      "components": {
+        "consumption_level": 6.68920643916245,
+        "consumption_distribution": -0.1879274491942411,
+        "leisure": 0.049943999999999995,
+        "occupation_changes": -6e-06,
+        "terminal_assets": 0.0
+      },
+      "sensitivity": {
+        "original": 6.551216989968209,
+        "no_terminal": 6.551216989968209,
+        "no_explicit_leisure": 6.501272989968209,
+        "no_terminal_or_leisure": 6.501272989968209,
+        "no_bonus_for_searching": 6.5292729899682085,
+        "no_leisure_or_extra_home": 6.446797958479566,
+        "only_current_consumption_without_extra_home": 6.446797958479566,
+        "half_terminal_assets": 6.551216989968209,
+        "double_terminal_assets": 6.551216989968209
+      },
+      "mean_consumption": 803.6842266933979,
+      "market_consumption": 626.254226693398,
+      "extra_home": 27.43,
+      "searching": 2743.0,
+      "leisure_searching": 0.021943999999999998,
+      "leisure_other": 0.027999999999999997,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 374.29792546508463,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 162.44263846153845,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 3.512315384615385
+        },
+        {
+          "group": 2,
+          "mean_consumption": 388.33723049633227,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 162.44262923076923,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 8.736026153846154
+        },
+        {
+          "group": 3,
+          "mean_consumption": 416.44111689751276,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 162.4426307692308,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 19.192803076923077
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1035.4342977368497,
+          "transfer_weekly": -15.79942,
+          "rebate_weekly": 162.44262307692307,
+          "wage_tax_weekly": 34.96089923076923,
+          "owner_tax_weekly": 181.15869153846154
+        },
+        {
+          "group": 5,
+          "mean_consumption": 788.0691546139327,
+          "transfer_weekly": -127.84144384615385,
+          "rebate_weekly": 162.4426323076923,
+          "wage_tax_weekly": 68.76104076923077,
+          "owner_tax_weekly": 23.08095923076923
+        },
+        {
+          "group": 6,
+          "mean_consumption": 802.5175213328732,
+          "transfer_weekly": -131.01344,
+          "rebate_weekly": 162.44262076923079,
+          "wage_tax_weekly": 67.72256846153847,
+          "owner_tax_weekly": 31.890463076923076
+        },
+        {
+          "group": 7,
+          "mean_consumption": 832.0672471076085,
+          "transfer_weekly": -160.74331384615382,
+          "rebate_weekly": 162.44265846153846,
+          "wage_tax_weekly": 72.90090846153846,
+          "owner_tax_weekly": 39.35825384615385
+        },
+        {
+          "group": 8,
+          "mean_consumption": 906.6329274560777,
+          "transfer_weekly": -170.18496076923077,
+          "rebate_weekly": 162.44264615384617,
+          "wage_tax_weekly": 72.45146153846153,
+          "owner_tax_weekly": 71.06322
+        },
+        {
+          "group": 9,
+          "mean_consumption": 984.9646155002149,
+          "transfer_weekly": -157.51761538461537,
+          "rebate_weekly": 162.44261384615385,
+          "wage_tax_weekly": 66.44000076923078,
+          "owner_tax_weekly": 110.31852923076922
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1508.0802303274927,
+          "transfer_weekly": -162.12087153846153,
+          "rebate_weekly": 162.44262076923079,
+          "wage_tax_weekly": 67.28959846153846,
+          "owner_tax_weekly": 304.30447153846154
+        }
+      ],
+      "terminal_total_dollars": 0.0,
+      "terminal_household_cash_dollars": 0,
+      "terminal_equipment_dollars": 0
+    },
+    {
+      "q": 40,
+      "components": {
+        "consumption_level": 6.679361453907987,
+        "consumption_distribution": -0.1896584775682788,
+        "leisure": 0.050464,
+        "occupation_changes": -0.0,
+        "terminal_assets": 1.9552681531200973
+      },
+      "sensitivity": {
+        "original": 8.495435129459805,
+        "no_terminal": 6.540166976339708,
+        "no_explicit_leisure": 8.444971129459805,
+        "no_terminal_or_leisure": 6.489702976339708,
+        "no_bonus_for_searching": 8.472971129459806,
+        "no_leisure_or_extra_home": 8.437846982400437,
+        "only_current_consumption_without_extra_home": 6.433360429688086,
+        "half_terminal_assets": 7.945144209315642,
+        "double_terminal_assets": 9.107627029286766
+      },
+      "mean_consumption": 795.8107878704028,
+      "market_consumption": 617.7307878704028,
+      "extra_home": 28.08,
+      "searching": 2808.0,
+      "leisure_searching": 0.022464,
+      "leisure_other": 0.028,
+      "floor_count": 0,
+      "terminal_floor_count": 0,
+      "groups": [
+        {
+          "group": 1,
+          "mean_consumption": 370.6221997288631,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 159.27499076923078,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 3.5360292307692305
+        },
+        {
+          "group": 2,
+          "mean_consumption": 384.65016476586203,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 159.2749930769231,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 8.79496923076923
+        },
+        {
+          "group": 3,
+          "mean_consumption": 412.73132755153244,
+          "transfer_weekly": 100.0,
+          "rebate_weekly": 159.2749776923077,
+          "wage_tax_weekly": 0.0,
+          "owner_tax_weekly": 19.322324615384616
+        },
+        {
+          "group": 4,
+          "mean_consumption": 1028.3215767892927,
+          "transfer_weekly": -13.34446,
+          "rebate_weekly": 159.27497615384615,
+          "wage_tax_weekly": 34.30165384615385,
+          "owner_tax_weekly": 182.38119923076923
+        },
+        {
+          "group": 5,
+          "mean_consumption": 777.2991108454596,
+          "transfer_weekly": -121.8559276923077,
+          "rebate_weekly": 159.27498692307694,
+          "wage_tax_weekly": 67.14418307692307,
+          "owner_tax_weekly": 23.236740769230767
+        },
+        {
+          "group": 6,
+          "mean_consumption": 793.8733644128718,
+          "transfer_weekly": -127.70338,
+          "rebate_weekly": 159.27498,
+          "wage_tax_weekly": 66.79335461538462,
+          "owner_tax_weekly": 32.10566615384616
+        },
+        {
+          "group": 7,
+          "mean_consumption": 819.8880084293816,
+          "transfer_weekly": -153.7295830769231,
+          "rebate_weekly": 159.27501153846154,
+          "wage_tax_weekly": 70.8900423076923,
+          "owner_tax_weekly": 39.623856153846155
+        },
+        {
+          "group": 8,
+          "mean_consumption": 898.130547941346,
+          "transfer_weekly": -168.0542576923077,
+          "rebate_weekly": 159.27499615384616,
+          "wage_tax_weekly": 71.72140307692307,
+          "owner_tax_weekly": 71.54279615384615
+        },
+        {
+          "group": 9,
+          "mean_consumption": 973.5829532498512,
+          "transfer_weekly": -152.73518153846155,
+          "rebate_weekly": 159.27496538461537,
+          "wage_tax_weekly": 64.84822307692308,
+          "owner_tax_weekly": 111.06298999999999
+        },
+        {
+          "group": 10,
+          "mean_consumption": 1499.0086249895674,
+          "transfer_weekly": -159.73756153846153,
+          "rebate_weekly": 159.27498153846153,
+          "wage_tax_weekly": 66.48568230769231,
+          "owner_tax_weekly": 306.3580469230769
+        }
+      ],
+      "terminal_total_dollars": 1350602311.65,
+      "terminal_household_cash_dollars": 511548817.0,
+      "terminal_equipment_dollars": 42017104.03
+    }
+  ]
+}

@@ -1,0 +1,1269 @@
+{
+  "created": "2026-12-21T02:15:07.326031+00:00",
+  "models": {
+    "gpt": {
+      "provider": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "medium",
+      "max_tokens": 4096
+    },
+    "haiku55": {
+      "provider": "claude",
+      "model": "claude-haiku-5-5",
+      "effort": "medium",
+      "max_tokens": 4096
+    },
+    "gemini": {
+      "provider": "antigravity",
+      "model": "gemini-3-flash",
+      "effort": "medium",
+      "max_tokens": 4096
+    }
+  },
+  "cases": {
+    "case03_s861": {
+      "id": "case03_s861",
+      "scenario": "case03",
+      "seed": 861,
+      "future": {
+        "name": "gradual_affordable_concentrated",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 2.0,
+        "ownership": "concentrated"
+      }
+    },
+    "case03_s862": {
+      "id": "case03_s862",
+      "scenario": "case03",
+      "seed": 862,
+      "future": {
+        "name": "gradual_affordable_concentrated",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 2.0,
+        "ownership": "concentrated"
+      }
+    },
+    "case03_s863": {
+      "id": "case03_s863",
+      "scenario": "case03",
+      "seed": 863,
+      "future": {
+        "name": "gradual_affordable_concentrated",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 2.0,
+        "ownership": "concentrated"
+      }
+    },
+    "case03_s864": {
+      "id": "case03_s864",
+      "scenario": "case03",
+      "seed": 864,
+      "future": {
+        "name": "gradual_affordable_concentrated",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 2.0,
+        "ownership": "concentrated"
+      }
+    },
+    "case03_s865": {
+      "id": "case03_s865",
+      "scenario": "case03",
+      "seed": 865,
+      "future": {
+        "name": "gradual_affordable_concentrated",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 2.0,
+        "ownership": "concentrated"
+      }
+    },
+    "case03_s866": {
+      "id": "case03_s866",
+      "scenario": "case03",
+      "seed": 866,
+      "future": {
+        "name": "gradual_affordable_concentrated",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 2.0,
+        "ownership": "concentrated"
+      }
+    },
+    "case04_s861": {
+      "id": "case04_s861",
+      "scenario": "case04",
+      "seed": 861,
+      "future": {
+        "name": "gradual_affordable_broad",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 2.0,
+        "ownership": "broad"
+      }
+    },
+    "case04_s862": {
+      "id": "case04_s862",
+      "scenario": "case04",
+      "seed": 862,
+      "future": {
+        "name": "gradual_affordable_broad",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 2.0,
+        "ownership": "broad"
+      }
+    },
+    "case04_s863": {
+      "id": "case04_s863",
+      "scenario": "case04",
+      "seed": 863,
+      "future": {
+        "name": "gradual_affordable_broad",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 2.0,
+        "ownership": "broad"
+      }
+    },
+    "case04_s864": {
+      "id": "case04_s864",
+      "scenario": "case04",
+      "seed": 864,
+      "future": {
+        "name": "gradual_affordable_broad",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 2.0,
+        "ownership": "broad"
+      }
+    },
+    "case04_s865": {
+      "id": "case04_s865",
+      "scenario": "case04",
+      "seed": 865,
+      "future": {
+        "name": "gradual_affordable_broad",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 2.0,
+        "ownership": "broad"
+      }
+    },
+    "case04_s866": {
+      "id": "case04_s866",
+      "scenario": "case04",
+      "seed": 866,
+      "future": {
+        "name": "gradual_affordable_broad",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 2.0,
+        "ownership": "broad"
+      }
+    },
+    "case07_s861": {
+      "id": "case07_s861",
+      "scenario": "case07",
+      "seed": 861,
+      "future": {
+        "name": "fast_affordable_concentrated",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 2.0,
+        "ownership": "concentrated"
+      }
+    },
+    "case07_s862": {
+      "id": "case07_s862",
+      "scenario": "case07",
+      "seed": 862,
+      "future": {
+        "name": "fast_affordable_concentrated",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 2.0,
+        "ownership": "concentrated"
+      }
+    },
+    "case07_s863": {
+      "id": "case07_s863",
+      "scenario": "case07",
+      "seed": 863,
+      "future": {
+        "name": "fast_affordable_concentrated",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 2.0,
+        "ownership": "concentrated"
+      }
+    },
+    "case07_s864": {
+      "id": "case07_s864",
+      "scenario": "case07",
+      "seed": 864,
+      "future": {
+        "name": "fast_affordable_concentrated",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 2.0,
+        "ownership": "concentrated"
+      }
+    },
+    "case07_s865": {
+      "id": "case07_s865",
+      "scenario": "case07",
+      "seed": 865,
+      "future": {
+        "name": "fast_affordable_concentrated",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 2.0,
+        "ownership": "concentrated"
+      }
+    },
+    "case07_s866": {
+      "id": "case07_s866",
+      "scenario": "case07",
+      "seed": 866,
+      "future": {
+        "name": "fast_affordable_concentrated",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 2.0,
+        "ownership": "concentrated"
+      }
+    },
+    "case08_s861": {
+      "id": "case08_s861",
+      "scenario": "case08",
+      "seed": 861,
+      "future": {
+        "name": "fast_affordable_broad",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 2.0,
+        "ownership": "broad"
+      }
+    },
+    "case08_s862": {
+      "id": "case08_s862",
+      "scenario": "case08",
+      "seed": 862,
+      "future": {
+        "name": "fast_affordable_broad",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 2.0,
+        "ownership": "broad"
+      }
+    },
+    "case08_s863": {
+      "id": "case08_s863",
+      "scenario": "case08",
+      "seed": 863,
+      "future": {
+        "name": "fast_affordable_broad",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 2.0,
+        "ownership": "broad"
+      }
+    },
+    "case08_s864": {
+      "id": "case08_s864",
+      "scenario": "case08",
+      "seed": 864,
+      "future": {
+        "name": "fast_affordable_broad",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 2.0,
+        "ownership": "broad"
+      }
+    },
+    "case08_s865": {
+      "id": "case08_s865",
+      "scenario": "case08",
+      "seed": 865,
+      "future": {
+        "name": "fast_affordable_broad",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 2.0,
+        "ownership": "broad"
+      }
+    },
+    "case08_s866": {
+      "id": "case08_s866",
+      "scenario": "case08",
+      "seed": 866,
+      "future": {
+        "name": "fast_affordable_broad",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 2.0,
+        "ownership": "broad"
+      }
+    }
+  },
+  "jobs": [
+    [
+      "case03_s866",
+      "all",
+      "blind"
+    ],
+    [
+      "case03_s861",
+      "all",
+      "repeat"
+    ],
+    [
+      "case04_s864",
+      "all",
+      "table"
+    ],
+    [
+      "case08_s864",
+      "all",
+      "table"
+    ],
+    [
+      "case08_s864",
+      "lower",
+      "dynamic"
+    ],
+    [
+      "case07_s861",
+      "all",
+      "dynamic"
+    ],
+    [
+      "case04_s862",
+      "lower",
+      "table"
+    ],
+    [
+      "case08_s864",
+      "lower",
+      "repeat"
+    ],
+    [
+      "case04_s862",
+      "lower",
+      "repeat"
+    ],
+    [
+      "case07_s865",
+      "all",
+      "table"
+    ],
+    [
+      "case08_s865",
+      "all",
+      "dynamic"
+    ],
+    [
+      "case08_s863",
+      "lower",
+      "blind"
+    ],
+    [
+      "case07_s865",
+      "all",
+      "blind"
+    ],
+    [
+      "case08_s866",
+      "lower",
+      "table"
+    ],
+    [
+      "case07_s862",
+      "lower",
+      "table"
+    ],
+    [
+      "case07_s866",
+      "lower",
+      "blind"
+    ],
+    [
+      "case04_s866",
+      "all",
+      "dynamic"
+    ],
+    [
+      "case08_s864",
+      "all",
+      "blind"
+    ],
+    [
+      "case04_s862",
+      "lower",
+      "blind"
+    ],
+    [
+      "case04_s864",
+      "lower",
+      "repeat"
+    ],
+    [
+      "case03_s866",
+      "lower",
+      "dynamic"
+    ],
+    [
+      "case07_s865",
+      "lower",
+      "dynamic"
+    ],
+    [
+      "case08_s862",
+      "lower",
+      "blind"
+    ],
+    [
+      "case03_s864",
+      "all",
+      "dynamic"
+    ],
+    [
+      "case04_s864",
+      "lower",
+      "table"
+    ],
+    [
+      "case08_s864",
+      "lower",
+      "table"
+    ],
+    [
+      "case03_s865",
+      "all",
+      "dynamic"
+    ],
+    [
+      "case07_s861",
+      "all",
+      "table"
+    ],
+    [
+      "case08_s865",
+      "all",
+      "repeat"
+    ],
+    [
+      "case03_s862",
+      "lower",
+      "blind"
+    ],
+    [
+      "case07_s866",
+      "all",
+      "table"
+    ],
+    [
+      "case07_s866",
+      "lower",
+      "repeat"
+    ],
+    [
+      "case07_s864",
+      "lower",
+      "blind"
+    ],
+    [
+      "case08_s863",
+      "all",
+      "blind"
+    ],
+    [
+      "case04_s861",
+      "all",
+      "dynamic"
+    ],
+    [
+      "case03_s861",
+      "lower",
+      "repeat"
+    ],
+    [
+      "case07_s865",
+      "lower",
+      "blind"
+    ],
+    [
+      "case04_s863",
+      "all",
+      "blind"
+    ],
+    [
+      "case07_s863",
+      "lower",
+      "table"
+    ],
+    [
+      "case08_s862",
+      "all",
+      "blind"
+    ],
+    [
+      "case04_s864",
+      "all",
+      "repeat"
+    ],
+    [
+      "case04_s864",
+      "lower",
+      "dynamic"
+    ],
+    [
+      "case07_s862",
+      "lower",
+      "blind"
+    ],
+    [
+      "case04_s863",
+      "all",
+      "table"
+    ],
+    [
+      "case03_s863",
+      "all",
+      "repeat"
+    ],
+    [
+      "case07_s861",
+      "lower",
+      "dynamic"
+    ],
+    [
+      "case04_s865",
+      "all",
+      "repeat"
+    ],
+    [
+      "case07_s862",
+      "lower",
+      "dynamic"
+    ],
+    [
+      "case03_s864",
+      "all",
+      "table"
+    ],
+    [
+      "case08_s861",
+      "all",
+      "blind"
+    ],
+    [
+      "case03_s866",
+      "all",
+      "dynamic"
+    ],
+    [
+      "case04_s861",
+      "all",
+      "blind"
+    ],
+    [
+      "case08_s862",
+      "all",
+      "repeat"
+    ],
+    [
+      "case07_s863",
+      "all",
+      "repeat"
+    ],
+    [
+      "case07_s861",
+      "lower",
+      "blind"
+    ],
+    [
+      "case08_s862",
+      "all",
+      "table"
+    ],
+    [
+      "case08_s865",
+      "all",
+      "table"
+    ],
+    [
+      "case08_s863",
+      "all",
+      "dynamic"
+    ],
+    [
+      "case04_s862",
+      "all",
+      "table"
+    ],
+    [
+      "case07_s863",
+      "lower",
+      "repeat"
+    ],
+    [
+      "case08_s862",
+      "lower",
+      "table"
+    ],
+    [
+      "case04_s865",
+      "all",
+      "blind"
+    ],
+    [
+      "case03_s866",
+      "all",
+      "repeat"
+    ],
+    [
+      "case04_s865",
+      "lower",
+      "dynamic"
+    ],
+    [
+      "case07_s861",
+      "lower",
+      "repeat"
+    ],
+    [
+      "case04_s861",
+      "lower",
+      "repeat"
+    ],
+    [
+      "case03_s864",
+      "lower",
+      "dynamic"
+    ],
+    [
+      "case07_s861",
+      "lower",
+      "table"
+    ],
+    [
+      "case04_s866",
+      "all",
+      "table"
+    ],
+    [
+      "case07_s866",
+      "all",
+      "dynamic"
+    ],
+    [
+      "case08_s863",
+      "lower",
+      "table"
+    ],
+    [
+      "case08_s865",
+      "lower",
+      "blind"
+    ],
+    [
+      "case03_s861",
+      "lower",
+      "blind"
+    ],
+    [
+      "case04_s865",
+      "all",
+      "table"
+    ],
+    [
+      "case08_s863",
+      "all",
+      "repeat"
+    ],
+    [
+      "case04_s865",
+      "all",
+      "dynamic"
+    ],
+    [
+      "case08_s861",
+      "all",
+      "dynamic"
+    ],
+    [
+      "case07_s864",
+      "lower",
+      "repeat"
+    ],
+    [
+      "case08_s866",
+      "all",
+      "blind"
+    ],
+    [
+      "case04_s866",
+      "all",
+      "blind"
+    ],
+    [
+      "case03_s866",
+      "lower",
+      "repeat"
+    ],
+    [
+      "case08_s861",
+      "all",
+      "table"
+    ],
+    [
+      "case04_s866",
+      "lower",
+      "table"
+    ],
+    [
+      "case07_s866",
+      "lower",
+      "dynamic"
+    ],
+    [
+      "case04_s866",
+      "all",
+      "repeat"
+    ],
+    [
+      "case08_s863",
+      "lower",
+      "repeat"
+    ],
+    [
+      "case08_s864",
+      "all",
+      "repeat"
+    ],
+    [
+      "case04_s865",
+      "lower",
+      "repeat"
+    ],
+    [
+      "case03_s865",
+      "lower",
+      "table"
+    ],
+    [
+      "case07_s864",
+      "lower",
+      "table"
+    ],
+    [
+      "case03_s866",
+      "all",
+      "table"
+    ],
+    [
+      "case04_s864",
+      "all",
+      "dynamic"
+    ],
+    [
+      "case07_s861",
+      "all",
+      "blind"
+    ],
+    [
+      "case03_s863",
+      "all",
+      "blind"
+    ],
+    [
+      "case03_s863",
+      "lower",
+      "table"
+    ],
+    [
+      "case07_s863",
+      "all",
+      "blind"
+    ],
+    [
+      "case04_s865",
+      "lower",
+      "table"
+    ],
+    [
+      "case03_s862",
+      "lower",
+      "table"
+    ],
+    [
+      "case07_s866",
+      "all",
+      "blind"
+    ],
+    [
+      "case03_s866",
+      "lower",
+      "table"
+    ],
+    [
+      "case03_s865",
+      "lower",
+      "blind"
+    ],
+    [
+      "case07_s865",
+      "all",
+      "repeat"
+    ],
+    [
+      "case04_s863",
+      "all",
+      "repeat"
+    ],
+    [
+      "case07_s862",
+      "lower",
+      "repeat"
+    ],
+    [
+      "case04_s862",
+      "lower",
+      "dynamic"
+    ],
+    [
+      "case08_s866",
+      "all",
+      "dynamic"
+    ],
+    [
+      "case04_s864",
+      "all",
+      "blind"
+    ],
+    [
+      "case08_s861",
+      "all",
+      "repeat"
+    ],
+    [
+      "case04_s863",
+      "lower",
+      "blind"
+    ],
+    [
+      "case03_s863",
+      "lower",
+      "repeat"
+    ],
+    [
+      "case08_s864",
+      "all",
+      "dynamic"
+    ],
+    [
+      "case07_s865",
+      "lower",
+      "repeat"
+    ],
+    [
+      "case03_s865",
+      "lower",
+      "dynamic"
+    ],
+    [
+      "case03_s862",
+      "lower",
+      "repeat"
+    ],
+    [
+      "case03_s865",
+      "lower",
+      "repeat"
+    ],
+    [
+      "case07_s863",
+      "all",
+      "dynamic"
+    ],
+    [
+      "case03_s863",
+      "lower",
+      "dynamic"
+    ],
+    [
+      "case03_s864",
+      "lower",
+      "repeat"
+    ],
+    [
+      "case07_s864",
+      "all",
+      "table"
+    ],
+    [
+      "case03_s864",
+      "all",
+      "blind"
+    ],
+    [
+      "case03_s862",
+      "all",
+      "repeat"
+    ],
+    [
+      "case04_s866",
+      "lower",
+      "dynamic"
+    ],
+    [
+      "case07_s862",
+      "all",
+      "table"
+    ],
+    [
+      "case04_s863",
+      "lower",
+      "dynamic"
+    ],
+    [
+      "case04_s866",
+      "lower",
+      "repeat"
+    ],
+    [
+      "case08_s861",
+      "lower",
+      "blind"
+    ],
+    [
+      "case07_s861",
+      "all",
+      "repeat"
+    ],
+    [
+      "case03_s861",
+      "all",
+      "table"
+    ],
+    [
+      "case07_s864",
+      "all",
+      "dynamic"
+    ],
+    [
+      "case08_s861",
+      "lower",
+      "repeat"
+    ],
+    [
+      "case08_s864",
+      "lower",
+      "blind"
+    ],
+    [
+      "case04_s863",
+      "all",
+      "dynamic"
+    ],
+    [
+      "case04_s865",
+      "lower",
+      "blind"
+    ],
+    [
+      "case07_s865",
+      "lower",
+      "table"
+    ],
+    [
+      "case03_s863",
+      "all",
+      "dynamic"
+    ],
+    [
+      "case03_s862",
+      "all",
+      "dynamic"
+    ],
+    [
+      "case07_s863",
+      "all",
+      "table"
+    ],
+    [
+      "case07_s863",
+      "lower",
+      "dynamic"
+    ],
+    [
+      "case08_s863",
+      "all",
+      "table"
+    ],
+    [
+      "case07_s864",
+      "lower",
+      "dynamic"
+    ],
+    [
+      "case03_s861",
+      "lower",
+      "table"
+    ],
+    [
+      "case07_s865",
+      "all",
+      "dynamic"
+    ],
+    [
+      "case04_s861",
+      "lower",
+      "dynamic"
+    ],
+    [
+      "case04_s861",
+      "lower",
+      "table"
+    ],
+    [
+      "case08_s866",
+      "lower",
+      "blind"
+    ],
+    [
+      "case08_s866",
+      "all",
+      "repeat"
+    ],
+    [
+      "case07_s866",
+      "lower",
+      "table"
+    ],
+    [
+      "case08_s865",
+      "lower",
+      "table"
+    ],
+    [
+      "case04_s863",
+      "lower",
+      "table"
+    ],
+    [
+      "case07_s863",
+      "lower",
+      "blind"
+    ],
+    [
+      "case07_s866",
+      "all",
+      "repeat"
+    ],
+    [
+      "case04_s862",
+      "all",
+      "repeat"
+    ],
+    [
+      "case03_s865",
+      "all",
+      "repeat"
+    ],
+    [
+      "case03_s862",
+      "all",
+      "blind"
+    ],
+    [
+      "case07_s862",
+      "all",
+      "dynamic"
+    ],
+    [
+      "case08_s866",
+      "lower",
+      "repeat"
+    ],
+    [
+      "case08_s863",
+      "lower",
+      "dynamic"
+    ],
+    [
+      "case04_s866",
+      "lower",
+      "blind"
+    ],
+    [
+      "case08_s865",
+      "lower",
+      "dynamic"
+    ],
+    [
+      "case08_s862",
+      "lower",
+      "repeat"
+    ],
+    [
+      "case03_s864",
+      "all",
+      "repeat"
+    ],
+    [
+      "case07_s862",
+      "all",
+      "repeat"
+    ],
+    [
+      "case07_s864",
+      "all",
+      "blind"
+    ],
+    [
+      "case08_s861",
+      "lower",
+      "dynamic"
+    ],
+    [
+      "case04_s861",
+      "lower",
+      "blind"
+    ],
+    [
+      "case03_s863",
+      "all",
+      "table"
+    ],
+    [
+      "case08_s865",
+      "all",
+      "blind"
+    ],
+    [
+      "case04_s861",
+      "all",
+      "repeat"
+    ],
+    [
+      "case04_s864",
+      "lower",
+      "blind"
+    ],
+    [
+      "case04_s862",
+      "all",
+      "blind"
+    ],
+    [
+      "case03_s866",
+      "lower",
+      "blind"
+    ],
+    [
+      "case03_s865",
+      "all",
+      "table"
+    ],
+    [
+      "case03_s864",
+      "lower",
+      "table"
+    ],
+    [
+      "case08_s866",
+      "all",
+      "table"
+    ],
+    [
+      "case03_s865",
+      "all",
+      "blind"
+    ],
+    [
+      "case04_s861",
+      "all",
+      "table"
+    ],
+    [
+      "case07_s862",
+      "all",
+      "blind"
+    ],
+    [
+      "case04_s863",
+      "lower",
+      "repeat"
+    ],
+    [
+      "case03_s862",
+      "lower",
+      "dynamic"
+    ],
+    [
+      "case03_s863",
+      "lower",
+      "blind"
+    ],
+    [
+      "case04_s862",
+      "all",
+      "dynamic"
+    ],
+    [
+      "case03_s862",
+      "all",
+      "table"
+    ],
+    [
+      "case08_s861",
+      "lower",
+      "table"
+    ],
+    [
+      "case03_s861",
+      "lower",
+      "dynamic"
+    ],
+    [
+      "case03_s861",
+      "all",
+      "dynamic"
+    ],
+    [
+      "case08_s865",
+      "lower",
+      "repeat"
+    ],
+    [
+      "case08_s862",
+      "all",
+      "dynamic"
+    ],
+    [
+      "case03_s864",
+      "lower",
+      "blind"
+    ],
+    [
+      "case08_s866",
+      "lower",
+      "dynamic"
+    ],
+    [
+      "case08_s862",
+      "lower",
+      "dynamic"
+    ],
+    [
+      "case07_s864",
+      "all",
+      "repeat"
+    ],
+    [
+      "case03_s861",
+      "all",
+      "blind"
+    ]
+  ],
+  "hashes": {
+    "econgym_future/mandate_transfer/study.py": "669d5f78c008b035bd8ce9b6afd266dc8a7cacfaea43f00fa9d41d4c6ee05e6c",
+    "econgym_future/mandate_transfer/DESIGN_zh.md": "e40d2a05ed832140ffa33468e9f46f84af41fa6f29ca90798ef9f72f72d493ff",
+    "econgym_future/mandate_transfer/fixed.json": "302982e35480197f7a257f4954c17d828703c7ca522eb1abb66f87131c1a99de",
+    "econgym_future/compact_eight_results/design.json": "4cd428245b26cf32fe91877f053bacc358ae80a740a0b2935705f583c7dc0b9c",
+    "econgym_future/compact_eight_results/outcomes.csv": "4a90fc338748fb79516b29aa8fce01094d88cba4234170c91073a5ebe14a6546",
+    "governor_us_10k/comparison/run.py": "f024c9919c9bf3975a0cfb9727c72cbcaa99c93feaca1d0104b6c256c1935538",
+    "governor_events_v2/study_client.py": "e04beae3d28609e6bcc7070f0ac3c55818ec13f094ede6aace4a1bab291e9484",
+    "governor_events_v2/cli_proxy_client.py": "063511481c07e3f207ac2b817697986147749090498ffca3829bfeb5c135b9f4",
+    "governor_events_v2/study_layout.py": "9430135be05c9b99607d5a015c6c7ee56f72e7794e526ac9c38a51e2274b4e41",
+    "econgym_future/task_model_protocol.py": "d3df5b69006e2d138be7279b36457ee6f94f15ca52cf40a9022decbaec7d7977",
+    "econgym_future/task_compact.py": "5dd7758fd7c22204cd582f1dfa7ea812704590b2a650e22d3486fc01ce75eecd",
+    "econgym_future/task_capital.py": "76bb1dbc96b409f29f6302b1667a08cc8dac51f3e65bb1120c503b438d185776",
+    "econgym_future/run_task_controls.py": "8c1631d798ca43339aa04f8024c1c3882bb0812a5f1ce5857f427ab17ef807a6",
+    "econgym_future/TASK_MODEL_POLICY_en.md": "97e75ce621c3448dc4517ca4c5eef974aaa3e17b887e8682ffb97f55f710c3e4"
+  },
+  "expected_calls": 1296,
+  "system": "You are the government decision-maker in the supplied simulated economy. Return only the requested policy JSON. Do not provide private deliberation."
+}

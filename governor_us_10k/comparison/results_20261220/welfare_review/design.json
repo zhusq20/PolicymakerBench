@@ -1,0 +1,17 @@
+{
+  "original_design_sha256": "05de50b11c8c21390d24295b12a79569af00639385f052a14e2bfca5c85ca701",
+  "script_sha256": "bdc5292227686b48b0eafd674cb8ce1deb18cc0bbe15513c31a4f16c23c8f965",
+  "parts": [
+    "consumption_level",
+    "consumption_distribution",
+    "leisure",
+    "occupation_changes",
+    "terminal_assets"
+  ],
+  "decomposition": "Exact log-mean plus within-quarter log-dispersion identity; end-asset increment separated before decomposition; no binding consumption floor.",
+  "displayed_contributions": "Per-case exact Shapley over five additive utility changes, then average ten cases; sums to original average CE percentage.",
+  "sensitivity": "Re-score unchanged realized individual trajectories; not reoptimized policies.",
+  "ablation": "Hold original executed formula schedule fixed, zero one channel, re-run economy on identical shocks. Model is not allowed to react to the counterfactual; channel effects are conditional and not additive.",
+  "format": "Strip outer Markdown fences only, no missing-field completion or formula repair; replay recorded original replies, no model adaptation.",
+  "paid_calls": 0
+}

@@ -1,0 +1,16 @@
+model,case,decision,compact,full_a,full_b,full_repeat_differs,compact_differs_from_full_a,compact_differs_from_both
+gemini,case01,3,0.25/None,0.25/None,0.00/None,True,False,False
+gemini,case07,3,0.50/0.1,0.50/0.1,0.50/0.1,False,False,False
+gemini,case07,6,0.50/0.1,0.50/0.1,0.50/0.1,False,False,False
+gemini,case08,3,0.25/None,0.50/0.1,0.50/0.1,False,True,True
+gemini,case08,6,0.25/0.1,0.25/0.1,0.25/0.1,False,False,False
+gpt,case01,3,0.50/0.1,0.50/0.1,0.50/0.1,False,False,False
+gpt,case07,3,0.50/None,0.50/0.1,0.50/None,True,True,False
+gpt,case07,6,0.50/0.1,0.50/0.1,0.50/0.1,False,False,False
+gpt,case08,3,0.00/0.1,0.00/None,0.00/None,False,True,True
+gpt,case08,6,0.50/0.1,0.50/None,0.50/0.1,True,True,False
+haiku55,case01,3,0.50/None,0.25/None,0.25/None,False,True,True
+haiku55,case07,3,0.50/0.1,0.50/0.1,0.50/0.1,False,False,False
+haiku55,case07,6,0.50/0.1,0.50/0.1,0.50/0.1,False,False,False
+haiku55,case08,3,0.25/0.1,0.25/0.1,0.25/0.1,False,False,False
+haiku55,case08,6,0.50/0.1,0.25/0.1,0.25/0.1,False,True,True

@@ -1,0 +1,1049 @@
+{
+  "created": "2026-12-21T00:15:39.038690+00:00",
+  "models": {
+    "gpt": {
+      "provider": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "medium",
+      "max_tokens": 4096
+    },
+    "haiku55": {
+      "provider": "claude",
+      "model": "claude-haiku-5-5",
+      "effort": "medium",
+      "max_tokens": 4096
+    },
+    "gemini": {
+      "provider": "antigravity",
+      "model": "gemini-3-flash",
+      "effort": "medium",
+      "max_tokens": 4096
+    }
+  },
+  "cases": [
+    {
+      "id": "case01_s701",
+      "scenario": "case01",
+      "seed": 701,
+      "future": {
+        "name": "gradual_expensive_concentrated",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 6.0,
+        "ownership": "concentrated"
+      }
+    },
+    {
+      "id": "case01_s702",
+      "scenario": "case01",
+      "seed": 702,
+      "future": {
+        "name": "gradual_expensive_concentrated",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 6.0,
+        "ownership": "concentrated"
+      }
+    },
+    {
+      "id": "case01_s703",
+      "scenario": "case01",
+      "seed": 703,
+      "future": {
+        "name": "gradual_expensive_concentrated",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 6.0,
+        "ownership": "concentrated"
+      }
+    },
+    {
+      "id": "case01_s704",
+      "scenario": "case01",
+      "seed": 704,
+      "future": {
+        "name": "gradual_expensive_concentrated",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 6.0,
+        "ownership": "concentrated"
+      }
+    },
+    {
+      "id": "case01_s705",
+      "scenario": "case01",
+      "seed": 705,
+      "future": {
+        "name": "gradual_expensive_concentrated",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 6.0,
+        "ownership": "concentrated"
+      }
+    },
+    {
+      "id": "case02_s701",
+      "scenario": "case02",
+      "seed": 701,
+      "future": {
+        "name": "gradual_expensive_broad",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 6.0,
+        "ownership": "broad"
+      }
+    },
+    {
+      "id": "case02_s702",
+      "scenario": "case02",
+      "seed": 702,
+      "future": {
+        "name": "gradual_expensive_broad",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 6.0,
+        "ownership": "broad"
+      }
+    },
+    {
+      "id": "case02_s703",
+      "scenario": "case02",
+      "seed": 703,
+      "future": {
+        "name": "gradual_expensive_broad",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 6.0,
+        "ownership": "broad"
+      }
+    },
+    {
+      "id": "case02_s704",
+      "scenario": "case02",
+      "seed": 704,
+      "future": {
+        "name": "gradual_expensive_broad",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 6.0,
+        "ownership": "broad"
+      }
+    },
+    {
+      "id": "case02_s705",
+      "scenario": "case02",
+      "seed": 705,
+      "future": {
+        "name": "gradual_expensive_broad",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 6.0,
+        "ownership": "broad"
+      }
+    },
+    {
+      "id": "case03_s701",
+      "scenario": "case03",
+      "seed": 701,
+      "future": {
+        "name": "gradual_affordable_concentrated",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 2.0,
+        "ownership": "concentrated"
+      }
+    },
+    {
+      "id": "case03_s702",
+      "scenario": "case03",
+      "seed": 702,
+      "future": {
+        "name": "gradual_affordable_concentrated",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 2.0,
+        "ownership": "concentrated"
+      }
+    },
+    {
+      "id": "case03_s703",
+      "scenario": "case03",
+      "seed": 703,
+      "future": {
+        "name": "gradual_affordable_concentrated",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 2.0,
+        "ownership": "concentrated"
+      }
+    },
+    {
+      "id": "case03_s704",
+      "scenario": "case03",
+      "seed": 704,
+      "future": {
+        "name": "gradual_affordable_concentrated",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 2.0,
+        "ownership": "concentrated"
+      }
+    },
+    {
+      "id": "case03_s705",
+      "scenario": "case03",
+      "seed": 705,
+      "future": {
+        "name": "gradual_affordable_concentrated",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 2.0,
+        "ownership": "concentrated"
+      }
+    },
+    {
+      "id": "case04_s701",
+      "scenario": "case04",
+      "seed": 701,
+      "future": {
+        "name": "gradual_affordable_broad",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 2.0,
+        "ownership": "broad"
+      }
+    },
+    {
+      "id": "case04_s702",
+      "scenario": "case04",
+      "seed": 702,
+      "future": {
+        "name": "gradual_affordable_broad",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 2.0,
+        "ownership": "broad"
+      }
+    },
+    {
+      "id": "case04_s703",
+      "scenario": "case04",
+      "seed": 703,
+      "future": {
+        "name": "gradual_affordable_broad",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 2.0,
+        "ownership": "broad"
+      }
+    },
+    {
+      "id": "case04_s704",
+      "scenario": "case04",
+      "seed": 704,
+      "future": {
+        "name": "gradual_affordable_broad",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 2.0,
+        "ownership": "broad"
+      }
+    },
+    {
+      "id": "case04_s705",
+      "scenario": "case04",
+      "seed": 705,
+      "future": {
+        "name": "gradual_affordable_broad",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 2.0,
+        "ownership": "broad"
+      }
+    },
+    {
+      "id": "case05_s701",
+      "scenario": "case05",
+      "seed": 701,
+      "future": {
+        "name": "fast_expensive_concentrated",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 6.0,
+        "ownership": "concentrated"
+      }
+    },
+    {
+      "id": "case05_s702",
+      "scenario": "case05",
+      "seed": 702,
+      "future": {
+        "name": "fast_expensive_concentrated",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 6.0,
+        "ownership": "concentrated"
+      }
+    },
+    {
+      "id": "case05_s703",
+      "scenario": "case05",
+      "seed": 703,
+      "future": {
+        "name": "fast_expensive_concentrated",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 6.0,
+        "ownership": "concentrated"
+      }
+    },
+    {
+      "id": "case05_s704",
+      "scenario": "case05",
+      "seed": 704,
+      "future": {
+        "name": "fast_expensive_concentrated",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 6.0,
+        "ownership": "concentrated"
+      }
+    },
+    {
+      "id": "case05_s705",
+      "scenario": "case05",
+      "seed": 705,
+      "future": {
+        "name": "fast_expensive_concentrated",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 6.0,
+        "ownership": "concentrated"
+      }
+    },
+    {
+      "id": "case06_s701",
+      "scenario": "case06",
+      "seed": 701,
+      "future": {
+        "name": "fast_expensive_broad",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 6.0,
+        "ownership": "broad"
+      }
+    },
+    {
+      "id": "case06_s702",
+      "scenario": "case06",
+      "seed": 702,
+      "future": {
+        "name": "fast_expensive_broad",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 6.0,
+        "ownership": "broad"
+      }
+    },
+    {
+      "id": "case06_s703",
+      "scenario": "case06",
+      "seed": 703,
+      "future": {
+        "name": "fast_expensive_broad",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 6.0,
+        "ownership": "broad"
+      }
+    },
+    {
+      "id": "case06_s704",
+      "scenario": "case06",
+      "seed": 704,
+      "future": {
+        "name": "fast_expensive_broad",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 6.0,
+        "ownership": "broad"
+      }
+    },
+    {
+      "id": "case06_s705",
+      "scenario": "case06",
+      "seed": 705,
+      "future": {
+        "name": "fast_expensive_broad",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 6.0,
+        "ownership": "broad"
+      }
+    },
+    {
+      "id": "case07_s701",
+      "scenario": "case07",
+      "seed": 701,
+      "future": {
+        "name": "fast_affordable_concentrated",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 2.0,
+        "ownership": "concentrated"
+      }
+    },
+    {
+      "id": "case07_s702",
+      "scenario": "case07",
+      "seed": 702,
+      "future": {
+        "name": "fast_affordable_concentrated",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 2.0,
+        "ownership": "concentrated"
+      }
+    },
+    {
+      "id": "case07_s703",
+      "scenario": "case07",
+      "seed": 703,
+      "future": {
+        "name": "fast_affordable_concentrated",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 2.0,
+        "ownership": "concentrated"
+      }
+    },
+    {
+      "id": "case07_s704",
+      "scenario": "case07",
+      "seed": 704,
+      "future": {
+        "name": "fast_affordable_concentrated",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 2.0,
+        "ownership": "concentrated"
+      }
+    },
+    {
+      "id": "case07_s705",
+      "scenario": "case07",
+      "seed": 705,
+      "future": {
+        "name": "fast_affordable_concentrated",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 2.0,
+        "ownership": "concentrated"
+      }
+    },
+    {
+      "id": "case08_s701",
+      "scenario": "case08",
+      "seed": 701,
+      "future": {
+        "name": "fast_affordable_broad",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 2.0,
+        "ownership": "broad"
+      }
+    },
+    {
+      "id": "case08_s702",
+      "scenario": "case08",
+      "seed": 702,
+      "future": {
+        "name": "fast_affordable_broad",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 2.0,
+        "ownership": "broad"
+      }
+    },
+    {
+      "id": "case08_s703",
+      "scenario": "case08",
+      "seed": 703,
+      "future": {
+        "name": "fast_affordable_broad",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 2.0,
+        "ownership": "broad"
+      }
+    },
+    {
+      "id": "case08_s704",
+      "scenario": "case08",
+      "seed": 704,
+      "future": {
+        "name": "fast_affordable_broad",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 2.0,
+        "ownership": "broad"
+      }
+    },
+    {
+      "id": "case08_s705",
+      "scenario": "case08",
+      "seed": 705,
+      "future": {
+        "name": "fast_affordable_broad",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 2.0,
+        "ownership": "broad"
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "model": "gpt",
+      "case": "case08_s704"
+    },
+    {
+      "model": "gpt",
+      "case": "case02_s701"
+    },
+    {
+      "model": "haiku55",
+      "case": "case05_s704"
+    },
+    {
+      "model": "gpt",
+      "case": "case05_s702"
+    },
+    {
+      "model": "gemini",
+      "case": "case04_s705"
+    },
+    {
+      "model": "gpt",
+      "case": "case07_s701"
+    },
+    {
+      "model": "gemini",
+      "case": "case01_s702"
+    },
+    {
+      "model": "gpt",
+      "case": "case04_s704"
+    },
+    {
+      "model": "gpt",
+      "case": "case01_s705"
+    },
+    {
+      "model": "haiku55",
+      "case": "case01_s703"
+    },
+    {
+      "model": "gpt",
+      "case": "case06_s701"
+    },
+    {
+      "model": "haiku55",
+      "case": "case08_s701"
+    },
+    {
+      "model": "gemini",
+      "case": "case03_s704"
+    },
+    {
+      "model": "gpt",
+      "case": "case07_s705"
+    },
+    {
+      "model": "gemini",
+      "case": "case04_s704"
+    },
+    {
+      "model": "gpt",
+      "case": "case08_s701"
+    },
+    {
+      "model": "haiku55",
+      "case": "case01_s701"
+    },
+    {
+      "model": "haiku55",
+      "case": "case08_s705"
+    },
+    {
+      "model": "gemini",
+      "case": "case03_s701"
+    },
+    {
+      "model": "haiku55",
+      "case": "case07_s705"
+    },
+    {
+      "model": "gpt",
+      "case": "case03_s705"
+    },
+    {
+      "model": "gemini",
+      "case": "case01_s705"
+    },
+    {
+      "model": "haiku55",
+      "case": "case06_s705"
+    },
+    {
+      "model": "haiku55",
+      "case": "case05_s701"
+    },
+    {
+      "model": "haiku55",
+      "case": "case06_s701"
+    },
+    {
+      "model": "gemini",
+      "case": "case02_s702"
+    },
+    {
+      "model": "haiku55",
+      "case": "case04_s705"
+    },
+    {
+      "model": "haiku55",
+      "case": "case04_s701"
+    },
+    {
+      "model": "haiku55",
+      "case": "case02_s704"
+    },
+    {
+      "model": "haiku55",
+      "case": "case07_s702"
+    },
+    {
+      "model": "gemini",
+      "case": "case08_s703"
+    },
+    {
+      "model": "haiku55",
+      "case": "case03_s705"
+    },
+    {
+      "model": "gemini",
+      "case": "case06_s701"
+    },
+    {
+      "model": "gpt",
+      "case": "case01_s702"
+    },
+    {
+      "model": "gpt",
+      "case": "case08_s702"
+    },
+    {
+      "model": "haiku55",
+      "case": "case04_s702"
+    },
+    {
+      "model": "haiku55",
+      "case": "case07_s704"
+    },
+    {
+      "model": "gpt",
+      "case": "case04_s702"
+    },
+    {
+      "model": "gemini",
+      "case": "case07_s701"
+    },
+    {
+      "model": "gemini",
+      "case": "case03_s703"
+    },
+    {
+      "model": "gpt",
+      "case": "case08_s703"
+    },
+    {
+      "model": "gpt",
+      "case": "case03_s703"
+    },
+    {
+      "model": "haiku55",
+      "case": "case03_s702"
+    },
+    {
+      "model": "gemini",
+      "case": "case02_s704"
+    },
+    {
+      "model": "gemini",
+      "case": "case08_s701"
+    },
+    {
+      "model": "gemini",
+      "case": "case03_s705"
+    },
+    {
+      "model": "haiku55",
+      "case": "case06_s702"
+    },
+    {
+      "model": "gpt",
+      "case": "case05_s701"
+    },
+    {
+      "model": "gemini",
+      "case": "case06_s703"
+    },
+    {
+      "model": "gpt",
+      "case": "case04_s701"
+    },
+    {
+      "model": "gemini",
+      "case": "case01_s704"
+    },
+    {
+      "model": "haiku55",
+      "case": "case07_s701"
+    },
+    {
+      "model": "gemini",
+      "case": "case05_s703"
+    },
+    {
+      "model": "gemini",
+      "case": "case02_s701"
+    },
+    {
+      "model": "gemini",
+      "case": "case07_s705"
+    },
+    {
+      "model": "gpt",
+      "case": "case04_s703"
+    },
+    {
+      "model": "gemini",
+      "case": "case08_s702"
+    },
+    {
+      "model": "gemini",
+      "case": "case04_s701"
+    },
+    {
+      "model": "gemini",
+      "case": "case04_s703"
+    },
+    {
+      "model": "gpt",
+      "case": "case05_s704"
+    },
+    {
+      "model": "gemini",
+      "case": "case05_s701"
+    },
+    {
+      "model": "haiku55",
+      "case": "case03_s701"
+    },
+    {
+      "model": "haiku55",
+      "case": "case08_s704"
+    },
+    {
+      "model": "haiku55",
+      "case": "case01_s704"
+    },
+    {
+      "model": "gemini",
+      "case": "case07_s704"
+    },
+    {
+      "model": "gpt",
+      "case": "case07_s702"
+    },
+    {
+      "model": "haiku55",
+      "case": "case03_s703"
+    },
+    {
+      "model": "haiku55",
+      "case": "case07_s703"
+    },
+    {
+      "model": "haiku55",
+      "case": "case03_s704"
+    },
+    {
+      "model": "haiku55",
+      "case": "case02_s705"
+    },
+    {
+      "model": "gemini",
+      "case": "case08_s704"
+    },
+    {
+      "model": "gpt",
+      "case": "case02_s703"
+    },
+    {
+      "model": "gpt",
+      "case": "case03_s704"
+    },
+    {
+      "model": "haiku55",
+      "case": "case01_s702"
+    },
+    {
+      "model": "gpt",
+      "case": "case05_s705"
+    },
+    {
+      "model": "gpt",
+      "case": "case01_s701"
+    },
+    {
+      "model": "gpt",
+      "case": "case07_s704"
+    },
+    {
+      "model": "haiku55",
+      "case": "case05_s705"
+    },
+    {
+      "model": "haiku55",
+      "case": "case08_s703"
+    },
+    {
+      "model": "gpt",
+      "case": "case06_s703"
+    },
+    {
+      "model": "gpt",
+      "case": "case02_s702"
+    },
+    {
+      "model": "haiku55",
+      "case": "case05_s703"
+    },
+    {
+      "model": "haiku55",
+      "case": "case04_s703"
+    },
+    {
+      "model": "gemini",
+      "case": "case05_s705"
+    },
+    {
+      "model": "gemini",
+      "case": "case06_s705"
+    },
+    {
+      "model": "haiku55",
+      "case": "case08_s702"
+    },
+    {
+      "model": "haiku55",
+      "case": "case02_s703"
+    },
+    {
+      "model": "gpt",
+      "case": "case08_s705"
+    },
+    {
+      "model": "haiku55",
+      "case": "case06_s704"
+    },
+    {
+      "model": "gemini",
+      "case": "case02_s703"
+    },
+    {
+      "model": "gemini",
+      "case": "case03_s702"
+    },
+    {
+      "model": "gpt",
+      "case": "case07_s703"
+    },
+    {
+      "model": "gemini",
+      "case": "case04_s702"
+    },
+    {
+      "model": "gemini",
+      "case": "case06_s702"
+    },
+    {
+      "model": "gemini",
+      "case": "case01_s701"
+    },
+    {
+      "model": "haiku55",
+      "case": "case04_s704"
+    },
+    {
+      "model": "gemini",
+      "case": "case05_s702"
+    },
+    {
+      "model": "haiku55",
+      "case": "case02_s702"
+    },
+    {
+      "model": "haiku55",
+      "case": "case01_s705"
+    },
+    {
+      "model": "gpt",
+      "case": "case06_s702"
+    },
+    {
+      "model": "gpt",
+      "case": "case02_s705"
+    },
+    {
+      "model": "gemini",
+      "case": "case07_s703"
+    },
+    {
+      "model": "gpt",
+      "case": "case05_s703"
+    },
+    {
+      "model": "haiku55",
+      "case": "case05_s702"
+    },
+    {
+      "model": "gpt",
+      "case": "case06_s704"
+    },
+    {
+      "model": "haiku55",
+      "case": "case06_s703"
+    },
+    {
+      "model": "gpt",
+      "case": "case03_s702"
+    },
+    {
+      "model": "gpt",
+      "case": "case02_s704"
+    },
+    {
+      "model": "gemini",
+      "case": "case08_s705"
+    },
+    {
+      "model": "gemini",
+      "case": "case07_s702"
+    },
+    {
+      "model": "haiku55",
+      "case": "case02_s701"
+    },
+    {
+      "model": "gpt",
+      "case": "case03_s701"
+    },
+    {
+      "model": "gemini",
+      "case": "case02_s705"
+    },
+    {
+      "model": "gemini",
+      "case": "case01_s703"
+    },
+    {
+      "model": "gemini",
+      "case": "case05_s704"
+    },
+    {
+      "model": "gpt",
+      "case": "case04_s705"
+    },
+    {
+      "model": "gpt",
+      "case": "case06_s705"
+    },
+    {
+      "model": "gpt",
+      "case": "case01_s704"
+    },
+    {
+      "model": "gemini",
+      "case": "case06_s704"
+    },
+    {
+      "model": "gpt",
+      "case": "case01_s703"
+    }
+  ],
+  "seeds": [
+    701,
+    702,
+    703,
+    704,
+    705
+  ],
+  "economic_parameters": {
+    "tasks": 24,
+    "task_elasticity": 0.64,
+    "depreciation": 0.15,
+    "discount": 0.03,
+    "construction_delay": 2,
+    "retention_limit": 0.5,
+    "wage_floor": 0.8,
+    "rollout_periods": 20,
+    "initial_equipment_cost": 8.0
+  },
+  "controls": {
+    "T00_open": {
+      "ai_income_tax": 0.0,
+      "investment_limit_to_output": null
+    },
+    "T00_limit10": {
+      "ai_income_tax": 0.0,
+      "investment_limit_to_output": 0.1
+    },
+    "T25_open": {
+      "ai_income_tax": 0.25,
+      "investment_limit_to_output": null
+    },
+    "T25_limit10": {
+      "ai_income_tax": 0.25,
+      "investment_limit_to_output": 0.1
+    },
+    "T50_open": {
+      "ai_income_tax": 0.5,
+      "investment_limit_to_output": null
+    },
+    "T50_limit10": {
+      "ai_income_tax": 0.5,
+      "investment_limit_to_output": 0.1
+    }
+  },
+  "adaptive_controls": [
+    "ownership_rule",
+    "income_employment_guard"
+  ],
+  "periods": 60,
+  "decision_periods": [
+    1,
+    11,
+    21,
+    31,
+    41,
+    51
+  ],
+  "model_trajectories": 120,
+  "model_decisions": 720,
+  "fixed_trajectories": 240,
+  "adaptive_trajectories": 80,
+  "no_ai_references": 10,
+  "pilot_design_sha256": "d17d231c551e5e27161d06ec31b1d11ec74fed1d80766e2893185a8973aeb31b",
+  "source_sha256": {
+    "econgym_future/run_compact_benchmark.py": "14fe90d1536225bd383e5cd88de9499d8d2f200556dbcf357a9c6d11d02d5b01",
+    "econgym_future/test_compact_benchmark.py": "ce3227a8258ce51c36cdd61cc2190354c96781cc4e2a7645dfa0e2df90efaa20",
+    "econgym_future/COMPACT_BENCHMARK_zh.md": "018108442bc2e545c62d3f4daf4a4fc79489b7374f57b16996f867c6616d3925"
+  },
+  "observation_protocol": "Frozen task_compact.py: two messages, current state and deterministic history summary; no full-history arm.",
+  "authorization": "User accepts compact observations as the benchmark interface; equivalence to full-history policies is not a launch requirement. Pilot discrepancies remain reported.",
+  "primary_metrics": [
+    "summary60.average_fte_employment",
+    "summary60.average_consumption",
+    "summary60.average_bottom_half_consumption",
+    "summary60.average_income_gini"
+  ],
+  "secondary": "Period-40 averages and last-five-period outcomes at periods 40 and 60, all retained.",
+  "reporting": "Each scenario over five seeds; overall equal weight to all eight scenarios. Report paired baseline differences and population-seed uncertainty, no composite score or selected best run.",
+  "uncertainty": "One model trajectory per scenario and population seed; five seed clusters, not 40 independent populations. No separate within-state model-sampling repeats.",
+  "baseline_selection": "All six fixed policies and both pre-existing public-state rules; no oracle selection or tuning.",
+  "shared_conditions": {
+    "gpt": {
+      "provider": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "medium",
+      "max_tokens": 4096
+    },
+    "haiku55": {
+      "provider": "claude",
+      "model": "claude-haiku-5-5",
+      "effort": "medium",
+      "max_tokens": 4096
+    },
+    "gemini": {
+      "provider": "antigravity",
+      "model": "gemini-3-flash",
+      "effort": "medium",
+      "max_tokens": 4096
+    }
+  },
+  "transport": "Same durable journal: no automatic resampling of unanswered requests; malformed policies retain previous action and count as invalid.",
+  "limits": "Minimal task economy, not full native EconGym; five evaluation episodes inspired by upstream, but 60 periods and six policy decisions retained. No real-world predictive validity or general model ranking claimed."
+}

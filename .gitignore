@@ -46,3 +46,53 @@ __pycache__/
 /reports/high_tax_audit_20261220/example.json
 /reports/submission_audit_20261220/*.log
 /reports/submission_audit_20261220/examples.json
+
+# Matched 10,000-adult model comparison: retain summaries, keep full journals local.
+/governor_us_10k/comparison/results_*/gpt/
+/governor_us_10k/comparison/results_*/claude/
+/governor_us_10k/comparison/results_*/gemini/
+/governor_us_10k/comparison/results_*/*.log
+
+# Small validity pilot: raw public answers, requests and full traces stay local.
+/governor_us_10k/comparison/validity_results_*/runs/
+/governor_us_10k/comparison/validity_results_*/quizzes/
+/governor_us_10k/comparison/validity_results_*/offline/
+/governor_us_10k/comparison/validity_results_*/*.log
+
+# Task-economy controls: retain design, paired summaries and audits.
+/econgym_future/task_results/runs/
+/econgym_future/task_controls_run.log
+/econgym_future/task_capital_tests.log
+/econgym_future/task_audit.log
+/econgym_future/task_report.log
+
+# Real-model task-economy pilot: raw requests, answers and journals stay local.
+/econgym_future/task_model_results/runs/
+/econgym_future/task_model_results/controls/
+/econgym_future/task_model_results/references/
+/econgym_future/task_model_*.log
+
+# Additional requested model candidates: raw API journals stay local.
+/econgym_future/task_budget_results/runs/
+/econgym_future/task_budget_preflight/
+/econgym_future/task_budget_*.log
+
+# Compressed-input pilot: retain design, comparisons and audits; raw journals stay local.
+/econgym_future/compact_pilot_results/runs/
+/econgym_future/compact_pilot_results/controls/
+/econgym_future/compact_pilot_results/references/
+/econgym_future/compact_*.log
+/econgym_future/compact_benchmark_results/runs/
+/econgym_future/compact_benchmark_results/controls/
+/econgym_future/compact_benchmark_results/references/
+
+# Keep large simulation traces and local logs out of the compact release.
+/econgym_future/*.log
+/econgym_future/activation_diagnostics/trajectories/
+/econgym_future/results_v2/development.json
+/econgym_future/results_v2/no_wage_floor.json
+/econgym_future/results_v2/test.json
+/governor_us_10k/development_results/*.log
+/governor_us_10k/development_results/trajectories/
+/governor_us_10k/demo_run/ledgers/
+/governor_us_10k/comparison/results_*/references/

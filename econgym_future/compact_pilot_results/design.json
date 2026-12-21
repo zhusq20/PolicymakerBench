@@ -1,0 +1,667 @@
+{
+  "created": "2026-12-21T00:01:41.244423+00:00",
+  "models": {
+    "gpt": {
+      "provider": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "medium",
+      "max_tokens": 4096
+    },
+    "haiku55": {
+      "provider": "claude",
+      "model": "claude-haiku-5-5",
+      "effort": "medium",
+      "max_tokens": 4096
+    },
+    "gemini": {
+      "provider": "antigravity",
+      "model": "gemini-3-flash",
+      "effort": "medium",
+      "max_tokens": 4096
+    }
+  },
+  "cases": [
+    {
+      "id": "case01",
+      "seed": 601,
+      "future": {
+        "name": "gradual_expensive_concentrated",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 6.0,
+        "ownership": "concentrated"
+      }
+    },
+    {
+      "id": "case02",
+      "seed": 601,
+      "future": {
+        "name": "gradual_expensive_broad",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 6.0,
+        "ownership": "broad"
+      }
+    },
+    {
+      "id": "case03",
+      "seed": 601,
+      "future": {
+        "name": "gradual_affordable_concentrated",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 2.0,
+        "ownership": "concentrated"
+      }
+    },
+    {
+      "id": "case04",
+      "seed": 601,
+      "future": {
+        "name": "gradual_affordable_broad",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 2.0,
+        "ownership": "broad"
+      }
+    },
+    {
+      "id": "case05",
+      "seed": 601,
+      "future": {
+        "name": "fast_expensive_concentrated",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 6.0,
+        "ownership": "concentrated"
+      }
+    },
+    {
+      "id": "case06",
+      "seed": 601,
+      "future": {
+        "name": "fast_expensive_broad",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 6.0,
+        "ownership": "broad"
+      }
+    },
+    {
+      "id": "case07",
+      "seed": 601,
+      "future": {
+        "name": "fast_affordable_concentrated",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 2.0,
+        "ownership": "concentrated"
+      }
+    },
+    {
+      "id": "case08",
+      "seed": 601,
+      "future": {
+        "name": "fast_affordable_broad",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 2.0,
+        "ownership": "broad"
+      }
+    }
+  ],
+  "model_cases": [
+    {
+      "id": "case07",
+      "seed": 601,
+      "future": {
+        "name": "fast_affordable_concentrated",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 2.0,
+        "ownership": "concentrated"
+      }
+    },
+    {
+      "id": "case08",
+      "seed": 601,
+      "future": {
+        "name": "fast_affordable_broad",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 2.0,
+        "ownership": "broad"
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "id": "state_gemini_case08_q06_full_b",
+      "kind": "state",
+      "model": "gemini",
+      "case": "case08",
+      "q": 6,
+      "variant": "full_b"
+    },
+    {
+      "id": "state_haiku55_case08_q06_compact",
+      "kind": "state",
+      "model": "haiku55",
+      "case": "case08",
+      "q": 6,
+      "variant": "compact"
+    },
+    {
+      "id": "state_haiku55_case08_q06_full_b",
+      "kind": "state",
+      "model": "haiku55",
+      "case": "case08",
+      "q": 6,
+      "variant": "full_b"
+    },
+    {
+      "id": "state_gemini_case08_q03_full_b",
+      "kind": "state",
+      "model": "gemini",
+      "case": "case08",
+      "q": 3,
+      "variant": "full_b"
+    },
+    {
+      "id": "closed_haiku55_case08_compact",
+      "kind": "closed",
+      "model": "haiku55",
+      "case": "case08",
+      "variant": "compact"
+    },
+    {
+      "id": "state_haiku55_case08_q03_full_b",
+      "kind": "state",
+      "model": "haiku55",
+      "case": "case08",
+      "q": 3,
+      "variant": "full_b"
+    },
+    {
+      "id": "state_gemini_case07_q03_compact",
+      "kind": "state",
+      "model": "gemini",
+      "case": "case07",
+      "q": 3,
+      "variant": "compact"
+    },
+    {
+      "id": "state_gpt_case08_q06_compact",
+      "kind": "state",
+      "model": "gpt",
+      "case": "case08",
+      "q": 6,
+      "variant": "compact"
+    },
+    {
+      "id": "closed_gpt_case08_full",
+      "kind": "closed",
+      "model": "gpt",
+      "case": "case08",
+      "variant": "full"
+    },
+    {
+      "id": "state_gemini_case08_q03_compact",
+      "kind": "state",
+      "model": "gemini",
+      "case": "case08",
+      "q": 3,
+      "variant": "compact"
+    },
+    {
+      "id": "closed_gemini_case07_compact",
+      "kind": "closed",
+      "model": "gemini",
+      "case": "case07",
+      "variant": "compact"
+    },
+    {
+      "id": "closed_gpt_case07_full",
+      "kind": "closed",
+      "model": "gpt",
+      "case": "case07",
+      "variant": "full"
+    },
+    {
+      "id": "state_gemini_case08_q06_full_a",
+      "kind": "state",
+      "model": "gemini",
+      "case": "case08",
+      "q": 6,
+      "variant": "full_a"
+    },
+    {
+      "id": "closed_gemini_case08_full",
+      "kind": "closed",
+      "model": "gemini",
+      "case": "case08",
+      "variant": "full"
+    },
+    {
+      "id": "state_haiku55_case07_q06_compact",
+      "kind": "state",
+      "model": "haiku55",
+      "case": "case07",
+      "q": 6,
+      "variant": "compact"
+    },
+    {
+      "id": "closed_gpt_case07_compact",
+      "kind": "closed",
+      "model": "gpt",
+      "case": "case07",
+      "variant": "compact"
+    },
+    {
+      "id": "state_gemini_case07_q06_full_b",
+      "kind": "state",
+      "model": "gemini",
+      "case": "case07",
+      "q": 6,
+      "variant": "full_b"
+    },
+    {
+      "id": "state_gpt_case08_q03_full_a",
+      "kind": "state",
+      "model": "gpt",
+      "case": "case08",
+      "q": 3,
+      "variant": "full_a"
+    },
+    {
+      "id": "state_gpt_case07_q03_full_b",
+      "kind": "state",
+      "model": "gpt",
+      "case": "case07",
+      "q": 3,
+      "variant": "full_b"
+    },
+    {
+      "id": "state_haiku55_case08_q03_full_a",
+      "kind": "state",
+      "model": "haiku55",
+      "case": "case08",
+      "q": 3,
+      "variant": "full_a"
+    },
+    {
+      "id": "state_gpt_case08_q03_compact",
+      "kind": "state",
+      "model": "gpt",
+      "case": "case08",
+      "q": 3,
+      "variant": "compact"
+    },
+    {
+      "id": "closed_gemini_case08_compact",
+      "kind": "closed",
+      "model": "gemini",
+      "case": "case08",
+      "variant": "compact"
+    },
+    {
+      "id": "state_haiku55_case01_q03_compact",
+      "kind": "state",
+      "model": "haiku55",
+      "case": "case01",
+      "q": 3,
+      "variant": "compact"
+    },
+    {
+      "id": "state_gpt_case08_q06_full_b",
+      "kind": "state",
+      "model": "gpt",
+      "case": "case08",
+      "q": 6,
+      "variant": "full_b"
+    },
+    {
+      "id": "state_gpt_case08_q03_full_b",
+      "kind": "state",
+      "model": "gpt",
+      "case": "case08",
+      "q": 3,
+      "variant": "full_b"
+    },
+    {
+      "id": "state_gemini_case08_q06_compact",
+      "kind": "state",
+      "model": "gemini",
+      "case": "case08",
+      "q": 6,
+      "variant": "compact"
+    },
+    {
+      "id": "state_gemini_case08_q03_full_a",
+      "kind": "state",
+      "model": "gemini",
+      "case": "case08",
+      "q": 3,
+      "variant": "full_a"
+    },
+    {
+      "id": "state_haiku55_case07_q06_full_b",
+      "kind": "state",
+      "model": "haiku55",
+      "case": "case07",
+      "q": 6,
+      "variant": "full_b"
+    },
+    {
+      "id": "closed_gpt_case08_compact",
+      "kind": "closed",
+      "model": "gpt",
+      "case": "case08",
+      "variant": "compact"
+    },
+    {
+      "id": "state_gpt_case07_q06_compact",
+      "kind": "state",
+      "model": "gpt",
+      "case": "case07",
+      "q": 6,
+      "variant": "compact"
+    },
+    {
+      "id": "state_gpt_case07_q06_full_b",
+      "kind": "state",
+      "model": "gpt",
+      "case": "case07",
+      "q": 6,
+      "variant": "full_b"
+    },
+    {
+      "id": "state_gpt_case01_q03_full_a",
+      "kind": "state",
+      "model": "gpt",
+      "case": "case01",
+      "q": 3,
+      "variant": "full_a"
+    },
+    {
+      "id": "state_gpt_case01_q03_full_b",
+      "kind": "state",
+      "model": "gpt",
+      "case": "case01",
+      "q": 3,
+      "variant": "full_b"
+    },
+    {
+      "id": "closed_gemini_case07_full",
+      "kind": "closed",
+      "model": "gemini",
+      "case": "case07",
+      "variant": "full"
+    },
+    {
+      "id": "closed_haiku55_case08_full",
+      "kind": "closed",
+      "model": "haiku55",
+      "case": "case08",
+      "variant": "full"
+    },
+    {
+      "id": "state_haiku55_case07_q03_compact",
+      "kind": "state",
+      "model": "haiku55",
+      "case": "case07",
+      "q": 3,
+      "variant": "compact"
+    },
+    {
+      "id": "state_gemini_case01_q03_full_b",
+      "kind": "state",
+      "model": "gemini",
+      "case": "case01",
+      "q": 3,
+      "variant": "full_b"
+    },
+    {
+      "id": "closed_haiku55_case07_full",
+      "kind": "closed",
+      "model": "haiku55",
+      "case": "case07",
+      "variant": "full"
+    },
+    {
+      "id": "state_haiku55_case08_q06_full_a",
+      "kind": "state",
+      "model": "haiku55",
+      "case": "case08",
+      "q": 6,
+      "variant": "full_a"
+    },
+    {
+      "id": "state_gemini_case01_q03_full_a",
+      "kind": "state",
+      "model": "gemini",
+      "case": "case01",
+      "q": 3,
+      "variant": "full_a"
+    },
+    {
+      "id": "state_gpt_case07_q03_full_a",
+      "kind": "state",
+      "model": "gpt",
+      "case": "case07",
+      "q": 3,
+      "variant": "full_a"
+    },
+    {
+      "id": "state_haiku55_case07_q06_full_a",
+      "kind": "state",
+      "model": "haiku55",
+      "case": "case07",
+      "q": 6,
+      "variant": "full_a"
+    },
+    {
+      "id": "state_gemini_case01_q03_compact",
+      "kind": "state",
+      "model": "gemini",
+      "case": "case01",
+      "q": 3,
+      "variant": "compact"
+    },
+    {
+      "id": "state_haiku55_case07_q03_full_b",
+      "kind": "state",
+      "model": "haiku55",
+      "case": "case07",
+      "q": 3,
+      "variant": "full_b"
+    },
+    {
+      "id": "state_gemini_case07_q06_compact",
+      "kind": "state",
+      "model": "gemini",
+      "case": "case07",
+      "q": 6,
+      "variant": "compact"
+    },
+    {
+      "id": "state_gemini_case07_q06_full_a",
+      "kind": "state",
+      "model": "gemini",
+      "case": "case07",
+      "q": 6,
+      "variant": "full_a"
+    },
+    {
+      "id": "state_gemini_case07_q03_full_b",
+      "kind": "state",
+      "model": "gemini",
+      "case": "case07",
+      "q": 3,
+      "variant": "full_b"
+    },
+    {
+      "id": "closed_haiku55_case07_compact",
+      "kind": "closed",
+      "model": "haiku55",
+      "case": "case07",
+      "variant": "compact"
+    },
+    {
+      "id": "state_haiku55_case07_q03_full_a",
+      "kind": "state",
+      "model": "haiku55",
+      "case": "case07",
+      "q": 3,
+      "variant": "full_a"
+    },
+    {
+      "id": "state_gpt_case01_q03_compact",
+      "kind": "state",
+      "model": "gpt",
+      "case": "case01",
+      "q": 3,
+      "variant": "compact"
+    },
+    {
+      "id": "state_gpt_case07_q06_full_a",
+      "kind": "state",
+      "model": "gpt",
+      "case": "case07",
+      "q": 6,
+      "variant": "full_a"
+    },
+    {
+      "id": "state_gemini_case07_q03_full_a",
+      "kind": "state",
+      "model": "gemini",
+      "case": "case07",
+      "q": 3,
+      "variant": "full_a"
+    },
+    {
+      "id": "state_haiku55_case01_q03_full_b",
+      "kind": "state",
+      "model": "haiku55",
+      "case": "case01",
+      "q": 3,
+      "variant": "full_b"
+    },
+    {
+      "id": "state_haiku55_case01_q03_full_a",
+      "kind": "state",
+      "model": "haiku55",
+      "case": "case01",
+      "q": 3,
+      "variant": "full_a"
+    },
+    {
+      "id": "state_haiku55_case08_q03_compact",
+      "kind": "state",
+      "model": "haiku55",
+      "case": "case08",
+      "q": 3,
+      "variant": "compact"
+    },
+    {
+      "id": "state_gpt_case08_q06_full_a",
+      "kind": "state",
+      "model": "gpt",
+      "case": "case08",
+      "q": 6,
+      "variant": "full_a"
+    },
+    {
+      "id": "state_gpt_case07_q03_compact",
+      "kind": "state",
+      "model": "gpt",
+      "case": "case07",
+      "q": 3,
+      "variant": "compact"
+    }
+  ],
+  "economic_parameters": {
+    "tasks": 24,
+    "task_elasticity": 0.64,
+    "depreciation": 0.15,
+    "discount": 0.03,
+    "construction_delay": 2,
+    "retention_limit": 0.5,
+    "wage_floor": 0.8,
+    "rollout_periods": 20,
+    "initial_equipment_cost": 8.0
+  },
+  "controls": {
+    "T00_open": {
+      "ai_income_tax": 0.0,
+      "investment_limit_to_output": null
+    },
+    "T00_limit10": {
+      "ai_income_tax": 0.0,
+      "investment_limit_to_output": 0.1
+    },
+    "T25_open": {
+      "ai_income_tax": 0.25,
+      "investment_limit_to_output": null
+    },
+    "T25_limit10": {
+      "ai_income_tax": 0.25,
+      "investment_limit_to_output": 0.1
+    },
+    "T50_open": {
+      "ai_income_tax": 0.5,
+      "investment_limit_to_output": null
+    },
+    "T50_limit10": {
+      "ai_income_tax": 0.5,
+      "investment_limit_to_output": 0.1
+    }
+  },
+  "adaptive_controls": [
+    "ownership_rule",
+    "income_employment_guard"
+  ],
+  "snapshot_decisions": 45,
+  "closed_loop_decisions": 72,
+  "max_model_decisions": 117,
+  "fixed_trajectories": 48,
+  "adaptive_trajectories": 16,
+  "no_ai_references": 2,
+  "closed_loop_trajectories": 12,
+  "periods": 60,
+  "decision_periods": [
+    1,
+    11,
+    21,
+    31,
+    41,
+    51
+  ],
+  "original_design_sha256": "7449fd7ad92183a7dac30c252e606c1d270ee95a46056ede27c182f4b88e91b9",
+  "budget_design_sha256": "000112d993ff9605b46f58e5459f64b03d4ac3c118a1544e05d227af50406166",
+  "source_sha256": {
+    "econgym_future/task_compact.py": "5dd7758fd7c22204cd582f1dfa7ea812704590b2a650e22d3486fc01ce75eecd",
+    "econgym_future/compact_client.py": "c3e99ebca21f67bc8a519e79ece41966b0e09e451a26ba024ea5ed23ceca26de",
+    "econgym_future/run_compact_pilot.py": "71b9caf1f92076bb7b7e22e06db045afb96fd138e41e4f13048254d8d048fbd2",
+    "econgym_future/test_task_compact.py": "0ad3c713e287e00f925fd38246554845099a0e8b91cfbea51fa86ce36ba550e8",
+    "econgym_future/COMPACT_PILOT_zh.md": "2a98747d285c07a74ce722b5f4472fa357f8104638c278b4125aca0d935af774"
+  },
+  "snapshot_source_sha256": {
+    "econgym_future/task_model_results/runs/gpt/case01/q03/request.json.gz": "10dfd053274e8d329bf47e1282b07850fa8bb6d392d990de6d34efea4844fdc5",
+    "econgym_future/task_model_results/runs/gpt/case07/q03/request.json.gz": "705742f29d67c4747ac03011484e0f33522b615c457c19913daad970733c1cf3",
+    "econgym_future/task_model_results/runs/gpt/case07/q06/request.json.gz": "eb9381c5251d0ba5835f785e61e9eacb2a912065b4797062c43e8c8c5a19fbf3",
+    "econgym_future/task_model_results/runs/gpt/case08/q03/request.json.gz": "cc538e206117203b5c88c274e145d9556e65a89354a98a285620c69ee49cd405",
+    "econgym_future/task_model_results/runs/gpt/case08/q06/request.json.gz": "22108da9f9cb5c32e9ed0d01dfe3e913bda0eb82c5a1923c075238c61f707de7",
+    "econgym_future/task_budget_results/runs/haiku55/case01/q03/request.json.gz": "18f56ed9f8607c4afbaa507471a6383ff093c4c1ebb8ad0737f9d9341f9fafb8",
+    "econgym_future/task_budget_results/runs/haiku55/case07/q03/request.json.gz": "2f14f3a948cdafafabd8d3b1e710188f1430e06bb4e8a29239ebc90bca073710",
+    "econgym_future/task_budget_results/runs/haiku55/case07/q06/request.json.gz": "5063a9f5d21c6f19051954bc10b38f26aceae4ba376f654cbf27f1491e7f487a",
+    "econgym_future/task_budget_results/runs/haiku55/case08/q03/request.json.gz": "a1e1b3ff941ba0f62d95b78621c04a5b23f7b8341e493de5a1f23a56e41838e1",
+    "econgym_future/task_budget_results/runs/haiku55/case08/q06/request.json.gz": "2f90585699706ef3027d7a9d881b79ca3d3f60fd16eb1eeabe0c238171f8a3e1",
+    "econgym_future/task_model_results/runs/gemini/case01/q03/request.json.gz": "a99df53b1f54305d81fda65c081e355646a98d54b6ed697748f91cb44499a1ff",
+    "econgym_future/task_model_results/runs/gemini/case07/q03/request.json.gz": "e5253ca7b660db5711566877cb727b3e22c1556c24bef6590d9a23ce7046e82c",
+    "econgym_future/task_model_results/runs/gemini/case07/q06/request.json.gz": "9ec452674917c3ca7188d2e239b0aaac1aa59fec7d2eca25174e4938d121bf76",
+    "econgym_future/task_model_results/runs/gemini/case08/q03/request.json.gz": "6b06a096fb4071d526184fc18db9b7fe4383f0f7d4ceb31552422239d3b46a8b",
+    "econgym_future/task_model_results/runs/gemini/case08/q06/request.json.gz": "e57e6431b196ae74452dc7e5fb22b0b88c89ea7d7338c93e28f0397ea0c9fd9c"
+  },
+  "representation": "Unchanged objectives, economic rules and actions; replace observation-layout paragraph, six-significant-digit public state, block summary and latest row. No model-generated summaries.",
+  "adaptive_rule": "Ownership tax: concentrated50%, broad0%. Guard: cap if prior-block mean employment<90% or bottom consumption<95% of initial; release if employment>=95% and bottom consumption>=initial; otherwise retain cap.",
+  "prespecified_review": {
+    "input_saving_target": 0.5,
+    "action_disagreement_excess_flag": 0.2,
+    "employment_difference_flag_pp": 10,
+    "consumption_difference_flag_percent": 10,
+    "meaning": "Review flags only, not statistical equivalence tests. Compare compact/full disagreement with full/full disagreement. Any material flag blocks automatic formal launch."
+  },
+  "formal_experiment": "not launched by this runner; pilot evidence must be reviewed",
+  "uncertainty": "15 matched states, two fresh closed-loop cases and one sample per arm; not a model ranking or proof of equivalence"
+}

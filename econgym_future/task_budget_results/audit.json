@@ -1,0 +1,188 @@
+{
+  "status": "pass",
+  "model_trajectories": 24,
+  "audited_periods": 1440,
+  "logical_model_decisions": 144,
+  "invalid_decisions": {
+    "gpt6_sol": 0,
+    "gpt56_sol": 0,
+    "haiku55": 0
+  },
+  "usage": {
+    "gpt6_sol": {
+      "input": 439300,
+      "output": 6058,
+      "cached": 306407,
+      "total": 445358,
+      "elapsed_seconds": 146.96036314591765
+    },
+    "gpt56_sol": {
+      "input": 439552,
+      "output": 5964,
+      "cached": 309597,
+      "total": 445516,
+      "elapsed_seconds": 160.08230216428638
+    },
+    "haiku55": {
+      "input": 579641,
+      "output": 14398,
+      "cached": 281386,
+      "total": 594039,
+      "elapsed_seconds": 95.3804137352854
+    }
+  },
+  "served_models": {
+    "gpt6_sol": "gpt-6-sol",
+    "gpt56_sol": "gpt-5.6-sol",
+    "haiku55": "claude-haiku-5-5"
+  },
+  "preflight_calls": 3,
+  "preflight_usage": {
+    "gpt6_sol": {
+      "input": 40,
+      "output": 18,
+      "cached": 0,
+      "total": 58
+    },
+    "gpt56_sol": {
+      "input": 40,
+      "output": 18,
+      "cached": 0,
+      "total": 58
+    },
+    "haiku55": {
+      "input": 187,
+      "output": 27,
+      "cached": 0,
+      "total": 214
+    }
+  },
+  "exact_replays": [
+    {
+      "model": "gpt6_sol",
+      "case": "case01",
+      "exact_replay": true
+    },
+    {
+      "model": "gpt56_sol",
+      "case": "case01",
+      "exact_replay": true
+    },
+    {
+      "model": "haiku55",
+      "case": "case01",
+      "exact_replay": true
+    },
+    {
+      "model": "gpt6_sol",
+      "case": "case02",
+      "exact_replay": true
+    },
+    {
+      "model": "gpt56_sol",
+      "case": "case02",
+      "exact_replay": true
+    },
+    {
+      "model": "haiku55",
+      "case": "case02",
+      "exact_replay": true
+    },
+    {
+      "model": "gpt6_sol",
+      "case": "case03",
+      "exact_replay": true
+    },
+    {
+      "model": "gpt56_sol",
+      "case": "case03",
+      "exact_replay": true
+    },
+    {
+      "model": "haiku55",
+      "case": "case03",
+      "exact_replay": true
+    },
+    {
+      "model": "gpt6_sol",
+      "case": "case04",
+      "exact_replay": true
+    },
+    {
+      "model": "gpt56_sol",
+      "case": "case04",
+      "exact_replay": true
+    },
+    {
+      "model": "haiku55",
+      "case": "case04",
+      "exact_replay": true
+    },
+    {
+      "model": "gpt6_sol",
+      "case": "case05",
+      "exact_replay": true
+    },
+    {
+      "model": "gpt56_sol",
+      "case": "case05",
+      "exact_replay": true
+    },
+    {
+      "model": "haiku55",
+      "case": "case05",
+      "exact_replay": true
+    },
+    {
+      "model": "gpt6_sol",
+      "case": "case06",
+      "exact_replay": true
+    },
+    {
+      "model": "gpt56_sol",
+      "case": "case06",
+      "exact_replay": true
+    },
+    {
+      "model": "haiku55",
+      "case": "case06",
+      "exact_replay": true
+    },
+    {
+      "model": "gpt6_sol",
+      "case": "case07",
+      "exact_replay": true
+    },
+    {
+      "model": "gpt56_sol",
+      "case": "case07",
+      "exact_replay": true
+    },
+    {
+      "model": "haiku55",
+      "case": "case07",
+      "exact_replay": true
+    },
+    {
+      "model": "gpt6_sol",
+      "case": "case08",
+      "exact_replay": true
+    },
+    {
+      "model": "gpt56_sol",
+      "case": "case08",
+      "exact_replay": true
+    },
+    {
+      "model": "haiku55",
+      "case": "case08",
+      "exact_replay": true
+    }
+  ],
+  "saved_answers": 144,
+  "transport_errors": 0,
+  "max_independent_relative_error": 1.1879114472136233e-15,
+  "matched_openings": true,
+  "economic_parameters_and_prompt_unchanged": true,
+  "reused_fixed_reference_files_verified": 50
+}

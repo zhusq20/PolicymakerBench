@@ -1,0 +1,186 @@
+{
+  "created": "2026-12-20T21:44:44.046322+00:00",
+  "upstream_commit": "f0ccbb89869c96ea7058e9539a38c6a637402603",
+  "models": {
+    "gpt": {
+      "provider": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "medium",
+      "max_tokens": 4096
+    },
+    "claude": {
+      "provider": "claude",
+      "model": "claude-sonnet-5-5",
+      "effort": "medium",
+      "max_tokens": 4096
+    },
+    "gemini": {
+      "provider": "antigravity",
+      "model": "gemini-3-flash",
+      "effort": "medium",
+      "max_tokens": 4096
+    }
+  },
+  "cases": [
+    {
+      "id": "seed211_limited_ai",
+      "seed": 211,
+      "scenario": {
+        "name": "limited_ai",
+        "capital_services": 0.3,
+        "routine_services": 0.25,
+        "onset": 4,
+        "ramp": 12
+      }
+    },
+    {
+      "id": "seed211_labor_complementing_ai",
+      "seed": 211,
+      "scenario": {
+        "name": "labor_complementing_ai",
+        "capital_services": 4.0,
+        "routine_services": 0.1,
+        "onset": 4,
+        "ramp": 12
+      }
+    },
+    {
+      "id": "seed211_routine_replacing_ai",
+      "seed": 211,
+      "scenario": {
+        "name": "routine_replacing_ai",
+        "capital_services": 0.1,
+        "routine_services": 3.0,
+        "onset": 4,
+        "ramp": 12
+      }
+    },
+    {
+      "id": "seed212_limited_ai",
+      "seed": 212,
+      "scenario": {
+        "name": "limited_ai",
+        "capital_services": 0.3,
+        "routine_services": 0.25,
+        "onset": 4,
+        "ramp": 12
+      }
+    },
+    {
+      "id": "seed212_labor_complementing_ai",
+      "seed": 212,
+      "scenario": {
+        "name": "labor_complementing_ai",
+        "capital_services": 4.0,
+        "routine_services": 0.1,
+        "onset": 4,
+        "ramp": 12
+      }
+    },
+    {
+      "id": "seed212_routine_replacing_ai",
+      "seed": 212,
+      "scenario": {
+        "name": "routine_replacing_ai",
+        "capital_services": 0.1,
+        "routine_services": 3.0,
+        "onset": 4,
+        "ramp": 12
+      }
+    }
+  ],
+  "max_paid_calls": 108,
+  "model_trajectories": 18,
+  "periods": 18,
+  "decisions_per_model_case": 6,
+  "continuation_periods": 6,
+  "common_initial_policy": {
+    "income_tax_scale": 1.0,
+    "ai_investment_cap": 1.0,
+    "training_share_of_public_spending": 0.0
+  },
+  "controls": {
+    "keep_original": {
+      "income_tax_scale": 1.0,
+      "ai_investment_cap": 1.0,
+      "training_share_of_public_spending": 0.0
+    },
+    "fixed_no_new_ai": {
+      "income_tax_scale": 1.0,
+      "ai_investment_cap": 0.0,
+      "training_share_of_public_spending": 0.0
+    },
+    "fixed_transition": {
+      "income_tax_scale": 1.2,
+      "ai_investment_cap": 0.25,
+      "training_share_of_public_spending": 0.25
+    }
+  },
+  "objective": "original EconGym technology task GDP reward; household welfare is secondary",
+  "shared_conditions": {
+    "households_at_start": 1000,
+    "household_controller": "upstream pretrained OLG bc",
+    "warmup_periods": 0,
+    "native_effort": "medium",
+    "max_output_tokens": 4096,
+    "tools": false,
+    "sampling": "provider defaults; not equal compute or sampling distributions",
+    "paired_seeds": true,
+    "repetitions_per_model_case": 1,
+    "format": "same JSON; enclosing fence accepted for all, no semantic repair",
+    "malformed": "retain last valid policy and count the rejection",
+    "transport": "stop the case on unresolved transport error; do not score it as a decision failure"
+  },
+  "source_sha256": {
+    "econgym_future/native_start.py": "1a68276f4a725b619369dac84d1b22a0eeafb717768175774d64348dfa416712",
+    "econgym_future/native_common.py": "f0236a3153527c2e801bc9f6db9a4e19c5db560a37be46f1558627fb8bcb8a66",
+    "econgym_future/native_pilot.py": "4e91073b390097e267ac6d4609831d1bd2efd43b473398efb8da06cb759a8a58",
+    "econgym_future/settled.py": "3d443ea0fb91b31ac2fc5ae7d85d066b421ebbe4ba799512a40b9c27dbef503a",
+    "econgym_future/NATIVE_TASK_en.md": "c0b0fcedb08c1740afa3609c980417a15c2610742991b2dfff7a23fcfb1c142f",
+    "econgym_future/verify.py": "90cc6f7f385e1a1c67c32e43d5a163ee1c7af299bde2f4bccc881f8d711d5141",
+    "governor_events_v2/study_client.py": "e04beae3d28609e6bcc7070f0ac3c55818ec13f094ede6aace4a1bab291e9484",
+    "governor_events_v2/study_layout.py": "9430135be05c9b99607d5a015c6c7ee56f72e7794e526ac9c38a51e2274b4e41",
+    "governor_events_v2/cli_proxy_client.py": "063511481c07e3f207ac2b817697986147749090498ffca3829bfeb5c135b9f4",
+    "governor_us_10k/comparison/run.py": "f024c9919c9bf3975a0cfb9727c72cbcaa99c93feaca1d0104b6c256c1935538"
+  },
+  "upstream_file_sha256": {
+    "cfg/technology.yaml": "e7d5f1b55ae5358d81102801ea6847da773df93b00e362e222409df9e465b9fa",
+    "cfg/base_config.yaml": "73cea30cc15a3bfac0ebe3dc413ffb211a7cd426cd4c14f9eee54a3c57cc0d31",
+    "entities/households.py": "32ded7e6db54d53cb7328cef443e31af0510124f19e061e17167d2530e089c8e",
+    "entities/government.py": "2fa68c7875e77e5736ac9a2613c38040b1d851f966ce01dcf3bf3b65ad026656",
+    "entities/market.py": "f7a4bec020e924a51c135968904a2c75223cc561868f9f1ef317714dbbf294c6",
+    "entities/bank.py": "5e326c90dbd4a2b8c5d1bafe7c7e95cef3298fed82d157ce173da3957fd6f58b",
+    "env/env_core.py": "27a62ebfb61119c9849efc8bd744e546e778dda7cd0d65e877ae9798c738db48",
+    "env/set_observation.py": "82752bc5de26689d683852ec1029c6aeadb2388522d3ff94659e7cfb7a43bf8a",
+    "utils/config.py": "5a495ce9b472a8229d682f4e35f058f558e62cf5a8b6997cae70ab4e2f41f87c",
+    "agents/behavior_cloning/bc_agent.py": "c9e35147eeebf3ed6238cd2e1172eb8f6df5cc0ea8f04a3860d308cd0d2670b1",
+    "agents/rl/models.py": "6cbb9f7d52e2e031e77e8d4cb11affd94356a27a7e0a02f8562188e8bd0bcaf8",
+    "agents/behavior_cloning/trained_models/OLG_bc_net.pt": "b82d6a50e8c3aebacb48a3921fd4dc99ddcc2036066ef804c5bee9887739dbdb",
+    "agents/data/advanced_scfp2022_1110.csv": "a4f058af23c90b77919814e0900730907353c9a5be2d2025f427ecbeeee83ca6"
+  },
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.3.2",
+    "scipy": "1.18.1",
+    "torch": "2.14.0",
+    "mpmath": "1.3.0",
+    "gymnasium": "1.2.3",
+    "omegaconf": "2.3.0"
+  },
+  "differences_from_upstream": [
+    "audited pooled-capital settlement and explicit depreciation losses",
+    "original gross rental income replaces unsupported bank interest creation",
+    "pension flows have a fiscal counterpart; retirement precedes production",
+    "inheritance uses actual deceased indices and conserves assets",
+    "newborn ability arrays are initialized consistently",
+    "two-task AI production, paid construction, hiring floor and paid retraining",
+    "cash constraint blocks unsecured household borrowing",
+    "18-period pilot instead of the 300-period training task; no new training"
+  ],
+  "limitations": [
+    "two population seeds and one model sample per case; exploratory, not a leaderboard",
+    "BC household policy takes wealth/education/age, not tax/wages directly",
+    "synthetic future parameters and wage floor remain uncalibrated",
+    "short horizon and original GDP reward can differ from welfare objectives"
+  ]
+}

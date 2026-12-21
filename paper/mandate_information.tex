@@ -1,0 +1,110 @@
+% Companion to mandate_validation.tex. Requires graphicx.
+\section{Does the decision require hidden information?}
+\label{sec:information}
+The disclosure contrast changes both access to the realized economy
+and the work required to forecast policy consequences. We separate the
+two by asking whether simulations of other households suffice, whether
+models use these estimates, and whether they need the final objective
+value printed for them.
+
+\paragraph{Design.}
+We kept the 16 technology paths of the preceding validation, with two
+ownership regimes per path. We sampled one new evaluation population
+and 16 additional populations per path, sharing draws across ownership
+regimes. Each draw also changes employment lotteries and task order.
+We fixed the prompts, analysis, and thresholds locally before simulating
+the new samples. For each policy we averaged percentage gains relative
+to each auxiliary population's own no-AI baseline. The forecast procedure
+uses the simulator, technology path and ownership rule. It has no access
+to the evaluated population or outcomes.
+
+Each of three models made a binding choice in a fresh session per
+beneficiary, economy and condition. We masked all outcome columns,
+displayed forecasts from other populations, or displayed realized
+outcomes. For both sources we crossed two 30-period means with the
+same means plus their arithmetic average. The table header, row order
+within an economy, and description of possible sources were held fixed.
+All 960 choices were valid. A pair passes if both choices maximize
+the respective beneficiary's consumption. Loss is the percentage-point
+gain forgone relative to the best fixed policy for the requested group.
+Intervals resample the 16 paths within cost strata, keeping both
+ownership regimes, mandates and all models together.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{../econgym_future/mandate_information/information.pdf}
+\caption{Policy choice under five information conditions. Each row uses
+the same 32 evaluated economies. The middle panel restricts attention
+to 18 economies in which the two mandates have disjoint sets of optimal
+policies. Loss averages the two separately requested objectives.}
+\label{fig:information}
+\end{figure*}
+
+\paragraph{Value of private information.}
+Choosing the highest auxiliary forecast directly solved 63 of 64
+individual tasks. Its mean loss was 0.00074 points (95\% interval
+0 to 0.00222). The only miss cost 0.047 points. Although lower-half
+forecasts missed the realized gain by 1.27 points on average in absolute
+value across policy--economy cells, their rankings usually sufficed.
+Within the 16 auxiliary draws per setting, selecting a different optimum
+for each draw instead of maximizing the mean added 0.00753 points for
+the lower half and zero for all households, on average.
+
+\paragraph{Using predictions.}
+Without outcomes, the models solved 27/96 pairs, ranging from 1/32 for
+Gemini and 2/32 for Haiku to 24/32 for Astra. Forecasts with averages
+raised this to 93/96 and reduced loss by 8.36 points (95\% interval
+7.26 to 9.61, one-sided path sign-flip $p=0.0000153$). The upper
+endpoint for excess loss over realized outcomes with averages was
+0.00148 points, below the prespecified one-point margin.
+With or without printed averages, every model selected a forecast
+maximizer on every task with auxiliary data. Forecast errors explain all
+three missed pairs in each of these conditions.
+
+\paragraph{When consequences are available.}
+With realized halves alone the models solved 96/96 pairs, including
+54/54 requiring different policies. Printing the average yielded 95/96
+pairs, with no evidence for the prespecified improvement. One Haiku
+error cost 20.22 points. An exploratory rule that maximized only the
+second half solved 28/32 pairs. All models solved the four individual
+tasks where this rule failed, but these few cases offer limited evidence
+about general intertemporal reasoning. Of 55 individual errors without
+outcomes in settings requiring different policies, only nine selected
+the other beneficiary's optimum.
+
+\paragraph{Are the public rules computationally sufficient?}
+After observing the preceding results, we separately locked a follow-up
+on the same economies. We paired fresh requests under the original
+no-outcome prompt with requests that added the market-clearing,
+investment and accounting recursions. Neither condition displayed
+policy outcomes. Total consumption equals output less investment.
+Workers' identities affect the division of income, whereas aggregate
+labor can be normalized to one when computing population-wide growth.
+An independent implementation using only the public cost and coverage
+path and policy reproduced the full-population gains for all 192
+policy--economy cells to within $4\times10^{-12}$ percentage points
+and recovered every optimum. We therefore specified population-wide
+loss as the primary endpoint. The lower-half objective still depends
+on the distribution of household characteristics and employment.
+
+The 384 additional responses were all valid. The original and expanded
+prompts each solved 35/96 pairs, including 22/54 requiring different
+policies. For the full population, mean loss was 4.47 points under
+the contemporaneous original prompt and 6.34 with additional rules
+(95\% interval for the latter, 4.45 to 8.20). The reduction was
+$-1.87$ points (95\% interval $-3.67$ to $-0.24$, one-sided
+$p=0.961$ for improvement). Loss with expanded rules was 0.12 for
+Astra, 8.54 for Haiku and 10.37 for Gemini. Lower-half loss moved
+from 10.88 to 8.80 points descriptively.
+
+\paragraph{Scope.}
+The results separate using supplied policy forecasts from making
+unaided choices under public rules. They do not identify a failure
+to understand the beneficiary. The expanded prompt also increases
+reading demands. In an exploratory comparison, repeating the original
+prompt changed 72/192 actions, compared with 76/192 between the
+contemporaneous original and expanded prompts. These comparisons did not elicit the models' own forecasts. Numerical computation, economic reasoning and
+action selection remain intertwined. The auxiliary simulator shares
+the evaluation mechanism, and the same technology paths recur across
+experiments. These findings concern fixed decisions and cannot establish
+the cause of reversals in adaptive episodes.

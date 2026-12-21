@@ -1,0 +1,123 @@
+{
+  "status": "pass",
+  "calls": 117,
+  "invalid_decisions": 0,
+  "usage": {
+    "gemini_state_full_b": {
+      "calls": 5,
+      "input": 88081,
+      "output": 2272,
+      "cached": 3883,
+      "total": 90353
+    },
+    "haiku55_state_compact": {
+      "calls": 5,
+      "input": 16253,
+      "output": 5107,
+      "cached": 0,
+      "total": 21360
+    },
+    "haiku55_state_full_b": {
+      "calls": 5,
+      "input": 74477,
+      "output": 939,
+      "cached": 2613,
+      "total": 75416
+    },
+    "haiku55_closed_compact": {
+      "calls": 12,
+      "input": 38114,
+      "output": 10145,
+      "cached": 0,
+      "total": 48259
+    },
+    "gemini_state_compact": {
+      "calls": 5,
+      "input": 12229,
+      "output": 2529,
+      "cached": 0,
+      "total": 14758
+    },
+    "gpt_state_compact": {
+      "calls": 5,
+      "input": 10360,
+      "output": 449,
+      "cached": 0,
+      "total": 10809
+    },
+    "gpt_closed_full": {
+      "calls": 12,
+      "input": 109205,
+      "output": 466,
+      "cached": 75963,
+      "total": 109671
+    },
+    "gemini_closed_compact": {
+      "calls": 12,
+      "input": 28048,
+      "output": 8417,
+      "cached": 0,
+      "total": 36465
+    },
+    "gemini_state_full_a": {
+      "calls": 5,
+      "input": 88081,
+      "output": 2096,
+      "cached": 47531,
+      "total": 90177
+    },
+    "gemini_closed_full": {
+      "calls": 12,
+      "input": 166627,
+      "output": 6328,
+      "cached": 110886,
+      "total": 172955
+    },
+    "gpt_closed_compact": {
+      "calls": 12,
+      "input": 23996,
+      "output": 633,
+      "cached": 0,
+      "total": 24629
+    },
+    "gpt_state_full_a": {
+      "calls": 5,
+      "input": 56493,
+      "output": 227,
+      "cached": 0,
+      "total": 56720
+    },
+    "gpt_state_full_b": {
+      "calls": 5,
+      "input": 56493,
+      "output": 321,
+      "cached": 0,
+      "total": 56814
+    },
+    "haiku55_state_full_a": {
+      "calls": 5,
+      "input": 74477,
+      "output": 1785,
+      "cached": 55328,
+      "total": 76262
+    },
+    "haiku55_closed_full": {
+      "calls": 12,
+      "input": 145058,
+      "output": 5486,
+      "cached": 66366,
+      "total": 150544
+    }
+  },
+  "exact_state_request_replays": 45,
+  "exact_closed_loop_replays": 12,
+  "exact_control_replays": 64,
+  "audited_periods": 4680,
+  "max_independent_relative_error": 1.8498197324195123e-15,
+  "paired_openings": true,
+  "identical_snapshot_states": true,
+  "frozen_economy_unchanged": true,
+  "frozen_pilot_unchanged": true,
+  "transport_errors": 0,
+  "formal_experiment_started": false
+}

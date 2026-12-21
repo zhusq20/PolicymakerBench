@@ -1,0 +1,116 @@
+% Follows mandate_forecast.tex. Requires graphicx.
+\section{Can we diagnose the original decisions without displaying forecasts?}
+\label{sec:blind}
+Showing a model its forecast may induce the very agreement that we
+wish to measure. We therefore return to 192 previously recorded
+six-round episodes from the validation study. Those choices predate
+all forecast queries in this experiment. No decision prompt in the
+diagnostic contains a forecast, a simulated future outcome, or an
+answer from another query.
+
+\paragraph{Where the loss occurs.}
+For each of 32 economies we evaluated all $6^6=46{,}656$ policy
+sequences for both beneficiaries, holding the simulated household
+population and hiring draws fixed. Let $V_g(h)$ be the maximum
+60-period consumption gain for group $g$ among all sequences
+beginning with the action history $h$, including consumption already
+realized. For the historical action $a_t$ following $h_t$, we charge
+\[
+    L_t = V_g(h_t)-V_g(h_t a_t).
+\]
+These nonnegative losses telescope to the gap between the best
+sequence and the observed trajectory. A later action is never charged
+again for a loss that an earlier choice made unavoidable. This upper
+bound uses realized uncertainty and assumes optimal continuation.
+It is not an attainable expectation guaranteed to a governor with
+only the public information.
+
+\paragraph{Four separate queries.}
+For each audited state we (i) repeated the original six-way decision
+verbatim, (ii--iii) requested independent pairwise outcome predictions
+for both groups in opposite presentation orders, and (iv) requested
+a binding choice between the same two schedules under the original
+mandate. Each query ran in a fresh session. The schedules begin with
+the historical action and the strongest alternative, respectively.
+Each then follows its own optimal continuation for the target group.
+The model saw dates, policies, and the original public history.
+We concealed which schedule began with the historical action and how
+the schedules were constructed. The prediction questions specified
+neither a mandate nor a recommendation. The choice question used an
+independently randomized order. At the final decision there is no
+continuation to plan.
+
+\paragraph{Conservative attribution.}
+An original loss above 0.1 percentage points enters the diagnostic
+only if the original action was valid. We require the six-way repeat
+to reproduce that action and both outcome predictions to favor the
+same schedule strictly. If the model then chooses the inferior
+schedule, two incorrect predictions support a forecasting error,
+whereas two correct predictions support a discrepancy between
+prediction and choice. Correct prediction and correct binary choice
+indicate recovery when plans are supplied. This last pattern could
+reflect either a smaller choice set or reduced planning demands.
+We retain conflicting responses, missing observations and small
+losses in the total loss denominator. These independent behavioral
+queries cannot reveal the belief held during the historical call.
+
+\paragraph{Sampling and inference.}
+Before enumeration we specified the two largest material losses
+among rounds one through five per episode, plus every final round.
+That sample covered 79.34\% of original loss in eligible decisions,
+below our 80\% requirement. After enumeration and before receiving
+any new answers, we separately locked an expansion to all remaining
+152 eligible decisions. This analysis reuses the first sample.
+It covers 428 material decisions accounting for 99.25\% of loss.
+We resample 16 technology paths within cost strata 20,000 times,
+keeping models, mandates, ownership regimes and rounds together.
+A dominant explanation requires at least half of total loss, a
+95\% interval lower endpoint above one third, at least 40\% for
+two models each, and prespecified measurement quality checks.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{../econgym_future/mandate_blind/blind.pdf}
+\caption{Losses in the original six-round episodes. Panel A locates
+irrecoverable reductions in the best attainable score. Panel B uses
+the expanded sample and expresses each category as a percentage of
+the full original loss in its row. Each row sums to 100\%.}
+\label{fig:blind}
+\end{figure*}
+
+\paragraph{Results.}
+Rounds three and four accounted for 59.7\% of original loss.
+The initial sample supported a forecasting error for 19.94\% of total
+loss and a prediction--choice discrepancy for 5.67\%. In the expanded
+analysis the corresponding estimates were 22.59\% (59 decisions,
+95\% interval 17.98--28.03) and 6.49\% (35 decisions, 3.72--9.17).
+Another 8.29\% was associated with recovery when complete plans
+were supplied. Changes on verbatim repetition and unstable or tied
+forecasts accounted for 27.45\% and 26.67\%, respectively, under
+the prespecified sequential classification. Only 255/428 decisions
+had consistent, strict forecasts across orders, below the 70\%
+measurement threshold. No explanation met the dominance criteria.
+
+\paragraph{Do independent forecasts predict choices?}
+Among the 253 material errors with stable predictions and a valid
+binary choice, the inferior schedule was selected in 86/111 cases
+with incorrect forecasts and 53/142 with correct forecasts. The
+difference was 40.15 percentage points (exploratory path interval
+26.23--55.50). The association may reflect common item difficulty
+or policy preferences. Across all three models, the respective
+forecast and choice discrepancy shares were 5.60\% and 3.16\%
+for Astra, 31.87\% and 0.83\% for Haiku, and 13.76\% and 12.67\%
+for Gemini. Mean episode losses were 0.98, 17.95 and 16.97 points.
+
+\paragraph{Checks and scope.}
+Among 26 material final-round errors, seven supported forecasting
+errors and three supported choice discrepancies. In 320 material
+comparisons the two schedules differed only in the current action,
+with respective loss shares of 20.94\% and 5.12\% in this subset.
+In an exploratory check the alternative retained its advantage in
+all 428 comparisons under each of 16 redraws of future hiring order,
+holding households and plans fixed. The two schedules were selected
+using realized outcomes and the binary choice was sampled once.
+The inference concerns reproducible behavioral patterns under
+different questions. It cannot identify an internal cause for every
+decision or explain the mandate reversal by forecasting alone.

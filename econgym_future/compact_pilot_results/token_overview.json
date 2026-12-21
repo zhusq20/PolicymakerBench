@@ -1,0 +1,53 @@
+{
+  "actual_calls": 117,
+  "actual_usage": {
+    "input": 987992,
+    "output": 47200,
+    "cached": 362570,
+    "total": 1035192
+  },
+  "comparisons": {
+    "state": {
+      "full_calls": 30,
+      "compact_calls": 15,
+      "reductions": {
+        "input": 0.8226805629739193,
+        "total": 0.7894432205176986,
+        "noncached_input": 0.7636967029356923
+      },
+      "full_usage": {
+        "input": 438102,
+        "output": 7640,
+        "cached": 109355,
+        "total": 445742
+      },
+      "compact_usage": {
+        "input": 38842,
+        "output": 8085,
+        "cached": 0,
+        "total": 46927
+      }
+    },
+    "closed": {
+      "full_calls": 36,
+      "compact_calls": 36,
+      "reductions": {
+        "input": 0.7857920121646986,
+        "total": 0.7475517695131242,
+        "noncached_input": 0.4623050544207544
+      },
+      "full_usage": {
+        "input": 420890,
+        "output": 12280,
+        "cached": 253215,
+        "total": 433170
+      },
+      "compact_usage": {
+        "input": 90158,
+        "output": 19195,
+        "cached": 0,
+        "total": 109353
+      }
+    }
+  }
+}

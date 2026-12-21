@@ -1,0 +1,15 @@
+{
+  "policy": "purchase_10pct",
+  "law": {
+    "employer": "0",
+    "fund": "0",
+    "owner": "0",
+    "person": "0",
+    "purchase": ".10"
+  },
+  "selection": "Highest mean full-horizon welfare among the nine fixed development controls, requiring zero dismissals and zero rejected formulas across all 24 development tasks. No holdout or LLM answers used.",
+  "development_mean_consumption_equivalent_percent": 1.3690509473946253,
+  "tasks": 24,
+  "independent_seeds": 8,
+  "frozen_before_model_runs": true
+}

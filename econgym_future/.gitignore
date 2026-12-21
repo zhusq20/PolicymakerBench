@@ -1,0 +1,18 @@
+__pycache__/
+.venv/
+_scratch/
+# Keep request journals locally; publish aggregate evidence separately.
+native_pilot_results/runs/
+native_pilot_run.log
+# Full fixed-policy traces remain available locally; summary and audit are small.
+forward_results/runs/
+forward_results/valuation_check/
+forward_controls_run.log
+forward_audit.log
+forward_tests.log
+activation_diagnostics_run.log
+# Raw journals and local links to the original, frozen controls stay on this machine.
+compact_eight_results/runs/
+compact_eight_results/controls
+compact_eight_results/references
+compact_eight_results/run.lock

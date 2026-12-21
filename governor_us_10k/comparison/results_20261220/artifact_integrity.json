@@ -1,0 +1,30 @@
+{
+  "aggregate_revenue_and_spending_match_all_30_ledgers": true,
+  "task_rows": 30,
+  "quarter_rows": 1200,
+  "decision_rows": 1200,
+  "artifact_sha256": {
+    "REPORT_zh.md": "8128ac933986176e4048430feef12c3fc6cc1bc6f1538ca46de5eb5af80efb94",
+    "summary.json": "f50691c31f032aa1d100466a145e04563cf3ae46632f562d912f648a3297c8b6",
+    "tasks.csv": "5826da32601b2fc02fe068125e71d955d03744ce551791719fc35941131d394e",
+    "quarters.csv": "23d3c3a6f436cd2ae0b1e8e027c78d371577b9c48c24d72f359e0383e8a8bd2b",
+    "decisions.csv": "89c1821a102836637157c3033aabc9ba9f59b21f048c01b3ebc51f4f7f521360",
+    "income_groups.csv": "e3abbbe32c9217d9b6f436379a6470b7db2e562a33e023e43eb966fc579a8bc2",
+    "usage.json": "92556fb383940fa6ccd27fe75557c0f3b62348ca5030bba97a8eac9bada31504",
+    "verification.json": "c3c0341f8554081cc09869d46c92dbe5389afb692c46d0f2cde3b827b0c9b668",
+    "design.json": "05de50b11c8c21390d24295b12a79569af00639385f052a14e2bfca5c85ca701",
+    "status.json": "8711dbcb44f9fbdd95868a2688a4e35d0f92eef0f2628442d601aca19c172e5b"
+  },
+  "analysis_source_sha256": {
+    "analyze.py": "9388dc90fa7db060cfe5cddce4432325d1c654a0ebd4265f6ecb5ee5428c5ab6",
+    "report.py": "55f7bec8563e263028f068863d71e8bb495ed08e4ede8b7d2999aa1a6dbce353",
+    "verify.py": "2e9ab07683fd98612e27b21a62843ee19aa67428537db5445e667359a3da635b",
+    "test_run.py": "e359c613da6edb987f1656a73510ff825aa93591775c37268ee52d23b870d9c3",
+    "test_rounding.py": "45a7abf9e0eeb80c5b5650cb2c579c51c365f7045a5542a3a019d1889ac483db",
+    "repair_rounding.py": "a70cb467bf64eef0cde71d57fad00e380790a75a7c0f6e9614562752b565fd83"
+  },
+  "tests": {
+    "passed": 22,
+    "log": "tests.log"
+  }
+}

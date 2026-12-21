@@ -1,0 +1,61 @@
+{
+  "models": {
+    "gpt": {
+      "sessions": 160,
+      "responses": 160,
+      "finish": {
+        "prediction_completed": 32,
+        "choice_completed": 128
+      },
+      "usage": {
+        "input": 394118,
+        "output": 176366,
+        "cached": 0,
+        "total": 570484
+      },
+      "complete_forecasts": 32,
+      "bad_sent": 0,
+      "skipped": 0,
+      "retries": 0
+    },
+    "haiku55": {
+      "sessions": 140,
+      "responses": 140,
+      "finish": {
+        "prediction_end_turn": 27,
+        "prediction_max_tokens": 5,
+        "choice_end_turn": 108
+      },
+      "usage": {
+        "input": 551568,
+        "output": 237192,
+        "cached": 0,
+        "total": 788760
+      },
+      "complete_forecasts": 27,
+      "bad_sent": 0,
+      "skipped": 20,
+      "retries": 0
+    },
+    "gemini": {
+      "sessions": 160,
+      "responses": 160,
+      "finish": {
+        "prediction_STOP": 32,
+        "choice_STOP": 128
+      },
+      "usage": {
+        "input": 441239,
+        "output": 98552,
+        "cached": 0,
+        "total": 539791
+      },
+      "complete_forecasts": 32,
+      "bad_sent": 0,
+      "skipped": 0,
+      "retries": 0
+    }
+  },
+  "all_sessions": 1136,
+  "all_receipts": 1136
+}

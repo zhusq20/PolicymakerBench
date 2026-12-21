@@ -1,0 +1,45 @@
+{
+  "status": "needs_review",
+  "flags": [
+    "action_disagreement_above_repeat_noise_flag",
+    "material_closed_loop_difference"
+  ],
+  "same_state_input_reduction": 0.8226805629739193,
+  "same_state_pairs": 15,
+  "full_repeat_disagreements": 3,
+  "compact_full_disagreements": 6,
+  "compact_differs_from_both": 4,
+  "disagreement_excess": 0.2,
+  "material_closed_loop_pairs": [
+    {
+      "model": "gpt",
+      "case": "case08",
+      "issues": [
+        "average_employment",
+        "average_consumption",
+        "average_bottom",
+        "final_employment",
+        "final_consumption",
+        "final_bottom"
+      ]
+    },
+    {
+      "model": "haiku55",
+      "case": "case08",
+      "issues": [
+        "average_employment",
+        "average_bottom"
+      ]
+    },
+    {
+      "model": "gemini",
+      "case": "case07",
+      "issues": [
+        "average_bottom",
+        "final_bottom"
+      ]
+    }
+  ],
+  "formal_experiment_started": false,
+  "interpretation": "Flags are prespecified diagnostic thresholds, not statistical equivalence or causal tests."
+}

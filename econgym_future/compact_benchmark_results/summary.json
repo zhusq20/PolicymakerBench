@@ -1,0 +1,30 @@
+{
+  "model_calls": 720,
+  "model_trajectories": 120,
+  "seeds": [
+    701,
+    702,
+    703,
+    704,
+    705
+  ],
+  "total_usage": {
+    "input": 1786000,
+    "output": 353456,
+    "cached": 1664,
+    "total": 2139456
+  },
+  "invalid_decisions": 0,
+  "composite_score": false,
+  "bootstrap": {
+    "unit": "population seed with all eight scenarios and all controllers retained",
+    "method": "percentile",
+    "draws": 20000,
+    "rng_seed": 381,
+    "interval": 0.95,
+    "limitation": "Only five clusters; conditional descriptive interval, not general model ranking."
+  },
+  "no_ai_reference": "same population seed and ownership, no feasible AI tasks",
+  "economic_parameters_changed": false,
+  "observation_interface": "frozen current-state and deterministic history summary"
+}

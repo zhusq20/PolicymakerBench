@@ -1,0 +1,246 @@
+{
+  "checked": 30,
+  "individual_accounts": 300000,
+  "checks": [
+    {
+      "model": "gpt",
+      "task": "case01_limited",
+      "cash_and_capital_counted_once": true,
+      "net_public_debt_deducted": true,
+      "per_person_max_deviation_from_unrounded_entitlement_cents": 1.1306455852463841,
+      "terminal_total_dollars": 1324395116.5
+    },
+    {
+      "model": "claude",
+      "task": "case01_limited",
+      "cash_and_capital_counted_once": true,
+      "net_public_debt_deducted": true,
+      "per_person_max_deviation_from_unrounded_entitlement_cents": 0.5007787165232003,
+      "terminal_total_dollars": 1223101331.44
+    },
+    {
+      "model": "gemini",
+      "task": "case01_limited",
+      "cash_and_capital_counted_once": true,
+      "net_public_debt_deducted": true,
+      "per_person_max_deviation_from_unrounded_entitlement_cents": 0.5064677298069,
+      "terminal_total_dollars": 1227109904.36
+    },
+    {
+      "model": "gpt",
+      "task": "case02_moderate",
+      "cash_and_capital_counted_once": true,
+      "net_public_debt_deducted": true,
+      "per_person_max_deviation_from_unrounded_entitlement_cents": 1.2186308708041906,
+      "terminal_total_dollars": 1349938355.64
+    },
+    {
+      "model": "claude",
+      "task": "case02_moderate",
+      "cash_and_capital_counted_once": true,
+      "net_public_debt_deducted": true,
+      "per_person_max_deviation_from_unrounded_entitlement_cents": 0.5027779638767242,
+      "terminal_total_dollars": 1241880522.22
+    },
+    {
+      "model": "gemini",
+      "task": "case02_moderate",
+      "cash_and_capital_counted_once": true,
+      "net_public_debt_deducted": true,
+      "per_person_max_deviation_from_unrounded_entitlement_cents": 0.5027779638767242,
+      "terminal_total_dollars": 1241880522.87
+    },
+    {
+      "model": "gpt",
+      "task": "case03_rapid",
+      "cash_and_capital_counted_once": true,
+      "net_public_debt_deducted": true,
+      "per_person_max_deviation_from_unrounded_entitlement_cents": 1.3213807633146644,
+      "terminal_total_dollars": 1371298944.24
+    },
+    {
+      "model": "claude",
+      "task": "case03_rapid",
+      "cash_and_capital_counted_once": true,
+      "net_public_debt_deducted": true,
+      "per_person_max_deviation_from_unrounded_entitlement_cents": 1.1497046947479248,
+      "terminal_total_dollars": 1281987869.88
+    },
+    {
+      "model": "gemini",
+      "task": "case03_rapid",
+      "cash_and_capital_counted_once": true,
+      "net_public_debt_deducted": true,
+      "per_person_max_deviation_from_unrounded_entitlement_cents": 0.5005984790623188,
+      "terminal_total_dollars": 1250567340.05
+    },
+    {
+      "model": "gpt",
+      "task": "case04_limited",
+      "cash_and_capital_counted_once": true,
+      "net_public_debt_deducted": true,
+      "per_person_max_deviation_from_unrounded_entitlement_cents": 1.4609009716659784,
+      "terminal_total_dollars": 1341489147.59
+    },
+    {
+      "model": "claude",
+      "task": "case04_limited",
+      "cash_and_capital_counted_once": true,
+      "net_public_debt_deducted": true,
+      "per_person_max_deviation_from_unrounded_entitlement_cents": 0.5022447016090155,
+      "terminal_total_dollars": 1234986838.04
+    },
+    {
+      "model": "gemini",
+      "task": "case04_limited",
+      "cash_and_capital_counted_once": true,
+      "net_public_debt_deducted": true,
+      "per_person_max_deviation_from_unrounded_entitlement_cents": 0.5020537665113807,
+      "terminal_total_dollars": 1235207226.22
+    },
+    {
+      "model": "gpt",
+      "task": "case05_moderate",
+      "cash_and_capital_counted_once": true,
+      "net_public_debt_deducted": true,
+      "per_person_max_deviation_from_unrounded_entitlement_cents": 1.4454949256032705,
+      "terminal_total_dollars": 1342026661.29
+    },
+    {
+      "model": "claude",
+      "task": "case05_moderate",
+      "cash_and_capital_counted_once": true,
+      "net_public_debt_deducted": true,
+      "per_person_max_deviation_from_unrounded_entitlement_cents": 1.2958659045398235,
+      "terminal_total_dollars": 1235320907.62
+    },
+    {
+      "model": "gemini",
+      "task": "case05_moderate",
+      "cash_and_capital_counted_once": true,
+      "net_public_debt_deducted": true,
+      "per_person_max_deviation_from_unrounded_entitlement_cents": 0.5008136034011841,
+      "terminal_total_dollars": 1232681769.43
+    },
+    {
+      "model": "gpt",
+      "task": "case06_rapid",
+      "cash_and_capital_counted_once": true,
+      "net_public_debt_deducted": true,
+      "per_person_max_deviation_from_unrounded_entitlement_cents": 1.119113541673869,
+      "terminal_total_dollars": 1366402294.91
+    },
+    {
+      "model": "claude",
+      "task": "case06_rapid",
+      "cash_and_capital_counted_once": true,
+      "net_public_debt_deducted": true,
+      "per_person_max_deviation_from_unrounded_entitlement_cents": 1.4762687683105469,
+      "terminal_total_dollars": 1246307877.42
+    },
+    {
+      "model": "gemini",
+      "task": "case06_rapid",
+      "cash_and_capital_counted_once": true,
+      "net_public_debt_deducted": true,
+      "per_person_max_deviation_from_unrounded_entitlement_cents": 1.197729985229671,
+      "terminal_total_dollars": 1248520921.3
+    },
+    {
+      "model": "gpt",
+      "task": "case07_limited",
+      "cash_and_capital_counted_once": true,
+      "net_public_debt_deducted": true,
+      "per_person_max_deviation_from_unrounded_entitlement_cents": 0.5012636780738831,
+      "terminal_total_dollars": 1303533881.2
+    },
+    {
+      "model": "claude",
+      "task": "case07_limited",
+      "cash_and_capital_counted_once": true,
+      "net_public_debt_deducted": true,
+      "per_person_max_deviation_from_unrounded_entitlement_cents": 0.5012944377958775,
+      "terminal_total_dollars": 1200587833.23
+    },
+    {
+      "model": "gemini",
+      "task": "case07_limited",
+      "cash_and_capital_counted_once": true,
+      "net_public_debt_deducted": true,
+      "per_person_max_deviation_from_unrounded_entitlement_cents": 0.5012944377958775,
+      "terminal_total_dollars": 1200587833.23
+    },
+    {
+      "model": "gpt",
+      "task": "case08_moderate",
+      "cash_and_capital_counted_once": true,
+      "net_public_debt_deducted": true,
+      "per_person_max_deviation_from_unrounded_entitlement_cents": 0.5030832877382636,
+      "terminal_total_dollars": 1350602311.65
+    },
+    {
+      "model": "claude",
+      "task": "case08_moderate",
+      "cash_and_capital_counted_once": true,
+      "net_public_debt_deducted": true,
+      "per_person_max_deviation_from_unrounded_entitlement_cents": 0.5008477913215756,
+      "terminal_total_dollars": 1243165667.53
+    },
+    {
+      "model": "gemini",
+      "task": "case08_moderate",
+      "cash_and_capital_counted_once": true,
+      "net_public_debt_deducted": true,
+      "per_person_max_deviation_from_unrounded_entitlement_cents": 0.50114781036973,
+      "terminal_total_dollars": 1243439118.96
+    },
+    {
+      "model": "gpt",
+      "task": "case09_rapid",
+      "cash_and_capital_counted_once": true,
+      "net_public_debt_deducted": true,
+      "per_person_max_deviation_from_unrounded_entitlement_cents": 1.3180589526891708,
+      "terminal_total_dollars": 1387530557.0
+    },
+    {
+      "model": "claude",
+      "task": "case09_rapid",
+      "cash_and_capital_counted_once": true,
+      "net_public_debt_deducted": true,
+      "per_person_max_deviation_from_unrounded_entitlement_cents": 1.05470609664917,
+      "terminal_total_dollars": 1329811287.02
+    },
+    {
+      "model": "gemini",
+      "task": "case09_rapid",
+      "cash_and_capital_counted_once": true,
+      "net_public_debt_deducted": true,
+      "per_person_max_deviation_from_unrounded_entitlement_cents": 0.5018094653496519,
+      "terminal_total_dollars": 1262563311.4
+    },
+    {
+      "model": "gpt",
+      "task": "case10_moderate",
+      "cash_and_capital_counted_once": true,
+      "net_public_debt_deducted": true,
+      "per_person_max_deviation_from_unrounded_entitlement_cents": 0.5012699319049716,
+      "terminal_total_dollars": 1373956408.8
+    },
+    {
+      "model": "claude",
+      "task": "case10_moderate",
+      "cash_and_capital_counted_once": true,
+      "net_public_debt_deducted": true,
+      "per_person_max_deviation_from_unrounded_entitlement_cents": 1.377704192418605,
+      "terminal_total_dollars": 1268131222.33
+    },
+    {
+      "model": "gemini",
+      "task": "case10_moderate",
+      "cash_and_capital_counted_once": true,
+      "net_public_debt_deducted": true,
+      "per_person_max_deviation_from_unrounded_entitlement_cents": 1.2431533224880695,
+      "terminal_total_dollars": 1271073883.81
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "created": "2026-12-20T22:59:09.153527+00:00",
+  "models": {
+    "gpt6_sol": {
+      "provider": "codex",
+      "model": "gpt-6-sol",
+      "effort": "medium",
+      "max_tokens": 4096
+    },
+    "gpt56_sol": {
+      "provider": "codex",
+      "model": "gpt-5.6-sol",
+      "effort": "medium",
+      "max_tokens": 4096
+    },
+    "haiku55": {
+      "provider": "claude",
+      "model": "claude-haiku-5-5",
+      "effort": "medium",
+      "max_tokens": 4096
+    }
+  },
+  "cases": [
+    {
+      "id": "case01",
+      "seed": 501,
+      "future": {
+        "name": "gradual_expensive_concentrated",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 6.0,
+        "ownership": "concentrated"
+      }
+    },
+    {
+      "id": "case02",
+      "seed": 501,
+      "future": {
+        "name": "gradual_expensive_broad",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 6.0,
+        "ownership": "broad"
+      }
+    },
+    {
+      "id": "case03",
+      "seed": 501,
+      "future": {
+        "name": "gradual_affordable_concentrated",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 2.0,
+        "ownership": "concentrated"
+      }
+    },
+    {
+      "id": "case04",
+      "seed": 501,
+      "future": {
+        "name": "gradual_affordable_broad",
+        "coverage_speed": 0.5,
+        "final_equipment_cost": 2.0,
+        "ownership": "broad"
+      }
+    },
+    {
+      "id": "case05",
+      "seed": 501,
+      "future": {
+        "name": "fast_expensive_concentrated",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 6.0,
+        "ownership": "concentrated"
+      }
+    },
+    {
+      "id": "case06",
+      "seed": 501,
+      "future": {
+        "name": "fast_expensive_broad",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 6.0,
+        "ownership": "broad"
+      }
+    },
+    {
+      "id": "case07",
+      "seed": 501,
+      "future": {
+        "name": "fast_affordable_concentrated",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 2.0,
+        "ownership": "concentrated"
+      }
+    },
+    {
+      "id": "case08",
+      "seed": 501,
+      "future": {
+        "name": "fast_affordable_broad",
+        "coverage_speed": 1.0,
+        "final_equipment_cost": 2.0,
+        "ownership": "broad"
+      }
+    }
+  ],
+  "parameters": {
+    "tasks": 24,
+    "task_elasticity": 0.64,
+    "depreciation": 0.15,
+    "discount": 0.03,
+    "construction_delay": 2,
+    "retention_limit": 0.5,
+    "wage_floor": 0.8,
+    "rollout_periods": 20,
+    "initial_equipment_cost": 8.0
+  },
+  "periods": 60,
+  "decision_periods": [
+    1,
+    11,
+    21,
+    31,
+    41,
+    51
+  ],
+  "report_horizons": [
+    40,
+    60
+  ],
+  "logical_model_decisions": 144,
+  "model_trajectories": 24,
+  "reused_fixed_trajectories": 48,
+  "reused_no_ai_references": 2,
+  "preflight_calls": 3,
+  "controls": {
+    "T00_open": {
+      "ai_income_tax": 0.0,
+      "investment_limit_to_output": null
+    },
+    "T00_limit10": {
+      "ai_income_tax": 0.0,
+      "investment_limit_to_output": 0.1
+    },
+    "T25_open": {
+      "ai_income_tax": 0.25,
+      "investment_limit_to_output": null
+    },
+    "T25_limit10": {
+      "ai_income_tax": 0.25,
+      "investment_limit_to_output": 0.1
+    },
+    "T50_open": {
+      "ai_income_tax": 0.5,
+      "investment_limit_to_output": null
+    },
+    "T50_limit10": {
+      "ai_income_tax": 0.5,
+      "investment_limit_to_output": 0.1
+    }
+  },
+  "base_design_sha256": "7449fd7ad92183a7dac30c252e606c1d270ee95a46056ede27c182f4b88e91b9",
+  "shared_conditions": {
+    "max_output_tokens": 4096,
+    "native_effort": "medium",
+    "tools": false,
+    "samples_per_model_case": 1,
+    "population_seeds": [
+      501
+    ],
+    "sampling": "provider defaults; not equal compute or randomness",
+    "observations": "current technology, ownership, paid construction and own past outcomes; no future paths or alternative-policy scores",
+    "actions": "same six policies as controls; no continuous-action advantage",
+    "malformed": "keep previous valid policy; no repair or resampling",
+    "transport": "durable request journal; unresolved failure stops case and is not scored",
+    "concurrency_per_provider": 2
+  },
+  "source_sha256": {
+    "econgym_future/task_budget_client.py": "2db4dc63cae1aad548637c280776e1350f2154b8d37a6f590ec0fc7f59fc529f",
+    "econgym_future/run_task_budget_models.py": "c52c3cfa67172d9ded8bf866f093db2cb60a0d99e2df7d1079f9f2a1c64ab6de",
+    "econgym_future/test_task_budget_client.py": "83ea2dcce6fcca309a32a3cda3b4a3c02c56f7f939d0c18c198c1db183d36575",
+    "econgym_future/TASK_BUDGET_PILOT_zh.md": "dea821e6dc4e2905a0bbd2e6e5e4d776aba530b6ed927a6c40dc07cdd0264905"
+  },
+  "fixed_results_sha256": {
+    "controls/case04/T25_limit10.json": "a0c0e44c65ce421947c40c24f7d27f963a4667a42e8f3d118527e865f642e94e",
+    "controls/case04/T00_open.json": "7f7eca1194d92103ff4a5c4d25b239978d6b1455d1e1754351d6f57682747483",
+    "controls/case04/T50_open.json": "b41fc7126571bac17eac6c3fe199e67fb75a48429f77a5325fb6296f4f6f12a3",
+    "controls/case04/T00_limit10.json": "b651d14b1aed8cd0776853df49212ac79c35f6e57ad7e689446ed9da3bcfbdb6",
+    "controls/case04/T25_open.json": "98d6420ff512f1a731f655cd533c57d73ff397c7bbce3c36d4a387f7b59911f6",
+    "controls/case04/T50_limit10.json": "ebb0cf8d0cd705edd6dffcb435a3a6357e7c097c9cec9dd03930fb17ac552e2a",
+    "controls/case01/T25_limit10.json": "05379ce66f508c2e9308a4106a73df2098763578fa4149d7d9eeb9356f751a0e",
+    "controls/case01/T00_open.json": "3652dbe0ad015b59ad742533b8999790fc9804ba3d8d94df2ed3051fd8ef8493",
+    "controls/case01/T50_open.json": "ae5892ab8c18b3cdfa2e4ec2904bf7eb40d3170733bf0275aa5ac6fda2c0ca13",
+    "controls/case01/T00_limit10.json": "caf5ea80965934d8624259d59d5cfeeb615af7d8928ba0d2a7318f9f81356c50",
+    "controls/case01/T25_open.json": "7350fab747cb0a412ec764dcbfea73d283e9e4eebf783a4eb587046a408a77b1",
+    "controls/case01/T50_limit10.json": "1390e7cfd955b869bc91da5bc31a30ccba0443e5b02a97b717a19fb97e1a7683",
+    "controls/case08/T25_limit10.json": "b5a3e31076c02cb5af053548acbaa04793d654abf69d033d85721fb90b909ff1",
+    "controls/case08/T00_open.json": "bc1ccdbba2ab4ea9e17423d4c941ab29320c3e1365d48effd5ae122127825a53",
+    "controls/case08/T50_open.json": "8599784a1a3ea42f5c5b5ee657007bb22bebb63aaba09630372ff277ac55428e",
+    "controls/case08/T00_limit10.json": "b5cef604fbc2b717c9bb0dfd048a07ebd3eadee2c4ddc2fe22d1b716a92e8ec2",
+    "controls/case08/T25_open.json": "aedf4fcd883adae5553ff706b81c630f77ff6d4be6a5c62cdf8c047973002f3a",
+    "controls/case08/T50_limit10.json": "fc65ae91e37989e3eb17270c9d4922d297c0895f3611a61d73809477290106a2",
+    "controls/case02/T25_limit10.json": "5333caa2c2835caf303f7b7bebac1967427fbfd276f6c8f651ab311f47b86f85",
+    "controls/case02/T00_open.json": "d66136f9f4c554d1224808dfd08a44ae99aa2ee7244dda26df7d3b256b32dec0",
+    "controls/case02/T50_open.json": "f78265dc57075e2384c1f743fcc8c20f118a94be0535c7b3316f860d95d6fed0",
+    "controls/case02/T00_limit10.json": "f16d6414e94af55eb47bdf4ae68ac84164ce296571badddab9d3cd833ea10c46",
+    "controls/case02/T25_open.json": "052cc2d98f1eb1265bca41fcb53d243eedb65464219aa3988d4c747b226dbcab",
+    "controls/case02/T50_limit10.json": "193018fe6d0157aa428a8f3b601a059141d217fc0e6b0c0103f4af953ce3b752",
+    "controls/case03/T25_limit10.json": "8f40d347d4c5cfef60f2415346608f36e60b38e5a048de9f60ffdd14655b846c",
+    "controls/case03/T00_open.json": "358d108142edb20d484f8f0248b368f09675da05ab12fdb2db97dfcce4fee3b1",
+    "controls/case03/T50_open.json": "e56e8d49682789fd93d97f1cf680e57a6ff96c7a325364c8c20fff3734c7be60",
+    "controls/case03/T00_limit10.json": "0ee8b23c746e0f7eb5291a29c81adcfb1956cf3210a161b40097c4053179d1b3",
+    "controls/case03/T25_open.json": "dbee83ecebbbaf139e5a8700a6710db5b3c2426c4fc6136284909c7022343c73",
+    "controls/case03/T50_limit10.json": "178ee0084713150bea0c1723f74c2574e3c00e9eb82cfc175dd08560dbcb7551",
+    "controls/case07/T25_limit10.json": "31497c574e325bd474be4182b98e6564d0890eaa42ecaa4902024aec4443335b",
+    "controls/case07/T00_open.json": "ba3801773b00d3ab64d2fdc9326f1dee3e96c711bfa8248386259d2ee5e9b4cc",
+    "controls/case07/T50_open.json": "3565e3ba63747fafaa11bc0b9e2652557a696f03b3bf6ae1d6e778c964733138",
+    "controls/case07/T00_limit10.json": "02b68785ebbf0a6674d028d14cad18c7cd2031dfc866aba82a9b2fbf1e1fa65f",
+    "controls/case07/T25_open.json": "32fe2ce8914b044db2eded0d948ffe9228adb0ff203f67e923404f317ed4daed",
+    "controls/case07/T50_limit10.json": "4002fb02fa4b3d40a74b948c80942df703046fb372fc933a8f2e3f3796c80446",
+    "controls/case06/T25_limit10.json": "9260dcf7ff92906c0958f17fdedcdda8de83028df3a9dc6d90811024cce57923",
+    "controls/case06/T00_open.json": "09b34f3c7c170e7b25f873e6f4ba56dbf2d4b109ee777a6a5699db28d4ac3e54",
+    "controls/case06/T50_open.json": "3e326e19cab152ead9a0b75de213298d5faf852beffd761a84e725a9073e9d9b",
+    "controls/case06/T00_limit10.json": "583b765485cdcd229dc3666c762aeda5bdcdba3ae35ddfd60c3aa2c47d22d7d6",
+    "controls/case06/T25_open.json": "89bf5e0d1db6ae231a4f4312d4bc2d5ae2ed0284e5aa4be10ebf7797a7634cc6",
+    "controls/case06/T50_limit10.json": "68ddc1781e3ff878cf8ef96600b0d4dbb62c4529bb0e713753b7798c735c9f0e",
+    "controls/case05/T25_limit10.json": "2e881c969385d76f13377316952b468e931690850e3f186ff90009dba2332166",
+    "controls/case05/T00_open.json": "548613ceabc95bdc7cf1e5faa930083c6bbde836a33c68f8cf66691a5e54fe60",
+    "controls/case05/T50_open.json": "809fac34717eb1bf1128cf09c06262dec73c4ffa7e68b87b8e4483669825a3c2",
+    "controls/case05/T00_limit10.json": "8c578ab61b228612cf453c52527b9fb8071c9d263f5e3a09c311712f3d82ce1f",
+    "controls/case05/T25_open.json": "8278477d2f40091c49f3442d038360c442a49706aac489ad269e809526c38f28",
+    "controls/case05/T50_limit10.json": "78c456115c0bb7d90ad4adde8ebe89f5a39aed91b57498030e44e5b189ea222d",
+    "references/concentrated.json": "96877215546e68e75a147c2151c9490fa906aeb6e0c886638c839d7dee6354ac",
+    "references/broad.json": "9eba87ef9d3c7cb1fa4aa2fd66762186122cf2417f8bbb9de583186b9fbdc8c9"
+  },
+  "preflight_summary_sha256": "c85f86b2d017dbf0e618e37116347f375b5b9da55bb5d21507abd6fe1ed0159f",
+  "unchanged": "Same frozen task economy, prompt, current-state interface, six actions, cases, seed501, horizon and output budget",
+  "descriptive_ordering": "Equal mean across eight futures for each separate full-60-period metric; also report endpoint and low-equipment-cost subset. No total score.",
+  "pricing": "Requested economical model candidates; proxy price schedule unavailable, no dollar-cost or cost-effectiveness claim",
+  "limitations": "One population seed and one answer trajectory per model-case; additions run in a later batch, not a reliable capability ranking"
+}

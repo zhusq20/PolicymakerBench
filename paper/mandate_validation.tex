@@ -1,0 +1,115 @@
+% Complement to mandate_transfer.tex. Compile from paper/ with graphicx.
+\section{Prospective validation on new economies}
+\label{sec:mandate-validation}
+
+The development settings admitted a shortcut. At the original low equipment
+cost, capital ownership alone predicted whether changing the beneficiary
+required a different fixed policy. Additional cost settings were chosen after
+examining their simulated outcomes. To test the claims on fresh cases, we
+locked the case generator, English prompts, scoring code and decision rules
+locally before simulating the validation cases or requesting answers.
+This is a held-out evaluation by the same team within the same simulator.
+
+\paragraph{Matched economies.}
+We used 16 previously unused populations and 16 new equipment costs in two
+equal-sized strata, 1.65--2.35 and 2.625--4.375, in initial effective-worker
+wage units. Within each stratum we randomly permuted eight new times to full
+task coverage (18, 22, 25, 28, 32, 35, 38 and 44 elapsed periods) across
+costs. We duplicated each population and technology path under both
+ownership rules. We retained every case. Of 32 economies, 18 required
+different fixed policies for the two beneficiaries and 14 admitted a common
+optimum. The development rule based on beneficiary, speed and ownership
+solved 16 of 32 pairs. Always leaving investment unrestricted and untaxed
+solved 9. Ownership alone classified the need to switch in at most 26
+economies, and cost stratum alone in 18. Within the lower-cost stratum,
+ownership still predicted the need to switch perfectly.
+
+\paragraph{Language and information.}
+Two new formulations describe the same objective as an average or a sum
+of 60 per-period means. For each economy and phrasing, we ask for a single
+binding policy with and without the table of consequences. We repeat the
+first hidden formulation in a fresh session to estimate response variation.
+The repeat never replaces a scored choice. For six-decision episodes we
+assign one formulation per population, balanced within cost strata and
+held fixed across ownership rules and mandates. Each model thus answers
+704 requests. Only fixed choices support a within-economy paraphrase
+comparison.
+
+\paragraph{Decision rules.}
+The disclosure test requires at least 90\% joint accuracy with the table,
+a decrease of at least 15 percentage points when it is removed, and an
+increase of at least one percentage point in mean consumption gain forgone
+relative to the best fixed option. At least two models must individually
+show the 15-point accuracy gap, a positive gap for each phrasing and a
+positive gap against the repeat. The second test targets the two models
+that showed a reversal during development, Haiku and Gemini. In the lower
+cost stratum, each must have $D_L \geq 5$ points with wealth-proportional
+ownership and $D_L \leq -5$ with equal shares. The two-model mean must
+also have the expected signs within each wording stratum. We test the
+higher-cost range separately as a prespecified stress test. We withhold
+the corresponding claim if any model exceeds 5\% invalid decisions in
+that task.
+
+\paragraph{Uncertainty.}
+We keep both ownership variants, mandates, models and phrasings together
+within each population and technology path. We enumerate all sign flips
+of the 16 block differences in joint accuracy and, separately, of the
+eight lower-cost block differences in consumption gains for each ownership
+regime. These one-sided tests assume independent, sign-symmetric contrasts
+under the null. For reversal, both directional tests on the two-model
+mean must pass. We allocate 0.025 to each primary claim. Descriptive
+95\% intervals resample whole blocks within cost strata 20,000 times.
+These intervals describe variation over the sampled blocks, without
+identifying separate contributions of population, cost and speed.
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{../econgym_future/mandate_validation/validation.pdf}
+  \caption{Held-out evaluation. A counts pairs for which the model chose
+  a best fixed policy for each mandate. B and C plot the lower half's
+  consumption gain under its own mandate minus its gain under the
+  all-household mandate. Small symbols show individual populations.
+  Large symbols show the mean across eight populations.}
+  \label{fig:mandate-validation}
+\end{figure*}
+
+\paragraph{Access to consequences.}
+With consequences shown, models solved 190 of 192 pairs, compared with
+74 of 192 with the outcomes hidden. The gap of 60.42 percentage points
+(95\% interval 52.60 to 66.67) was positive in all 16 blocks
+($p=1/65{,}536$). The additional loss in realized consumption gain was
+7.48 points. All models met the accuracy and wording conditions, but the
+economic loss varied from 0.85 points for Astra to 11.03 for Haiku and
+10.56 for Gemini. Among the 28 pairs admitting a common optimum across
+both phrasings, the hidden scores were 21 for Astra, zero for Haiku and
+three for Gemini. A change of wording altered the executed action in 7,
+27 and 36 of 64 comparisons, respectively, compared with 9, 27 and 36
+when repeating the original wording. Missing household-level information
+and future lotteries also contribute to the information gap.
+
+\paragraph{Beneficiary reversal.}
+Both primary tests passed. At lower costs, the two prespecified models
+averaged $+24.18$ points under wealth-proportional ownership (95\% interval
+$+17.96$ to $+30.12$) and $-44.50$ under equal ownership ($-62.01$ to
+$-28.15$). Both directional tests yielded $p=1/256$, and both wording
+subsets had the predicted signs. Under equal ownership the difference
+was negative in all eight cases for Haiku and seven for Gemini. Astra,
+our comparison model, averaged $-0.87$ points in that condition.
+
+\paragraph{Limit of generalization.}
+The higher-cost stress test failed the prespecified magnitude criterion.
+The two-model mean still changed from $+14.66$ to $-7.90$ points.
+Although Gemini's difference was negative in all eight equal-share cases,
+its mean was $-4.984$ points, just short of the five-point threshold.
+We therefore find directional consistency across the two ranges without
+confirming the required magnitude in both. Costs, speeds and populations
+vary jointly across blocks, precluding a causal estimate of the cost
+change alone.
+
+\paragraph{Reliability.}
+One service failure counted as an incorrect disclosed choice. Three
+truncated Haiku decisions retained the preceding policy. Excluding entire
+affected blocks left the accuracy gap at 60.56 points and the two
+lower-cost consumption contrasts at $+20.20$ and $-52.42$ points.
+We replayed all 192 fixed and 192 sequential trajectories and checked
+23,040 periods of accounting identities.

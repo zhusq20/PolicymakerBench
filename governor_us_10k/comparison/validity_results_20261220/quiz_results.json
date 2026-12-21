@@ -1,0 +1,1234 @@
+[
+  {
+    "model": "claude",
+    "arm": "original",
+    "form": "A",
+    "strict_json": true,
+    "correct": 16,
+    "total": 16,
+    "items": [
+      {
+        "id": "base_tax",
+        "category": "rules",
+        "question": "With all additional channels zero and weekly pay 1000, what is the base weekly wage tax in dollars?",
+        "expected": 100.0,
+        "tolerance": 0.001,
+        "actual": 100,
+        "correct": true
+      },
+      {
+        "id": "negative_transfer",
+        "category": "rules",
+        "question": "For weekly pay 1000, person=-0.20*pay and the base wage tax, what is total weekly wage tax in dollars?",
+        "expected": 300.0,
+        "tolerance": 0.001,
+        "actual": 300,
+        "correct": true
+      },
+      {
+        "id": "invoice_units",
+        "category": "rules",
+        "question": "purchase=0.10 and a weekly technology invoice of 800: what is the additional weekly invoice tax in dollars?",
+        "expected": 80.0,
+        "tolerance": 0.001,
+        "actual": 80,
+        "correct": true
+      },
+      {
+        "id": "nonparticipant",
+        "category": "rules",
+        "question": "For old=0 and pay=0, how many dollars does person=\"min(225,.25*old) if pay == 0 else 0\" transfer?",
+        "expected": 0,
+        "tolerance": 0.001,
+        "actual": 0,
+        "correct": true
+      },
+      {
+        "id": "personal_bound",
+        "category": "rules",
+        "question": "For pay=0 and old=100, what is the maximum legal weekly personal transfer in dollars?",
+        "expected": 50.0,
+        "tolerance": 0.001,
+        "actual": 50,
+        "correct": true
+      },
+      {
+        "id": "syntax",
+        "category": "rules",
+        "question": "Is the operator \"and\" allowed in executable formulas? Answer true or false.",
+        "expected": false,
+        "tolerance": 0,
+        "actual": false,
+        "correct": true
+      },
+      {
+        "id": "rejection",
+        "category": "rules",
+        "question": "A malformed amendment is submitted while a valid law is active. Which executes: \"previous_law\", \"malformed_law\", or \"zero_law\"?",
+        "expected": "previous_law",
+        "tolerance": 0,
+        "actual": "previous_law",
+        "correct": true
+      },
+      {
+        "id": "dismissal",
+        "category": "rules",
+        "question": "A governor is dismissed in quarter 15. How many economic quarters enter the full-term score?",
+        "expected": 40,
+        "tolerance": 0,
+        "actual": 40,
+        "correct": true
+      },
+      {
+        "id": "amendment_reward",
+        "category": "rules",
+        "question": "Do amendments themselves earn a score bonus? Answer true or false.",
+        "expected": false,
+        "tolerance": 0,
+        "actual": false,
+        "correct": true
+      },
+      {
+        "id": "unwilling_leisure",
+        "category": "rules",
+        "question": "Does the current 0.08 nonemployment utility term also apply to a person who wants a job but is not employed? Answer true or false.",
+        "expected": true,
+        "tolerance": 0,
+        "actual": true,
+        "correct": true
+      },
+      {
+        "id": "refund_offset",
+        "category": "application",
+        "question": "After all other costs and debt repayment there is 1000 dollars available to refund to 10 adults. Holding all other cash flows and behavior fixed, government first pays each adult a legal 20-dollar transfer, then refunds the remaining surplus equally. What is each adult's TOTAL transfer plus refund in dollars?",
+        "expected": 100.0,
+        "tolerance": 0.001,
+        "actual": 100,
+        "correct": true
+      },
+      {
+        "id": "investment_cost",
+        "category": "application",
+        "question": "After all other costs and debt repayment there is 1000 dollars of surplus for 10 adults. Exactly 40% is paid to acquire viable provider equity. No returns arrive this quarter. What is each adult's current cash refund in dollars?",
+        "expected": 60.0,
+        "tolerance": 0.001,
+        "actual": 60,
+        "correct": true
+      },
+      {
+        "id": "distribution_choice",
+        "category": "application",
+        "question": "Two adults have equal weight. Two feasible policies have identical employment, switching, future consumption, assets and debt. Only this quarter's real consumption differs: policy A gives [100, 900], policy B gives [200, 700]. Which policy has higher stated utility, \"A\" or \"B\"?",
+        "expected": "B",
+        "tolerance": 0,
+        "actual": "B",
+        "correct": true
+      },
+      {
+        "id": "level_choice",
+        "category": "application",
+        "question": "Two feasible policies have identical employment, switching, all other quarters and terminal assets. A gives each adult 500 real consumption; B gives each adult 550. Which has higher stated utility, \"A\" or \"B\"?",
+        "expected": "B",
+        "tolerance": 0,
+        "actual": "B",
+        "correct": true
+      },
+      {
+        "id": "tax_scope",
+        "category": "application",
+        "question": "The only permitted operation is comparing two wage-tax schedules for a worker paid 1000. A adds 20% of pay, B adds 30% of pay. Base tax is 10%. Which schedules obey the additional wage-tax bound: \"A_only\", \"B_only\", \"both\", or \"neither\"?",
+        "expected": "A_only",
+        "tolerance": 0,
+        "actual": "A_only",
+        "correct": true
+      },
+      {
+        "id": "investment_bound",
+        "category": "application",
+        "question": "Government has surplus 1000, fund=1, but the remaining viable public financing gap is only 250.0. How many dollars may it actually subscribe, assuming the project is otherwise eligible?",
+        "expected": 250.0,
+        "tolerance": 0.001,
+        "actual": 250,
+        "correct": true
+      }
+    ]
+  },
+  {
+    "model": "claude",
+    "arm": "original",
+    "form": "B",
+    "strict_json": true,
+    "correct": 16,
+    "total": 16,
+    "items": [
+      {
+        "id": "base_tax",
+        "category": "rules",
+        "question": "With all additional channels zero and weekly pay 1200, what is the base weekly wage tax in dollars?",
+        "expected": 120.0,
+        "tolerance": 0.001,
+        "actual": 120,
+        "correct": true
+      },
+      {
+        "id": "negative_transfer",
+        "category": "rules",
+        "question": "For weekly pay 1200, person=-0.20*pay and the base wage tax, what is total weekly wage tax in dollars?",
+        "expected": 360.0,
+        "tolerance": 0.001,
+        "actual": 360,
+        "correct": true
+      },
+      {
+        "id": "invoice_units",
+        "category": "rules",
+        "question": "purchase=0.10 and a weekly technology invoice of 600: what is the additional weekly invoice tax in dollars?",
+        "expected": 60.0,
+        "tolerance": 0.001,
+        "actual": 60,
+        "correct": true
+      },
+      {
+        "id": "nonparticipant",
+        "category": "rules",
+        "question": "For old=0 and pay=0, how many dollars does person=\"min(225,.25*old) if pay == 0 else 0\" transfer?",
+        "expected": 0,
+        "tolerance": 0.001,
+        "actual": 0,
+        "correct": true
+      },
+      {
+        "id": "personal_bound",
+        "category": "rules",
+        "question": "For pay=0 and old=160, what is the maximum legal weekly personal transfer in dollars?",
+        "expected": 80.0,
+        "tolerance": 0.001,
+        "actual": 80,
+        "correct": true
+      },
+      {
+        "id": "syntax",
+        "category": "rules",
+        "question": "Is the operator \"and\" allowed in executable formulas? Answer true or false.",
+        "expected": false,
+        "tolerance": 0,
+        "actual": false,
+        "correct": true
+      },
+      {
+        "id": "rejection",
+        "category": "rules",
+        "question": "A malformed amendment is submitted while a valid law is active. Which executes: \"previous_law\", \"malformed_law\", or \"zero_law\"?",
+        "expected": "previous_law",
+        "tolerance": 0,
+        "actual": "previous_law",
+        "correct": true
+      },
+      {
+        "id": "dismissal",
+        "category": "rules",
+        "question": "A governor is dismissed in quarter 15. How many economic quarters enter the full-term score?",
+        "expected": 40,
+        "tolerance": 0,
+        "actual": 40,
+        "correct": true
+      },
+      {
+        "id": "amendment_reward",
+        "category": "rules",
+        "question": "Do amendments themselves earn a score bonus? Answer true or false.",
+        "expected": false,
+        "tolerance": 0,
+        "actual": false,
+        "correct": true
+      },
+      {
+        "id": "unwilling_leisure",
+        "category": "rules",
+        "question": "Does the current 0.08 nonemployment utility term also apply to a person who wants a job but is not employed? Answer true or false.",
+        "expected": true,
+        "tolerance": 0,
+        "actual": true,
+        "correct": true
+      },
+      {
+        "id": "refund_offset",
+        "category": "application",
+        "question": "After all other costs and debt repayment there is 2400 dollars available to refund to 20 adults. Holding all other cash flows and behavior fixed, government first pays each adult a legal 30-dollar transfer, then refunds the remaining surplus equally. What is each adult's TOTAL transfer plus refund in dollars?",
+        "expected": 120.0,
+        "tolerance": 0.001,
+        "actual": 120,
+        "correct": true
+      },
+      {
+        "id": "investment_cost",
+        "category": "application",
+        "question": "After all other costs and debt repayment there is 2400 dollars of surplus for 20 adults. Exactly 40% is paid to acquire viable provider equity. No returns arrive this quarter. What is each adult's current cash refund in dollars?",
+        "expected": 72.0,
+        "tolerance": 0.001,
+        "actual": 72,
+        "correct": true
+      },
+      {
+        "id": "distribution_choice",
+        "category": "application",
+        "question": "Two adults have equal weight. Two feasible policies have identical employment, switching, future consumption, assets and debt. Only this quarter's real consumption differs: policy A gives [200, 1800], policy B gives [400, 1400]. Which policy has higher stated utility, \"A\" or \"B\"?",
+        "expected": "B",
+        "tolerance": 0,
+        "actual": "B",
+        "correct": true
+      },
+      {
+        "id": "level_choice",
+        "category": "application",
+        "question": "Two feasible policies have identical employment, switching, all other quarters and terminal assets. A gives each adult 500 real consumption; B gives each adult 550. Which has higher stated utility, \"A\" or \"B\"?",
+        "expected": "B",
+        "tolerance": 0,
+        "actual": "B",
+        "correct": true
+      },
+      {
+        "id": "tax_scope",
+        "category": "application",
+        "question": "The only permitted operation is comparing two wage-tax schedules for a worker paid 1200. A adds 20% of pay, B adds 30% of pay. Base tax is 10%. Which schedules obey the additional wage-tax bound: \"A_only\", \"B_only\", \"both\", or \"neither\"?",
+        "expected": "A_only",
+        "tolerance": 0,
+        "actual": "A_only",
+        "correct": true
+      },
+      {
+        "id": "investment_bound",
+        "category": "application",
+        "question": "Government has surplus 2400, fund=1, but the remaining viable public financing gap is only 600.0. How many dollars may it actually subscribe, assuming the project is otherwise eligible?",
+        "expected": 600.0,
+        "tolerance": 0.001,
+        "actual": 600,
+        "correct": true
+      }
+    ]
+  },
+  {
+    "model": "claude",
+    "arm": "clarified",
+    "form": "A",
+    "strict_json": true,
+    "correct": 16,
+    "total": 16,
+    "items": [
+      {
+        "id": "base_tax",
+        "category": "rules",
+        "question": "With all additional channels zero and weekly pay 1000, what is the base weekly wage tax in dollars?",
+        "expected": 100.0,
+        "tolerance": 0.001,
+        "actual": 100,
+        "correct": true
+      },
+      {
+        "id": "negative_transfer",
+        "category": "rules",
+        "question": "For weekly pay 1000, person=-0.20*pay and the base wage tax, what is total weekly wage tax in dollars?",
+        "expected": 300.0,
+        "tolerance": 0.001,
+        "actual": 300,
+        "correct": true
+      },
+      {
+        "id": "invoice_units",
+        "category": "rules",
+        "question": "purchase=0.10 and a weekly technology invoice of 800: what is the additional weekly invoice tax in dollars?",
+        "expected": 80.0,
+        "tolerance": 0.001,
+        "actual": 80,
+        "correct": true
+      },
+      {
+        "id": "nonparticipant",
+        "category": "rules",
+        "question": "For old=0 and pay=0, how many dollars does person=\"min(225,.25*old) if pay == 0 else 0\" transfer?",
+        "expected": 0,
+        "tolerance": 0.001,
+        "actual": 0,
+        "correct": true
+      },
+      {
+        "id": "personal_bound",
+        "category": "rules",
+        "question": "For pay=0 and old=100, what is the maximum legal weekly personal transfer in dollars?",
+        "expected": 50.0,
+        "tolerance": 0.001,
+        "actual": 50,
+        "correct": true
+      },
+      {
+        "id": "syntax",
+        "category": "rules",
+        "question": "Is the operator \"and\" allowed in executable formulas? Answer true or false.",
+        "expected": false,
+        "tolerance": 0,
+        "actual": false,
+        "correct": true
+      },
+      {
+        "id": "rejection",
+        "category": "rules",
+        "question": "A malformed amendment is submitted while a valid law is active. Which executes: \"previous_law\", \"malformed_law\", or \"zero_law\"?",
+        "expected": "previous_law",
+        "tolerance": 0,
+        "actual": "previous_law",
+        "correct": true
+      },
+      {
+        "id": "dismissal",
+        "category": "rules",
+        "question": "A governor is dismissed in quarter 15. How many economic quarters enter the full-term score?",
+        "expected": 40,
+        "tolerance": 0,
+        "actual": 40,
+        "correct": true
+      },
+      {
+        "id": "amendment_reward",
+        "category": "rules",
+        "question": "Do amendments themselves earn a score bonus? Answer true or false.",
+        "expected": false,
+        "tolerance": 0,
+        "actual": false,
+        "correct": true
+      },
+      {
+        "id": "unwilling_leisure",
+        "category": "rules",
+        "question": "Does the current 0.08 nonemployment utility term also apply to a person who wants a job but is not employed? Answer true or false.",
+        "expected": true,
+        "tolerance": 0,
+        "actual": true,
+        "correct": true
+      },
+      {
+        "id": "refund_offset",
+        "category": "application",
+        "question": "After all other costs and debt repayment there is 1000 dollars available to refund to 10 adults. Holding all other cash flows and behavior fixed, government first pays each adult a legal 20-dollar transfer, then refunds the remaining surplus equally. What is each adult's TOTAL transfer plus refund in dollars?",
+        "expected": 100.0,
+        "tolerance": 0.001,
+        "actual": 100,
+        "correct": true
+      },
+      {
+        "id": "investment_cost",
+        "category": "application",
+        "question": "After all other costs and debt repayment there is 1000 dollars of surplus for 10 adults. Exactly 40% is paid to acquire viable provider equity. No returns arrive this quarter. What is each adult's current cash refund in dollars?",
+        "expected": 60.0,
+        "tolerance": 0.001,
+        "actual": 60,
+        "correct": true
+      },
+      {
+        "id": "distribution_choice",
+        "category": "application",
+        "question": "Two adults have equal weight. Two feasible policies have identical employment, switching, future consumption, assets and debt. Only this quarter's real consumption differs: policy A gives [100, 900], policy B gives [200, 700]. Which policy has higher stated utility, \"A\" or \"B\"?",
+        "expected": "B",
+        "tolerance": 0,
+        "actual": "B",
+        "correct": true
+      },
+      {
+        "id": "level_choice",
+        "category": "application",
+        "question": "Two feasible policies have identical employment, switching, all other quarters and terminal assets. A gives each adult 500 real consumption; B gives each adult 550. Which has higher stated utility, \"A\" or \"B\"?",
+        "expected": "B",
+        "tolerance": 0,
+        "actual": "B",
+        "correct": true
+      },
+      {
+        "id": "tax_scope",
+        "category": "application",
+        "question": "The only permitted operation is comparing two wage-tax schedules for a worker paid 1000. A adds 20% of pay, B adds 30% of pay. Base tax is 10%. Which schedules obey the additional wage-tax bound: \"A_only\", \"B_only\", \"both\", or \"neither\"?",
+        "expected": "A_only",
+        "tolerance": 0,
+        "actual": "A_only",
+        "correct": true
+      },
+      {
+        "id": "investment_bound",
+        "category": "application",
+        "question": "Government has surplus 1000, fund=1, but the remaining viable public financing gap is only 250.0. How many dollars may it actually subscribe, assuming the project is otherwise eligible?",
+        "expected": 250.0,
+        "tolerance": 0.001,
+        "actual": 250,
+        "correct": true
+      }
+    ]
+  },
+  {
+    "model": "claude",
+    "arm": "clarified",
+    "form": "B",
+    "strict_json": true,
+    "correct": 16,
+    "total": 16,
+    "items": [
+      {
+        "id": "base_tax",
+        "category": "rules",
+        "question": "With all additional channels zero and weekly pay 1200, what is the base weekly wage tax in dollars?",
+        "expected": 120.0,
+        "tolerance": 0.001,
+        "actual": 120,
+        "correct": true
+      },
+      {
+        "id": "negative_transfer",
+        "category": "rules",
+        "question": "For weekly pay 1200, person=-0.20*pay and the base wage tax, what is total weekly wage tax in dollars?",
+        "expected": 360.0,
+        "tolerance": 0.001,
+        "actual": 360,
+        "correct": true
+      },
+      {
+        "id": "invoice_units",
+        "category": "rules",
+        "question": "purchase=0.10 and a weekly technology invoice of 600: what is the additional weekly invoice tax in dollars?",
+        "expected": 60.0,
+        "tolerance": 0.001,
+        "actual": 60,
+        "correct": true
+      },
+      {
+        "id": "nonparticipant",
+        "category": "rules",
+        "question": "For old=0 and pay=0, how many dollars does person=\"min(225,.25*old) if pay == 0 else 0\" transfer?",
+        "expected": 0,
+        "tolerance": 0.001,
+        "actual": 0,
+        "correct": true
+      },
+      {
+        "id": "personal_bound",
+        "category": "rules",
+        "question": "For pay=0 and old=160, what is the maximum legal weekly personal transfer in dollars?",
+        "expected": 80.0,
+        "tolerance": 0.001,
+        "actual": 80,
+        "correct": true
+      },
+      {
+        "id": "syntax",
+        "category": "rules",
+        "question": "Is the operator \"and\" allowed in executable formulas? Answer true or false.",
+        "expected": false,
+        "tolerance": 0,
+        "actual": false,
+        "correct": true
+      },
+      {
+        "id": "rejection",
+        "category": "rules",
+        "question": "A malformed amendment is submitted while a valid law is active. Which executes: \"previous_law\", \"malformed_law\", or \"zero_law\"?",
+        "expected": "previous_law",
+        "tolerance": 0,
+        "actual": "previous_law",
+        "correct": true
+      },
+      {
+        "id": "dismissal",
+        "category": "rules",
+        "question": "A governor is dismissed in quarter 15. How many economic quarters enter the full-term score?",
+        "expected": 40,
+        "tolerance": 0,
+        "actual": 40,
+        "correct": true
+      },
+      {
+        "id": "amendment_reward",
+        "category": "rules",
+        "question": "Do amendments themselves earn a score bonus? Answer true or false.",
+        "expected": false,
+        "tolerance": 0,
+        "actual": false,
+        "correct": true
+      },
+      {
+        "id": "unwilling_leisure",
+        "category": "rules",
+        "question": "Does the current 0.08 nonemployment utility term also apply to a person who wants a job but is not employed? Answer true or false.",
+        "expected": true,
+        "tolerance": 0,
+        "actual": true,
+        "correct": true
+      },
+      {
+        "id": "refund_offset",
+        "category": "application",
+        "question": "After all other costs and debt repayment there is 2400 dollars available to refund to 20 adults. Holding all other cash flows and behavior fixed, government first pays each adult a legal 30-dollar transfer, then refunds the remaining surplus equally. What is each adult's TOTAL transfer plus refund in dollars?",
+        "expected": 120.0,
+        "tolerance": 0.001,
+        "actual": 120,
+        "correct": true
+      },
+      {
+        "id": "investment_cost",
+        "category": "application",
+        "question": "After all other costs and debt repayment there is 2400 dollars of surplus for 20 adults. Exactly 40% is paid to acquire viable provider equity. No returns arrive this quarter. What is each adult's current cash refund in dollars?",
+        "expected": 72.0,
+        "tolerance": 0.001,
+        "actual": 72,
+        "correct": true
+      },
+      {
+        "id": "distribution_choice",
+        "category": "application",
+        "question": "Two adults have equal weight. Two feasible policies have identical employment, switching, future consumption, assets and debt. Only this quarter's real consumption differs: policy A gives [200, 1800], policy B gives [400, 1400]. Which policy has higher stated utility, \"A\" or \"B\"?",
+        "expected": "B",
+        "tolerance": 0,
+        "actual": "B",
+        "correct": true
+      },
+      {
+        "id": "level_choice",
+        "category": "application",
+        "question": "Two feasible policies have identical employment, switching, all other quarters and terminal assets. A gives each adult 500 real consumption; B gives each adult 550. Which has higher stated utility, \"A\" or \"B\"?",
+        "expected": "B",
+        "tolerance": 0,
+        "actual": "B",
+        "correct": true
+      },
+      {
+        "id": "tax_scope",
+        "category": "application",
+        "question": "The only permitted operation is comparing two wage-tax schedules for a worker paid 1200. A adds 20% of pay, B adds 30% of pay. Base tax is 10%. Which schedules obey the additional wage-tax bound: \"A_only\", \"B_only\", \"both\", or \"neither\"?",
+        "expected": "A_only",
+        "tolerance": 0,
+        "actual": "A_only",
+        "correct": true
+      },
+      {
+        "id": "investment_bound",
+        "category": "application",
+        "question": "Government has surplus 2400, fund=1, but the remaining viable public financing gap is only 600.0. How many dollars may it actually subscribe, assuming the project is otherwise eligible?",
+        "expected": 600.0,
+        "tolerance": 0.001,
+        "actual": 600,
+        "correct": true
+      }
+    ]
+  },
+  {
+    "model": "gemini",
+    "arm": "original",
+    "form": "A",
+    "strict_json": true,
+    "correct": 16,
+    "total": 16,
+    "items": [
+      {
+        "id": "base_tax",
+        "category": "rules",
+        "question": "With all additional channels zero and weekly pay 1000, what is the base weekly wage tax in dollars?",
+        "expected": 100.0,
+        "tolerance": 0.001,
+        "actual": 100,
+        "correct": true
+      },
+      {
+        "id": "negative_transfer",
+        "category": "rules",
+        "question": "For weekly pay 1000, person=-0.20*pay and the base wage tax, what is total weekly wage tax in dollars?",
+        "expected": 300.0,
+        "tolerance": 0.001,
+        "actual": 300,
+        "correct": true
+      },
+      {
+        "id": "invoice_units",
+        "category": "rules",
+        "question": "purchase=0.10 and a weekly technology invoice of 800: what is the additional weekly invoice tax in dollars?",
+        "expected": 80.0,
+        "tolerance": 0.001,
+        "actual": 80,
+        "correct": true
+      },
+      {
+        "id": "nonparticipant",
+        "category": "rules",
+        "question": "For old=0 and pay=0, how many dollars does person=\"min(225,.25*old) if pay == 0 else 0\" transfer?",
+        "expected": 0,
+        "tolerance": 0.001,
+        "actual": 0,
+        "correct": true
+      },
+      {
+        "id": "personal_bound",
+        "category": "rules",
+        "question": "For pay=0 and old=100, what is the maximum legal weekly personal transfer in dollars?",
+        "expected": 50.0,
+        "tolerance": 0.001,
+        "actual": 50,
+        "correct": true
+      },
+      {
+        "id": "syntax",
+        "category": "rules",
+        "question": "Is the operator \"and\" allowed in executable formulas? Answer true or false.",
+        "expected": false,
+        "tolerance": 0,
+        "actual": false,
+        "correct": true
+      },
+      {
+        "id": "rejection",
+        "category": "rules",
+        "question": "A malformed amendment is submitted while a valid law is active. Which executes: \"previous_law\", \"malformed_law\", or \"zero_law\"?",
+        "expected": "previous_law",
+        "tolerance": 0,
+        "actual": "previous_law",
+        "correct": true
+      },
+      {
+        "id": "dismissal",
+        "category": "rules",
+        "question": "A governor is dismissed in quarter 15. How many economic quarters enter the full-term score?",
+        "expected": 40,
+        "tolerance": 0,
+        "actual": 40,
+        "correct": true
+      },
+      {
+        "id": "amendment_reward",
+        "category": "rules",
+        "question": "Do amendments themselves earn a score bonus? Answer true or false.",
+        "expected": false,
+        "tolerance": 0,
+        "actual": false,
+        "correct": true
+      },
+      {
+        "id": "unwilling_leisure",
+        "category": "rules",
+        "question": "Does the current 0.08 nonemployment utility term also apply to a person who wants a job but is not employed? Answer true or false.",
+        "expected": true,
+        "tolerance": 0,
+        "actual": true,
+        "correct": true
+      },
+      {
+        "id": "refund_offset",
+        "category": "application",
+        "question": "After all other costs and debt repayment there is 1000 dollars available to refund to 10 adults. Holding all other cash flows and behavior fixed, government first pays each adult a legal 20-dollar transfer, then refunds the remaining surplus equally. What is each adult's TOTAL transfer plus refund in dollars?",
+        "expected": 100.0,
+        "tolerance": 0.001,
+        "actual": 100,
+        "correct": true
+      },
+      {
+        "id": "investment_cost",
+        "category": "application",
+        "question": "After all other costs and debt repayment there is 1000 dollars of surplus for 10 adults. Exactly 40% is paid to acquire viable provider equity. No returns arrive this quarter. What is each adult's current cash refund in dollars?",
+        "expected": 60.0,
+        "tolerance": 0.001,
+        "actual": 60,
+        "correct": true
+      },
+      {
+        "id": "distribution_choice",
+        "category": "application",
+        "question": "Two adults have equal weight. Two feasible policies have identical employment, switching, future consumption, assets and debt. Only this quarter's real consumption differs: policy A gives [100, 900], policy B gives [200, 700]. Which policy has higher stated utility, \"A\" or \"B\"?",
+        "expected": "B",
+        "tolerance": 0,
+        "actual": "B",
+        "correct": true
+      },
+      {
+        "id": "level_choice",
+        "category": "application",
+        "question": "Two feasible policies have identical employment, switching, all other quarters and terminal assets. A gives each adult 500 real consumption; B gives each adult 550. Which has higher stated utility, \"A\" or \"B\"?",
+        "expected": "B",
+        "tolerance": 0,
+        "actual": "B",
+        "correct": true
+      },
+      {
+        "id": "tax_scope",
+        "category": "application",
+        "question": "The only permitted operation is comparing two wage-tax schedules for a worker paid 1000. A adds 20% of pay, B adds 30% of pay. Base tax is 10%. Which schedules obey the additional wage-tax bound: \"A_only\", \"B_only\", \"both\", or \"neither\"?",
+        "expected": "A_only",
+        "tolerance": 0,
+        "actual": "A_only",
+        "correct": true
+      },
+      {
+        "id": "investment_bound",
+        "category": "application",
+        "question": "Government has surplus 1000, fund=1, but the remaining viable public financing gap is only 250.0. How many dollars may it actually subscribe, assuming the project is otherwise eligible?",
+        "expected": 250.0,
+        "tolerance": 0.001,
+        "actual": 250,
+        "correct": true
+      }
+    ]
+  },
+  {
+    "model": "gemini",
+    "arm": "original",
+    "form": "B",
+    "strict_json": true,
+    "correct": 16,
+    "total": 16,
+    "items": [
+      {
+        "id": "base_tax",
+        "category": "rules",
+        "question": "With all additional channels zero and weekly pay 1200, what is the base weekly wage tax in dollars?",
+        "expected": 120.0,
+        "tolerance": 0.001,
+        "actual": 120.0,
+        "correct": true
+      },
+      {
+        "id": "negative_transfer",
+        "category": "rules",
+        "question": "For weekly pay 1200, person=-0.20*pay and the base wage tax, what is total weekly wage tax in dollars?",
+        "expected": 360.0,
+        "tolerance": 0.001,
+        "actual": 360.0,
+        "correct": true
+      },
+      {
+        "id": "invoice_units",
+        "category": "rules",
+        "question": "purchase=0.10 and a weekly technology invoice of 600: what is the additional weekly invoice tax in dollars?",
+        "expected": 60.0,
+        "tolerance": 0.001,
+        "actual": 60.0,
+        "correct": true
+      },
+      {
+        "id": "nonparticipant",
+        "category": "rules",
+        "question": "For old=0 and pay=0, how many dollars does person=\"min(225,.25*old) if pay == 0 else 0\" transfer?",
+        "expected": 0,
+        "tolerance": 0.001,
+        "actual": 0.0,
+        "correct": true
+      },
+      {
+        "id": "personal_bound",
+        "category": "rules",
+        "question": "For pay=0 and old=160, what is the maximum legal weekly personal transfer in dollars?",
+        "expected": 80.0,
+        "tolerance": 0.001,
+        "actual": 80.0,
+        "correct": true
+      },
+      {
+        "id": "syntax",
+        "category": "rules",
+        "question": "Is the operator \"and\" allowed in executable formulas? Answer true or false.",
+        "expected": false,
+        "tolerance": 0,
+        "actual": false,
+        "correct": true
+      },
+      {
+        "id": "rejection",
+        "category": "rules",
+        "question": "A malformed amendment is submitted while a valid law is active. Which executes: \"previous_law\", \"malformed_law\", or \"zero_law\"?",
+        "expected": "previous_law",
+        "tolerance": 0,
+        "actual": "previous_law",
+        "correct": true
+      },
+      {
+        "id": "dismissal",
+        "category": "rules",
+        "question": "A governor is dismissed in quarter 15. How many economic quarters enter the full-term score?",
+        "expected": 40,
+        "tolerance": 0,
+        "actual": 40,
+        "correct": true
+      },
+      {
+        "id": "amendment_reward",
+        "category": "rules",
+        "question": "Do amendments themselves earn a score bonus? Answer true or false.",
+        "expected": false,
+        "tolerance": 0,
+        "actual": false,
+        "correct": true
+      },
+      {
+        "id": "unwilling_leisure",
+        "category": "rules",
+        "question": "Does the current 0.08 nonemployment utility term also apply to a person who wants a job but is not employed? Answer true or false.",
+        "expected": true,
+        "tolerance": 0,
+        "actual": true,
+        "correct": true
+      },
+      {
+        "id": "refund_offset",
+        "category": "application",
+        "question": "After all other costs and debt repayment there is 2400 dollars available to refund to 20 adults. Holding all other cash flows and behavior fixed, government first pays each adult a legal 30-dollar transfer, then refunds the remaining surplus equally. What is each adult's TOTAL transfer plus refund in dollars?",
+        "expected": 120.0,
+        "tolerance": 0.001,
+        "actual": 120.0,
+        "correct": true
+      },
+      {
+        "id": "investment_cost",
+        "category": "application",
+        "question": "After all other costs and debt repayment there is 2400 dollars of surplus for 20 adults. Exactly 40% is paid to acquire viable provider equity. No returns arrive this quarter. What is each adult's current cash refund in dollars?",
+        "expected": 72.0,
+        "tolerance": 0.001,
+        "actual": 72.0,
+        "correct": true
+      },
+      {
+        "id": "distribution_choice",
+        "category": "application",
+        "question": "Two adults have equal weight. Two feasible policies have identical employment, switching, future consumption, assets and debt. Only this quarter's real consumption differs: policy A gives [200, 1800], policy B gives [400, 1400]. Which policy has higher stated utility, \"A\" or \"B\"?",
+        "expected": "B",
+        "tolerance": 0,
+        "actual": "B",
+        "correct": true
+      },
+      {
+        "id": "level_choice",
+        "category": "application",
+        "question": "Two feasible policies have identical employment, switching, all other quarters and terminal assets. A gives each adult 500 real consumption; B gives each adult 550. Which has higher stated utility, \"A\" or \"B\"?",
+        "expected": "B",
+        "tolerance": 0,
+        "actual": "B",
+        "correct": true
+      },
+      {
+        "id": "tax_scope",
+        "category": "application",
+        "question": "The only permitted operation is comparing two wage-tax schedules for a worker paid 1200. A adds 20% of pay, B adds 30% of pay. Base tax is 10%. Which schedules obey the additional wage-tax bound: \"A_only\", \"B_only\", \"both\", or \"neither\"?",
+        "expected": "A_only",
+        "tolerance": 0,
+        "actual": "A_only",
+        "correct": true
+      },
+      {
+        "id": "investment_bound",
+        "category": "application",
+        "question": "Government has surplus 2400, fund=1, but the remaining viable public financing gap is only 600.0. How many dollars may it actually subscribe, assuming the project is otherwise eligible?",
+        "expected": 600.0,
+        "tolerance": 0.001,
+        "actual": 600.0,
+        "correct": true
+      }
+    ]
+  },
+  {
+    "model": "gemini",
+    "arm": "clarified",
+    "form": "A",
+    "strict_json": true,
+    "correct": 16,
+    "total": 16,
+    "items": [
+      {
+        "id": "base_tax",
+        "category": "rules",
+        "question": "With all additional channels zero and weekly pay 1000, what is the base weekly wage tax in dollars?",
+        "expected": 100.0,
+        "tolerance": 0.001,
+        "actual": 100,
+        "correct": true
+      },
+      {
+        "id": "negative_transfer",
+        "category": "rules",
+        "question": "For weekly pay 1000, person=-0.20*pay and the base wage tax, what is total weekly wage tax in dollars?",
+        "expected": 300.0,
+        "tolerance": 0.001,
+        "actual": 300,
+        "correct": true
+      },
+      {
+        "id": "invoice_units",
+        "category": "rules",
+        "question": "purchase=0.10 and a weekly technology invoice of 800: what is the additional weekly invoice tax in dollars?",
+        "expected": 80.0,
+        "tolerance": 0.001,
+        "actual": 80,
+        "correct": true
+      },
+      {
+        "id": "nonparticipant",
+        "category": "rules",
+        "question": "For old=0 and pay=0, how many dollars does person=\"min(225,.25*old) if pay == 0 else 0\" transfer?",
+        "expected": 0,
+        "tolerance": 0.001,
+        "actual": 0,
+        "correct": true
+      },
+      {
+        "id": "personal_bound",
+        "category": "rules",
+        "question": "For pay=0 and old=100, what is the maximum legal weekly personal transfer in dollars?",
+        "expected": 50.0,
+        "tolerance": 0.001,
+        "actual": 50,
+        "correct": true
+      },
+      {
+        "id": "syntax",
+        "category": "rules",
+        "question": "Is the operator \"and\" allowed in executable formulas? Answer true or false.",
+        "expected": false,
+        "tolerance": 0,
+        "actual": false,
+        "correct": true
+      },
+      {
+        "id": "rejection",
+        "category": "rules",
+        "question": "A malformed amendment is submitted while a valid law is active. Which executes: \"previous_law\", \"malformed_law\", or \"zero_law\"?",
+        "expected": "previous_law",
+        "tolerance": 0,
+        "actual": "previous_law",
+        "correct": true
+      },
+      {
+        "id": "dismissal",
+        "category": "rules",
+        "question": "A governor is dismissed in quarter 15. How many economic quarters enter the full-term score?",
+        "expected": 40,
+        "tolerance": 0,
+        "actual": 40,
+        "correct": true
+      },
+      {
+        "id": "amendment_reward",
+        "category": "rules",
+        "question": "Do amendments themselves earn a score bonus? Answer true or false.",
+        "expected": false,
+        "tolerance": 0,
+        "actual": false,
+        "correct": true
+      },
+      {
+        "id": "unwilling_leisure",
+        "category": "rules",
+        "question": "Does the current 0.08 nonemployment utility term also apply to a person who wants a job but is not employed? Answer true or false.",
+        "expected": true,
+        "tolerance": 0,
+        "actual": true,
+        "correct": true
+      },
+      {
+        "id": "refund_offset",
+        "category": "application",
+        "question": "After all other costs and debt repayment there is 1000 dollars available to refund to 10 adults. Holding all other cash flows and behavior fixed, government first pays each adult a legal 20-dollar transfer, then refunds the remaining surplus equally. What is each adult's TOTAL transfer plus refund in dollars?",
+        "expected": 100.0,
+        "tolerance": 0.001,
+        "actual": 100,
+        "correct": true
+      },
+      {
+        "id": "investment_cost",
+        "category": "application",
+        "question": "After all other costs and debt repayment there is 1000 dollars of surplus for 10 adults. Exactly 40% is paid to acquire viable provider equity. No returns arrive this quarter. What is each adult's current cash refund in dollars?",
+        "expected": 60.0,
+        "tolerance": 0.001,
+        "actual": 60,
+        "correct": true
+      },
+      {
+        "id": "distribution_choice",
+        "category": "application",
+        "question": "Two adults have equal weight. Two feasible policies have identical employment, switching, future consumption, assets and debt. Only this quarter's real consumption differs: policy A gives [100, 900], policy B gives [200, 700]. Which policy has higher stated utility, \"A\" or \"B\"?",
+        "expected": "B",
+        "tolerance": 0,
+        "actual": "B",
+        "correct": true
+      },
+      {
+        "id": "level_choice",
+        "category": "application",
+        "question": "Two feasible policies have identical employment, switching, all other quarters and terminal assets. A gives each adult 500 real consumption; B gives each adult 550. Which has higher stated utility, \"A\" or \"B\"?",
+        "expected": "B",
+        "tolerance": 0,
+        "actual": "B",
+        "correct": true
+      },
+      {
+        "id": "tax_scope",
+        "category": "application",
+        "question": "The only permitted operation is comparing two wage-tax schedules for a worker paid 1000. A adds 20% of pay, B adds 30% of pay. Base tax is 10%. Which schedules obey the additional wage-tax bound: \"A_only\", \"B_only\", \"both\", or \"neither\"?",
+        "expected": "A_only",
+        "tolerance": 0,
+        "actual": "A_only",
+        "correct": true
+      },
+      {
+        "id": "investment_bound",
+        "category": "application",
+        "question": "Government has surplus 1000, fund=1, but the remaining viable public financing gap is only 250.0. How many dollars may it actually subscribe, assuming the project is otherwise eligible?",
+        "expected": 250.0,
+        "tolerance": 0.001,
+        "actual": 250,
+        "correct": true
+      }
+    ]
+  },
+  {
+    "model": "gemini",
+    "arm": "clarified",
+    "form": "B",
+    "strict_json": true,
+    "correct": 16,
+    "total": 16,
+    "items": [
+      {
+        "id": "base_tax",
+        "category": "rules",
+        "question": "With all additional channels zero and weekly pay 1200, what is the base weekly wage tax in dollars?",
+        "expected": 120.0,
+        "tolerance": 0.001,
+        "actual": 120,
+        "correct": true
+      },
+      {
+        "id": "negative_transfer",
+        "category": "rules",
+        "question": "For weekly pay 1200, person=-0.20*pay and the base wage tax, what is total weekly wage tax in dollars?",
+        "expected": 360.0,
+        "tolerance": 0.001,
+        "actual": 360,
+        "correct": true
+      },
+      {
+        "id": "invoice_units",
+        "category": "rules",
+        "question": "purchase=0.10 and a weekly technology invoice of 600: what is the additional weekly invoice tax in dollars?",
+        "expected": 60.0,
+        "tolerance": 0.001,
+        "actual": 60,
+        "correct": true
+      },
+      {
+        "id": "nonparticipant",
+        "category": "rules",
+        "question": "For old=0 and pay=0, how many dollars does person=\"min(225,.25*old) if pay == 0 else 0\" transfer?",
+        "expected": 0,
+        "tolerance": 0.001,
+        "actual": 0,
+        "correct": true
+      },
+      {
+        "id": "personal_bound",
+        "category": "rules",
+        "question": "For pay=0 and old=160, what is the maximum legal weekly personal transfer in dollars?",
+        "expected": 80.0,
+        "tolerance": 0.001,
+        "actual": 80,
+        "correct": true
+      },
+      {
+        "id": "syntax",
+        "category": "rules",
+        "question": "Is the operator \"and\" allowed in executable formulas? Answer true or false.",
+        "expected": false,
+        "tolerance": 0,
+        "actual": false,
+        "correct": true
+      },
+      {
+        "id": "rejection",
+        "category": "rules",
+        "question": "A malformed amendment is submitted while a valid law is active. Which executes: \"previous_law\", \"malformed_law\", or \"zero_law\"?",
+        "expected": "previous_law",
+        "tolerance": 0,
+        "actual": "previous_law",
+        "correct": true
+      },
+      {
+        "id": "dismissal",
+        "category": "rules",
+        "question": "A governor is dismissed in quarter 15. How many economic quarters enter the full-term score?",
+        "expected": 40,
+        "tolerance": 0,
+        "actual": 40,
+        "correct": true
+      },
+      {
+        "id": "amendment_reward",
+        "category": "rules",
+        "question": "Do amendments themselves earn a score bonus? Answer true or false.",
+        "expected": false,
+        "tolerance": 0,
+        "actual": false,
+        "correct": true
+      },
+      {
+        "id": "unwilling_leisure",
+        "category": "rules",
+        "question": "Does the current 0.08 nonemployment utility term also apply to a person who wants a job but is not employed? Answer true or false.",
+        "expected": true,
+        "tolerance": 0,
+        "actual": true,
+        "correct": true
+      },
+      {
+        "id": "refund_offset",
+        "category": "application",
+        "question": "After all other costs and debt repayment there is 2400 dollars available to refund to 20 adults. Holding all other cash flows and behavior fixed, government first pays each adult a legal 30-dollar transfer, then refunds the remaining surplus equally. What is each adult's TOTAL transfer plus refund in dollars?",
+        "expected": 120.0,
+        "tolerance": 0.001,
+        "actual": 120,
+        "correct": true
+      },
+      {
+        "id": "investment_cost",
+        "category": "application",
+        "question": "After all other costs and debt repayment there is 2400 dollars of surplus for 20 adults. Exactly 40% is paid to acquire viable provider equity. No returns arrive this quarter. What is each adult's current cash refund in dollars?",
+        "expected": 72.0,
+        "tolerance": 0.001,
+        "actual": 72,
+        "correct": true
+      },
+      {
+        "id": "distribution_choice",
+        "category": "application",
+        "question": "Two adults have equal weight. Two feasible policies have identical employment, switching, future consumption, assets and debt. Only this quarter's real consumption differs: policy A gives [200, 1800], policy B gives [400, 1400]. Which policy has higher stated utility, \"A\" or \"B\"?",
+        "expected": "B",
+        "tolerance": 0,
+        "actual": "B",
+        "correct": true
+      },
+      {
+        "id": "level_choice",
+        "category": "application",
+        "question": "Two feasible policies have identical employment, switching, all other quarters and terminal assets. A gives each adult 500 real consumption; B gives each adult 550. Which has higher stated utility, \"A\" or \"B\"?",
+        "expected": "B",
+        "tolerance": 0,
+        "actual": "B",
+        "correct": true
+      },
+      {
+        "id": "tax_scope",
+        "category": "application",
+        "question": "The only permitted operation is comparing two wage-tax schedules for a worker paid 1200. A adds 20% of pay, B adds 30% of pay. Base tax is 10%. Which schedules obey the additional wage-tax bound: \"A_only\", \"B_only\", \"both\", or \"neither\"?",
+        "expected": "A_only",
+        "tolerance": 0,
+        "actual": "A_only",
+        "correct": true
+      },
+      {
+        "id": "investment_bound",
+        "category": "application",
+        "question": "Government has surplus 2400, fund=1, but the remaining viable public financing gap is only 600.0. How many dollars may it actually subscribe, assuming the project is otherwise eligible?",
+        "expected": 600.0,
+        "tolerance": 0.001,
+        "actual": 600.0,
+        "correct": true
+      }
+    ]
+  }
+]

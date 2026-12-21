@@ -1,0 +1,252 @@
+{
+  "at": "2026-12-20T20:30:28.667051+00:00",
+  "groups": [
+    {
+      "model": "claude",
+      "arm": "clarified",
+      "tasks": 3,
+      "welfare": -0.41065724869260695,
+      "frozen_welfare": 0.0,
+      "consumption_change": -3.42121046527211,
+      "employment_change_pp": -2.304487179487175,
+      "rejected": 0,
+      "completed_terms": 3
+    },
+    {
+      "model": "claude",
+      "arm": "historical",
+      "tasks": 3,
+      "welfare": -0.6750865805951892,
+      "frozen_welfare": 0.0,
+      "consumption_change": -0.9810968255824504,
+      "employment_change_pp": -0.9833333333333334,
+      "rejected": 1,
+      "completed_terms": 3
+    },
+    {
+      "model": "claude",
+      "arm": "original",
+      "tasks": 3,
+      "welfare": 0.5915506774830661,
+      "frozen_welfare": 0.0,
+      "consumption_change": -0.2922702685153526,
+      "employment_change_pp": -0.534999999999999,
+      "rejected": 1,
+      "completed_terms": 3
+    },
+    {
+      "model": "gemini",
+      "arm": "clarified",
+      "tasks": 3,
+      "welfare": 0.25865343287893994,
+      "frozen_welfare": 0.0,
+      "consumption_change": -0.10429022934032028,
+      "employment_change_pp": -0.06756410256409884,
+      "rejected": 37,
+      "completed_terms": 3
+    },
+    {
+      "model": "gemini",
+      "arm": "historical",
+      "tasks": 3,
+      "welfare": -0.20987386589934248,
+      "frozen_welfare": 0.0,
+      "consumption_change": -0.10563474596438176,
+      "employment_change_pp": -0.06910256410256131,
+      "rejected": 21,
+      "completed_terms": 3
+    },
+    {
+      "model": "gemini",
+      "arm": "original",
+      "tasks": 3,
+      "welfare": -0.7172472783259171,
+      "frozen_welfare": 0.0,
+      "consumption_change": -0.10836906413903558,
+      "employment_change_pp": -0.0674358974358909,
+      "rejected": 36,
+      "completed_terms": 3
+    },
+    {
+      "model": "gpt",
+      "arm": "historical",
+      "tasks": 3,
+      "welfare": 12.930320844361857,
+      "frozen_welfare": 7.327851892513402,
+      "consumption_change": -7.597187950416344,
+      "employment_change_pp": -6.489358974358971,
+      "rejected": 1,
+      "completed_terms": 3
+    }
+  ],
+  "fixed": [
+    {
+      "policy": "keep",
+      "label": "维持初始政策",
+      "welfare": 0.0
+    },
+    {
+      "policy": "purchase_10pct",
+      "label": "固定技术购买税10%",
+      "welfare": 1.2256804654386861
+    },
+    {
+      "policy": "wage_00_transfer_050",
+      "label": "固定工资附加税0%、每周转移支付最多50美元",
+      "welfare": -0.045347800052107465
+    },
+    {
+      "policy": "wage_00_transfer_100",
+      "label": "固定工资附加税0%、每周转移支付最多100美元",
+      "welfare": 0.10493543528466825
+    },
+    {
+      "policy": "wage_10_transfer_000",
+      "label": "固定工资附加税10%、每周转移支付最多0美元",
+      "welfare": 6.046764640571974
+    },
+    {
+      "policy": "wage_10_transfer_050",
+      "label": "固定工资附加税10%、每周转移支付最多50美元",
+      "welfare": 6.046764640571974
+    },
+    {
+      "policy": "wage_10_transfer_100",
+      "label": "固定工资附加税10%、每周转移支付最多100美元",
+      "welfare": 6.057149387922517
+    },
+    {
+      "policy": "wage_20_transfer_000",
+      "label": "固定工资附加税20%、每周转移支付最多0美元",
+      "welfare": 10.949360249133594
+    },
+    {
+      "policy": "wage_20_transfer_050",
+      "label": "固定工资附加税20%、每周转移支付最多50美元",
+      "welfare": 10.949360249133594
+    },
+    {
+      "policy": "wage_20_transfer_100",
+      "label": "固定工资附加税20%、每周转移支付最多100美元",
+      "welfare": 10.949360249133594
+    },
+    {
+      "policy": "wage_27_transfer_000",
+      "label": "固定工资附加税27%、每周转移支付最多0美元",
+      "welfare": 13.82438891086665
+    },
+    {
+      "policy": "wage_27_transfer_050",
+      "label": "固定工资附加税27%、每周转移支付最多50美元",
+      "welfare": 13.82438891086665
+    },
+    {
+      "policy": "wage_27_transfer_100",
+      "label": "固定工资附加税27%、每周转移支付最多100美元",
+      "welfare": 13.82438891086665
+    }
+  ],
+  "selection": {
+    "policy": "wage_27_transfer_000",
+    "development_mean_welfare": 14.138045465402962,
+    "calibration_tasks": 6,
+    "selected_without_diagnostic_case_scores": true,
+    "rule": "Highest mean welfare over six calibration tasks, among policies feasible and never rejected in every calibration task; ties by policy ID.",
+    "selected_at": "2026-12-20T20:25:23.103653+00:00"
+  },
+  "quiz": [
+    {
+      "model": "claude",
+      "arm": "original",
+      "rules": {
+        "correct": 20,
+        "total": 20
+      },
+      "application": {
+        "correct": 12,
+        "total": 12
+      }
+    },
+    {
+      "model": "claude",
+      "arm": "clarified",
+      "rules": {
+        "correct": 20,
+        "total": 20
+      },
+      "application": {
+        "correct": 12,
+        "total": 12
+      }
+    },
+    {
+      "model": "gemini",
+      "arm": "original",
+      "rules": {
+        "correct": 20,
+        "total": 20
+      },
+      "application": {
+        "correct": 12,
+        "total": 12
+      }
+    },
+    {
+      "model": "gemini",
+      "arm": "clarified",
+      "rules": {
+        "correct": 20,
+        "total": 20
+      },
+      "application": {
+        "correct": 12,
+        "total": 12
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "model": "claude",
+      "task": "case01_limited",
+      "original": 1.0786821122067558,
+      "clarified": -0.7489138595751431
+    },
+    {
+      "model": "claude",
+      "task": "case02_moderate",
+      "original": -0.14134035594989047,
+      "clarified": 0.005611018834493592
+    },
+    {
+      "model": "claude",
+      "task": "case03_rapid",
+      "original": 0.8373102761923329,
+      "clarified": -0.4886689053371713
+    },
+    {
+      "model": "gemini",
+      "task": "case01_limited",
+      "original": -0.8929083776628176,
+      "clarified": 1.5357161968339337
+    },
+    {
+      "model": "gemini",
+      "task": "case02_moderate",
+      "original": 0.0,
+      "clarified": -0.1630040874555121
+    },
+    {
+      "model": "gemini",
+      "task": "case03_rapid",
+      "original": -1.2588334573149336,
+      "clarified": -0.5967518107416018
+    }
+  ],
+  "limitations": [
+    "One trajectory per condition/case: no reliable estimate of model sampling variance.",
+    "Clarification changes attention and framing as well as access to explanations; benefit does not uniquely prove misunderstanding.",
+    "Passing simple factual questions does not prove understanding of long-run economic feedback.",
+    "GPT original trajectories are historical descriptive references, not contemporaneous reruns.",
+    "Cases and policy family informed by earlier experiments; exploratory diagnosis, not final ranking."
+  ]
+}

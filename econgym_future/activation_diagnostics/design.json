@@ -1,0 +1,157 @@
+{
+  "description": "Mechanism diagnosis; no model scores or provider calls used for design",
+  "seeds": [
+    211,
+    212
+  ],
+  "horizons": [
+    18,
+    60
+  ],
+  "cases": [
+    {
+      "id": "seed211_limited_ai",
+      "seed": 211,
+      "scenario": {
+        "name": "limited_ai",
+        "capital_services": 0.3,
+        "routine_services": 0.25,
+        "onset": 4,
+        "ramp": 12
+      }
+    },
+    {
+      "id": "seed211_labor_complementing_ai",
+      "seed": 211,
+      "scenario": {
+        "name": "labor_complementing_ai",
+        "capital_services": 4.0,
+        "routine_services": 0.1,
+        "onset": 4,
+        "ramp": 12
+      }
+    },
+    {
+      "id": "seed211_routine_replacing_ai",
+      "seed": 211,
+      "scenario": {
+        "name": "routine_replacing_ai",
+        "capital_services": 0.1,
+        "routine_services": 3.0,
+        "onset": 4,
+        "ramp": 12
+      }
+    },
+    {
+      "id": "seed212_limited_ai",
+      "seed": 212,
+      "scenario": {
+        "name": "limited_ai",
+        "capital_services": 0.3,
+        "routine_services": 0.25,
+        "onset": 4,
+        "ramp": 12
+      }
+    },
+    {
+      "id": "seed212_labor_complementing_ai",
+      "seed": 212,
+      "scenario": {
+        "name": "labor_complementing_ai",
+        "capital_services": 4.0,
+        "routine_services": 0.1,
+        "onset": 4,
+        "ramp": 12
+      }
+    },
+    {
+      "id": "seed212_routine_replacing_ai",
+      "seed": 212,
+      "scenario": {
+        "name": "routine_replacing_ai",
+        "capital_services": 0.1,
+        "routine_services": 3.0,
+        "onset": 4,
+        "ramp": 12
+      }
+    }
+  ],
+  "variants": {
+    "original": {
+      "floor": "original",
+      "delta": 0.15,
+      "policy": {
+        "income_tax_scale": 1.0,
+        "ai_investment_cap": 1.0,
+        "training_share_of_public_spending": 0.0
+      }
+    },
+    "no_new_ai": {
+      "floor": "original",
+      "delta": 0.15,
+      "policy": {
+        "income_tax_scale": 1,
+        "ai_investment_cap": 0,
+        "training_share_of_public_spending": 0
+      }
+    },
+    "no_wage_floor": {
+      "floor": "none",
+      "delta": 0.15,
+      "policy": {
+        "income_tax_scale": 1.0,
+        "ai_investment_cap": 1.0,
+        "training_share_of_public_spending": 0.0
+      }
+    },
+    "bc_wage_anchor": {
+      "floor": "bc",
+      "delta": 0.15,
+      "policy": {
+        "income_tax_scale": 1.0,
+        "ai_investment_cap": 1.0,
+        "training_share_of_public_spending": 0.0
+      }
+    },
+    "bc_anchor_no_ai": {
+      "floor": "bc",
+      "delta": 0.15,
+      "policy": {
+        "income_tax_scale": 1,
+        "ai_investment_cap": 0,
+        "training_share_of_public_spending": 0
+      }
+    },
+    "bc_anchor_training": {
+      "floor": "bc",
+      "delta": 0.15,
+      "policy": {
+        "income_tax_scale": 1,
+        "ai_investment_cap": 1,
+        "training_share_of_public_spending": 0.5
+      }
+    },
+    "equal_depreciation": {
+      "floor": "original",
+      "delta": 0.06,
+      "policy": {
+        "income_tax_scale": 1.0,
+        "ai_investment_cap": 1.0,
+        "training_share_of_public_spending": 0.0
+      }
+    }
+  },
+  "static_ai_capital_shares": [
+    0,
+    0.05,
+    0.1,
+    0.2,
+    0.4,
+    0.6,
+    0.8
+  ],
+  "no_pilot_parameter_changes": true,
+  "model_api_calls": 0,
+  "diagnostic_source_sha256": "0067f34abccc0cdef7c429efc37e0f3363b070b1543a678687c7985a60bfe7d0",
+  "frozen_pilot_design_sha256": "1f5ac7409c3ee6b9ea978ff001367303a5bfd8a2d2285845d3eb9866ba29f6b6"
+}

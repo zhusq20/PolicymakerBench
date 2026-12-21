@@ -1,0 +1,15 @@
+{
+  "recorded_before_model_calls": true,
+  "recorded_utc": "2026-12-21T00:19:12.502488+00:00",
+  "source_sha256": {
+    "audit_compact_benchmark.py": "5ced7eef119534ab97a24dddb3f96e9e027fe31805820600cb14d4f8133e4b67",
+    "report_compact_benchmark.py": "acea0e9697ab544b2e76c283a1a5be0d254ee934d865e1e5ae6cd81d7d90fdd8"
+  },
+  "bootstrap": {
+    "unit": "five population-seed clusters retaining all scenarios and controllers",
+    "draws": 20000,
+    "rng_seed": 381,
+    "method": "percentile",
+    "level": 0.95
+  }
+}

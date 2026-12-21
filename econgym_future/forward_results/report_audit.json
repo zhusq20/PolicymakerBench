@@ -1,0 +1,56 @@
+{
+  "trajectories": 720,
+  "independently_audited_periods": 36000,
+  "max_relative_reconstructed_error": 2.105133959435373e-16,
+  "same_initial_state_per_seed": true,
+  "same_population_paths": true,
+  "nonnegative_chosen_investment_npv": true,
+  "ai_policy_caps_respected": true,
+  "exact_full_replays": 6,
+  "valuation_240_to_480": [
+    {
+      "job": "main_seed301_limited_ai_A100_T00",
+      "exact_240_replay": true,
+      "gdp": 0.0,
+      "consumption_per_household": 0.0,
+      "public_capital": 0.0
+    },
+    {
+      "job": "main_seed301_limited_ai_A100_T50",
+      "exact_240_replay": true,
+      "gdp": 0.0,
+      "consumption_per_household": 0.0,
+      "public_capital": 0.0
+    },
+    {
+      "job": "main_seed301_labor_complementing_ai_A100_T00",
+      "exact_240_replay": true,
+      "gdp": 0.0,
+      "consumption_per_household": 0.0,
+      "public_capital": 0.0
+    },
+    {
+      "job": "main_seed301_labor_complementing_ai_A100_T50",
+      "exact_240_replay": true,
+      "gdp": 0.0,
+      "consumption_per_household": 0.0,
+      "public_capital": 0.0
+    },
+    {
+      "job": "main_seed301_routine_replacing_ai_A100_T00",
+      "exact_240_replay": true,
+      "gdp": 0.0,
+      "consumption_per_household": 0.0,
+      "public_capital": 0.0
+    },
+    {
+      "job": "main_seed301_routine_replacing_ai_A100_T50",
+      "exact_240_replay": true,
+      "gdp": 0.0,
+      "consumption_per_household": 0.0,
+      "public_capital": 0.0
+    }
+  ],
+  "original_sources_unchanged": true,
+  "model_calls": 0
+}

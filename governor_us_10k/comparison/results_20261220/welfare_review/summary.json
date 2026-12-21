@@ -1,0 +1,197 @@
+{
+  "gpt": {
+    "tasks": 10,
+    "means": {
+      "welfare_percent": 13.49410653094941,
+      "consumption_level_raw_utility": -0.07390323335541857,
+      "consumption_distribution_raw_utility": 0.19653166418439422,
+      "leisure_raw_utility": 0.0029089670795681877,
+      "occupation_changes_raw_utility": -1.768240662789881e-05,
+      "terminal_assets_raw_utility": 0.0009438341328559561,
+      "consumption_level_contribution_pp": -7.901047490064751,
+      "consumption_distribution_contribution_pp": 20.985812921572613,
+      "leisure_contribution_pp": 0.3104798986083166,
+      "occupation_changes_contribution_pp": -0.001894207535249159,
+      "terminal_assets_contribution_pp": 0.10075540836847283,
+      "original_score_percent": 13.49410653094942,
+      "no_terminal_score_percent": 13.387530910583731,
+      "no_explicit_leisure_score_percent": 13.166090180230759,
+      "no_terminal_or_leisure_score_percent": 13.059851778844134,
+      "no_bonus_for_searching_score_percent": 13.166435922873337,
+      "no_leisure_or_extra_home_score_percent": 13.880047583141272,
+      "only_current_consumption_without_extra_home_score_percent": 13.766269867302691,
+      "half_terminal_assets_score_percent": 13.48530672830162,
+      "double_terminal_assets_score_percent": 13.499896085302613,
+      "discounted_mean_consumption_change_percent": -6.958681756881707,
+      "discounted_market_consumption_change_percent": -8.846153226265397,
+      "extra_home_change_weekly": 3.6655097105120555,
+      "leisure_searching_gain": 0.002905923574135952,
+      "nonzero_executed_quarters": 40.0,
+      "terminal_total_change_dollars": 110665014.07100007,
+      "final_household_cash_change_dollars": -145554500.96400002,
+      "final_equipment_change_dollars": 2121024.639000001,
+      "strip_fences_score_percent": 13.49410653094941,
+      "strip_fences_rejected_quarters": 0.1,
+      "fenced_reply_count": 0.0
+    },
+    "never_changed_tasks": 0,
+    "median_first_nonzero_quarter_among_changers": 1.0,
+    "ablations": {
+      "purchase": {
+        "mean_welfare_percent": 12.43059284412806,
+        "mean_change_when_removed_pp": -1.0635136868213502,
+        "fiscal_dismissals": 0
+      },
+      "employer": {
+        "mean_welfare_percent": 13.441058594789087,
+        "mean_change_when_removed_pp": -0.053047936160323064,
+        "fiscal_dismissals": 0
+      },
+      "person": {
+        "mean_welfare_percent": -1.1178914573266376,
+        "mean_change_when_removed_pp": -14.611997988276048,
+        "fiscal_dismissals": 0
+      },
+      "owner": {
+        "mean_welfare_percent": 16.201359019951504,
+        "mean_change_when_removed_pp": 2.707252489002097,
+        "fiscal_dismissals": 0
+      },
+      "fund": {
+        "mean_welfare_percent": 15.333411979247813,
+        "mean_change_when_removed_pp": 1.839305448298402,
+        "fiscal_dismissals": 0
+      }
+    }
+  },
+  "claude": {
+    "tasks": 10,
+    "means": {
+      "welfare_percent": -0.6989174888246834,
+      "consumption_level_raw_utility": -0.009829974249744898,
+      "consumption_distribution_raw_utility": 0.002246951089346665,
+      "leisure_raw_utility": 0.0004934314346640943,
+      "occupation_changes_raw_utility": 0.0,
+      "terminal_assets_raw_utility": 4.591913066929366e-05,
+      "consumption_level_contribution_pp": -0.9744510737295695,
+      "consumption_distribution_contribution_pp": 0.22218511768154206,
+      "leisure_contribution_pp": 0.04891180835388969,
+      "occupation_changes_contribution_pp": 0.0,
+      "terminal_assets_contribution_pp": 0.004436658869452423,
+      "original_score_percent": -0.6989174888246839,
+      "no_terminal_score_percent": -0.7031747682118293,
+      "no_explicit_leisure_score_percent": -0.74734815242763,
+      "no_terminal_or_leisure_score_percent": -0.7515718065542034,
+      "no_bonus_for_searching_score_percent": -0.7473481524276301,
+      "no_leisure_or_extra_home_score_percent": -0.5574259184316881,
+      "only_current_consumption_without_extra_home_score_percent": -0.5448031089755683,
+      "half_terminal_assets_score_percent": -0.7002965785272413,
+      "double_terminal_assets_score_percent": -0.6978701761738829,
+      "discounted_mean_consumption_change_percent": -0.9313017100406039,
+      "discounted_market_consumption_change_percent": -1.2085892715723368,
+      "extra_home_change_weekly": 0.6412787942235082,
+      "leisure_searching_gain": 0.0004934314346640944,
+      "nonzero_executed_quarters": 15.3,
+      "terminal_total_change_dollars": 10075781.86200006,
+      "final_household_cash_change_dollars": -19711699.517999988,
+      "final_equipment_change_dollars": 2587583.3730000006,
+      "strip_fences_score_percent": -0.6989174888246834,
+      "strip_fences_rejected_quarters": 0.4,
+      "fenced_reply_count": 0.0
+    },
+    "never_changed_tasks": 2,
+    "median_first_nonzero_quarter_among_changers": 18.0,
+    "ablations": {
+      "purchase": {
+        "mean_welfare_percent": -0.6989174888246834,
+        "mean_change_when_removed_pp": 0.0,
+        "fiscal_dismissals": 0
+      },
+      "employer": {
+        "mean_welfare_percent": -0.6989174888246834,
+        "mean_change_when_removed_pp": 0.0,
+        "fiscal_dismissals": 0
+      },
+      "person": {
+        "mean_welfare_percent": -0.5721555554575078,
+        "mean_change_when_removed_pp": 0.12676193336717553,
+        "fiscal_dismissals": 0
+      },
+      "owner": {
+        "mean_welfare_percent": -0.5430830765141123,
+        "mean_change_when_removed_pp": 0.15583441231057119,
+        "fiscal_dismissals": 0
+      },
+      "fund": {
+        "mean_welfare_percent": -0.19470379342631894,
+        "mean_change_when_removed_pp": 0.5042136953983645,
+        "fiscal_dismissals": 0
+      }
+    }
+  },
+  "gemini": {
+    "tasks": 10,
+    "means": {
+      "welfare_percent": -0.6934936924726576,
+      "consumption_level_raw_utility": -0.0036999787920663995,
+      "consumption_distribution_raw_utility": -0.003745185321450109,
+      "leisure_raw_utility": 0.00026000176722125787,
+      "occupation_changes_raw_utility": -8.936041524583552e-07,
+      "terminal_assets_raw_utility": -9.800245833695029e-06,
+      "consumption_level_contribution_pp": -0.3590803853989414,
+      "consumption_distribution_contribution_pp": -0.3585940617525467,
+      "leisure_contribution_pp": 0.02516581598796407,
+      "occupation_changes_contribution_pp": -8.629095673022131e-05,
+      "terminal_assets_contribution_pp": -0.000898770352409043,
+      "original_score_percent": -0.6934936924726621,
+      "no_terminal_score_percent": -0.6926737585567587,
+      "no_explicit_leisure_score_percent": -0.7178070446450044,
+      "no_terminal_or_leisure_score_percent": -0.7169926525105713,
+      "no_bonus_for_searching_score_percent": -0.7178070446450022,
+      "no_leisure_or_extra_home_score_percent": -0.5526347171947912,
+      "only_current_consumption_without_extra_home_score_percent": -0.5420605151877904,
+      "half_terminal_assets_score_percent": -0.6945090185297845,
+      "double_terminal_assets_score_percent": -0.6926947775574716,
+      "discounted_mean_consumption_change_percent": -0.36312047864975217,
+      "discounted_market_consumption_change_percent": -0.47774447796864905,
+      "extra_home_change_weekly": 0.31077866010116467,
+      "leisure_searching_gain": 0.0002600017672212577,
+      "nonzero_executed_quarters": 19.2,
+      "terminal_total_change_dollars": 910829.3520000458,
+      "final_household_cash_change_dollars": -4646539.482000018,
+      "final_equipment_change_dollars": 2108015.8330000006,
+      "strip_fences_score_percent": -0.6929280083193219,
+      "strip_fences_rejected_quarters": 1.7,
+      "fenced_reply_count": 10.0
+    },
+    "never_changed_tasks": 2,
+    "median_first_nonzero_quarter_among_changers": 19.5,
+    "ablations": {
+      "purchase": {
+        "mean_welfare_percent": -0.6934936924726576,
+        "mean_change_when_removed_pp": 0.0,
+        "fiscal_dismissals": 0
+      },
+      "employer": {
+        "mean_welfare_percent": -0.3294186971593854,
+        "mean_change_when_removed_pp": 0.3640749953132721,
+        "fiscal_dismissals": 0
+      },
+      "person": {
+        "mean_welfare_percent": -1.1445379674908278,
+        "mean_change_when_removed_pp": -0.45104427501817035,
+        "fiscal_dismissals": 0
+      },
+      "owner": {
+        "mean_welfare_percent": -0.6934936924726576,
+        "mean_change_when_removed_pp": 0.0,
+        "fiscal_dismissals": 0
+      },
+      "fund": {
+        "mean_welfare_percent": -0.25813160814194214,
+        "mean_change_when_removed_pp": 0.4353620843307153,
+        "fiscal_dismissals": 0
+      }
+    }
+  }
+}

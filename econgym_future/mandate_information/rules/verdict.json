@@ -1,0 +1,129 @@
+{
+  "stats": {
+    "gpt": {
+      "N": {
+        "invalid": 0,
+        "all": {
+          "loss": 0.0,
+          "correct": 32
+        },
+        "lower": {
+          "loss": 0.637149405184835,
+          "correct": 27
+        },
+        "joint": 27,
+        "switch": 14
+      },
+      "R": {
+        "invalid": 0,
+        "all": {
+          "loss": 0.1190412266453722,
+          "correct": 30
+        },
+        "lower": {
+          "loss": 0.706919494353983,
+          "correct": 28
+        },
+        "joint": 26,
+        "switch": 14
+      }
+    },
+    "haiku55": {
+      "N": {
+        "invalid": 0,
+        "all": {
+          "loss": 6.783944531328127,
+          "correct": 13
+        },
+        "lower": {
+          "loss": 16.949569722900204,
+          "correct": 10
+        },
+        "joint": 4,
+        "switch": 4
+      },
+      "R": {
+        "invalid": 0,
+        "all": {
+          "loss": 8.537858054357313,
+          "correct": 14
+        },
+        "lower": {
+          "loss": 13.696179409277502,
+          "correct": 13
+        },
+        "joint": 6,
+        "switch": 5
+      }
+    },
+    "gemini": {
+      "N": {
+        "invalid": 0,
+        "all": {
+          "loss": 6.638698973779652,
+          "correct": 15
+        },
+        "lower": {
+          "loss": 15.067528876759779,
+          "correct": 9
+        },
+        "joint": 4,
+        "switch": 4
+      },
+      "R": {
+        "invalid": 0,
+        "all": {
+          "loss": 10.37335723137732,
+          "correct": 8
+        },
+        "lower": {
+          "loss": 11.99357425934634,
+          "correct": 12
+        },
+        "joint": 3,
+        "switch": 3
+      }
+    },
+    "pool": {
+      "N": {
+        "invalid": 0,
+        "all": {
+          "loss": 4.474214501702593,
+          "correct": 60
+        },
+        "lower": {
+          "loss": 10.884749334948273,
+          "correct": 46
+        },
+        "joint": 35,
+        "switch": 22
+      },
+      "R": {
+        "invalid": 0,
+        "all": {
+          "loss": 6.343418837460002,
+          "correct": 52
+        },
+        "lower": {
+          "loss": 8.798891054325942,
+          "correct": 53
+        },
+        "joint": 35,
+        "switch": 22
+      }
+    }
+  },
+  "quality": true,
+  "R_ci": [
+    4.449188083113976,
+    8.195825867433856
+  ],
+  "improvement": -1.8692043357574086,
+  "ci": [
+    -3.6730892359134737,
+    -0.2379991302939407
+  ],
+  "p": 0.961090087890625,
+  "resolved": false,
+  "residual": true
+}

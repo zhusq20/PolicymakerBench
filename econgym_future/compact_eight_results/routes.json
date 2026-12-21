@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "scope": "Only for the five additional models. No direct CLI fallback.",
+  "direct_cli_fallback": false,
+  "routes": {
+    "claude": {
+      "config": "/mnt/disk2_from_server2/siqizhu4/offpolicy-exp/config/claude-cpa.yaml",
+      "port": 8792,
+      "endpoint": "/v1/messages",
+      "model": "claude-sonnet-5-5"
+    },
+    "codex": {
+      "config": "/mnt/disk2_from_server2/siqizhu4/offpolicy-exp/config/codex-cpa.yaml",
+      "port": 8793,
+      "endpoint": "/v1/responses",
+      "model": "gpt-6.3-astra"
+    },
+    "antigravity": {
+      "config": "/home/siqizhu4/.apiopt/rsi-verification/antigravity-cpa.yaml",
+      "port": 8794,
+      "endpoint": "/v1beta/models/gemini-3.8-flash-tiered:generateContent",
+      "model": "gemini-3.8-flash-tiered"
+    }
+  }
+}

@@ -8,7 +8,31 @@
 
 **仓库文件范围**　新实验保留代码、结果汇总和离线测试样例；完整正式答卷与重复请求留在本机，见 [数据保留与复现说明](DATA_SCOPE_zh.md)。
 
+**GovernorBench 六轮无表诊断**　直接重放 192 条历史轨迹。独立预测和选择相互印证的预测错误占总损失 22.59%，稳定预测正确却仍选错的占 6.49%。重问改选或预测不稳定涉及 54.12%，尚不能确定主因。[结果与审稿判断](econgym_future/mandate_blind/README_zh.md) · [事前方案](econgym_future/mandate_blind/PROTOCOL_zh.md) · [两个末轮案例](econgym_future/mandate_blind/CASE_zh.md) · [论文图](econgym_future/mandate_blind/blind.pdf)
+
+**GovernorBench 先预测再决策**　提高预测上限后，91/96 张表交齐。在能看到自己预测的 182 次自由选择中，181 次符合预测，124 次实际最优。隐藏预测后只有 119 次与先前预测一致。仍有缺答，强主张未通过事前标准。[审稿判断与结果](econgym_future/mandate_forecast/README_zh.md) · [事前判据](econgym_future/mandate_forecast/PROTOCOL_zh.md) · [六项政策实例](econgym_future/mandate_forecast/EXAMPLE_zh.md) · [论文图](econgym_future/mandate_forecast/forecast.pdf)
+
+**GovernorBench 信息与决策对照**　使用另抽家庭预测政策后果，三模型两项委托都选对的比例从 27/96 升至 93/96。只给本场前后两段结果时达到 96/96。[审稿问题与实验结果](econgym_future/mandate_information/README_zh.md) · [主实验方案](econgym_future/mandate_information/PROTOCOL_zh.md) · [补全规则的对照](econgym_future/mandate_information/rules/PROTOCOL_zh.md) · [论文图](econgym_future/mandate_information/information.pdf)
+
+**GovernorBench 独立验证**　16 组新人口、32 个经济和两套新英文委托。给出后果时两项委托都选对的比例为 98.96%，隐藏后为 38.54%。两款模型在较低成本下的受益反转得到复现，较高成本下未达到事前规定的幅度。[结果、反例与核验](econgym_future/mandate_validation/README_zh.md) · [运行前方案](econgym_future/mandate_validation/PROTOCOL_zh.md) · [论文图](econgym_future/mandate_validation/validation.pdf)
+
+**GovernorBench 委托对照实验**　同一经济只换受益人。给出政策后果时三模型都通过 24/24 对，隐藏后分别通过 17、9、5 对。六轮治理中，资本归属会改变点名照顾收入后半数的实际效果。[核心论点、配对实验与边界](econgym_future/mandate_transfer/README_zh.md) · [论文图](econgym_future/mandate_transfer/mandates.pdf)
+
+**八模型治理实验已完成**　同一组 8 种未来和 5 组人口下，八个模型共作出 1,920 次有效决策。Sonnet 5.5 人均消费增幅最高，Haiku 5.5 就业比例最高，GPT-6.3 Astra 收入分配最均等。按资本所有权选税率的程序规则在两项消费指标上仍高于八个模型。[八模型结果与政策分析](econgym_future/RESULTS_COMPACT_EIGHT_zh.md) · [比较图](econgym_future/compact_eight_results/eight_models.pdf) · [全部情景和对照](econgym_future/compact_eight_results/TABLES_zh.md)
+
+**EconGym 任务经济最小分支**　资本可逐步承担全部任务，比较技术覆盖、设备成本和资本所有权。600条固定政策及敏感性轨迹完成；工资刚性与收益归属会改变政策含义。[结果与局限](econgym_future/RESULTS_TASK_zh.md) · [运行前设计](econgym_future/TASK_MODEL_zh.md) · [逐项结果](econgym_future/task_results/TABLES_zh.md)。
+
+**任务经济三模型小测**　原参数冻结，GPT、Claude、Gemini完成144次决策，与六套固定策略比较就业、消费与分配。没有总分，尚无普遍超越固定策略的证据。[结果](econgym_future/RESULTS_TASK_MODELS_zh.md) · [实际政策序列](econgym_future/task_model_results/POLICIES_zh.md)。
+
+**六模型分项比较**　追加GPT-6 Sol、GPT-5.6 Sol、Claude Haiku 5.5共144次决策，沿用同一题面、人口与参数。新增型号更保就业，消费增长较低；没有综合排名，实际代理费用未核实。[补测结果](econgym_future/RESULTS_TASK_BUDGET_zh.md) · [六模型与固定策略](econgym_future/task_budget_results/COMPARISON_zh.md)。
+
+**省token小测试**　当前状态加程序历史摘要已完成117次调用。同一状态输入token减少82.3%，完整轨迹平均减少78.6%；部分政策和经济结果明显变化，尚不能视为决策等价。两条程序策略及六套固定策略已配对，经济参数未改；该小测试结束时尚未启动正式实验。[验证报告](econgym_future/RESULTS_COMPACT_zh.md) · [完整比较表](econgym_future/compact_pilot_results/TABLES_zh.md)。
+
+**压缩观察正式评测已完成**　摘要直接定义为统一观察接口，不再要求与完整历史决策一致。3模型、8种未来、5个人口起点，共720次有效决策；经济参数与全部程序对照冻结，27,000期账目核对通过。Haiku更保就业，GPT和Gemini消费增长较高，简单所有权规则仍是强对照。[结果报告](econgym_future/RESULTS_COMPACT_BENCHMARK_zh.md) · [全部比较表](econgym_future/compact_benchmark_results/TABLES_zh.md) · [正式方案](econgym_future/COMPACT_BENCHMARK_zh.md)。
+
 **长程治理开发版：英文模型题面**　40 季在任治理，四类任内事件与新进入者。[English task](governor_events_v2/TASK_en.md) · [文本答卷接口与运行方法](governor_events_v2/README_zh.md#英文模型题面与运行入口) · [主评测方案与封存条件](blind_governor/PLAN_zh.md)。当前仍是开发版。
+
+**万人、500家企业的新比较**　GPT、Claude、Gemini 各做相同10个40季情景，统一输入、回答预算与工具权限，保存原始答卷和实际税补账本。[环境说明](governor_us_10k/README_zh.md) · [实验与复查](governor_us_10k/comparison/README_zh.md) · [结果报告](governor_us_10k/comparison/results_20261220/REPORT_zh.md)。
 
 **此前的 v5.1 主盲测**　三家供应商与退出机制，按 0.025 周交易，近期与超智能情景各 32 题。[版本选择](paper/SIMULATOR_zh.md) · [机制和校准](env_v5_1/oligopoly/README_zh.md) · [四模型盲测](blind_oligopoly/README_zh.md) · [原版 v4 盲测](blind_v4/README_zh.md)
 

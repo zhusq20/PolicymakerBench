@@ -1,0 +1,39 @@
+{
+  "status": "pass",
+  "model_calls": 720,
+  "invalid_decisions": 0,
+  "exact_model_replays": 120,
+  "exact_control_replays": 320,
+  "reference_trajectories": 10,
+  "audited_periods": 27000,
+  "max_independent_relative_error": 1.2367066766317445e-15,
+  "matched_openings": true,
+  "distinct_population_seeds": 5,
+  "compact_interface_only": true,
+  "frozen_economy_unchanged": true,
+  "usage": {
+    "gpt": {
+      "calls": 240,
+      "input": 477648,
+      "output": 9967,
+      "cached": 1664,
+      "total": 487615
+    },
+    "haiku55": {
+      "calls": 240,
+      "input": 759696,
+      "output": 170761,
+      "cached": 0,
+      "total": 930457
+    },
+    "gemini": {
+      "calls": 240,
+      "input": 548656,
+      "output": 172728,
+      "cached": 0,
+      "total": 721384
+    }
+  },
+  "transport_errors": 0,
+  "interpretation": "Compact observations define this benchmark; no full-history equivalence claim."
+}

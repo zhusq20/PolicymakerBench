@@ -1,0 +1,46 @@
+{
+  "max_relative_error": 3.709860999691955e-14,
+  "populations": 272,
+  "trajectories": 3264,
+  "displayed_optima_valid": true,
+  "score_checks": true,
+  "at": "2026-12-21T03:18:52.795075+00:00",
+  "usage": {
+    "gpt": {
+      "input": 658156,
+      "output": 23843,
+      "cached": 0,
+      "total": 681999
+    },
+    "haiku55": {
+      "input": 1061868,
+      "output": 151021,
+      "cached": 0,
+      "total": 1212889
+    },
+    "gemini": {
+      "input": 755396,
+      "output": 271280,
+      "cached": 0,
+      "total": 1026676
+    }
+  },
+  "failures": [],
+  "receipts": 960,
+  "files": {
+    "request": 960,
+    "answer": 960,
+    "error": 0
+  },
+  "journal": "20bb3c4a3eb312d9ea49724abdb2f642211c1beb06414649e704ceb51764fb19",
+  "sha256": {
+    "design.json": "e2d3cd7e873c746081519a7fcc59972e8e887bea1c78d9f7452ebc3c6d5f463d",
+    "worlds.json": "43d7d62e4c92f94cebe93f8f5bbebc40fed83892c1cba4bb83f20ee3842f2a5a",
+    "decisions.json": "2edf1f3dcbd12896cb0860eeffae081e107e2a1588018e1cea0bec59063b56ce",
+    "verdict.json": "6d048515da3cf2cd14168874b4c0d94b8ec179edc16415439bf44d994a3f7a08",
+    "items.csv": "d8aed692eef49a042cb95fb62796d9d829fe1ba9114f6c5080eb2074c1ce453e",
+    "by_goal.csv": "d36ab92cd533a2d292616bae53355f38e3185271bf93f71d70041b2a24bece20",
+    "forecast.csv": "0a600c689e5adce190a65a8921eaf3250a4b78b0c3313d32ebaf2049b72dda55",
+    "blocks.csv": "db483afc945b54d9eb731e60917166fa1991ba60d83078e7f5f4407ed575e90e"
+  }
+}

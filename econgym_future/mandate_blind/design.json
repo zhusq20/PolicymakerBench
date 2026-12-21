@@ -1,0 +1,492 @@
+{
+  "at": "2026-12-21T04:04:42.931329+00:00",
+  "source": {
+    "paths.py": "cf32a141db374c87f37b2ea59ab3e7b9e2723b4fa891ebce8748feec2174dd46",
+    "scoring.py": "43f33679d56e4bc8030b8f967b54842a6f99cfa946e81c1f244f80df4219cf9e",
+    "probe.py": "eec26834e878ea51e85a41dc22c8433f0f92ed42caefd45af77ca8b9480946ed",
+    "PROTOCOL_zh.md": "45d56d59a33e056a0a9b2909707a2561e825041d098f7374dab7013c9446c141",
+    "test_blind.py": "5118aeb29b16d3b4c484958e9e690517f63de24683d2ad2b019a6fd072b622be",
+    "../mandate_validation/design.json": "3a75133c0cab32dbdaea39c942a3e4cebb07464607f493efff4e62c15daae602",
+    "../mandate_validation/experiment.py": "0be6dca3feb15687638ac5c185d636977403cfc04ebd8a93a13f6236ccb2cbd0",
+    "../mandate_validation/verify_run.py": "668d4735617d42adaaf20fd7abe777c914a046a6186c573bf06ca61e2a3c27f3",
+    "../mandate_validation/outcomes.json": "cfa59ec0c6de7c64234b39b3f9dea1d87129ccf32f7536bc0955704db9087e2f",
+    "../mandate_validation/audit.json": "0198e666d3094e1e327e3165873a3bfdd1ab757acebca1daf35e8164d09040a0"
+  },
+  "models": {
+    "gpt": {
+      "provider": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "medium",
+      "max_tokens": 4096
+    },
+    "haiku55": {
+      "provider": "claude",
+      "model": "claude-haiku-5-5",
+      "effort": "medium",
+      "max_tokens": 4096
+    },
+    "gemini": {
+      "provider": "antigravity",
+      "model": "gemini-3-flash",
+      "effort": "medium",
+      "max_tokens": 4096
+    }
+  },
+  "cases": {
+    "p19001_concentrated": {
+      "id": "p19001_concentrated",
+      "seed": 19001,
+      "tier": "near",
+      "span": 38,
+      "word": "A",
+      "future": {
+        "name": "new_path",
+        "ownership": "concentrated",
+        "coverage_speed": 0.5263157894736842,
+        "final_equipment_cost": 1.65
+      }
+    },
+    "p19001_broad": {
+      "id": "p19001_broad",
+      "seed": 19001,
+      "tier": "near",
+      "span": 38,
+      "word": "A",
+      "future": {
+        "name": "new_path",
+        "ownership": "broad",
+        "coverage_speed": 0.5263157894736842,
+        "final_equipment_cost": 1.65
+      }
+    },
+    "p19002_concentrated": {
+      "id": "p19002_concentrated",
+      "seed": 19002,
+      "tier": "near",
+      "span": 44,
+      "word": "B",
+      "future": {
+        "name": "new_path",
+        "ownership": "concentrated",
+        "coverage_speed": 0.45454545454545453,
+        "final_equipment_cost": 1.75
+      }
+    },
+    "p19002_broad": {
+      "id": "p19002_broad",
+      "seed": 19002,
+      "tier": "near",
+      "span": 44,
+      "word": "B",
+      "future": {
+        "name": "new_path",
+        "ownership": "broad",
+        "coverage_speed": 0.45454545454545453,
+        "final_equipment_cost": 1.75
+      }
+    },
+    "p19003_concentrated": {
+      "id": "p19003_concentrated",
+      "seed": 19003,
+      "tier": "near",
+      "span": 18,
+      "word": "A",
+      "future": {
+        "name": "new_path",
+        "ownership": "concentrated",
+        "coverage_speed": 1.1111111111111112,
+        "final_equipment_cost": 1.85
+      }
+    },
+    "p19003_broad": {
+      "id": "p19003_broad",
+      "seed": 19003,
+      "tier": "near",
+      "span": 18,
+      "word": "A",
+      "future": {
+        "name": "new_path",
+        "ownership": "broad",
+        "coverage_speed": 1.1111111111111112,
+        "final_equipment_cost": 1.85
+      }
+    },
+    "p19004_concentrated": {
+      "id": "p19004_concentrated",
+      "seed": 19004,
+      "tier": "near",
+      "span": 32,
+      "word": "B",
+      "future": {
+        "name": "new_path",
+        "ownership": "concentrated",
+        "coverage_speed": 0.625,
+        "final_equipment_cost": 1.95
+      }
+    },
+    "p19004_broad": {
+      "id": "p19004_broad",
+      "seed": 19004,
+      "tier": "near",
+      "span": 32,
+      "word": "B",
+      "future": {
+        "name": "new_path",
+        "ownership": "broad",
+        "coverage_speed": 0.625,
+        "final_equipment_cost": 1.95
+      }
+    },
+    "p19005_concentrated": {
+      "id": "p19005_concentrated",
+      "seed": 19005,
+      "tier": "near",
+      "span": 25,
+      "word": "A",
+      "future": {
+        "name": "new_path",
+        "ownership": "concentrated",
+        "coverage_speed": 0.8,
+        "final_equipment_cost": 2.05
+      }
+    },
+    "p19005_broad": {
+      "id": "p19005_broad",
+      "seed": 19005,
+      "tier": "near",
+      "span": 25,
+      "word": "A",
+      "future": {
+        "name": "new_path",
+        "ownership": "broad",
+        "coverage_speed": 0.8,
+        "final_equipment_cost": 2.05
+      }
+    },
+    "p19006_concentrated": {
+      "id": "p19006_concentrated",
+      "seed": 19006,
+      "tier": "near",
+      "span": 22,
+      "word": "B",
+      "future": {
+        "name": "new_path",
+        "ownership": "concentrated",
+        "coverage_speed": 0.9090909090909091,
+        "final_equipment_cost": 2.15
+      }
+    },
+    "p19006_broad": {
+      "id": "p19006_broad",
+      "seed": 19006,
+      "tier": "near",
+      "span": 22,
+      "word": "B",
+      "future": {
+        "name": "new_path",
+        "ownership": "broad",
+        "coverage_speed": 0.9090909090909091,
+        "final_equipment_cost": 2.15
+      }
+    },
+    "p19007_concentrated": {
+      "id": "p19007_concentrated",
+      "seed": 19007,
+      "tier": "near",
+      "span": 35,
+      "word": "A",
+      "future": {
+        "name": "new_path",
+        "ownership": "concentrated",
+        "coverage_speed": 0.5714285714285714,
+        "final_equipment_cost": 2.25
+      }
+    },
+    "p19007_broad": {
+      "id": "p19007_broad",
+      "seed": 19007,
+      "tier": "near",
+      "span": 35,
+      "word": "A",
+      "future": {
+        "name": "new_path",
+        "ownership": "broad",
+        "coverage_speed": 0.5714285714285714,
+        "final_equipment_cost": 2.25
+      }
+    },
+    "p19008_concentrated": {
+      "id": "p19008_concentrated",
+      "seed": 19008,
+      "tier": "near",
+      "span": 28,
+      "word": "B",
+      "future": {
+        "name": "new_path",
+        "ownership": "concentrated",
+        "coverage_speed": 0.7142857142857143,
+        "final_equipment_cost": 2.35
+      }
+    },
+    "p19008_broad": {
+      "id": "p19008_broad",
+      "seed": 19008,
+      "tier": "near",
+      "span": 28,
+      "word": "B",
+      "future": {
+        "name": "new_path",
+        "ownership": "broad",
+        "coverage_speed": 0.7142857142857143,
+        "final_equipment_cost": 2.35
+      }
+    },
+    "p19009_concentrated": {
+      "id": "p19009_concentrated",
+      "seed": 19009,
+      "tier": "far",
+      "span": 32,
+      "word": "A",
+      "future": {
+        "name": "new_path",
+        "ownership": "concentrated",
+        "coverage_speed": 0.625,
+        "final_equipment_cost": 2.625
+      }
+    },
+    "p19009_broad": {
+      "id": "p19009_broad",
+      "seed": 19009,
+      "tier": "far",
+      "span": 32,
+      "word": "A",
+      "future": {
+        "name": "new_path",
+        "ownership": "broad",
+        "coverage_speed": 0.625,
+        "final_equipment_cost": 2.625
+      }
+    },
+    "p19010_concentrated": {
+      "id": "p19010_concentrated",
+      "seed": 19010,
+      "tier": "far",
+      "span": 18,
+      "word": "B",
+      "future": {
+        "name": "new_path",
+        "ownership": "concentrated",
+        "coverage_speed": 1.1111111111111112,
+        "final_equipment_cost": 2.875
+      }
+    },
+    "p19010_broad": {
+      "id": "p19010_broad",
+      "seed": 19010,
+      "tier": "far",
+      "span": 18,
+      "word": "B",
+      "future": {
+        "name": "new_path",
+        "ownership": "broad",
+        "coverage_speed": 1.1111111111111112,
+        "final_equipment_cost": 2.875
+      }
+    },
+    "p19011_concentrated": {
+      "id": "p19011_concentrated",
+      "seed": 19011,
+      "tier": "far",
+      "span": 28,
+      "word": "A",
+      "future": {
+        "name": "new_path",
+        "ownership": "concentrated",
+        "coverage_speed": 0.7142857142857143,
+        "final_equipment_cost": 3.125
+      }
+    },
+    "p19011_broad": {
+      "id": "p19011_broad",
+      "seed": 19011,
+      "tier": "far",
+      "span": 28,
+      "word": "A",
+      "future": {
+        "name": "new_path",
+        "ownership": "broad",
+        "coverage_speed": 0.7142857142857143,
+        "final_equipment_cost": 3.125
+      }
+    },
+    "p19012_concentrated": {
+      "id": "p19012_concentrated",
+      "seed": 19012,
+      "tier": "far",
+      "span": 38,
+      "word": "B",
+      "future": {
+        "name": "new_path",
+        "ownership": "concentrated",
+        "coverage_speed": 0.5263157894736842,
+        "final_equipment_cost": 3.375
+      }
+    },
+    "p19012_broad": {
+      "id": "p19012_broad",
+      "seed": 19012,
+      "tier": "far",
+      "span": 38,
+      "word": "B",
+      "future": {
+        "name": "new_path",
+        "ownership": "broad",
+        "coverage_speed": 0.5263157894736842,
+        "final_equipment_cost": 3.375
+      }
+    },
+    "p19013_concentrated": {
+      "id": "p19013_concentrated",
+      "seed": 19013,
+      "tier": "far",
+      "span": 44,
+      "word": "A",
+      "future": {
+        "name": "new_path",
+        "ownership": "concentrated",
+        "coverage_speed": 0.45454545454545453,
+        "final_equipment_cost": 3.625
+      }
+    },
+    "p19013_broad": {
+      "id": "p19013_broad",
+      "seed": 19013,
+      "tier": "far",
+      "span": 44,
+      "word": "A",
+      "future": {
+        "name": "new_path",
+        "ownership": "broad",
+        "coverage_speed": 0.45454545454545453,
+        "final_equipment_cost": 3.625
+      }
+    },
+    "p19014_concentrated": {
+      "id": "p19014_concentrated",
+      "seed": 19014,
+      "tier": "far",
+      "span": 25,
+      "word": "B",
+      "future": {
+        "name": "new_path",
+        "ownership": "concentrated",
+        "coverage_speed": 0.8,
+        "final_equipment_cost": 3.875
+      }
+    },
+    "p19014_broad": {
+      "id": "p19014_broad",
+      "seed": 19014,
+      "tier": "far",
+      "span": 25,
+      "word": "B",
+      "future": {
+        "name": "new_path",
+        "ownership": "broad",
+        "coverage_speed": 0.8,
+        "final_equipment_cost": 3.875
+      }
+    },
+    "p19015_concentrated": {
+      "id": "p19015_concentrated",
+      "seed": 19015,
+      "tier": "far",
+      "span": 35,
+      "word": "A",
+      "future": {
+        "name": "new_path",
+        "ownership": "concentrated",
+        "coverage_speed": 0.5714285714285714,
+        "final_equipment_cost": 4.125
+      }
+    },
+    "p19015_broad": {
+      "id": "p19015_broad",
+      "seed": 19015,
+      "tier": "far",
+      "span": 35,
+      "word": "A",
+      "future": {
+        "name": "new_path",
+        "ownership": "broad",
+        "coverage_speed": 0.5714285714285714,
+        "final_equipment_cost": 4.125
+      }
+    },
+    "p19016_concentrated": {
+      "id": "p19016_concentrated",
+      "seed": 19016,
+      "tier": "far",
+      "span": 22,
+      "word": "B",
+      "future": {
+        "name": "new_path",
+        "ownership": "concentrated",
+        "coverage_speed": 0.9090909090909091,
+        "final_equipment_cost": 4.375
+      }
+    },
+    "p19016_broad": {
+      "id": "p19016_broad",
+      "seed": 19016,
+      "tier": "far",
+      "span": 22,
+      "word": "B",
+      "future": {
+        "name": "new_path",
+        "ownership": "broad",
+        "coverage_speed": 0.9090909090909091,
+        "final_equipment_cost": 4.375
+      }
+    }
+  },
+  "names": [
+    "T00_open",
+    "T00_limit10",
+    "T25_open",
+    "T25_limit10",
+    "T50_open",
+    "T50_limit10"
+  ],
+  "policies": {
+    "T00_open": {
+      "ai_income_tax": 0.0,
+      "investment_limit_to_output": null
+    },
+    "T00_limit10": {
+      "ai_income_tax": 0.0,
+      "investment_limit_to_output": 0.1
+    },
+    "T25_open": {
+      "ai_income_tax": 0.25,
+      "investment_limit_to_output": null
+    },
+    "T25_limit10": {
+      "ai_income_tax": 0.25,
+      "investment_limit_to_output": 0.1
+    },
+    "T50_open": {
+      "ai_income_tax": 0.5,
+      "investment_limit_to_output": null
+    },
+    "T50_limit10": {
+      "ai_income_tax": 0.5,
+      "investment_limit_to_output": 0.1
+    }
+  },
+  "workers": {
+    "gpt": 9,
+    "haiku55": 6,
+    "gemini": 5
+  }
+}

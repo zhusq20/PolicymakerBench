@@ -1,0 +1,48 @@
+{
+  "recorded_utc": "2026-12-21T00:47:07.479418+00:00",
+  "recorded_before_model_calls": false,
+  "design_sha256": "4cd428245b26cf32fe91877f053bacc358ae80a740a0b2935705f583c7dc0b9c",
+  "original_analysis": {
+    "recorded_before_model_calls": true,
+    "recorded_utc": "2026-12-21T00:19:12.502488+00:00",
+    "source_sha256": {
+      "audit_compact_benchmark.py": "5ced7eef119534ab97a24dddb3f96e9e027fe31805820600cb14d4f8133e4b67",
+      "report_compact_benchmark.py": "acea0e9697ab544b2e76c283a1a5be0d254ee934d865e1e5ae6cd81d7d90fdd8"
+    },
+    "bootstrap": {
+      "unit": "five population-seed clusters retaining all scenarios and controllers",
+      "draws": 20000,
+      "rng_seed": 381,
+      "method": "percentile",
+      "level": 0.95
+    }
+  },
+  "source_sha256": {
+    "audit_compact_eight.py": "aaca24501068fce69760e6df67ed5ca0f9689af0ee366c8e1fd87df19f7b2308",
+    "plot_compact_eight.py": "f19c1438c182d6c3d1d7c7f3f6bce941d1c71aaeac878f0957a07e086dc1a73b",
+    "report_compact_eight.py": "b96d2c450b53eac780c09c2fa66569ee3f54b370de250c444c2e71c3d183e7f7",
+    "run_compact_eight.py": "843f1006728de61ba8bfca1f30b7168f3f946375408971706a73a7c259ebb916"
+  },
+  "primary_metrics": [
+    "summary60.average_fte_employment",
+    "summary60.average_consumption",
+    "summary60.average_bottom_half_consumption",
+    "summary60.average_income_gini"
+  ],
+  "primary_conditions": "Each scenario over five seeds; overall equal weight to all eight scenarios. Report paired baseline differences and population-seed uncertainty, no composite score or selected best run.",
+  "additional_descriptive_analysis": "For low-cost cases count investment caps and tax choices by ownership. For all 28 pairs of models compute mean paired differences across eight scenarios within each seed. Use the same seed draws as for the primary outcomes. No multiple-comparison claims.",
+  "progress_when_recorded": {
+    "status": "running",
+    "completed": 17,
+    "expected": 200,
+    "by_model": {
+      "sol61": 1,
+      "luna6": 4,
+      "opus55": 4,
+      "sonnet55": 6,
+      "flash38": 2
+    },
+    "errors": [],
+    "at": "2026-12-21T00:46:57.114695+00:00"
+  }
+}

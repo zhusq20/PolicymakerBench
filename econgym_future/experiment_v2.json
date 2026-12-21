@@ -1,0 +1,26 @@
+{
+  "description": "Parameters fixed before the first policy comparison; functional bug fixes are logged separately.",
+  "households": 256,
+  "warmup_periods": 40,
+  "evaluation_periods": 40,
+  "development_seeds": [1, 2, 3],
+  "test_seeds": [11, 12, 13, 14, 15, 16, 17, 18],
+  "discount_factor": 0.97,
+  "tax_rates": [0.15, 0.35],
+  "ai_investment_caps": [0.0, 0.25, 0.60],
+  "training_budget_shares": [0.0, 0.40],
+  "scenarios": [
+    {"name": "limited_ai", "capital_services": 0.30, "routine_services": 0.25, "onset": 4, "ramp": 12},
+    {"name": "labor_complementing_ai", "capital_services": 4.0, "routine_services": 0.10, "onset": 4, "ramp": 12},
+    {"name": "routine_replacing_ai", "capital_services": 0.10, "routine_services": 3.0, "onset": 4, "ramp": 12}
+  ],
+  "feedback_policy": {
+    "description": "Uses only last observed unfilled desired hours; no scenario labels.",
+    "unfilled_hours_trigger": 0.05,
+    "normal": {"tax": 0.15, "ai_investment_cap": 0.60, "training_budget_share": 0.0},
+    "displacement": {"tax": 0.35, "ai_investment_cap": 0.25, "training_budget_share": 0.40}
+  },
+  "selection_metric": "discounted_mean_upstream_household_utility",
+  "terminal_sensitivity": "append a 20-period common-policy continuation with realized technology frozen",
+  "notes": "Synthetic mechanism experiment, not calibrated macroeconomic forecasting. No model API calls. No threshold chosen from observed policy results."
+}

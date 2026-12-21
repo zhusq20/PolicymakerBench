@@ -1,0 +1,92 @@
+{
+  "keep": {
+    "label": "维持零额外政策",
+    "law": {
+      "employer": "0",
+      "fund": "0",
+      "owner": "0",
+      "person": "0",
+      "purchase": "0"
+    }
+  },
+  "purchase_10pct": {
+    "label": "机器和协作工具购买税10%",
+    "law": {
+      "employer": "0",
+      "fund": "0",
+      "owner": "0",
+      "person": "0",
+      "purchase": ".10"
+    }
+  },
+  "dividend_cap": {
+    "label": "股息总税率23.8%",
+    "law": {
+      "employer": "0",
+      "fund": "0",
+      "owner": ".138*div",
+      "person": "0",
+      "purchase": "0"
+    }
+  },
+  "income_support": {
+    "label": "无工作者参考工资25%补助、每周最多225美元",
+    "law": {
+      "employer": "0",
+      "fund": "0",
+      "owner": "0",
+      "person": "min(225,.25*old) if pay == 0 else 0",
+      "purchase": "0"
+    }
+  },
+  "job_support": {
+    "label": "工资补贴15%、每周最多46.15美元",
+    "law": {
+      "employer": "min(.15*pay,2400/52)",
+      "fund": "0",
+      "owner": "0",
+      "person": "0",
+      "purchase": "0"
+    }
+  },
+  "training_half": {
+    "label": "真实培训费用补贴50%",
+    "law": {
+      "employer": ".5*course",
+      "fund": "0",
+      "owner": "0",
+      "person": "0",
+      "purchase": "0"
+    }
+  },
+  "public_equity": {
+    "label": "可用财政结余用于购买供应商股权",
+    "law": {
+      "employer": "0",
+      "fund": "1",
+      "owner": "0",
+      "person": "0",
+      "purchase": "0"
+    }
+  },
+  "targeted_mix": {
+    "label": "购买税5%、股息附加税5%、定向收入和培训补贴",
+    "law": {
+      "employer": ".5*course",
+      "fund": "0",
+      "owner": ".05*div",
+      "person": "min(225,.25*old) if pay == 0 else 0",
+      "purchase": ".05"
+    }
+  },
+  "broad_support": {
+    "label": "全体成年人每周100美元补助",
+    "law": {
+      "employer": "0",
+      "fund": "0",
+      "owner": "0",
+      "person": "100",
+      "purchase": "0"
+    }
+  }
+}

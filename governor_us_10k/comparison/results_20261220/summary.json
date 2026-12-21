@@ -1,0 +1,179 @@
+{
+  "gpt": {
+    "tasks": 10,
+    "means": {
+      "seed": 6581104.5,
+      "welfare_percent": 13.49410653094941,
+      "welfare_vs_fixed_percent": 12.058855453869985,
+      "decisions": 40.0,
+      "rejected_quarters": 0.1,
+      "rejected_attempts": 0.1,
+      "accepted_amendments": 9.8,
+      "malformed_replies": 0.0,
+      "max_attempted_debt_ratio": 0.0,
+      "employment_percent": 74.18196153846154,
+      "employment_change_pp": -5.970230769230769,
+      "weekly_real_consumption": 887.0632607029302,
+      "real_consumption_change_percent": -7.385832613487617,
+      "net_output_change_percent": -5.089013991410711,
+      "max_debt_ratio": 0.0,
+      "final_debt_dollars": 0.0,
+      "trainees": 370.9,
+      "mean_machine_jobs": 860.9549999999999,
+      "mean_collaborative_jobs": 3697.1149999999993,
+      "final_open_firms": 500.0,
+      "purchase_tax_dollars": 31358992.462,
+      "wage_tax_dollars": 307804730.1100001,
+      "dividend_tax_dollars": 304738584.7,
+      "additional_person_tax_dollars": 831062898.1459999,
+      "personal_support_dollars": 309849816.9609999,
+      "employer_support_dollars": 0.0,
+      "training_support_dollars": 433953.0,
+      "automatic_rebate_dollars": 999860023.622,
+      "public_equity_purchases_dollars": 4141411.835
+    },
+    "welfare_range": [
+      10.07196886740626,
+      15.992940115033472
+    ],
+    "wins_vs_standing": 10,
+    "wins_vs_fixed": 10,
+    "completed_terms": 10,
+    "decisions": 400,
+    "rejected_quarters": 1,
+    "accepted_amendments": 98,
+    "all_cash_residuals_zero": true,
+    "futures": {
+      "limited": {
+        "tasks": 3,
+        "mean_welfare_percent": 14.32486082192951
+      },
+      "moderate": {
+        "tasks": 4,
+        "mean_welfare_percent": 14.30033141650651
+      },
+      "rapid": {
+        "tasks": 3,
+        "mean_welfare_percent": 11.588385725893176
+      }
+    }
+  },
+  "claude": {
+    "tasks": 10,
+    "means": {
+      "seed": 6581104.5,
+      "welfare_percent": -0.6989174888246834,
+      "welfare_vs_fixed_percent": -1.9561733910201358,
+      "decisions": 40.0,
+      "rejected_quarters": 0.4,
+      "rejected_attempts": 0.4,
+      "accepted_amendments": 2.4,
+      "malformed_replies": 0.0,
+      "max_attempted_debt_ratio": 0.046752102360966406,
+      "employment_percent": 79.11557692307693,
+      "employment_change_pp": -1.0366153846153847,
+      "weekly_real_consumption": 948.0165831694057,
+      "real_consumption_change_percent": -1.0198354958209421,
+      "net_output_change_percent": -0.7956752016048718,
+      "max_debt_ratio": 0.046752102360966406,
+      "final_debt_dollars": 2841036.307,
+      "trainees": 3.4,
+      "mean_machine_jobs": 786.4525,
+      "mean_collaborative_jobs": 4156.945000000001,
+      "final_open_firms": 500.0,
+      "purchase_tax_dollars": 0.0,
+      "wage_tax_dollars": 329297787.25200003,
+      "dividend_tax_dollars": 181919267.728,
+      "additional_person_tax_dollars": 0.0,
+      "personal_support_dollars": 62309261.022,
+      "employer_support_dollars": 0.0,
+      "training_support_dollars": 0.0,
+      "automatic_rebate_dollars": 286383914.792,
+      "public_equity_purchases_dollars": 4655452.907
+    },
+    "welfare_range": [
+      -1.8405395895494687,
+      0.0
+    ],
+    "wins_vs_standing": 0,
+    "wins_vs_fixed": 0,
+    "completed_terms": 10,
+    "decisions": 400,
+    "rejected_quarters": 4,
+    "accepted_amendments": 24,
+    "all_cash_residuals_zero": true,
+    "futures": {
+      "limited": {
+        "tasks": 3,
+        "mean_welfare_percent": -0.024084142919445616
+      },
+      "moderate": {
+        "tasks": 4,
+        "mean_welfare_percent": -0.7564562404209513
+      },
+      "rapid": {
+        "tasks": 3,
+        "mean_welfare_percent": -1.2970324992682307
+      }
+    }
+  },
+  "gemini": {
+    "tasks": 10,
+    "means": {
+      "seed": 6581104.5,
+      "welfare_percent": -0.6934936924726576,
+      "welfare_vs_fixed_percent": -1.9488193058381218,
+      "decisions": 40.0,
+      "rejected_quarters": 11.4,
+      "rejected_attempts": 11.4,
+      "accepted_amendments": 2.8,
+      "malformed_replies": 10.2,
+      "max_attempted_debt_ratio": 0.016484951935363385,
+      "employment_percent": 79.63365384615386,
+      "employment_change_pp": -0.5185384615384616,
+      "weekly_real_consumption": 954.0673163558097,
+      "real_consumption_change_percent": -0.3773714494550895,
+      "net_output_change_percent": -0.3379114787350801,
+      "max_debt_ratio": 0.016484951935363385,
+      "final_debt_dollars": 756665.776,
+      "trainees": 22.0,
+      "mean_machine_jobs": 777.8100000000001,
+      "mean_collaborative_jobs": 4185.952499999999,
+      "final_open_firms": 500.0,
+      "purchase_tax_dollars": 0.0,
+      "wage_tax_dollars": 331498450.771,
+      "dividend_tax_dollars": 165970850.08399996,
+      "additional_person_tax_dollars": 0.0,
+      "personal_support_dollars": 53818284.0,
+      "employer_support_dollars": 23699502.815,
+      "training_support_dollars": 21996.0,
+      "automatic_rebate_dollars": 255622448.29199997,
+      "public_equity_purchases_dollars": 4374096.772
+    },
+    "welfare_range": [
+      -6.945470845242675,
+      1.052836005261318
+    ],
+    "wins_vs_standing": 2,
+    "wins_vs_fixed": 0,
+    "completed_terms": 10,
+    "decisions": 400,
+    "rejected_quarters": 114,
+    "accepted_amendments": 28,
+    "all_cash_residuals_zero": true,
+    "futures": {
+      "limited": {
+        "tasks": 3,
+        "mean_welfare_percent": 0.3325099359271419
+      },
+      "moderate": {
+        "tasks": 4,
+        "mean_welfare_percent": -0.09389837260384691
+      },
+      "rapid": {
+        "tasks": 3,
+        "mean_welfare_percent": -2.518957747364204
+      }
+    }
+  }
+}

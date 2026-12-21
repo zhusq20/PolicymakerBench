@@ -1,0 +1,23 @@
+{
+  "prespecified_trajectories": 36,
+  "model_trajectories": 18,
+  "fixed_trajectories": 18,
+  "periods_per_trajectory_including_continuation": 24,
+  "audited_periods": 864,
+  "model_answers": 108,
+  "unique_response_ids": 108,
+  "exact_replays": 18,
+  "same_initial_states": true,
+  "same_initial_model_messages_per_seed": true,
+  "same_population_paths": true,
+  "frozen_sources_verified": true,
+  "independent_max_relative_aggregate_ledger_error": 9.168450004075047e-17,
+  "simulator_max_relative_ledger_error": 2.384898114223409e-15,
+  "transport_errors": 0,
+  "invalid_model_decisions": 0,
+  "total_training_starts": 0,
+  "max_unfilled_work_share": 3.4416913763379853e-15,
+  "posthoc_trajectories_separate": 12,
+  "all_posthoc_high_tax_matches_gpt": true,
+  "all_posthoc_max_training_inactive": true
+}

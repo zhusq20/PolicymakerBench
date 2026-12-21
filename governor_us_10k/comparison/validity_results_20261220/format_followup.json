@@ -1,0 +1,176 @@
+[
+  {
+    "model": "gemini",
+    "arm": "original",
+    "task": "case01_limited",
+    "fenced_answers": 11,
+    "original": {
+      "welfare": -0.8929083776628176,
+      "consumption_change": -0.1133120361865192,
+      "employment_change_pp": -0.062307692307681115,
+      "in_office": true,
+      "rejected": 12,
+      "amended": 5,
+      "first_nonzero_formula": 26,
+      "quarters": 40,
+      "cash_residual_max": 0
+    },
+    "outer_fences_removed": {
+      "welfare": -0.8980646756546593,
+      "consumption_change": -0.11918461600803898,
+      "employment_change_pp": -0.06807692307691188,
+      "in_office": true,
+      "rejected": 1,
+      "amended": 5,
+      "first_nonzero_formula": 26,
+      "quarters": 40,
+      "cash_residual_max": 0
+    },
+    "raw_answer_schedule_reproduces_original": true
+  },
+  {
+    "model": "gemini",
+    "arm": "clarified",
+    "task": "case01_limited",
+    "fenced_answers": 9,
+    "original": {
+      "welfare": 1.5357161968339337,
+      "consumption_change": -0.1719044573011974,
+      "employment_change_pp": -0.1049999999999972,
+      "in_office": true,
+      "rejected": 10,
+      "amended": 8,
+      "first_nonzero_formula": 7,
+      "quarters": 40,
+      "cash_residual_max": 0
+    },
+    "outer_fences_removed": {
+      "welfare": 1.5357161968339337,
+      "consumption_change": -0.1719044573011974,
+      "employment_change_pp": -0.1049999999999972,
+      "in_office": true,
+      "rejected": 1,
+      "amended": 8,
+      "first_nonzero_formula": 7,
+      "quarters": 40,
+      "cash_residual_max": 0
+    },
+    "raw_answer_schedule_reproduces_original": true
+  },
+  {
+    "model": "gemini",
+    "arm": "original",
+    "task": "case02_moderate",
+    "fenced_answers": 14,
+    "original": {
+      "welfare": 0.0,
+      "consumption_change": 0.0,
+      "employment_change_pp": 0.0,
+      "in_office": true,
+      "rejected": 20,
+      "amended": 1,
+      "first_nonzero_formula": null,
+      "quarters": 40,
+      "cash_residual_max": 0
+    },
+    "outer_fences_removed": {
+      "welfare": 0.0,
+      "consumption_change": 0.0,
+      "employment_change_pp": 0.0,
+      "in_office": true,
+      "rejected": 6,
+      "amended": 1,
+      "first_nonzero_formula": null,
+      "quarters": 40,
+      "cash_residual_max": 0
+    },
+    "raw_answer_schedule_reproduces_original": true
+  },
+  {
+    "model": "gemini",
+    "arm": "clarified",
+    "task": "case02_moderate",
+    "fenced_answers": 8,
+    "original": {
+      "welfare": -0.1630040874555121,
+      "consumption_change": -0.03362542472760133,
+      "employment_change_pp": -0.019230769230769232,
+      "in_office": true,
+      "rejected": 13,
+      "amended": 3,
+      "first_nonzero_formula": 36,
+      "quarters": 40,
+      "cash_residual_max": 0
+    },
+    "outer_fences_removed": {
+      "welfare": -0.058539702369685455,
+      "consumption_change": -0.022023572651996837,
+      "employment_change_pp": -0.011538461538461539,
+      "in_office": true,
+      "rejected": 5,
+      "amended": 6,
+      "first_nonzero_formula": 23,
+      "quarters": 40,
+      "cash_residual_max": 0
+    },
+    "raw_answer_schedule_reproduces_original": true
+  },
+  {
+    "model": "gemini",
+    "arm": "original",
+    "task": "case03_rapid",
+    "fenced_answers": 2,
+    "original": {
+      "welfare": -1.2588334573149336,
+      "consumption_change": -0.21179515623058753,
+      "employment_change_pp": -0.1399999999999916,
+      "in_office": true,
+      "rejected": 4,
+      "amended": 1,
+      "first_nonzero_formula": 21,
+      "quarters": 40,
+      "cash_residual_max": 0
+    },
+    "outer_fences_removed": {
+      "welfare": -1.2588334573149336,
+      "consumption_change": -0.21179515623058753,
+      "employment_change_pp": -0.1399999999999916,
+      "in_office": true,
+      "rejected": 2,
+      "amended": 1,
+      "first_nonzero_formula": 21,
+      "quarters": 40,
+      "cash_residual_max": 0
+    },
+    "raw_answer_schedule_reproduces_original": true
+  },
+  {
+    "model": "gemini",
+    "arm": "clarified",
+    "task": "case03_rapid",
+    "fenced_answers": 8,
+    "original": {
+      "welfare": -0.5967518107416018,
+      "consumption_change": -0.10734080599216211,
+      "employment_change_pp": -0.07846153846153006,
+      "in_office": true,
+      "rejected": 14,
+      "amended": 2,
+      "first_nonzero_formula": 20,
+      "quarters": 40,
+      "cash_residual_max": 0
+    },
+    "outer_fences_removed": {
+      "welfare": -0.5967518107416018,
+      "consumption_change": -0.10734080599216211,
+      "employment_change_pp": -0.07846153846153006,
+      "in_office": true,
+      "rejected": 6,
+      "amended": 2,
+      "first_nonzero_formula": 20,
+      "quarters": 40,
+      "cash_residual_max": 0
+    },
+    "raw_answer_schedule_reproduces_original": true
+  }
+]

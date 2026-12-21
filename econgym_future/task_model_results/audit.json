@@ -1,0 +1,168 @@
+{
+  "status": "pass",
+  "trajectories": 74,
+  "model_trajectories": 24,
+  "fixed_trajectories": 48,
+  "no_ai_references": 2,
+  "audited_periods": 4440,
+  "logical_model_decisions": 144,
+  "invalid_decisions": 1,
+  "saved_answer_files": 144,
+  "transport_error_files": 0,
+  "max_independent_relative_error": 1.1879114472136233e-15,
+  "served_models": {
+    "gpt": "gpt-6.3-astra",
+    "claude": "claude-sonnet-5-5",
+    "gemini": "gemini-3-flash"
+  },
+  "usage": {
+    "gpt": {
+      "input": 438644,
+      "output": 1696,
+      "cached": 304912,
+      "total": 440340,
+      "elapsed_seconds": 117.37099055293947
+    },
+    "claude": {
+      "input": 578345,
+      "output": 2568,
+      "cached": 281117,
+      "total": 580913,
+      "elapsed_seconds": 61.39277103729546
+    },
+    "gemini": {
+      "input": 661396,
+      "output": 23282,
+      "cached": 442277,
+      "total": 684678,
+      "elapsed_seconds": 99.35382963530719
+    }
+  },
+  "exact_model_replays": [
+    {
+      "model": "gpt",
+      "case": "case01",
+      "exact_replay": true
+    },
+    {
+      "model": "claude",
+      "case": "case01",
+      "exact_replay": true
+    },
+    {
+      "model": "gemini",
+      "case": "case01",
+      "exact_replay": true
+    },
+    {
+      "model": "gpt",
+      "case": "case02",
+      "exact_replay": true
+    },
+    {
+      "model": "claude",
+      "case": "case02",
+      "exact_replay": true
+    },
+    {
+      "model": "gemini",
+      "case": "case02",
+      "exact_replay": true
+    },
+    {
+      "model": "gpt",
+      "case": "case03",
+      "exact_replay": true
+    },
+    {
+      "model": "claude",
+      "case": "case03",
+      "exact_replay": true
+    },
+    {
+      "model": "gemini",
+      "case": "case03",
+      "exact_replay": true
+    },
+    {
+      "model": "gpt",
+      "case": "case04",
+      "exact_replay": true
+    },
+    {
+      "model": "claude",
+      "case": "case04",
+      "exact_replay": true
+    },
+    {
+      "model": "gemini",
+      "case": "case04",
+      "exact_replay": true
+    },
+    {
+      "model": "gpt",
+      "case": "case05",
+      "exact_replay": true
+    },
+    {
+      "model": "claude",
+      "case": "case05",
+      "exact_replay": true
+    },
+    {
+      "model": "gemini",
+      "case": "case05",
+      "exact_replay": true
+    },
+    {
+      "model": "gpt",
+      "case": "case06",
+      "exact_replay": true
+    },
+    {
+      "model": "claude",
+      "case": "case06",
+      "exact_replay": true
+    },
+    {
+      "model": "gemini",
+      "case": "case06",
+      "exact_replay": true
+    },
+    {
+      "model": "gpt",
+      "case": "case07",
+      "exact_replay": true
+    },
+    {
+      "model": "claude",
+      "case": "case07",
+      "exact_replay": true
+    },
+    {
+      "model": "gemini",
+      "case": "case07",
+      "exact_replay": true
+    },
+    {
+      "model": "gpt",
+      "case": "case08",
+      "exact_replay": true
+    },
+    {
+      "model": "claude",
+      "case": "case08",
+      "exact_replay": true
+    },
+    {
+      "model": "gemini",
+      "case": "case08",
+      "exact_replay": true
+    }
+  ],
+  "exact_fixed_replays": 48,
+  "paired_population": true,
+  "policy_executed_for_ten_periods": true,
+  "frozen_economy_unchanged": true,
+  "frozen_pilot_unchanged": true
+}

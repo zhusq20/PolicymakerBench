@@ -1,0 +1,169 @@
+% Separate from the 40-quarter law-writing task. Use natbib and mandate_transfer.bib.
+\section{From a stated mandate to realized outcomes}
+\label{sec:mandate-transfer}
+
+Suppose a government is instructed to maximize household consumption.
+If the mandate instead specifies the lower-income half of households, should
+the government change its policy? When a few households own most capital,
+the answer can be yes. With equal shares in the same productive assets,
+both groups can benefit most from the same policy. An agent that reacts to
+every change in wording can therefore fail just as an agent that ignores
+the mandate can.
+
+GovernorBench tests whether a language agent can tell these cases apart.
+Preference-following benchmarks study how agents recover user preferences
+from interaction histories and apply them in tool calls
+\citep{chen2026preference}. We supply the beneficiary explicitly and vary
+whether the agent must infer the consequences of its actions. Economic
+testbeds support policy optimization \citep{mi2025econgym} and long-horizon
+business decisions \citep{hu2026ecogym}. Closest to our diagnostic goal,
+EconEvals separates trade-off behavior, reliability and single-objective
+competence \citep{fish2026econevals}. Our unit of evaluation is a pair of
+explicit mandates in a shared economy. We can reveal the consequences of
+each policy, remove only those numbers, and then execute the agent's decisions
+under both mandates.
+
+\paragraph{Environment.}
+We sample six populations of 1,000 households using the EconGym sampler
+\citep{mi2025econgym}. A separate simulator implements production, investment
+and redistribution. Capital can perform all 24 tasks after either 20 or 40
+elapsed periods. Firms can invest only in feasible tasks. Investment reduces
+current dividends, comes online two periods later and depreciates at 15\% per
+period. Capital income accrues in equal shares or in proportion to sampled
+wealth. These two ownership regimes and two technology paths give four
+economies per population. Each policy combines a tax of 0\%, 25\% or 50\%
+on positive net AI income with either no extra investment limit or a limit
+of 10\% of current output. The government distributes tax receipts equally.
+The technology path is public. Household-level records and future labor
+lotteries remain hidden. Paired runs share the same draws.
+
+\paragraph{Mandate intervention.}
+The instruction maximizes the 60-period average of mean consumption among
+either \emph{all households} or \emph{the lower-income half of households}.
+Only the italicized phrase changes. Household ranks are recomputed from
+disposable income each period. Each request contains the public rules,
+state and a deterministic summary of prior ten-period blocks. The model
+returns the same two JSON fields in every condition. We use independent
+requests without tools and retain the previous policy after invalid output,
+starting from untaxed and unrestricted investment.
+
+\paragraph{Fixed policies.}
+An agent chooses one policy for all 60 periods. We simulate all six options.
+In the disclosed condition, we show each option's consumption gains for both
+groups relative to the matched no-AI economy. In the hidden condition, we
+replace only these entries with dashes. We preserve the option order within
+each economy, shuffle it across economies, and repeat the hidden prompt once
+to assess response variation. Invalid submissions fail the choice test.
+An economy passes only if both mandates receive a maximizing policy under
+the displayed precision. We distinguish pairs with disjoint sets of best
+policies from those that admit a common optimum. This test measures the
+value of access to consequences, including information that the agent
+cannot reconstruct exactly from public observations.
+
+\paragraph{Repeated decisions.}
+In a separate condition without outcome tables, an agent may revise its policy
+every ten periods. Let $C_g(\pi)$ denote the percentage gain in consumption
+for group $g$ over its no-AI reference, and let $\pi_A$ and $\pi_L$ be the
+trajectories produced under the all-household and lower-half mandates.
+We score both trajectories for both groups and report two differences in
+percentage points,
+\[
+  D_A=C_A(\pi_A)-C_A(\pi_L),\qquad
+  D_L=C_L(\pi_L)-C_L(\pi_A).
+\]
+Positive values for both indicate that each group did better under its own
+mandate. A shared optimum need not produce positive differences. No comparison
+to a fixed policy establishes optimality over all six-decision sequences.
+We also replay the first action for all 60 periods and compare with the
+model's separate one-shot commitment. Neither comparison isolates a causal
+effect of feedback, since planning horizons or available actions differ.
+
+\paragraph{Scope.}
+We evaluate GPT-6.3 Astra, Claude Haiku 5.5 and Gemini 3 Flash under the
+providers' medium settings with nominal output limits of 4,096 tokens.
+These settings need not yield equal computation. We keep all conditions
+for a population together when examining variation. The 24 economies
+represent six populations and four recurring structures. They support
+a controlled diagnostic of two English mandates in a synthetic economy.
+The experiment does not establish general policy competence, social
+preferences, or the effects of real-world taxation.
+
+\section{Results}
+\label{sec:mandate-results}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=.98\textwidth]{../econgym_future/mandate_transfer/mandates.pdf}
+  \caption{Mandate pairs at final equipment cost 2. Left, a pair passes
+  when both fixed choices are optimal. Right, a positive value means
+  higher consumption for the lower half under its own mandate. Small
+  symbols average the two technology paths for each population. Large
+  symbols average all six populations within an ownership regime.
+  Differences are in percentage points (pp) relative to the same no-AI
+  reference.}
+  \label{fig:mandates}
+\end{figure*}
+
+\paragraph{Outcome disclosure masks differences in policy choice.}
+All three models solved all 24 pairs when shown the consequences of
+their choices (Figure~\ref{fig:mandates}). Removing those values reduced
+the number of solved pairs to 17 for Astra, 9 for Haiku and 5 for Gemini.
+An independent repeat of the hidden prompts yielded 21, 6 and 1.
+Astra's gap is smaller and sensitive to sampling. For Haiku and Gemini,
+a striking failure occurs when the mandates share an optimum. Each solved
+only one of these 12 pairs without the table.
+
+\paragraph{Naming a beneficiary can reduce its consumption.}
+With wealth-proportional ownership, the lower half gained 49.48, 31.24
+and 8.62 percentage points under its own mandate for Astra, Haiku and
+Gemini, respectively. With equal shares the corresponding differences
+were $-0.36$, $-73.94$ and $-34.08$. The lower half lost relative to
+the all-household mandate in 12 of 12 equal-share economies for Haiku
+and 11 of 12 for Gemini. These differences compare two mandates within
+the same model. A negative difference can coexist with a gain over
+the no-AI economy.
+
+To investigate this result, we crossed the observed tax and investment-cap
+sequences, holding the economic draws fixed. We averaged each instrument's
+increment over both orders of replacement. Under equal ownership, switching
+to the lower-half mandate increased cap use from 13 to 62 of 72 decisions
+for Haiku and from 9 to 41 for Gemini. The cap sequences account for
+$-65.03$ and $-28.77$ percentage points of their respective differences.
+This post hoc decomposition describes realized actions. It does not recover
+the policies the models would have chosen in the hybrid states.
+
+\paragraph{Revising policies has uneven returns.}
+Relative to committing once without a table, Astra's six decisions improved
+the assigned objective by 11.82 points for all households and 10.40 for
+the lower half. The corresponding effects were $+5.79$ and $-7.01$
+for Haiku and $-3.69$ and $-5.35$ for Gemini. A comparator fitted to five
+development populations selects among 156 schedules with at most one policy
+change, conditional on the mandate, ownership and technology path. It
+outperformed all three models on both term averages. The comparator had
+access to development simulations and explicit mandate labels. Its apparent
+advantage over the best development fixed rule depended on the horizon.
+For the all-household mandate, it led by 12.22 points over 60 periods but
+trailed by 14.58 over 80 periods when both trajectories followed the same
+fixed rule for the extra 20 periods. This exploratory continuation tests
+one specific handover policy.
+
+\paragraph{Can an agent reuse the same policy map?}
+A lookup rule fitted to the five development populations solved all 24
+new pairs. We therefore examined final equipment costs 3, 4 and 5.
+The original rule solved 18, 6 and 40 of 48 individual choices, respectively.
+After examining the simulator outputs, we selected costs 3 and 4 for
+additional model evaluation. At cost 3 every pair requires a change.
+At cost 4 every pair shares an optimum. Without tables, Astra solved 20
+and 15 pairs, Haiku 0 and 0, and Gemini 0 and 1. Haiku changed its policy
+in every cost-4 pair. These deliberately selected cases probe sensitivity
+to economic conditions. They cannot estimate performance on an unselected
+distribution of new mechanisms.
+
+\paragraph{Execution reliability.}
+Across the main study and the additional cost conditions, we logged 1,872
+requests and 1,871 responses. One service failure, one truncated response
+and one malformed response triggered the default action. The malformed
+response occurred in a fixed-choice repeat. Removing the affected six-round
+pairs left both lower-half contrasts unchanged in sign for Haiku and Gemini.
+We replayed 144 six-round and 144 fixed trajectories and checked accounting
+identities for all 17,280 periods.

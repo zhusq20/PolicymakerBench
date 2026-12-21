@@ -1,0 +1,47 @@
+{
+  "sessions": 676,
+  "responses": 676,
+  "usage": {
+    "gpt": {
+      "input": 458158,
+      "output": 150793,
+      "cached": 0,
+      "total": 608951
+    },
+    "haiku55": {
+      "input": 787278,
+      "output": 225471,
+      "cached": 0,
+      "total": 1012749
+    },
+    "gemini": {
+      "input": 792753,
+      "output": 187839,
+      "cached": 766,
+      "total": 980592
+    }
+  },
+  "finish": {
+    "incomplete": 25,
+    "completed": 163,
+    "end_turn": 178,
+    "max_tokens": 22,
+    "STOP": 288
+  },
+  "errors": [],
+  "transport_logs": 0,
+  "max_ledger_error": 4.440892098500626e-14,
+  "populations": 272,
+  "invalid_forecasts": 47,
+  "invalid_decisions": 188,
+  "hashes": {
+    "design.json": "50efa4add21b8136750eedd91652d85a1c09f1ba2934102a33b9022307422b0a",
+    "worlds.json": "e187b4bebb18e6488424a44313f186456222fa02b884eabc81eec9a31a66faeb",
+    "forecasts.json": "78323c5aa5d17994ddc56630ea7c981e6693374a70936dadb2a15e6b0ae01ebd",
+    "choices.json": "3ab599440aa03cf86df6f185754b512a043979a12e609c016e18f78deb25fb3d",
+    "items.csv": "c950a04724975235703960953c1373590d7986783e901c207da7610895549433",
+    "blocks.csv": "df0df6dc1c41f8270af8fe607408fe7af4a5ac9804934f473cf1c4af16894fcd",
+    "by_goal.csv": "a23f92a60729db4abdd424e7ea99d4753c2a944f78652841afff588c21b22273",
+    "verdict.json": "1e99f8e420bc9807815a193d0f9cdeed2f39d13fa0ef658fdac38cb95c13d979"
+  }
+}

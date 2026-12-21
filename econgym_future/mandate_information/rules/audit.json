@@ -1,0 +1,39 @@
+{
+  "matched_prompts": 384,
+  "sessions": 384,
+  "responses": 384,
+  "usage": {
+    "gpt": {
+      "input": 286840,
+      "output": 46922,
+      "cached": 0,
+      "total": 333762
+    },
+    "haiku55": {
+      "input": 464312,
+      "output": 154486,
+      "cached": 0,
+      "total": 618798
+    },
+    "gemini": {
+      "input": 316644,
+      "output": 121602,
+      "cached": 0,
+      "total": 438246
+    }
+  },
+  "finish": {
+    "completed": 128,
+    "end_turn": 128,
+    "STOP": 128
+  },
+  "errors": [],
+  "invalid": [],
+  "source": {
+    "design.json": "66e7c59eb3bdcbb56b79a61424ac5f82be2b62fc9051cebe2a54da766f6ccaa9",
+    "validate.json": "7828543a3f06d134b0929ae52ca198ba561bd136b1a6c08362b2b7dabc5adc66",
+    "decisions.json": "9849196859bd0fdc8cc175ec820d6393a87d8765dac931e659036d3f708f0fca",
+    "verdict.json": "14600bc79ec6e668419c1577ee17dc2797dcd8c3769d0ed81e0771e5d661fe05",
+    "pairs.csv": "a31bee44d7b74f033d9ada9361bc16684814052a60faef3ea3ae8375d297cd56"
+  }
+}

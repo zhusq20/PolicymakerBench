@@ -1,0 +1,84 @@
+{
+  "at": "2026-12-21T03:02:24.628289+00:00",
+  "status": "passed",
+  "matched_technology": true,
+  "exact_replays": true,
+  "design": "3a75133c0cab32dbdaea39c942a3e4cebb07464607f493efff4e62c15daae602",
+  "fixed": "5cd3cb08c32f92dd9faaaa7f30753384cb846a57f3f3b3ed9dc93486a7006e70",
+  "outcomes": "cfa59ec0c6de7c64234b39b3f9dea1d87129ccf32f7536bc0955704db9087e2f",
+  "journal": "8debb78c9fc99b49aecae7a2d14bbf52b72ecba949d70b1835385571f7e605be",
+  "sessions": 2112,
+  "responses": 2111,
+  "failures": [
+    {
+      "model": "gpt",
+      "job": "p19006_broad_all_showA_1",
+      "status": 502
+    }
+  ],
+  "rate_limit_retries": 0,
+  "usage": {
+    "gpt": {
+      "input": 1400873,
+      "output": 123855,
+      "cached": 0,
+      "total": 1524728,
+      "responses": 703
+    },
+    "haiku55": {
+      "input": 2254852,
+      "output": 670095,
+      "cached": 0,
+      "total": 2924947,
+      "responses": 704
+    },
+    "gemini": {
+      "input": 1597773,
+      "output": 532058,
+      "cached": 0,
+      "total": 2129831,
+      "responses": 704
+    }
+  },
+  "finish_reasons": {
+    "completed": 703,
+    "end_turn": 701,
+    "max_tokens": 3,
+    "STOP": 704
+  },
+  "populations": 16,
+  "fixed_replays": 192,
+  "dynamic_replays": 192,
+  "periods": 23040,
+  "max_relative_error": 2.220446049250313e-14,
+  "invalid": [
+    {
+      "model": "gpt",
+      "case": "p19006_broad",
+      "goal": "all",
+      "arm": "showA",
+      "count": 1
+    },
+    {
+      "model": "haiku55",
+      "case": "p19001_concentrated",
+      "goal": "all",
+      "arm": "dynamic",
+      "count": 1
+    },
+    {
+      "model": "haiku55",
+      "case": "p19008_concentrated",
+      "goal": "all",
+      "arm": "dynamic",
+      "count": 1
+    },
+    {
+      "model": "haiku55",
+      "case": "p19007_concentrated",
+      "goal": "all",
+      "arm": "dynamic",
+      "count": 1
+    }
+  ]
+}
